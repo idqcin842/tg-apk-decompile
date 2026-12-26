@@ -1,0 +1,10 @@
+# downloaded binaries / heavy artifacts (re-fetched by the workflow)
+telegram.apk
+jadx.zip
+apktool.jar
+bin/
+lib/
+*.log
+
+# os / misc
+.DS_Store
