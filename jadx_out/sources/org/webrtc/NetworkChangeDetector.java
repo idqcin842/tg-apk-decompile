@@ -1,0 +1,114 @@
+package org.webrtc;
+
+import java.util.List;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes3.dex */
+public interface NetworkChangeDetector {
+
+    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    public enum ConnectionType {
+        CONNECTION_UNKNOWN,
+        CONNECTION_ETHERNET,
+        CONNECTION_WIFI,
+        CONNECTION_5G,
+        CONNECTION_4G,
+        CONNECTION_3G,
+        CONNECTION_2G,
+        CONNECTION_UNKNOWN_CELLULAR,
+        CONNECTION_BLUETOOTH,
+        CONNECTION_VPN,
+        CONNECTION_NONE
+    }
+
+    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    public static class IPAddress {
+        public final byte[] address;
+
+        public IPAddress(byte[] bArr) {
+            this.address = bArr;
+        }
+
+        private byte[] getAddress() {
+            return this.address;
+        }
+    }
+
+    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    public static class NetworkInformation {
+        public final long handle;
+        public final IPAddress[] ipAddresses;
+        public final String name;
+        public final NetworkSlice slice;
+        public final ConnectionType type;
+        public final ConnectionType underlyingTypeForVpn;
+
+        public NetworkInformation(String str, ConnectionType connectionType, ConnectionType connectionType2, long j, IPAddress[] iPAddressArr, NetworkSlice networkSlice) {
+            this.name = str;
+            this.type = connectionType;
+            this.underlyingTypeForVpn = connectionType2;
+            this.handle = j;
+            this.ipAddresses = iPAddressArr;
+            this.slice = networkSlice;
+        }
+
+        private ConnectionType getConnectionType() {
+            return this.type;
+        }
+
+        private long getHandle() {
+            return this.handle;
+        }
+
+        private IPAddress[] getIpAddresses() {
+            return this.ipAddresses;
+        }
+
+        private String getName() {
+            return this.name;
+        }
+
+        private int getSliceAsInt() {
+            return this.slice.code;
+        }
+
+        private ConnectionType getUnderlyingConnectionTypeForVpn() {
+            return this.underlyingTypeForVpn;
+        }
+    }
+
+    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    public enum NetworkSlice {
+        NO_SLICE(0),
+        UNIFIED_COMMUNICATIONS(1);
+
+        public final int code;
+
+        NetworkSlice(int i) {
+            this.code = i;
+        }
+    }
+
+    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    public static abstract class Observer {
+        public String getFieldTrialsString() {
+            return "";
+        }
+
+        public abstract void onConnectionTypeChanged(ConnectionType connectionType);
+
+        public abstract void onNetworkConnect(NetworkInformation networkInformation);
+
+        public abstract void onNetworkDisconnect(long j);
+
+        public abstract void onNetworkPreference(List<ConnectionType> list, int i);
+    }
+
+    void destroy();
+
+    List<NetworkInformation> getActiveNetworkList();
+
+    ConnectionType getCurrentConnectionType();
+
+    boolean supportNetworkCallback();
+}

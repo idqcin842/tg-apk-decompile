@@ -1,0 +1,19 @@
+.class public interface abstract Lj$/util/SortedSet;
+.super Ljava/lang/Object;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+# interfaces
+.implements Lj$/util/Set;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<E:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lj$/util/Set<",
+        "TE;>;"
+    }
+.end annotation

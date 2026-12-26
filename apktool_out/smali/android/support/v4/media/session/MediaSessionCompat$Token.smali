@@ -1,0 +1,332 @@
+.class public final Landroid/support/v4/media/session/MediaSessionCompat$Token;
+.super Ljava/lang/Object;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Landroid/support/v4/media/session/MediaSessionCompat$Token;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Ljava/lang/Object;
+
+.field public final b:Landroid/os/Parcelable;
+
+.field public c:Lbh5;
+
+.field public d:Leac;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljt6;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x3
+
+    .line 4
+    invoke-direct {v0, v1}, Ljt6;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcelable;Landroid/support/v4/media/session/d;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
+
+    .line 12
+    .line 13
+    iput-object p2, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Lbh5;
+
+    .line 14
+    .line 15
+    const/4 p1, 0x0
+
+    .line 16
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Leac;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lbh5;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Lbh5;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-object p0
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public final b(Lbh5;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Lbh5;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-void
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public final c(Leac;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Leac;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-void
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public final describeContents()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-eq p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_2
+
+    .line 6
+    .line 7
+    check-cast p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;
+
+    .line 8
+    .line 9
+    iget-object p1, p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
+
+    .line 12
+    .line 13
+    if-nez p0, :cond_1
+
+    .line 14
+    .line 15
+    if-nez p1, :cond_2
+
+    .line 16
+    .line 17
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+
+    .line 19
+    :cond_1
+    if-nez p1, :cond_3
+
+    .line 20
+    .line 21
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 22
+    return p0
+
+    .line 23
+    :cond_3
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

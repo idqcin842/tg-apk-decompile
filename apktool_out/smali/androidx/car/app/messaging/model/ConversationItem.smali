@@ -1,0 +1,727 @@
+.class public Landroidx/car/app/messaging/model/ConversationItem;
+.super Ljava/lang/Object;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+# interfaces
+.implements Laq5;
+
+
+# instance fields
+.field private final mActions:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Landroidx/car/app/model/Action;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private final mConversationCallbackDelegate:Lmu2;
+
+.field private final mIcon:Landroidx/car/app/model/CarIcon;
+
+.field private final mId:Ljava/lang/String;
+
+.field private final mIsGroupConversation:Z
+
+.field private final mMessages:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Landroidx/car/app/messaging/model/CarMessage;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private final mSelf:Lr48;
+
+.field private final mTitle:Landroidx/car/app/model/CarText;
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 3
+
+    .line 76
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 77
+    const-string v0, ""
+
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mId:Ljava/lang/String;
+
+    .line 78
+    new-instance v1, Landroidx/car/app/model/CarText$Builder;
+
+    invoke-direct {v1, v0}, Landroidx/car/app/model/CarText$Builder;-><init>(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {v1}, Landroidx/car/app/model/CarText$Builder;->build()Landroidx/car/app/model/CarText;
+
+    move-result-object v1
+
+    iput-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
+
+    .line 79
+    new-instance v1, Lr48;
+
+    .line 80
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    .line 81
+    iput-object v0, v1, Lr48;->a:Ljava/lang/CharSequence;
+
+    const/4 v0, 0x0
+
+    .line 82
+    iput-object v0, v1, Lr48;->b:Landroidx/core/graphics/drawable/IconCompat;
+
+    .line 83
+    iput-object v0, v1, Lr48;->c:Ljava/lang/String;
+
+    .line 84
+    iput-object v0, v1, Lr48;->d:Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    .line 85
+    iput-boolean v2, v1, Lr48;->e:Z
+
+    .line 86
+    iput-boolean v2, v1, Lr48;->f:Z
+
+    .line 87
+    iput-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lr48;
+
+    .line 88
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
+
+    .line 89
+    iput-boolean v2, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIsGroupConversation:Z
+
+    .line 90
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mMessages:Ljava/util/List;
+
+    .line 91
+    new-instance v0, Landroidx/car/app/messaging/model/ConversationCallbackDelegateImpl;
+
+    new-instance v1, Lx5f;
+
+    const/16 v2, 0xf
+
+    .line 92
+    invoke-direct {v1, v2}, Lx5f;-><init>(B)V
+
+    .line 93
+    invoke-direct {v0, v1}, Landroidx/car/app/messaging/model/ConversationCallbackDelegateImpl;-><init>(Llu2;)V
+
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mConversationCallbackDelegate:Lmu2;
+
+    .line 94
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mActions:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lnu2;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p1, Lnu2;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    invoke-static {v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mId:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    iget-object v0, p1, Lnu2;->b:Landroidx/car/app/model/CarText;
+
+    .line 12
+    .line 13
+    invoke-static {v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
+
+    .line 17
+    .line 18
+    iget-object v0, p1, Lnu2;->c:Lr48;
+
+    .line 19
+    .line 20
+    invoke-static {v0}, Landroidx/car/app/messaging/model/ConversationItem;->validateSender(Lr48;)Lr48;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lr48;
+
+    .line 25
+    .line 26
+    iget-object v0, p1, Lnu2;->d:Landroidx/car/app/model/CarIcon;
+
+    .line 27
+    .line 28
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
+
+    .line 29
+    .line 30
+    iget-boolean v0, p1, Lnu2;->e:Z
+
+    .line 31
+    .line 32
+    iput-boolean v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIsGroupConversation:Z
+
+    .line 33
+    .line 34
+    iget-object v0, p1, Lnu2;->f:Ljava/util/List;
+
+    .line 35
+    .line 36
+    invoke-static {v0}, Lerd;->a(Ljava/util/List;)Ljava/util/List;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    invoke-static {v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    check-cast v0, Ljava/util/List;
+
+    .line 44
+    .line 45
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mMessages:Ljava/util/List;
+
+    .line 46
+    .line 47
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v0
+
+    .line 51
+    if-nez v0, :cond_0
+
+    .line 52
+    .line 53
+    iget-object v0, p1, Lnu2;->g:Lmu2;
+
+    .line 54
+    .line 55
+    invoke-static {v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 56
+    .line 57
+    .line 58
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mConversationCallbackDelegate:Lmu2;
+
+    .line 59
+    .line 60
+    iget-object p1, p1, Lnu2;->h:Ljava/util/ArrayList;
+
+    .line 61
+    .line 62
+    invoke-static {p1}, Lerd;->a(Ljava/util/List;)Ljava/util/List;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object p1
+
+    .line 66
+    iput-object p1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mActions:Ljava/util/List;
+
+    .line 67
+    .line 68
+    return-void
+
+    .line 69
+    :cond_0
+    const-string p0, "Message list cannot be empty."
+
+    .line 70
+    .line 71
+    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+
+    .line 72
+    .line 73
+    .line 74
+    const/4 p0, 0x0
+
+    .line 75
+    throw p0
+.end method
+
+.method public static validateSender(Lr48;)Lr48;
+    .locals 1
+
+    .line 1
+    invoke-static {p0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lr48;->a:Ljava/lang/CharSequence;
+
+    .line 5
+    .line 6
+    invoke-static {v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Lr48;->d:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Landroidx/car/app/messaging/model/ConversationItem;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Landroidx/car/app/messaging/model/ConversationItem;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mId:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Landroidx/car/app/messaging/model/ConversationItem;->mId:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_2
+
+    .line 22
+    .line 23
+    iget-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
+
+    .line 24
+    .line 25
+    iget-object v3, p1, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
+
+    .line 26
+    .line 27
+    invoke-static {v1, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    if-eqz v1, :cond_2
+
+    .line 32
+    .line 33
+    iget-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
+
+    .line 34
+    .line 35
+    iget-object v3, p1, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
+
+    .line 36
+    .line 37
+    invoke-static {v1, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    if-eqz v1, :cond_2
+
+    .line 42
+    .line 43
+    invoke-virtual {p0}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lr48;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v1
+
+    .line 47
+    invoke-virtual {p1}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lr48;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v3
+
+    .line 51
+    invoke-static {v1, v3}, Lrqe;->a(Lr48;Lr48;)Z
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v1
+
+    .line 55
+    if-eqz v1, :cond_2
+
+    .line 56
+    .line 57
+    iget-boolean v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIsGroupConversation:Z
+
+    .line 58
+    .line 59
+    iget-boolean v3, p1, Landroidx/car/app/messaging/model/ConversationItem;->mIsGroupConversation:Z
+
+    .line 60
+    .line 61
+    if-ne v1, v3, :cond_2
+
+    .line 62
+    .line 63
+    iget-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mMessages:Ljava/util/List;
+
+    .line 64
+    .line 65
+    iget-object v3, p1, Landroidx/car/app/messaging/model/ConversationItem;->mMessages:Ljava/util/List;
+
+    .line 66
+    .line 67
+    invoke-static {v1, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    if-eqz v1, :cond_2
+
+    .line 72
+    .line 73
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mActions:Ljava/util/List;
+
+    .line 74
+    .line 75
+    iget-object p1, p1, Landroidx/car/app/messaging/model/ConversationItem;->mActions:Ljava/util/List;
+
+    .line 76
+    .line 77
+    invoke-static {p0, p1}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p0
+
+    .line 81
+    if-eqz p0, :cond_2
+
+    .line 82
+    .line 83
+    return v0
+
+    .line 84
+    :cond_2
+    return v2
+.end method
+
+.method public getActions()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Landroidx/car/app/model/Action;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mActions:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getConversationCallbackDelegate()Lmu2;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mConversationCallbackDelegate:Lmu2;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getIcon()Landroidx/car/app/model/CarIcon;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getId()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mId:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getMessages()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Landroidx/car/app/messaging/model/CarMessage;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mMessages:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getSelf()Lr48;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lr48;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getTitle()Landroidx/car/app/model/CarText;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public hashCode()I
+    .locals 8
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lr48;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0}, Lrqe;->b(Lr48;)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    iget-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mId:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iget-object v2, p0, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
+
+    .line 16
+    .line 17
+    iget-object v3, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
+
+    .line 18
+    .line 19
+    iget-boolean v4, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIsGroupConversation:Z
+
+    .line 20
+    .line 21
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v4
+
+    .line 25
+    iget-object v5, p0, Landroidx/car/app/messaging/model/ConversationItem;->mMessages:Ljava/util/List;
+
+    .line 26
+    .line 27
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mActions:Ljava/util/List;
+
+    .line 28
+    .line 29
+    const/4 v6, 0x7
+
+    .line 30
+    new-array v6, v6, [Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    const/4 v7, 0x0
+
+    .line 33
+    aput-object v0, v6, v7
+
+    .line 34
+    .line 35
+    const/4 v0, 0x1
+
+    .line 36
+    aput-object v1, v6, v0
+
+    .line 37
+    .line 38
+    const/4 v0, 0x2
+
+    .line 39
+    aput-object v2, v6, v0
+
+    .line 40
+    .line 41
+    const/4 v0, 0x3
+
+    .line 42
+    aput-object v3, v6, v0
+
+    .line 43
+    .line 44
+    const/4 v0, 0x4
+
+    .line 45
+    aput-object v4, v6, v0
+
+    .line 46
+    .line 47
+    const/4 v0, 0x5
+
+    .line 48
+    aput-object v5, v6, v0
+
+    .line 49
+    .line 50
+    const/4 v0, 0x6
+
+    .line 51
+    aput-object p0, v6, v0
+
+    .line 52
+    .line 53
+    invoke-static {v6}, Lj$/util/Objects;->hash([Ljava/lang/Object;)I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result p0
+
+    .line 57
+    return p0
+.end method
+
+.method public isGroupConversation()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIsGroupConversation:Z
+
+    .line 2
+    .line 3
+    return p0
+.end method

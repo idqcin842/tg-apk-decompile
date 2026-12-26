@@ -1,0 +1,60 @@
+.class public abstract Lgf5;
+.super Lk3b;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# virtual methods
+.method public final invalidate()V
+    .locals 1
+
+    .line 1
+    sget-boolean v0, Lff5;->c:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    sget-object v0, Lff5;->b:Ljava/util/HashSet;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    invoke-super {p0}, Landroid/view/ViewGroup;->invalidate()V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public final invalidate(IIII)V
+    .locals 1
+
+    .line 15
+    sget-boolean v0, Lff5;->c:Z
+
+    if-eqz v0, :cond_0
+
+    .line 16
+    sget-object p1, Lff5;->b:Ljava/util/HashSet;
+
+    invoke-virtual {p1, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    return-void
+
+    .line 17
+    :cond_0
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/ViewGroup;->invalidate(IIII)V
+
+    return-void
+.end method

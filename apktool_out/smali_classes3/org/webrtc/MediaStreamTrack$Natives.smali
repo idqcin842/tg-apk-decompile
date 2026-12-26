@@ -1,0 +1,31 @@
+.class interface abstract Lorg/webrtc/MediaStreamTrack$Natives;
+.super Ljava/lang/Object;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/webrtc/MediaStreamTrack;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x608
+    name = "Natives"
+.end annotation
+
+
+# virtual methods
+.method public abstract getEnabled(J)Z
+.end method
+
+.method public abstract getId(J)Ljava/lang/String;
+.end method
+
+.method public abstract getKind(J)Ljava/lang/String;
+.end method
+
+.method public abstract getState(J)Lorg/webrtc/MediaStreamTrack$State;
+.end method
+
+.method public abstract setEnabled(JZ)Z
+.end method

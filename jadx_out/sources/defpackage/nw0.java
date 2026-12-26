@@ -1,0 +1,28 @@
+package defpackage;
+
+import java.util.HashMap;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class nw0 {
+    public final byte a;
+    public final byte[] b;
+    public final int c;
+    public final long d;
+    public final int e;
+    public final HashMap f;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public nw0(int i, byte[] bArr, int i2, long j, int i3, HashMap hashMap) {
+        this.a = i;
+        this.b = bArr;
+        this.c = i2;
+        this.d = j;
+        this.e = i3;
+        this.f = hashMap;
+    }
+
+    public nw0(long j, byte[] bArr, int i, int i2) {
+        this(i, bArr, i2, j, 0, null);
+    }
+}

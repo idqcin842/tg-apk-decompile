@@ -1,0 +1,20 @@
+.class public final synthetic Ltm4;
+.super Ljava/lang/Object;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+# interfaces
+.implements Landroid/view/Window$OnFrameMetricsAvailableListener;
+
+
+# virtual methods
+.method public final onFrameMetricsAvailable(Landroid/view/Window;Landroid/view/FrameMetrics;I)V
+    .locals 0
+
+    .line 1
+    invoke-static {p2}, Lxm4;->c(Landroid/view/FrameMetrics;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

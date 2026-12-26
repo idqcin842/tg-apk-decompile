@@ -1,0 +1,9 @@
+package defpackage;
+
+import java.util.List;
+import java.util.RandomAccess;
+
+/* loaded from: classes.dex */
+public interface zkd extends List, RandomAccess {
+    zkd f(int i);
+}

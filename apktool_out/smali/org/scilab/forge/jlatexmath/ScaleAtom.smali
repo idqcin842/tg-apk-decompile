@@ -1,0 +1,144 @@
+.class public Lorg/scilab/forge/jlatexmath/ScaleAtom;
+.super Lorg/scilab/forge/jlatexmath/Atom;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# instance fields
+.field protected base:Lorg/scilab/forge/jlatexmath/Atom;
+
+.field private xscl:D
+
+.field private yscl:D
+
+
+# direct methods
+.method public constructor <init>(Lorg/scilab/forge/jlatexmath/Atom;D)V
+    .locals 1
+
+    .line 15
+    invoke-direct {p0}, Lorg/scilab/forge/jlatexmath/Atom;-><init>()V
+
+    .line 16
+    iget v0, p1, Lorg/scilab/forge/jlatexmath/Atom;->type:I
+
+    iput v0, p0, Lorg/scilab/forge/jlatexmath/Atom;->type:I
+
+    .line 17
+    iput-object p1, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->base:Lorg/scilab/forge/jlatexmath/Atom;
+
+    .line 18
+    iput-wide p2, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->xscl:D
+
+    .line 19
+    iput-wide p2, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->yscl:D
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/scilab/forge/jlatexmath/Atom;DD)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lorg/scilab/forge/jlatexmath/Atom;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget v0, p1, Lorg/scilab/forge/jlatexmath/Atom;->type:I
+
+    .line 5
+    .line 6
+    iput v0, p0, Lorg/scilab/forge/jlatexmath/Atom;->type:I
+
+    .line 7
+    .line 8
+    iput-object p1, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->base:Lorg/scilab/forge/jlatexmath/Atom;
+
+    .line 9
+    .line 10
+    iput-wide p2, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->xscl:D
+
+    .line 11
+    .line 12
+    iput-wide p4, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->yscl:D
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public createBox(Lorg/scilab/forge/jlatexmath/TeXEnvironment;)Lorg/scilab/forge/jlatexmath/Box;
+    .locals 6
+
+    .line 1
+    new-instance v0, Lorg/scilab/forge/jlatexmath/ScaleBox;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->base:Lorg/scilab/forge/jlatexmath/Atom;
+
+    .line 4
+    .line 5
+    invoke-virtual {v1, p1}, Lorg/scilab/forge/jlatexmath/Atom;->createBox(Lorg/scilab/forge/jlatexmath/TeXEnvironment;)Lorg/scilab/forge/jlatexmath/Box;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    iget-wide v2, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->xscl:D
+
+    .line 10
+    .line 11
+    iget-wide v4, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->yscl:D
+
+    .line 12
+    .line 13
+    invoke-direct/range {v0 .. v5}, Lorg/scilab/forge/jlatexmath/ScaleBox;-><init>(Lorg/scilab/forge/jlatexmath/Box;DD)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object v0
+.end method
+
+.method public getLeftType()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->base:Lorg/scilab/forge/jlatexmath/Atom;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lorg/scilab/forge/jlatexmath/Atom;->getLeftType()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public getRightType()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/scilab/forge/jlatexmath/ScaleAtom;->base:Lorg/scilab/forge/jlatexmath/Atom;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lorg/scilab/forge/jlatexmath/Atom;->getRightType()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method

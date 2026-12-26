@@ -1,0 +1,12 @@
+package defpackage;
+
+import android.database.Cursor;
+import android.net.Uri;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public interface aj4 {
+    Cursor M(Uri uri, String[] strArr, String[] strArr2);
+
+    void close();
+}

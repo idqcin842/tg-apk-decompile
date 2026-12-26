@@ -1,0 +1,72 @@
+.class public abstract Lorg/scilab/forge/jlatexmath/CharSymbol;
+.super Lorg/scilab/forge/jlatexmath/Atom;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# instance fields
+.field private textSymbol:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lorg/scilab/forge/jlatexmath/Atom;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-boolean v0, p0, Lorg/scilab/forge/jlatexmath/CharSymbol;->textSymbol:Z
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract getCharFont(Lorg/scilab/forge/jlatexmath/TeXFont;)Lorg/scilab/forge/jlatexmath/CharFont;
+.end method
+
+.method public isMarkedAsTextSymbol()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lorg/scilab/forge/jlatexmath/CharSymbol;->textSymbol:Z
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public markAsTextSymbol()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-boolean v0, p0, Lorg/scilab/forge/jlatexmath/CharSymbol;->textSymbol:Z
+
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public removeMark()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-boolean v0, p0, Lorg/scilab/forge/jlatexmath/CharSymbol;->textSymbol:Z
+
+    .line 3
+    .line 4
+    return-void
+.end method

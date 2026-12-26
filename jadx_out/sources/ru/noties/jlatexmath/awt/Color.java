@@ -1,0 +1,70 @@
+package ru.noties.jlatexmath.awt;
+
+import defpackage.zk7;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public class Color {
+    public static final Color BLACK;
+    public static final Color RED;
+    public static final Color black;
+    public static final Color blue;
+    public static final Color cyan;
+    public static final Color green;
+    public static final Color magenta;
+    public static final Color red;
+    public static final Color white;
+    public static final Color yellow;
+    private final int color;
+
+    static {
+        Color color = new Color(-16777216);
+        black = color;
+        white = new Color(-1);
+        Color color2 = new Color(-65536);
+        red = color2;
+        green = new Color(-16711936);
+        blue = new Color(-16776961);
+        cyan = new Color(-16711681);
+        magenta = new Color(-65281);
+        yellow = new Color(-256);
+        BLACK = color;
+        RED = color2;
+    }
+
+    public Color(float f, float f2, float f3) {
+        this((int) ((f * 255.0f) + 0.5f), (int) ((f2 * 255.0f) + 0.5f), (int) ((f3 * 255.0f) + 0.5f));
+    }
+
+    public static Color decode(String str) {
+        return new Color(android.graphics.Color.parseColor(str));
+    }
+
+    public int getAlpha() {
+        return zk7.d4;
+    }
+
+    public int getBlue() {
+        return android.graphics.Color.blue(this.color);
+    }
+
+    public int getColorInt() {
+        return this.color;
+    }
+
+    public int getGreen() {
+        return android.graphics.Color.green(this.color);
+    }
+
+    public int getRed() {
+        return android.graphics.Color.red(this.color);
+    }
+
+    public Color(int i, int i2, int i3) {
+        this(android.graphics.Color.rgb(i, i2, i3));
+    }
+
+    public Color(int i) {
+        this.color = i;
+    }
+}

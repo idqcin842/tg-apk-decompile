@@ -1,0 +1,571 @@
+.class public final Luo6;
+.super Ljava/lang/Object;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# static fields
+.field public static final i:Ljava/lang/String;
+
+.field public static final j:Ljava/lang/String;
+
+.field public static final k:Ljava/lang/String;
+
+.field public static final l:Ljava/lang/String;
+
+.field public static final m:Ljava/lang/String;
+
+.field public static final n:Ljava/lang/String;
+
+.field public static final o:Ljava/lang/String;
+
+.field public static final p:Ljava/lang/String;
+
+
+# instance fields
+.field public final a:Ljava/util/UUID;
+
+.field public final b:Landroid/net/Uri;
+
+.field public final c:Lfl5;
+
+.field public final d:Z
+
+.field public final e:Z
+
+.field public final f:Z
+
+.field public final g:Lbl5;
+
+.field public final h:[B
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lm8c;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    const-string v0, "0"
+
+    .line 4
+    .line 5
+    sput-object v0, Luo6;->i:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    const-string v0, "1"
+
+    .line 8
+    .line 9
+    sput-object v0, Luo6;->j:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    const-string v0, "2"
+
+    .line 12
+    .line 13
+    sput-object v0, Luo6;->k:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    const-string v0, "3"
+
+    .line 16
+    .line 17
+    sput-object v0, Luo6;->l:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    const-string v0, "4"
+
+    .line 20
+    .line 21
+    sput-object v0, Luo6;->m:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    const-string v0, "5"
+
+    .line 24
+    .line 25
+    sput-object v0, Luo6;->n:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    const-string v0, "6"
+
+    .line 28
+    .line 29
+    sput-object v0, Luo6;->o:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    const-string v0, "7"
+
+    .line 32
+    .line 33
+    sput-object v0, Luo6;->p:Ljava/lang/String;
+
+    .line 34
+    .line 35
+    return-void
+.end method
+
+.method public constructor <init>(Lto6;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-boolean v0, p1, Lto6;->f:Z
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v0, p1, Lto6;->b:Landroid/net/Uri;
+
+    .line 9
+    .line 10
+    if-nez v0, :cond_0
+
+    .line 11
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 15
+    :goto_0
+    invoke-static {v0}, Lyqe;->p(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v0, p1, Lto6;->a:Ljava/util/UUID;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Luo6;->a:Ljava/util/UUID;
+
+    .line 24
+    .line 25
+    iget-object v0, p1, Lto6;->b:Landroid/net/Uri;
+
+    .line 26
+    .line 27
+    iput-object v0, p0, Luo6;->b:Landroid/net/Uri;
+
+    .line 28
+    .line 29
+    iget-object v0, p1, Lto6;->c:Lfl5;
+
+    .line 30
+    .line 31
+    iput-object v0, p0, Luo6;->c:Lfl5;
+
+    .line 32
+    .line 33
+    iget-boolean v0, p1, Lto6;->d:Z
+
+    .line 34
+    .line 35
+    iput-boolean v0, p0, Luo6;->d:Z
+
+    .line 36
+    .line 37
+    iget-boolean v0, p1, Lto6;->f:Z
+
+    .line 38
+    .line 39
+    iput-boolean v0, p0, Luo6;->f:Z
+
+    .line 40
+    .line 41
+    iget-boolean v0, p1, Lto6;->e:Z
+
+    .line 42
+    .line 43
+    iput-boolean v0, p0, Luo6;->e:Z
+
+    .line 44
+    .line 45
+    iget-object v0, p1, Lto6;->g:Lbl5;
+
+    .line 46
+    .line 47
+    iput-object v0, p0, Luo6;->g:Lbl5;
+
+    .line 48
+    .line 49
+    iget-object p1, p1, Lto6;->h:[B
+
+    .line 50
+    .line 51
+    if-eqz p1, :cond_1
+
+    .line 52
+    .line 53
+    array-length v0, p1
+
+    .line 54
+    invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p1
+
+    .line 58
+    goto :goto_1
+
+    .line 59
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 60
+    :goto_1
+    iput-object p1, p0, Luo6;->h:[B
+
+    .line 61
+    .line 62
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Luo6;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Luo6;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Luo6;->a:Ljava/util/UUID;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Luo6;->a:Ljava/util/UUID;
+
+    .line 16
+    .line 17
+    invoke-virtual {v1, v3}, Ljava/util/UUID;->equals(Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_2
+
+    .line 22
+    .line 23
+    iget-object v1, p0, Luo6;->b:Landroid/net/Uri;
+
+    .line 24
+    .line 25
+    iget-object v3, p1, Luo6;->b:Landroid/net/Uri;
+
+    .line 26
+    .line 27
+    invoke-static {v1, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    if-eqz v1, :cond_2
+
+    .line 32
+    .line 33
+    iget-object v1, p0, Luo6;->c:Lfl5;
+
+    .line 34
+    .line 35
+    iget-object v3, p1, Luo6;->c:Lfl5;
+
+    .line 36
+    .line 37
+    invoke-static {v1, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    if-eqz v1, :cond_2
+
+    .line 42
+    .line 43
+    iget-boolean v1, p0, Luo6;->d:Z
+
+    .line 44
+    .line 45
+    iget-boolean v3, p1, Luo6;->d:Z
+
+    .line 46
+    .line 47
+    if-ne v1, v3, :cond_2
+
+    .line 48
+    .line 49
+    iget-boolean v1, p0, Luo6;->f:Z
+
+    .line 50
+    .line 51
+    iget-boolean v3, p1, Luo6;->f:Z
+
+    .line 52
+    .line 53
+    if-ne v1, v3, :cond_2
+
+    .line 54
+    .line 55
+    iget-boolean v1, p0, Luo6;->e:Z
+
+    .line 56
+    .line 57
+    iget-boolean v3, p1, Luo6;->e:Z
+
+    .line 58
+    .line 59
+    if-ne v1, v3, :cond_2
+
+    .line 60
+    .line 61
+    iget-object v1, p0, Luo6;->g:Lbl5;
+
+    .line 62
+    .line 63
+    iget-object v3, p1, Luo6;->g:Lbl5;
+
+    .line 64
+    .line 65
+    invoke-virtual {v1, v3}, Lbl5;->equals(Ljava/lang/Object;)Z
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v1
+
+    .line 69
+    if-eqz v1, :cond_2
+
+    .line 70
+    .line 71
+    iget-object p0, p0, Luo6;->h:[B
+
+    .line 72
+    .line 73
+    iget-object p1, p1, Luo6;->h:[B
+
+    .line 74
+    .line 75
+    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([B[B)Z
+
+    .line 76
+    .line 77
+    .line 78
+    move-result p0
+
+    .line 79
+    if-eqz p0, :cond_2
+
+    .line 80
+    .line 81
+    return v0
+
+    .line 82
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Luo6;->a:Ljava/util/UUID;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/UUID;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Luo6;->b:Landroid/net/Uri;
+
+    .line 10
+    .line 11
+    if-eqz v1, :cond_0
+
+    .line 12
+    .line 13
+    invoke-virtual {v1}, Landroid/net/Uri;->hashCode()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 19
+    :goto_0
+    add-int/2addr v0, v1
+
+    .line 20
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 21
+    .line 22
+    iget-object v1, p0, Luo6;->c:Lfl5;
+
+    .line 23
+    .line 24
+    invoke-virtual {v1}, Lfl5;->hashCode()I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v1
+
+    .line 28
+    add-int/2addr v1, v0
+
+    .line 29
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 30
+    .line 31
+    iget-boolean v0, p0, Luo6;->d:Z
+
+    .line 32
+    .line 33
+    add-int/2addr v1, v0
+
+    .line 34
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 35
+    .line 36
+    iget-boolean v0, p0, Luo6;->f:Z
+
+    .line 37
+    .line 38
+    add-int/2addr v1, v0
+
+    .line 39
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 40
+    .line 41
+    iget-boolean v0, p0, Luo6;->e:Z
+
+    .line 42
+    .line 43
+    add-int/2addr v1, v0
+
+    .line 44
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 45
+    .line 46
+    iget-object v0, p0, Luo6;->g:Lbl5;
+
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Lbl5;->hashCode()I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    add-int/2addr v0, v1
+
+    .line 53
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 54
+    .line 55
+    iget-object p0, p0, Luo6;->h:[B
+
+    .line 56
+    .line 57
+    invoke-static {p0}, Ljava/util/Arrays;->hashCode([B)I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result p0
+
+    .line 61
+    add-int/2addr p0, v0
+
+    .line 62
+    return p0
+.end method

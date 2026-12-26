@@ -1,0 +1,27 @@
+package org.webrtc;
+
+import org.webrtc.NativeLifecycleLock;
+import org.webrtc.VideoDecoderWrapper;
+import org.webrtc.VideoEncoderWrapper;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class g implements NativeLifecycleLock.NativeDisposer {
+    public final /* synthetic */ byte a;
+
+    public /* synthetic */ g(byte b) {
+        this.a = b;
+    }
+
+    @Override // org.webrtc.NativeLifecycleLock.NativeDisposer
+    public final void dispose(long j) {
+        switch (this.a) {
+            case 0:
+                VideoDecoderWrapper.NativeDecoderCallback.lambda$invalidate$1(j);
+                break;
+            default:
+                VideoEncoderWrapper.NativeEncoderCallback.lambda$invalidate$1(j);
+                break;
+        }
+    }
+}

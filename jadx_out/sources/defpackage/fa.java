@@ -1,0 +1,58 @@
+package defpackage;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public final class fa {
+    public byte a;
+    public int b;
+    public Object c;
+    public int d;
+
+    public final boolean equals(Object obj) {
+        if (this != obj) {
+            if (obj == null || fa.class != obj.getClass()) {
+                return false;
+            }
+            fa faVar = (fa) obj;
+            byte b = this.a;
+            if (b != faVar.a) {
+                return false;
+            }
+            if (b != 8 || Math.abs(this.d - this.b) != 1 || this.d != faVar.b || this.b != faVar.d) {
+                if (this.d != faVar.d || this.b != faVar.b) {
+                    return false;
+                }
+                Object obj2 = this.c;
+                Object obj3 = faVar.c;
+                if (obj2 != null) {
+                    if (!obj2.equals(obj3)) {
+                        return false;
+                    }
+                } else if (obj3 != null) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    public final int hashCode() {
+        return (((this.a * 31) + this.b) * 31) + this.d;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(Integer.toHexString(System.identityHashCode(this)));
+        sb.append("[");
+        byte b = this.a;
+        sb.append(b != 1 ? b != 2 ? b != 4 ? b != 8 ? "??" : "mv" : "up" : "rm" : "add");
+        sb.append(",s:");
+        sb.append(this.b);
+        sb.append("c:");
+        sb.append(this.d);
+        sb.append(",p:");
+        sb.append(this.c);
+        sb.append("]");
+        return sb.toString();
+    }
+}

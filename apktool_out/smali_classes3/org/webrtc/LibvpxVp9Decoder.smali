@@ -1,0 +1,50 @@
+.class public Lorg/webrtc/LibvpxVp9Decoder;
+.super Lorg/webrtc/WrappedNativeVideoDecoder;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lorg/webrtc/LibvpxVp9Decoder$Natives;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lorg/webrtc/WrappedNativeVideoDecoder;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public createNative(J)J
+    .locals 0
+
+    .line 1
+    invoke-static {}, Lorg/webrtc/LibvpxVp9DecoderJni;->get()Lorg/webrtc/LibvpxVp9Decoder$Natives;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-interface {p0}, Lorg/webrtc/LibvpxVp9Decoder$Natives;->createDecoder()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide p0
+
+    .line 9
+    return-wide p0
+.end method

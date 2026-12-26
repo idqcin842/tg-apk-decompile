@@ -9,12 +9,14 @@ REPORT="REPORT.md"
 echo "=============================================="
 echo "[*] apktool decode (manifest + resources + smali)"
 echo "=============================================="
-java -jar apktool.jar d -f -o "$APKTOOL_OUT" "$APK"
+java -jar apktool.jar d -f -o "$APKTOOL_OUT" "$APK" || echo "[warn] apktool finished with warnings (non-fatal)"
 
 echo "=============================================="
 echo "[*] jadx decompile (java sources)"
 echo "=============================================="
-./bin/jadx -d "$JADX_OUT" -j 4 "$APK"
+# jadx may report per-class decompile errors (common, non-fatal) and
+# exit non-zero; we don't let that abort the pipeline.
+./bin/jadx -d "$JADX_OUT" -j 4 "$APK" || echo "[warn] jadx finished with some errors (non-fatal)"
 
 echo "=============================================="
 echo "[*] extracting findings -> $REPORT"

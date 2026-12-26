@@ -1,0 +1,116 @@
+.class public final Lur1;
+.super Loia;
+.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+
+
+# instance fields
+.field public O0:Z
+
+.field public final synthetic P0:Lvr1;
+
+
+# direct methods
+.method public constructor <init>(Lvr1;Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lur1;->P0:Lvr1;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Loia;-><init>(Landroid/content/Context;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    iput-boolean p1, p0, Lur1;->O0:Z
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(I)V
+    .locals 1
+
+    .line 1
+    invoke-super {p0, p1}, Loia;->d(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-boolean p1, p0, Lur1;->O0:Z
+
+    .line 5
+    .line 6
+    if-eqz p1, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    if-nez p1, :cond_0
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Loia;->getTextWidth()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p1
+
+    .line 18
+    const/high16 v0, 0x40800000    # 4.0f
+
+    .line 19
+    .line 20
+    invoke-static {v0}, Lnl;->M(F)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    add-int/2addr v0, p1
+
+    .line 25
+    iget-object p0, p0, Lur1;->P0:Lvr1;
+
+    .line 26
+    .line 27
+    iput v0, p0, Lvr1;->V2:I
+
+    .line 28
+    .line 29
+    iget-object p0, p0, Lvr1;->U2:Lorg/telegram/ui/Components/NumberTextView;
+
+    .line 30
+    .line 31
+    if-eqz p0, :cond_0
+
+    .line 32
+    .line 33
+    int-to-float p1, v0
+
+    .line 34
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationX(F)V
+
+    .line 35
+    .line 36
+    .line 37
+    :cond_0
+    return-void
+.end method
