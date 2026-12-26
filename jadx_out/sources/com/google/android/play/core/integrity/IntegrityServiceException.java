@@ -1,0 +1,33 @@
+package com.google.android.play.core.integrity;
+
+import com.google.android.gms.common.api.Status;
+import defpackage.ix5;
+import defpackage.mo;
+import java.util.Locale;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public class IntegrityServiceException extends mo {
+    private final Throwable a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public IntegrityServiceException(int i, Throwable th) {
+        super(new Status(i, "Integrity API error (" + i + "): " + com.google.android.play.core.integrity.model.a.a(i) + ".", null, null));
+        Locale locale = Locale.ROOT;
+        if (i != 0) {
+            this.a = th;
+        } else {
+            ix5.k("ErrorCode should not be 0.");
+            throw null;
+        }
+    }
+
+    @Override // java.lang.Throwable
+    public final synchronized Throwable getCause() {
+        return this.a;
+    }
+
+    public int getErrorCode() {
+        return super.getStatusCode();
+    }
+}

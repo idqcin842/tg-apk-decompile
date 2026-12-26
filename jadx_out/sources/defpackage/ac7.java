@@ -1,0 +1,115 @@
+package defpackage;
+
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
+import android.util.Log;
+import java.util.List;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public final class ac7 {
+    public byte a;
+    public int b;
+    public String c;
+    public Object d;
+    public Object e;
+
+    public static String b(ie4 ie4Var) {
+        ie4Var.a();
+        te4 te4Var = ie4Var.c;
+        String str = te4Var.e;
+        if (str != null) {
+            return str;
+        }
+        ie4Var.a();
+        String str2 = te4Var.b;
+        if (!str2.startsWith("1:")) {
+            return str2;
+        }
+        String[] split = str2.split(":");
+        if (split.length < 2) {
+            return null;
+        }
+        String str3 = split[1];
+        if (str3.isEmpty()) {
+            return null;
+        }
+        return str3;
+    }
+
+    public final synchronized String a() {
+        if (this.c == null) {
+            f();
+        }
+        return this.c;
+    }
+
+    public final synchronized int c() {
+        PackageInfo d;
+        if (this.b == 0 && (d = d("com.google.android.gms")) != null) {
+            this.b = d.versionCode;
+        }
+        return this.b;
+    }
+
+    public final PackageInfo d(String str) {
+        try {
+            return ((Context) this.d).getPackageManager().getPackageInfo(str, 0);
+        } catch (PackageManager.NameNotFoundException e) {
+            Log.w("FirebaseMessaging", "Failed to find package " + e);
+            return null;
+        }
+    }
+
+    public final boolean e() {
+        byte b;
+        synchronized (this) {
+            b = this.a;
+            if (b == 0) {
+                PackageManager packageManager = ((Context) this.d).getPackageManager();
+                if (packageManager.checkPermission("com.google.android.c2dm.permission.SEND", "com.google.android.gms") == -1) {
+                    Log.e("FirebaseMessaging", "Google Play services missing or without correct permission.");
+                    b = 0;
+                } else {
+                    if (!tqe.a()) {
+                        Intent intent = new Intent("com.google.android.c2dm.intent.REGISTER");
+                        intent.setPackage("com.google.android.gms");
+                        List<ResolveInfo> queryIntentServices = packageManager.queryIntentServices(intent, 0);
+                        if (queryIntentServices != null && queryIntentServices.size() > 0) {
+                            this.a = (byte) 1;
+                            b = 1;
+                        }
+                    }
+                    Intent intent2 = new Intent("com.google.iid.TOKEN_REQUEST");
+                    intent2.setPackage("com.google.android.gms");
+                    List<ResolveInfo> queryBroadcastReceivers = packageManager.queryBroadcastReceivers(intent2, 0);
+                    if (queryBroadcastReceivers == null || queryBroadcastReceivers.size() <= 0) {
+                        Log.w("FirebaseMessaging", "Failed to resolve IID implementation package, falling back");
+                        if (tqe.a()) {
+                            this.a = (byte) 2;
+                            b = 2;
+                        } else {
+                            this.a = (byte) 1;
+                            b = 1;
+                        }
+                    } else {
+                        this.a = (byte) 2;
+                        b = 2;
+                    }
+                }
+            }
+        }
+        return b != 0;
+    }
+
+    public final synchronized void f() {
+        PackageInfo d = d(((Context) this.d).getPackageName());
+        if (d != null) {
+            this.c = Integer.toString(d.versionCode);
+            this.e = d.versionName;
+        }
+    }
+}

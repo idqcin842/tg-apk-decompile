@@ -1,0 +1,105 @@
+package defpackage;
+
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Paint;
+import android.graphics.Shader;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class k9 extends FrameLayout {
+    public final sn a;
+    public final Paint b;
+    public final lv2 c;
+    public final Drawable d;
+    public final int e;
+    public int f;
+
+    public k9(Activity activity, int i) {
+        super(activity);
+        Paint paint = new Paint(1);
+        this.b = paint;
+        this.c = new lv2(new m0(this, (byte) 4));
+        this.e = i;
+        this.d = activity.getResources().getDrawable(R.drawable.filled_gift_sell_24).mutate();
+        sn snVar = new sn(false, false, false);
+        this.a = snVar;
+        snVar.N = nl.q.x;
+        snVar.setCallback(this);
+        snVar.x(nl.o());
+        snVar.w(nl.M(14.0f));
+        snVar.u(-1);
+        snVar.b = 3;
+        paint.setShader(new LinearGradient(0.0f, 0.0f, nl.M(72.0f), 0.0f, new int[]{-13460514, -10042885}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP));
+    }
+
+    public final void a(int i) {
+        this.f = i;
+        if (isAttachedToWindow()) {
+            long max = Math.max(0, i - ConnectionsManager.getInstance(this.e).getCurrentTime());
+            this.c.a(max);
+            b(max);
+        }
+    }
+
+    public final void b(long j) {
+        sn snVar = this.a;
+        if (j == 0) {
+            snVar.t(s76.M0(2131750290, null), true, true);
+        } else {
+            int i = (int) j;
+            snVar.t(j > 3600 ? nl.h0(i, false, false) : nl.i0(i, false), isAttachedToWindow(), true);
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        int measuredWidth = getMeasuredWidth() - nl.M(14.0f);
+        sn snVar = this.a;
+        int c = measuredWidth - ((int) snVar.c());
+        int M = c - nl.M(30.0f);
+        canvas.save();
+        canvas.translate(M, 0.0f);
+        canvas.drawRoundRect(0.0f, 0.0f, getWidth() - M, getHeight(), nl.M(14.0f), nl.M(14.0f), this.b);
+        canvas.restore();
+        snVar.setBounds(c, 0, getMeasuredWidth() - nl.M(8.0f), getMeasuredHeight() - nl.M(1.0f));
+        snVar.draw(canvas);
+        int M2 = nl.M(-22.0f) + c;
+        int M3 = nl.M(5.0f);
+        int M4 = nl.M(-4.0f) + c;
+        int M5 = nl.M(23.0f);
+        Drawable drawable = this.d;
+        drawable.setBounds(M2, M3, M4, M5);
+        drawable.draw(canvas);
+        super.dispatchDraw(canvas);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        a(this.f);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.c.b();
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(nl.M(172.0f), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(nl.M(28.0f), TLObject.FLAG_30));
+    }
+
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return drawable == this.a || super.verifyDrawable(drawable);
+    }
+}

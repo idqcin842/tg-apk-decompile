@@ -1,0 +1,304 @@
+package org.telegram.ui.Components;
+
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.graphics.ComposeShader;
+import android.graphics.LinearGradient;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.RadialGradient;
+import android.graphics.Shader;
+import android.graphics.SweepGradient;
+import android.graphics.drawable.Drawable;
+import android.text.InputFilter;
+import android.util.Property;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.animation.DecelerateInterpolator;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import defpackage.ame;
+import defpackage.elb;
+import defpackage.eo;
+import defpackage.gkb;
+import defpackage.nl;
+import defpackage.pw;
+import defpackage.wh;
+import defpackage.xf4;
+import defpackage.zk7;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLObject;
+import org.telegram.ui.Components.ThemeEditorView;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class b0 extends FrameLayout {
+    public LinearGradient E;
+    public boolean F;
+    public boolean G;
+    public boolean H;
+    public final DecelerateInterpolator I;
+    public final /* synthetic */ ThemeEditorView.EditorAlert J;
+    public final LinearLayout a;
+    public final int b;
+    public final Paint c;
+    public final Paint d;
+    public final Paint e;
+    public final Drawable f;
+    public Bitmap h;
+    public final EditTextBoldCursor[] n;
+    public int r;
+    public final float[] s;
+    public float w;
+    public final float[] x;
+    public LinearGradient y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b0(ThemeEditorView.EditorAlert editorAlert, Context context) {
+        super(context);
+        this.J = editorAlert;
+        this.b = nl.M(20.0f);
+        this.n = new EditTextBoldCursor[4];
+        this.s = new float[]{0.0f, 0.0f, 1.0f};
+        this.w = 1.0f;
+        this.x = new float[3];
+        this.I = new DecelerateInterpolator();
+        setWillNotDraw(false);
+        this.e = new Paint(1);
+        this.f = pw.f(context, R.drawable.knob_shadow);
+        Paint paint = new Paint();
+        this.c = paint;
+        paint.setAntiAlias(true);
+        paint.setDither(true);
+        Paint paint2 = new Paint();
+        this.d = paint2;
+        paint2.setAntiAlias(true);
+        paint2.setDither(true);
+        LinearLayout linearLayout = new LinearLayout(context);
+        this.a = linearLayout;
+        linearLayout.setOrientation(0);
+        addView(linearLayout, ame.e(-2, -2, 49));
+        int i = 0;
+        while (i < 4) {
+            this.n[i] = new EditTextBoldCursor(context);
+            this.n[i].setInputType(2);
+            this.n[i].setTextColor(-14606047);
+            this.n[i].setCursorColor(-14606047);
+            this.n[i].setCursorSize(nl.M(20.0f));
+            this.n[i].setCursorWidth(1.5f);
+            this.n[i].setTextSize(1, 18.0f);
+            this.n[i].setBackground(null);
+            elb.E(this.n[i], gkb.u5, gkb.v5, gkb.q7, null);
+            this.n[i].setMaxLines(1);
+            this.n[i].setTag(Integer.valueOf(i));
+            this.n[i].setGravity(17);
+            if (i == 0) {
+                this.n[i].setHint("red");
+            } else if (i == 1) {
+                this.n[i].setHint("green");
+            } else if (i == 2) {
+                this.n[i].setHint("blue");
+            } else if (i == 3) {
+                this.n[i].setHint("alpha");
+            }
+            byte b = 5;
+            this.n[i].setImeOptions((i == 3 ? 6 : 5) | TLObject.FLAG_28);
+            this.n[i].setFilters(new InputFilter[]{new InputFilter.LengthFilter(3)});
+            this.a.addView(this.n[i], ame.k(0.0f, 0.0f, i != 3 ? 16.0f : 0.0f, 0.0f, 55, 36));
+            this.n[i].addTextChangedListener(new a0(this, i));
+            this.n[i].setOnEditorActionListener(new wh(b));
+            i++;
+        }
+    }
+
+    public final void a(Canvas canvas, int i, int i2, int i3) {
+        int M = nl.M(13.0f);
+        Drawable drawable = this.f;
+        drawable.setBounds(i - M, i2 - M, i + M, M + i2);
+        drawable.draw(canvas);
+        Paint paint = this.e;
+        paint.setColor(-1);
+        float f = i;
+        float f2 = i2;
+        canvas.drawCircle(f, f2, nl.M(11.0f), paint);
+        paint.setColor(i3);
+        canvas.drawCircle(f, f2, nl.M(9.0f), paint);
+    }
+
+    public final int b() {
+        return (Color.HSVToColor(this.s) & 16777215) | (((int) (this.w * 255.0f)) << 24);
+    }
+
+    public final void c(int i) {
+        int red = Color.red(i);
+        int green = Color.green(i);
+        int blue = Color.blue(i);
+        int alpha = Color.alpha(i);
+        ThemeEditorView.EditorAlert editorAlert = this.J;
+        if (!editorAlert.A1) {
+            editorAlert.A1 = true;
+            EditTextBoldCursor[] editTextBoldCursorArr = this.n;
+            editTextBoldCursorArr[0].setText(String.valueOf(red));
+            editTextBoldCursorArr[1].setText(String.valueOf(green));
+            editTextBoldCursorArr[2].setText(String.valueOf(blue));
+            editTextBoldCursorArr[3].setText(String.valueOf(alpha));
+            for (int i2 = 0; i2 < 4; i2++) {
+                EditTextBoldCursor editTextBoldCursor = editTextBoldCursorArr[i2];
+                editTextBoldCursor.setSelection(editTextBoldCursor.length());
+            }
+            editorAlert.A1 = false;
+        }
+        this.E = null;
+        this.y = null;
+        this.w = alpha / 255.0f;
+        Color.colorToHSV(i, this.s);
+        invalidate();
+    }
+
+    public final void d(boolean z) {
+        ThemeEditorView.EditorAlert editorAlert = this.J;
+        if (editorAlert.z1 == z) {
+            return;
+        }
+        AnimatorSet animatorSet = editorAlert.y1;
+        if (animatorSet != null) {
+            animatorSet.cancel();
+        }
+        editorAlert.z1 = z;
+        AnimatorSet animatorSet2 = new AnimatorSet();
+        editorAlert.y1 = animatorSet2;
+        animatorSet2.playTogether(ObjectAnimator.ofInt(editorAlert.Y, eo.d, z ? 0 : 51), ObjectAnimator.ofFloat(editorAlert.b, (Property<ViewGroup, Float>) View.ALPHA, z ? 0.2f : 1.0f));
+        editorAlert.y1.setDuration(150L);
+        editorAlert.y1.setInterpolator(this.I);
+        editorAlert.y1.start();
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        char c;
+        int width = getWidth() / 2;
+        int i = this.b;
+        int i2 = width - (i << 1);
+        int height = (getHeight() / 2) - nl.M(8.0f);
+        Bitmap bitmap = this.h;
+        int i3 = this.r;
+        canvas.drawBitmap(bitmap, i2 - i3, height - i3, (Paint) null);
+        float[] fArr = this.s;
+        double radians = (float) Math.toRadians(fArr[0]);
+        int i4 = ((int) ((-Math.cos(radians)) * fArr[1] * this.r)) + i2;
+        double d = -Math.sin(radians);
+        float f = fArr[1];
+        float f2 = fArr[0];
+        float[] fArr2 = this.x;
+        fArr2[0] = f2;
+        fArr2[1] = f;
+        fArr2[2] = 1.0f;
+        a(canvas, i4, ((int) (d * f * this.r)) + height, Color.HSVToColor(fArr2));
+        int i5 = this.r;
+        int i6 = i2 + i5 + i;
+        int i7 = height - i5;
+        int M = nl.M(9.0f);
+        int i8 = this.r << 1;
+        LinearGradient linearGradient = this.y;
+        if (linearGradient == null) {
+            c = 2;
+            linearGradient = new LinearGradient(i6, i7, i6 + M, i7 + i8, new int[]{-16777216, Color.HSVToColor(fArr2)}, (float[]) null, Shader.TileMode.CLAMP);
+            this.y = linearGradient;
+        } else {
+            c = 2;
+        }
+        Paint paint = this.d;
+        paint.setShader(linearGradient);
+        float f3 = i7;
+        float f4 = i7 + i8;
+        canvas.drawRect(i6, f3, i6 + M, f4, paint);
+        int i9 = M / 2;
+        float f5 = i8;
+        a(canvas, i6 + i9, (int) ((fArr[c] * f5) + f3), Color.HSVToColor(fArr));
+        int i10 = i6 + (i << 1);
+        LinearGradient linearGradient2 = this.E;
+        if (linearGradient2 == null) {
+            int HSVToColor = Color.HSVToColor(fArr2);
+            linearGradient2 = new LinearGradient(i10, f3, i10 + M, f4, new int[]{HSVToColor, HSVToColor & 16777215}, (float[]) null, Shader.TileMode.CLAMP);
+            this.E = linearGradient2;
+        }
+        paint.setShader(linearGradient2);
+        canvas.drawRect(i10, f3, M + i10, f4, paint);
+        a(canvas, i10 + i9, (int) xf4.z(1.0f, this.w, f5, f3), (Color.HSVToColor(fArr) & 16777215) | (((int) (this.w * 255.0f)) << 24));
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int min = Math.min(View.MeasureSpec.getSize(i), View.MeasureSpec.getSize(i2));
+        measureChild(this.a, i, i2);
+        setMeasuredDimension(min, min);
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        int e = pw.e(20.0f, (i / 2) - (this.b << 1), 1);
+        this.r = e;
+        int i5 = e << 1;
+        int i6 = e << 1;
+        Bitmap createBitmap = Bitmap.createBitmap(i5, i6, Bitmap.Config.ARGB_8888);
+        int[] iArr = new int[13];
+        float[] fArr = {0.0f, 1.0f, 1.0f};
+        for (int i7 = 0; i7 < 13; i7++) {
+            fArr[0] = ((i7 * 30) + zk7.I2) % 360;
+            iArr[i7] = Color.HSVToColor(fArr);
+        }
+        iArr[12] = iArr[0];
+        float f = i5 / 2;
+        float f2 = i6 / 2;
+        ComposeShader composeShader = new ComposeShader(new SweepGradient(f, f2, iArr, (float[]) null), new RadialGradient(f, f2, this.r, -1, 16777215, Shader.TileMode.CLAMP), PorterDuff.Mode.SRC_OVER);
+        Paint paint = this.c;
+        paint.setShader(composeShader);
+        new Canvas(createBitmap).drawCircle(f, f2, this.r, paint);
+        this.h = createBitmap;
+        this.y = null;
+        this.E = null;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:16:0x0069, code lost:
+    
+        if (r14 <= r21.r) goto L21;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:30:0x00c8, code lost:
+    
+        if (r12 <= (r7 + r11)) goto L42;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:4:0x0011, code lost:
+    
+        if (r3 != 2) goto L8;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:50:0x010c, code lost:
+    
+        if (r12 <= (r7 + r11)) goto L63;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:19:0x00ae  */
+    /* JADX WARN: Removed duplicated region for block: B:33:0x00e0  */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x00e2  */
+    /* JADX WARN: Removed duplicated region for block: B:40:0x00f4  */
+    /* JADX WARN: Removed duplicated region for block: B:53:0x0137 A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:60:0x014f  */
+    /* JADX WARN: Removed duplicated region for block: B:81:0x01a1  */
+    /* JADX WARN: Removed duplicated region for block: B:91:0x0126  */
+    /* JADX WARN: Removed duplicated region for block: B:94:0x012a  */
+    /* JADX WARN: Removed duplicated region for block: B:98:0x00ce  */
+    @Override // android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final boolean onTouchEvent(android.view.MotionEvent r22) {
+        /*
+            Method dump skipped, instructions count: 485
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: org.telegram.ui.Components.b0.onTouchEvent(android.view.MotionEvent):boolean");
+    }
+}

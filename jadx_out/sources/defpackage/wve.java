@@ -1,0 +1,49 @@
+package defpackage;
+
+import android.app.AppOpsManager;
+import android.content.Context;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.util.Log;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public abstract class wve {
+    public static boolean a(Context context, int i) {
+        if (b(i, context, "com.google.android.gms")) {
+            try {
+                PackageInfo packageInfo = context.getPackageManager().getPackageInfo("com.google.android.gms", 64);
+                jx4 a = jx4.a(context);
+                if (packageInfo != null) {
+                    if (!jx4.b(packageInfo, false)) {
+                        if (jx4.b(packageInfo, true)) {
+                            if (!fx4.b(a.a)) {
+                                Log.w("GoogleSignatureVerifier", "Test-keys aren't accepted on this build.");
+                                return false;
+                            }
+                        }
+                    }
+                    return true;
+                }
+            } catch (PackageManager.NameNotFoundException unused) {
+                if (Log.isLoggable("UidVerifier", 3)) {
+                    Log.d("UidVerifier", "Package manager can't find google play services package, defaulting to false");
+                }
+            }
+        }
+        return false;
+    }
+
+    public static boolean b(int i, Context context, String str) {
+        try {
+            AppOpsManager appOpsManager = (AppOpsManager) ((Context) f0d.a(context).b).getSystemService("appops");
+            if (appOpsManager == null) {
+                throw new NullPointerException("context.getSystemService(Context.APP_OPS_SERVICE) is null");
+            }
+            appOpsManager.checkPackage(i, str);
+            return true;
+        } catch (SecurityException unused) {
+            return false;
+        }
+    }
+}

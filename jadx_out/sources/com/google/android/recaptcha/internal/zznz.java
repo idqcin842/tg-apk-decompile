@@ -1,0 +1,80 @@
+package com.google.android.recaptcha.internal;
+
+import android.os.Build;
+import java.util.concurrent.ConcurrentLinkedQueue;
+import java.util.concurrent.atomic.AtomicLong;
+import java.util.concurrent.atomic.AtomicReference;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+final class zznz extends zzns {
+    static final boolean zza;
+    static final boolean zzb;
+    static final boolean zzc;
+    private static final AtomicReference zzd;
+    private static final AtomicLong zze;
+    private static final ConcurrentLinkedQueue zzf;
+    private volatile zznb zzg;
+
+    static {
+        String str = Build.FINGERPRINT;
+        zza = str == null || "robolectric".equals(str);
+        String str2 = Build.HARDWARE;
+        zzb = "goldfish".equals(str2) || "ranchu".equals(str2);
+        String str3 = Build.TYPE;
+        zzc = "eng".equals(str3) || "userdebug".equals(str3);
+        zzd = new AtomicReference();
+        zze = new AtomicLong();
+        zzf = new ConcurrentLinkedQueue();
+    }
+
+    private zznz(String str) {
+        super(str);
+        if (zza || zzb) {
+            this.zzg = new zznt().zza(zza());
+        } else if (zzc) {
+            this.zzg = zzoe.zzc().zzb(false).zza(zza());
+        } else {
+            this.zzg = null;
+        }
+    }
+
+    public static zznb zzb(String str) {
+        AtomicReference atomicReference = zzd;
+        if (atomicReference.get() != null) {
+            return ((zznu) atomicReference.get()).zza(str);
+        }
+        int length = str.length();
+        while (true) {
+            length--;
+            if (length < 0) {
+                break;
+            }
+            char charAt = str.charAt(length);
+            if (charAt == '$') {
+                str = str.replace('$', '.');
+                break;
+            }
+            if (charAt == '.') {
+                break;
+            }
+        }
+        zznz zznzVar = new zznz(str);
+        ConcurrentLinkedQueue concurrentLinkedQueue = zznx.zza;
+        concurrentLinkedQueue.offer(zznzVar);
+        if (atomicReference.get() != null) {
+            while (true) {
+                zznz zznzVar2 = (zznz) concurrentLinkedQueue.poll();
+                if (zznzVar2 == null) {
+                    break;
+                }
+                zznzVar2.zzg = ((zznu) atomicReference.get()).zza(zznzVar2.zza());
+            }
+            if (((zzny) zzf.poll()) != null) {
+                zze.getAndDecrement();
+                throw null;
+            }
+        }
+        return zznzVar;
+    }
+}

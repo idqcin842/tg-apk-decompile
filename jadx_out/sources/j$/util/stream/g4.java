@@ -1,0 +1,67 @@
+package j$.util.stream;
+
+import j$.util.function.Consumer$CC;
+import java.util.function.BiFunction;
+import java.util.function.BinaryOperator;
+import java.util.function.Consumer;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes4.dex */
+public final class g4 extends s4 implements r4 {
+    public final /* synthetic */ Object b;
+    public final /* synthetic */ BiFunction c;
+    public final /* synthetic */ BinaryOperator d;
+
+    public g4(Object obj, BiFunction biFunction, BinaryOperator binaryOperator) {
+        this.b = obj;
+        this.c = biFunction;
+        this.d = binaryOperator;
+    }
+
+    @Override // java.util.function.Consumer
+    /* renamed from: accept */
+    public final void x(Object obj) {
+        this.a = this.c.apply(this.a, obj);
+    }
+
+    public final /* synthetic */ Consumer andThen(Consumer consumer) {
+        return Consumer$CC.$default$andThen(this, consumer);
+    }
+
+    @Override // j$.util.stream.n5
+    public final void n(long j) {
+        this.a = this.b;
+    }
+
+    @Override // j$.util.stream.n5
+    public final boolean q() {
+        return false;
+    }
+
+    @Override // j$.util.stream.r4
+    public final void w(r4 r4Var) {
+        this.a = this.d.apply(this.a, ((g4) r4Var).a);
+    }
+
+    @Override // j$.util.stream.n5
+    public final /* synthetic */ void accept(int i) {
+        w3.k();
+        throw null;
+    }
+
+    @Override // j$.util.stream.n5
+    public final /* synthetic */ void accept(long j) {
+        w3.l();
+        throw null;
+    }
+
+    @Override // j$.util.stream.n5, j$.util.stream.k5, java.util.function.DoubleConsumer
+    public final /* synthetic */ void accept(double d) {
+        w3.d();
+        throw null;
+    }
+
+    @Override // j$.util.stream.n5
+    public final void end() {
+    }
+}

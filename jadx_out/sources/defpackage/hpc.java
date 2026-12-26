@@ -1,0 +1,211 @@
+package defpackage;
+
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import java.io.Serializable;
+import java.util.ArrayList;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.tgnet.tl.TL_stars;
+import org.telegram.tgnet.tl.TL_wallet;
+import org.telegram.ui.ActionBar.e;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes3.dex */
+public final class hpc {
+    public int[] A;
+    public int[] B;
+    public boolean C;
+    public boolean D;
+    public int E;
+    Path F;
+    public Bitmap G;
+    public byte H;
+    public long I;
+    public long J;
+    public boolean K;
+    public boolean L;
+    public boolean M;
+    public boolean N;
+    public boolean O;
+    public boolean P;
+    public boolean Q;
+    public boolean R;
+    public boolean S;
+    public boolean T;
+    public float U;
+    public float V;
+    public float W;
+    public float X;
+    public float Y;
+    public float Z;
+    public final String a;
+    public float a0;
+    public TL_wallet.nftItem b;
+    public float b0;
+    public final tl c;
+    public float c0;
+    public final ImageReceiver d;
+    public final /* synthetic */ ipc d0;
+    public final gpc e;
+    public final gpc f;
+    public final gpc g;
+    public final gpc h;
+    public final gpc i;
+    public final gpc j;
+    public final gpc k;
+    public final gpc l;
+    public final gpc m;
+    public final gpc n;
+    public final gpc o;
+    public final gpc p;
+    public final gpc q;
+    public final gpc r;
+    public final gpc[] s;
+    public final TL_stars.starGiftAttributeBackdrop t;
+    public Bitmap u;
+    public Bitmap v;
+    public Bitmap w;
+    public Canvas x;
+    public int[] y;
+    public int[] z;
+
+    public hpc(ipc ipcVar, TL_wallet.nftItem nftitem) {
+        e eVar = ipcVar.a;
+        this.d0 = ipcVar;
+        this.c = new tl(this, ipcVar, (byte) 7);
+        this.d = new ImageReceiver(ipcVar.N);
+        gpc gpcVar = new gpc(0.0f, 900.0f, 0.86f);
+        this.e = gpcVar;
+        gpc gpcVar2 = new gpc(0.0f, 900.0f, 0.86f);
+        this.f = gpcVar2;
+        gpc gpcVar3 = new gpc(1.0f, 420.0f, 0.78f);
+        this.g = gpcVar3;
+        gpc gpcVar4 = new gpc(1.0f, 700.0f, 0.9f);
+        this.h = gpcVar4;
+        gpc gpcVar5 = new gpc(0.0f, 700.0f, 0.9f);
+        this.i = gpcVar5;
+        gpc gpcVar6 = new gpc(0.0f, 380.0f, 0.82f);
+        this.j = gpcVar6;
+        gpc gpcVar7 = new gpc(0.0f, 30.0f, 1.0f);
+        this.k = gpcVar7;
+        gpc gpcVar8 = new gpc(0.0f, 520.0f, 0.62f);
+        this.l = gpcVar8;
+        gpc gpcVar9 = new gpc(0.0f, 300.0f, 1.0f);
+        this.m = gpcVar9;
+        gpc gpcVar10 = new gpc(0.0f, 150.0f, 0.82f);
+        this.n = gpcVar10;
+        gpc gpcVar11 = new gpc(0.0f, 150.0f, 0.82f);
+        this.o = gpcVar11;
+        gpc gpcVar12 = new gpc(0.0f, 240.0f, 1.0f);
+        this.p = gpcVar12;
+        gpc gpcVar13 = new gpc(0.0f, 700.0f, 1.0f);
+        this.q = gpcVar13;
+        gpc gpcVar14 = new gpc(1.0f, 260.0f, 1.0f);
+        this.r = gpcVar14;
+        byte b = 13;
+        this.s = new gpc[]{gpcVar, gpcVar2, gpcVar3, gpcVar4, gpcVar5, gpcVar6, gpcVar7, gpcVar8, gpcVar9, gpcVar10, gpcVar11, gpcVar12, gpcVar13, gpcVar14};
+        this.E = -2;
+        this.V = 1.0f;
+        this.c0 = 1.0f;
+        this.b = nftitem;
+        this.a = nftitem.address;
+        ArrayList<TL_stars.StarGiftAttribute> arrayList = nftitem.gift.attributes;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            TL_stars.StarGiftAttribute starGiftAttribute = arrayList.get(i);
+            i++;
+            TL_stars.StarGiftAttribute starGiftAttribute2 = starGiftAttribute;
+            if (starGiftAttribute2 instanceof TL_stars.starGiftAttributeBackdrop) {
+                this.t = (TL_stars.starGiftAttributeBackdrop) starGiftAttribute2;
+            }
+            if (starGiftAttribute2 instanceof TL_stars.starGiftAttributePattern) {
+                this.d.d0(vj5.b(((TL_stars.starGiftAttributePattern) starGiftAttribute2).document), "60_60_firstframe", null, null, nftitem.gift, 1);
+            }
+        }
+        o3c o3cVar = new o3c(this, b);
+        tl tlVar = this.c;
+        tlVar.h1 = o3cVar;
+        this.d.h1 = o3cVar;
+        tlVar.d = eVar.getCurrentAccount();
+        this.d.d = eVar.getCurrentAccount();
+        tl tlVar2 = this.c;
+        tlVar2.v0 = false;
+        tlVar2.M(1);
+        this.c.d0(vj5.b(nftitem.gift.getDocument()), "120_120_nolimit", null, null, nftitem.gift, 1);
+        if (ipcVar.isAttachedToWindow()) {
+            this.c.I();
+            this.d.I();
+        }
+    }
+
+    public final Bitmap a() {
+        ipc ipcVar = this.d0;
+        RectF rectF = ipcVar.F;
+        tl tlVar = this.c;
+        Bitmap n = tlVar.n();
+        if (n == null || n.isRecycled()) {
+            return this.u;
+        }
+        hz8 y = tlVar.y();
+        int i = y == null ? 0 : y.b0;
+        Bitmap bitmap = this.v;
+        if (bitmap != null && this.G == n && this.E == i) {
+            return this.u;
+        }
+        this.G = n;
+        this.E = i;
+        if (bitmap == null) {
+            this.v = Bitmap.createBitmap(zk7.K4, zk7.K4, Bitmap.Config.ARGB_8888);
+            this.x = new Canvas(this.v);
+        }
+        this.v.eraseColor(0);
+        rectF.set(10.0f, 10.0f, 278.0f, 278.0f);
+        this.x.drawBitmap(n, (Rect) null, rectF, ipcVar.E);
+        if (this.C) {
+            this.D = true;
+        } else {
+            c();
+        }
+        return this.u;
+    }
+
+    public final boolean b() {
+        byte b = this.H;
+        return b == 2 || b == 1;
+    }
+
+    /* JADX WARN: Type inference failed for: r8v1, types: [int[], java.io.Serializable] */
+    public final void c() {
+        int[] iArr;
+        int[] iArr2 = this.y;
+        if (iArr2 == null) {
+            int[] iArr3 = new int[82944];
+            this.y = iArr3;
+            this.z = new int[82944];
+            this.A = new int[82944];
+            ik3 ik3Var = hrc.a;
+            this.B = new int[zk7.K4];
+            iArr = iArr3;
+        } else {
+            iArr = iArr2;
+        }
+        this.v.getPixels(iArr, 0, zk7.K4, 0, 0, zk7.K4, zk7.K4);
+        this.C = true;
+        this.D = false;
+        boolean z = this.w == null;
+        int[] iArr4 = this.y;
+        int[] iArr5 = this.z;
+        int[] iArr6 = this.A;
+        ?? r8 = this.B;
+        ik3 ik3Var2 = hrc.a;
+        if (ik3Var2 == null) {
+            ik3Var2 = new ik3("walletStickerOutline", true);
+            hrc.a = ik3Var2;
+        }
+        ik3Var2.postRunnable(new o4a((Object) this, (Object) iArr4, (Object) iArr5, (Object) iArr6, (Serializable) r8, z, (byte) 15));
+    }
+}

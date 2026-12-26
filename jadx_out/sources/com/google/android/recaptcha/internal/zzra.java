@@ -1,0 +1,66 @@
+package com.google.android.recaptcha.internal;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public final class zzra extends zzsk implements zztt {
+    private static final zzra zzd;
+    private static volatile zzua zze;
+    private int zzf;
+    private boolean zzg;
+    private zzrk zzh;
+    private boolean zzi;
+    private zzrm zzj;
+    private byte zzl = 2;
+    private zzsu zzk = zzud.zze();
+
+    static {
+        zzra zzraVar = new zzra();
+        zzd = zzraVar;
+        zzsn.zzI(zzra.class, zzraVar);
+    }
+
+    private zzra() {
+    }
+
+    public static zzra zzg() {
+        return zzd;
+    }
+
+    @Override // com.google.android.recaptcha.internal.zzsn
+    public final Object zzh(int i, Object obj, Object obj2) {
+        zzua zzuaVar;
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return Byte.valueOf(this.zzl);
+        }
+        if (i2 == 2) {
+            return new zzue(zzd, "\u0001\u0005\u0000\u0001\u0001ϧ\u0005\u0000\u0001\u0002\u0001ဇ\u0000\u0002ᐉ\u0001\u0003ဇ\u0002\u0004ဉ\u0003ϧЛ", new Object[]{"zzf", "zzg", "zzh", "zzi", "zzj", "zzk", zzrq.class});
+        }
+        if (i2 == 3) {
+            return new zzra();
+        }
+        zzrr zzrrVar = null;
+        if (i2 == 4) {
+            return new zzqz(zzrrVar);
+        }
+        if (i2 == 5) {
+            return zzd;
+        }
+        if (i2 != 6) {
+            this.zzl = obj == null ? (byte) 0 : (byte) 1;
+            return null;
+        }
+        zzua zzuaVar2 = zze;
+        if (zzuaVar2 != null) {
+            return zzuaVar2;
+        }
+        synchronized (zzra.class) {
+            zzuaVar = zze;
+            if (zzuaVar == null) {
+                zzuaVar = new zzsi(zzd);
+                zze = zzuaVar;
+            }
+        }
+        return zzuaVar;
+    }
+}

@@ -1,0 +1,1167 @@
+package org.telegram.ui.Components;
+
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.animation.ValueAnimator;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.Rect;
+import android.graphics.Shader;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.GradientDrawable;
+import android.graphics.drawable.shapes.RectShape;
+import android.os.Build;
+import android.os.Looper;
+import android.os.SystemClock;
+import android.text.Editable;
+import android.text.Layout;
+import android.text.SpannableStringBuilder;
+import android.text.StaticLayout;
+import android.text.TextPaint;
+import android.text.TextUtils;
+import android.text.TextWatcher;
+import android.view.ActionMode;
+import android.view.Menu;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.TextView;
+import defpackage.ai4;
+import defpackage.ap3;
+import defpackage.ckb;
+import defpackage.d03;
+import defpackage.f84;
+import defpackage.fy;
+import defpackage.kd;
+import defpackage.kd0;
+import defpackage.kp3;
+import defpackage.m1b;
+import defpackage.nl;
+import defpackage.og4;
+import defpackage.p1a;
+import defpackage.pi0;
+import defpackage.pv2;
+import defpackage.qab;
+import defpackage.qm;
+import defpackage.s76;
+import defpackage.se2;
+import defpackage.t4;
+import defpackage.te2;
+import defpackage.v59;
+import defpackage.wy8;
+import defpackage.xf4;
+import defpackage.xxe;
+import defpackage.yh4;
+import defpackage.yo3;
+import defpackage.zo3;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public class EditTextBoldCursor extends kp3 {
+    public static Field F1;
+    public static Field G1;
+    public static Field H1;
+    public static boolean I1;
+    public static Method J1;
+    public static Class K1;
+    public static Field L1;
+    public static Method M1;
+    public boolean A0;
+    public boolean A1;
+    public float B0;
+    public Paint B1;
+    public long C0;
+    public LinearGradient C1;
+    public boolean D0;
+    public Matrix D1;
+    public boolean E0;
+    public int E1;
+    public float F0;
+    public boolean G0;
+    public boolean H0;
+    public boolean I0;
+    public int J0;
+    public int K0;
+    public int L0;
+    public float M0;
+    public boolean N0;
+    public float O0;
+    public long P0;
+    public float Q0;
+    public float R0;
+    public boolean S0;
+    public boolean T0;
+    public boolean U0;
+    public boolean V0;
+    public AnimatorSet W0;
+    public float X0;
+    public ai4 Y0;
+    public og4 Z0;
+    public kd a1;
+    public Object b0;
+    public View b1;
+    public final GradientDrawable c0;
+    public View c1;
+    public qab d0;
+    public int d1;
+    public float e0;
+    public boolean e1;
+    public final qm f0;
+    public final zo3 f1;
+    public final Paint g0;
+    public final ArrayList g1;
+    public final Paint h0;
+    public boolean h1;
+    public final TextPaint i0;
+    public int i1;
+    public int j0;
+    public final Rect j1;
+    public int k0;
+    public int k1;
+    public int l0;
+    public int l1;
+    public int m0;
+    public LinearGradient m1;
+    public float n0;
+    public fy n1;
+    public final Rect o0;
+    public boolean o1;
+    public StaticLayout p0;
+    public float p1;
+    public float q0;
+    public float q1;
+    public boolean r0;
+    public long r1;
+    public boolean s0;
+    public Rect s1;
+    public defpackage.c t0;
+    public pi0 t1;
+    public yo3 u0;
+    public Drawable u1;
+    public yo3 v0;
+    public Drawable v1;
+    public CharSequence w0;
+    public Drawable w1;
+    public CharSequence x0;
+    public PorterDuffColorFilter x1;
+    public int y0;
+    public int y1;
+    public int z0;
+    public Runnable z1;
+
+    public EditTextBoldCursor(Context context) {
+        super(context);
+        this.f0 = new qm(this, (byte) 1);
+        this.o0 = new Rect();
+        this.A0 = true;
+        this.B0 = 1.0f;
+        this.D0 = true;
+        this.E0 = false;
+        this.F0 = 2.0f;
+        this.I0 = false;
+        this.N0 = false;
+        this.O0 = 0.0f;
+        this.Q0 = 0.0f;
+        this.R0 = 0.0f;
+        this.U0 = true;
+        this.g1 = new ArrayList();
+        this.h1 = false;
+        this.j1 = new Rect();
+        this.k1 = -1;
+        this.p1 = Float.NaN;
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 26) {
+            setImportantForAutofill(2);
+        }
+        this.g0 = new Paint();
+        this.h0 = new Paint();
+        TextPaint textPaint = new TextPaint(1);
+        this.i0 = textPaint;
+        textPaint.setTextSize(nl.M(11.0f));
+        if (i >= 26) {
+            setImportantForAutofill(2);
+        }
+        if (i >= 29) {
+            zo3 zo3Var = new zo3(this);
+            this.f1 = zo3Var;
+            zo3Var.setShape(new RectShape());
+            this.c0 = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, new int[]{-11230757, -11230757});
+            setTextCursorDrawable(this.f1);
+        }
+        try {
+            if (!I1 && H1 == null) {
+                I1 = true;
+                Field declaredField = View.class.getDeclaredField("mScrollY");
+                H1 = declaredField;
+                declaredField.setAccessible(true);
+            }
+        } catch (Throwable unused) {
+        }
+        try {
+            if (K1 == null) {
+                Field declaredField2 = TextView.class.getDeclaredField("mEditor");
+                F1 = declaredField2;
+                declaredField2.setAccessible(true);
+                Class<?> cls = Class.forName("android.widget.Editor");
+                K1 = cls;
+                try {
+                    Field declaredField3 = cls.getDeclaredField("mShowCursor");
+                    G1 = declaredField3;
+                    declaredField3.setAccessible(true);
+                } catch (Exception unused2) {
+                }
+                try {
+                    Method declaredMethod = K1.getDeclaredMethod("invalidateTextDisplayList", null);
+                    M1 = declaredMethod;
+                    declaredMethod.setAccessible(true);
+                } catch (Exception unused3) {
+                }
+                Method declaredMethod2 = TextView.class.getDeclaredMethod("getVerticalOffset", Boolean.TYPE);
+                J1 = declaredMethod2;
+                declaredMethod2.setAccessible(true);
+            }
+        } catch (Throwable th) {
+            f84.g(th);
+        }
+        if (this.f1 == null) {
+            try {
+                GradientDrawable gradientDrawable = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, new int[]{-11230757, -11230757});
+                this.c0 = gradientDrawable;
+                if (Build.VERSION.SDK_INT >= 29) {
+                    setTextCursorDrawable(gradientDrawable);
+                }
+                this.b0 = F1.get(this);
+            } catch (Throwable unused4) {
+            }
+            try {
+                if (L1 == null) {
+                    Field declaredField4 = TextView.class.getDeclaredField("mCursorDrawableRes");
+                    L1 = declaredField4;
+                    declaredField4.setAccessible(true);
+                }
+                Field field = L1;
+                if (field != null) {
+                    field.set(this, Integer.valueOf(R.drawable.field_carret_empty));
+                }
+            } catch (Throwable unused5) {
+            }
+        }
+        this.j0 = nl.M(24.0f);
+    }
+
+    public final Drawable A(Drawable drawable, boolean z) {
+        if (drawable != null) {
+            if (z) {
+                drawable = drawable.mutate();
+            }
+            PorterDuffColorFilter porterDuffColorFilter = this.x1;
+            if (porterDuffColorFilter != null) {
+                drawable.setColorFilter(porterDuffColorFilter);
+            }
+        }
+        return drawable;
+    }
+
+    @Override // android.widget.TextView
+    public final void addTextChangedListener(TextWatcher textWatcher) {
+        this.g1.add(textWatcher);
+        if (this.h1) {
+            return;
+        }
+        super.addTextChangedListener(textWatcher);
+    }
+
+    public int getActionModeStyle() {
+        return 1;
+    }
+
+    public int getActiveLineColor() {
+        return this.K0;
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public int getAutofillType() {
+        return 0;
+    }
+
+    public int getCursorColor() {
+        return this.i1;
+    }
+
+    public int getErrorLineColor() {
+        return this.L0;
+    }
+
+    @Override // android.widget.TextView
+    public int getExtendedPaddingBottom() {
+        int i = this.l0;
+        if (i == 0) {
+            return super.getExtendedPaddingBottom();
+        }
+        this.l0 = i - 1;
+        int i2 = this.m0;
+        if (i2 != Integer.MAX_VALUE) {
+            return -i2;
+        }
+        return 0;
+    }
+
+    @Override // android.widget.TextView
+    public int getExtendedPaddingTop() {
+        int i = this.k0;
+        if (i == 0) {
+            return super.getExtendedPaddingTop();
+        }
+        this.k0 = i - 1;
+        return 0;
+    }
+
+    public int getHandlesColor() {
+        return this.y1;
+    }
+
+    public float getHeaderAnimationProgress() {
+        return this.X0;
+    }
+
+    public int getHeaderHintColor() {
+        return this.z0;
+    }
+
+    public int getHintColor() {
+        return this.y0;
+    }
+
+    public Layout getHintLayoutEx() {
+        return this.p0;
+    }
+
+    public int getLineColor() {
+        return this.J0;
+    }
+
+    @Override // android.widget.TextView
+    public float getLineSpacingExtra() {
+        return super.getLineSpacingExtra();
+    }
+
+    public float getLineY() {
+        return this.M0;
+    }
+
+    public Runnable getOnPremiumMenuLockClickListener() {
+        return this.z1;
+    }
+
+    public ckb getResourcesProvider() {
+        return null;
+    }
+
+    @Override // android.widget.TextView
+    public Drawable getTextCursorDrawable() {
+        if (this.f1 != null) {
+            return super.getTextCursorDrawable();
+        }
+        zo3 zo3Var = new zo3(this, new RectShape());
+        zo3Var.getPaint().setColor(0);
+        return zo3Var;
+    }
+
+    @Override // android.widget.TextView
+    public Drawable getTextSelectHandle() {
+        Drawable drawable = this.w1;
+        if (drawable != null) {
+            return drawable;
+        }
+        Drawable A = A(super.getTextSelectHandle(), true);
+        this.w1 = A;
+        return A;
+    }
+
+    @Override // android.widget.TextView
+    public Drawable getTextSelectHandleLeft() {
+        Drawable drawable = this.u1;
+        if (drawable != null) {
+            return drawable;
+        }
+        Drawable A = A(super.getTextSelectHandleLeft(), true);
+        this.u1 = A;
+        return A;
+    }
+
+    @Override // android.widget.TextView
+    public Drawable getTextSelectHandleRight() {
+        Drawable drawable = this.v1;
+        if (drawable != null) {
+            return drawable;
+        }
+        Drawable A = A(super.getTextSelectHandleRight(), true);
+        this.v1 = A;
+        return A;
+    }
+
+    public final void l(boolean z) {
+        boolean z2 = this.T0 && (getText().length() > 0 || (this.U0 && isFocused()));
+        if (this.V0 != z2) {
+            AnimatorSet animatorSet = this.W0;
+            if (animatorSet != null) {
+                animatorSet.cancel();
+                this.W0 = null;
+            }
+            this.V0 = z2;
+            if (z) {
+                AnimatorSet animatorSet2 = new AnimatorSet();
+                this.W0 = animatorSet2;
+                animatorSet2.playTogether(ObjectAnimator.ofFloat(this, "headerAnimationProgress", z2 ? 1.0f : 0.0f));
+                this.W0.setDuration(200L);
+                this.W0.setInterpolator(d03.h);
+                this.W0.start();
+            } else {
+                this.X0 = z2 ? 1.0f : 0.0f;
+            }
+            invalidate();
+        }
+    }
+
+    public final void m() {
+        ai4 ai4Var = this.Y0;
+        if (ai4Var != null) {
+            ai4Var.a.removeOnLayoutChangeListener(ai4Var.l);
+            yh4 yh4Var = ai4Var.b;
+            if (!yh4Var.F) {
+                yh4Var.G = false;
+                yh4Var.F = true;
+                yh4Var.x.cancel();
+                yh4Var.w.start();
+                yh4Var.D.setEmpty();
+            }
+            this.Y0 = null;
+        }
+        if (this.a1 != null) {
+            getViewTreeObserver().removeOnPreDrawListener(this.a1);
+            this.a1 = null;
+        }
+    }
+
+    public void n(Canvas canvas, GradientDrawable gradientDrawable) {
+        gradientDrawable.draw(canvas);
+    }
+
+    @Override // defpackage.kp3, android.widget.TextView, android.view.View
+    public void onAttachedToWindow() {
+        try {
+            super.onAttachedToWindow();
+        } catch (Exception e) {
+            f84.g(e);
+        }
+        this.c1 = getRootView();
+        if (Build.VERSION.SDK_INT < 29) {
+            te2.c().b(this.f0, 2);
+        }
+    }
+
+    @Override // defpackage.kp3, android.view.View
+    public void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.c1 = null;
+        if (Build.VERSION.SDK_INT < 29) {
+            te2.c().e(this.f0);
+        }
+    }
+
+    /* JADX WARN: Can't wrap try/catch for region: R(22:0|1|(6:145|(1:147)(2:268|(1:275)(1:274))|148|(5:152|(1:165)|156|(2:158|(1:160))(2:162|(1:164))|161)|166|(2:168|(2:189|(31:195|(1:197)(1:265)|198|(1:264)(1:202)|203|(3:205|(1:(1:262))(1:209)|210)(1:263)|211|(1:215)|216|(2:257|(1:259)(1:260))(4:220|(8:222|(1:224)|225|(1:227)|228|(5:230|(1:232)|233|(1:235)|236)(1:255)|237|(8:239|(1:241)|242|(1:244)|245|(1:247)|248|249))(1:256)|254|249)|250|(1:252)|253|7|(1:9)|10|11|12|(1:14)(1:143)|15|16|17|18|19|(2:23|24)|27|(5:108|109|(1:138)(2:113|(1:137)(1:117))|118|(2:121|(6:123|(4:125|126|(1:130)|131)|133|126|(2:128|130)|131)(6:134|(4:136|126|(0)|131)|133|126|(0)|131)))(2:29|(3:33|34|(6:36|(4:38|39|(1:43)|44)|46|39|(2:41|43)|44)(6:47|(4:49|39|(0)|44)|46|39|(0)|44)))|51|(21:55|(1:57)(2:98|(19:100|(1:60)|61|(2:63|(12:89|67|(1:69)(1:88)|70|(1:72)(1:87)|73|74|(1:76)|77|(1:79)|80|(3:82|(1:84)|85)(1:86))(12:65|67|(0)(0)|70|(0)(0)|73|74|(0)|77|(0)|80|(0)(0)))|91|(1:93)(1:97)|94|(1:96)|67|(0)(0)|70|(0)(0)|73|74|(0)|77|(0)|80|(0)(0))(1:101))|58|(0)|61|(0)|91|(0)(0)|94|(0)|67|(0)(0)|70|(0)(0)|73|74|(0)|77|(0)|80|(0)(0))|102|(2:104|105)(1:107)))(6:176|(2:178|(1:180)(1:187))(1:188)|181|(1:183)|184|(1:186))))(1:5)|6|7|(0)|10|11|12|(0)(0)|15|16|17|18|19|(3:21|23|24)|27|(0)(0)|51|(22:53|55|(0)(0)|58|(0)|61|(0)|91|(0)(0)|94|(0)|67|(0)(0)|70|(0)(0)|73|74|(0)|77|(0)|80|(0)(0))|102|(0)(0)) */
+    /* JADX WARN: Code restructure failed: missing block: B:141:0x03f6, code lost:
+    
+        r2 = defpackage.cy0.a;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:144:0x03e0, code lost:
+    
+        r4 = defpackage.cy0.a;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:104:0x06dc  */
+    /* JADX WARN: Removed duplicated region for block: B:107:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:108:0x0417 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:128:0x04bc A[Catch: all -> 0x04e0, TryCatch #0 {all -> 0x04e0, blocks: (B:109:0x0417, B:111:0x041b, B:113:0x041f, B:115:0x0431, B:118:0x043f, B:121:0x0445, B:123:0x044c, B:125:0x0454, B:126:0x047a, B:128:0x04bc, B:130:0x04bf, B:131:0x04c4, B:134:0x0467, B:136:0x046f, B:138:0x043b), top: B:108:0x0417 }] */
+    /* JADX WARN: Removed duplicated region for block: B:143:0x03d9 A[Catch: Exception -> 0x03e0, TRY_LEAVE, TryCatch #1 {Exception -> 0x03e0, blocks: (B:12:0x03c5, B:14:0x03c9, B:143:0x03d9), top: B:11:0x03c5 }] */
+    /* JADX WARN: Removed duplicated region for block: B:14:0x03c9 A[Catch: Exception -> 0x03e0, TryCatch #1 {Exception -> 0x03e0, blocks: (B:12:0x03c5, B:14:0x03c9, B:143:0x03d9), top: B:11:0x03c5 }] */
+    /* JADX WARN: Removed duplicated region for block: B:29:0x04e4  */
+    /* JADX WARN: Removed duplicated region for block: B:41:0x0563 A[Catch: all -> 0x0588, TryCatch #2 {all -> 0x0588, blocks: (B:34:0x04ec, B:36:0x04f3, B:38:0x04fb, B:39:0x0521, B:41:0x0563, B:43:0x0566, B:44:0x056b, B:47:0x050e, B:49:0x0516), top: B:33:0x04ec }] */
+    /* JADX WARN: Removed duplicated region for block: B:57:0x05a2  */
+    /* JADX WARN: Removed duplicated region for block: B:60:0x05c3  */
+    /* JADX WARN: Removed duplicated region for block: B:63:0x05db  */
+    /* JADX WARN: Removed duplicated region for block: B:69:0x060c  */
+    /* JADX WARN: Removed duplicated region for block: B:72:0x0629  */
+    /* JADX WARN: Removed duplicated region for block: B:76:0x0653  */
+    /* JADX WARN: Removed duplicated region for block: B:79:0x066b  */
+    /* JADX WARN: Removed duplicated region for block: B:82:0x068e  */
+    /* JADX WARN: Removed duplicated region for block: B:86:0x06d6  */
+    /* JADX WARN: Removed duplicated region for block: B:87:0x0634  */
+    /* JADX WARN: Removed duplicated region for block: B:88:0x060e  */
+    /* JADX WARN: Removed duplicated region for block: B:93:0x05f0  */
+    /* JADX WARN: Removed duplicated region for block: B:96:0x0603  */
+    /* JADX WARN: Removed duplicated region for block: B:97:0x05f2  */
+    /* JADX WARN: Removed duplicated region for block: B:98:0x05af  */
+    /* JADX WARN: Removed duplicated region for block: B:9:0x0390  */
+    @Override // defpackage.kp3, android.widget.TextView, android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public void onDraw(android.graphics.Canvas r22) {
+        /*
+            Method dump skipped, instructions count: 1897
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: org.telegram.ui.Components.EditTextBoldCursor.onDraw(android.graphics.Canvas):void");
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public void onFocusChanged(boolean z, int i, Rect rect) {
+        try {
+            super.onFocusChanged(z, i, rect);
+        } catch (Exception e) {
+            f84.g(e);
+        }
+        l(true);
+    }
+
+    @Override // android.view.View
+    public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+        accessibilityNodeInfo.setClassName("android.widget.EditText");
+        if (this.p0 != null) {
+            if (getText().length() <= 0) {
+                accessibilityNodeInfo.setText(this.p0.getText());
+            } else {
+                new t4(accessibilityNodeInfo).l(this.p0.getText());
+            }
+        }
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        int measuredHeight = getMeasuredHeight() + (getMeasuredWidth() << 16);
+        yo3 yo3Var = this.u0;
+        if (yo3Var != null) {
+            yo3Var.setBounds(getPaddingLeft(), getPaddingTop(), getMeasuredWidth() - getPaddingRight(), getMeasuredHeight() - getPaddingBottom());
+        }
+        yo3 yo3Var2 = this.v0;
+        if (yo3Var2 != null) {
+            yo3Var2.setBounds(getPaddingLeft(), getPaddingTop(), getMeasuredWidth() - getPaddingRight(), getMeasuredHeight() - getPaddingBottom());
+        }
+        StaticLayout staticLayout = this.p0;
+        if (staticLayout == null || this.u0 != null) {
+            this.M0 = getMeasuredHeight() - nl.M(2.0f);
+        } else {
+            if (this.d1 != measuredHeight) {
+                t(this.w0, false, staticLayout.getPaint());
+            }
+            if (this.r0) {
+                this.M0 = ((((((getMeasuredHeight() - getPaddingTop()) - getPaddingBottom()) - this.p0.getHeight()) / 2.0f) + (getPaddingTop() + getExtendedPaddingTop())) + this.p0.getHeight()) - nl.M(1.0f);
+            } else {
+                this.M0 = ((getMeasuredHeight() - this.p0.getHeight()) / 2.0f) + this.p0.getHeight() + nl.M(6.0f);
+            }
+        }
+        this.d1 = measuredHeight;
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public void onScrollChanged(int i, int i2, int i3, int i4) {
+        super.onScrollChanged(i, i2, i3, i4);
+        if (i != i3) {
+            getParent().requestDisallowInterceptTouchEvent(true);
+        }
+    }
+
+    @Override // defpackage.kp3, android.widget.TextView
+    public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        super.onTextChanged(charSequence, i, i2, i3);
+        if (!this.T0 || this.U0) {
+            return;
+        }
+        l(true);
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public boolean onTouchEvent(MotionEvent motionEvent) {
+        if (motionEvent.getAction() == 0) {
+            this.k1 = (int) motionEvent.getX();
+        }
+        return super.onTouchEvent(motionEvent);
+    }
+
+    public final StaticLayout p(int i) {
+        if (TextUtils.isEmpty(this.x0)) {
+            return null;
+        }
+        return new StaticLayout(this.x0, this.i0, i, Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
+    }
+
+    @Override // android.view.View
+    public final boolean postDelayed(Runnable runnable, long j) {
+        if (Build.VERSION.SDK_INT < 29 || runnable == null || j != 500 || !"android.widget.Editor$Blink".equals(runnable.getClass().getName()) || Looper.myLooper() != Looper.getMainLooper()) {
+            return super.postDelayed(runnable, j);
+        }
+        te2 c = te2.c();
+        c.g(runnable);
+        se2 d = c.d(2);
+        v59 v59Var = d.d;
+        if (v59Var == null) {
+            v59Var = new v59(0, false);
+            d.d = v59Var;
+        }
+        v59Var.add(runnable);
+        return true;
+    }
+
+    public final void q() {
+        invalidate();
+        if (isHardwareAccelerated()) {
+            try {
+                if (M1 != null) {
+                    Object obj = this.b0;
+                    if (obj == null) {
+                        obj = F1.get(this);
+                        this.b0 = obj;
+                    }
+                    if (obj != null) {
+                        M1.invoke(obj, null);
+                    }
+                }
+            } catch (Exception unused) {
+            }
+        }
+    }
+
+    public final void r(CharSequence charSequence) {
+        fy fyVar = this.n1;
+        if (fyVar == null) {
+            if (TextUtils.isEmpty(charSequence)) {
+                return;
+            }
+            fyVar = new fy(this, getPaint().getTextSize());
+            this.n1 = fyVar;
+        }
+        fyVar.i(charSequence, true);
+    }
+
+    @Override // android.view.View
+    public final boolean removeCallbacks(Runnable runnable) {
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            te2.c().g(runnable);
+        }
+        return super.removeCallbacks(runnable);
+    }
+
+    @Override // android.widget.TextView
+    public final void removeTextChangedListener(TextWatcher textWatcher) {
+        this.g1.remove(textWatcher);
+        if (this.h1) {
+            return;
+        }
+        super.removeTextChangedListener(textWatcher);
+    }
+
+    public final void s(CharSequence charSequence, boolean z) {
+        t(charSequence, z, getPaint());
+    }
+
+    public void setActiveLineColor(int i) {
+        this.K0 = i;
+        this.h0.setColor(i);
+        invalidate();
+    }
+
+    public void setAllowDrawCursor(boolean z) {
+        this.D0 = z;
+        invalidate();
+    }
+
+    public void setBlurredBackgroundDrawableViewFactory(pi0 pi0Var) {
+        this.t1 = pi0Var;
+    }
+
+    public void setCursorColor(int i) {
+        this.i1 = i;
+        zo3 zo3Var = this.f1;
+        if (zo3Var != null) {
+            zo3Var.getPaint().setColor(i);
+        }
+        GradientDrawable gradientDrawable = this.c0;
+        if (gradientDrawable != null) {
+            gradientDrawable.setColor(i);
+        }
+        invalidate();
+    }
+
+    public void setCursorSize(int i) {
+        this.j0 = i;
+    }
+
+    public void setCursorWidth(float f) {
+        this.F0 = f;
+    }
+
+    public void setEllipsizeByGradient(boolean z) {
+        this.A1 = z;
+        if (z) {
+            this.E1 = nl.M(12.0f);
+            this.B1 = new Paint(1);
+            LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, this.E1, 0.0f, new int[]{-1, 16777215}, new float[]{0.4f, 1.0f}, Shader.TileMode.CLAMP);
+            this.C1 = linearGradient;
+            this.B1.setShader(linearGradient);
+            this.D1 = new Matrix();
+        }
+    }
+
+    public void setErrorLineColor(int i) {
+        this.L0 = i;
+        this.i0.setColor(i);
+        invalidate();
+    }
+
+    public void setErrorText(CharSequence charSequence) {
+        if (TextUtils.equals(charSequence, this.x0)) {
+            return;
+        }
+        this.x0 = charSequence;
+        requestLayout();
+    }
+
+    public void setForceCursorEnd(boolean z) {
+        this.E0 = z;
+        invalidate();
+    }
+
+    public void setHandlesColor(int i) {
+        if (Build.VERSION.SDK_INT < 29 || xxe.b() || this.y1 == i) {
+            return;
+        }
+        this.y1 = i;
+        this.x1 = new PorterDuffColorFilter(i, PorterDuff.Mode.SRC_IN);
+        A(this.u1, false);
+        A(this.v1, false);
+        A(this.w1, false);
+    }
+
+    public void setHeaderAnimationProgress(float f) {
+        this.X0 = f;
+        invalidate();
+    }
+
+    public void setHeaderHintColor(int i) {
+        this.z0 = i;
+        invalidate();
+    }
+
+    public void setHintColor(int i) {
+        this.y0 = i;
+        yo3 yo3Var = this.u0;
+        if (yo3Var != null) {
+            yo3Var.u(i);
+        }
+        yo3 yo3Var2 = this.v0;
+        if (yo3Var2 != null) {
+            yo3Var2.u(this.y0);
+        }
+        invalidate();
+    }
+
+    public void setHintRightOffset(int i) {
+        float f = i;
+        if (this.e0 == f) {
+            return;
+        }
+        this.e0 = f;
+        invalidate();
+    }
+
+    public void setHintText(CharSequence charSequence) {
+        t(charSequence, false, getPaint());
+    }
+
+    public void setLineColor(int i) {
+        this.J0 = i;
+        invalidate();
+    }
+
+    @Override // android.widget.TextView
+    public final void setLineSpacing(float f, float f2) {
+        super.setLineSpacing(f, f2);
+        this.n0 = f;
+    }
+
+    public void setNextSetTextAnimated(boolean z) {
+        this.S0 = z;
+    }
+
+    public void setOnPremiumMenuLockClickListener(Runnable runnable) {
+        this.z1 = runnable;
+    }
+
+    @Override // android.widget.EditText
+    public final void setSelection(int i, int i2) {
+        try {
+            super.setSelection(i, i2);
+        } catch (Exception e) {
+            f84.g(e);
+        }
+    }
+
+    public void setSupportRtlHint(boolean z) {
+        this.G0 = z;
+    }
+
+    @Override // defpackage.kp3, android.widget.EditText, android.widget.TextView
+    public final void setText(CharSequence charSequence, TextView.BufferType bufferType) {
+        super.setText(charSequence, bufferType);
+        l(this.S0);
+        this.S0 = false;
+    }
+
+    @Override // android.widget.TextView
+    public void setTextSelectHandle(Drawable drawable) {
+        Drawable A = A(drawable, true);
+        this.w1 = A;
+        super.setTextSelectHandle(A);
+    }
+
+    @Override // android.widget.TextView
+    public void setTextSelectHandleLeft(Drawable drawable) {
+        Drawable A = A(drawable, true);
+        this.u1 = A;
+        super.setTextSelectHandleLeft(A);
+    }
+
+    @Override // android.widget.TextView
+    public void setTextSelectHandleRight(Drawable drawable) {
+        Drawable A = A(drawable, true);
+        this.v1 = A;
+        super.setTextSelectHandleRight(A);
+    }
+
+    @Override // android.widget.TextView
+    public void setTextSize(int i, float f) {
+        yo3 yo3Var = this.u0;
+        if (yo3Var != null) {
+            yo3Var.w(nl.M(f));
+        }
+        yo3 yo3Var2 = this.v0;
+        if (yo3Var2 != null) {
+            yo3Var2.w(nl.M(f));
+        }
+        super.setTextSize(i, f);
+    }
+
+    public void setTransformHintToHeader(boolean z) {
+        if (this.T0 != z) {
+            this.T0 = z;
+            AnimatorSet animatorSet = this.W0;
+            if (animatorSet != null) {
+                animatorSet.cancel();
+                this.W0 = null;
+            }
+        }
+    }
+
+    public void setTransformHintToHeaderOnFocus(boolean z) {
+        if (this.U0 == z) {
+            return;
+        }
+        this.U0 = z;
+        l(false);
+    }
+
+    public void setWindowView(View view) {
+        this.b1 = view;
+    }
+
+    @Override // android.view.View
+    public ActionMode startActionMode(ActionMode.Callback callback) {
+        if (this.b1 == null && this.c1 == null) {
+            return super.startActionMode(callback);
+        }
+        og4 og4Var = this.Z0;
+        if (og4Var != null) {
+            og4Var.finish();
+        }
+        m();
+        Context context = getContext();
+        View view = this.b1;
+        if (view == null) {
+            view = this.c1;
+        }
+        ai4 ai4Var = new ai4(context, view, getActionModeStyle(), getResourcesProvider(), this.t1);
+        this.Y0 = ai4Var;
+        ai4Var.j = this.z1;
+        ai4Var.k = new kd0(this, (byte) 2);
+        og4 og4Var2 = new og4(getContext(), new ap3(this, callback), this, this.Y0);
+        this.Z0 = og4Var2;
+        this.a1 = new kd(this, (byte) 4);
+        callback.onCreateActionMode(og4Var2, og4Var2.c);
+        og4 og4Var3 = this.Z0;
+        o(og4Var3, og4Var3.c);
+        this.Z0.invalidate();
+        getViewTreeObserver().addOnPreDrawListener(this.a1);
+        invalidate();
+        return this.Z0;
+    }
+
+    public final void t(CharSequence charSequence, boolean z, TextPaint textPaint) {
+        TextPaint textPaint2;
+        String charSequence2;
+        String charSequence3;
+        boolean z2;
+        CharSequence charSequence4 = charSequence;
+        yo3 yo3Var = this.u0;
+        byte b = 1;
+        if (yo3Var != null) {
+            yo3Var.t(charSequence4, !s76.a0, true);
+            return;
+        }
+        if (charSequence4 == null) {
+            charSequence4 = "";
+        }
+        CharSequence charSequence5 = charSequence4;
+        boolean z3 = getMeasuredWidth() == 0 ? false : z;
+        qab qabVar = this.d0;
+        if (z3) {
+            if (qabVar == null) {
+                qabVar = new qab(this);
+                this.d0 = qabVar;
+            }
+            qab qabVar2 = qabVar;
+            StaticLayout staticLayout = this.p0;
+            CharSequence charSequence6 = this.w0;
+            if (staticLayout != null && !charSequence6.equals(charSequence5)) {
+                ValueAnimator valueAnimator = qabVar2.j;
+                if (valueAnimator != null) {
+                    valueAnimator.cancel();
+                }
+                if (charSequence6.length() > charSequence5.length()) {
+                    charSequence2 = charSequence6.toString();
+                    charSequence3 = charSequence5.toString();
+                    z2 = true;
+                } else {
+                    charSequence2 = charSequence5.toString();
+                    charSequence3 = charSequence6.toString();
+                    z2 = false;
+                }
+                int indexOf = charSequence2.indexOf(charSequence3);
+                if (indexOf >= 0) {
+                    SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(charSequence2);
+                    SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder(charSequence2);
+                    if (indexOf != 0) {
+                        spannableStringBuilder2.setSpan(new pv2(b), 0, indexOf, 0);
+                    }
+                    if (charSequence3.length() + indexOf != charSequence2.length()) {
+                        spannableStringBuilder2.setSpan(new pv2(b), charSequence3.length() + indexOf, charSequence2.length(), 0);
+                    }
+                    spannableStringBuilder.setSpan(new pv2(b), indexOf, charSequence3.length() + indexOf, 0);
+                    int M = nl.M(400.0f);
+                    Layout.Alignment alignment = Layout.Alignment.ALIGN_NORMAL;
+                    qabVar2.b = new StaticLayout(spannableStringBuilder, textPaint, M, alignment, 1.0f, 0.0f, false);
+                    StaticLayout staticLayout2 = new StaticLayout(spannableStringBuilder2, textPaint, nl.M(400.0f), alignment, 1.0f, 0.0f, false);
+                    qabVar2.d = staticLayout2;
+                    qabVar2.e = true;
+                    qabVar2.f = z2;
+                    qabVar2.h = indexOf == 0 ? 0.0f : -staticLayout2.getPrimaryHorizontal(indexOf);
+                    qabVar2.c = null;
+                    qabVar2.g = false;
+                } else {
+                    int M2 = nl.M(400.0f);
+                    Layout.Alignment alignment2 = Layout.Alignment.ALIGN_NORMAL;
+                    qabVar2.b = new StaticLayout(charSequence5, textPaint, M2, alignment2, 1.0f, 0.0f, false);
+                    qabVar2.c = new StaticLayout(charSequence6, textPaint, nl.M(400.0f), alignment2, 1.0f, 0.0f, false);
+                    qabVar2.d = null;
+                    qabVar2.e = true;
+                    qabVar2.g = true;
+                    qabVar2.h = 0.0f;
+                }
+                qabVar2.i = 0.0f;
+                ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
+                qabVar2.j = ofFloat;
+                ofFloat.addUpdateListener(new p1a(qabVar2, (byte) 28));
+                qabVar2.j.addListener(new m1b(qabVar2, (byte) 5));
+                qabVar2.j.setDuration(150L);
+                qabVar2.j.setInterpolator(d03.f);
+                qabVar2.j.start();
+            }
+        } else if (qabVar != null) {
+            ValueAnimator valueAnimator2 = qabVar.j;
+            if (valueAnimator2 != null) {
+                valueAnimator2.cancel();
+            }
+            qabVar.e = false;
+        }
+        this.w0 = charSequence5;
+        if (getMeasuredWidth() != 0) {
+            textPaint2 = textPaint;
+            charSequence5 = TextUtils.ellipsize(charSequence5, textPaint2, getMeasuredWidth(), TextUtils.TruncateAt.END);
+            StaticLayout staticLayout3 = this.p0;
+            if (staticLayout3 != null && TextUtils.equals(staticLayout3.getText(), charSequence5)) {
+                return;
+            }
+        } else {
+            textPaint2 = textPaint;
+        }
+        this.p0 = new StaticLayout(charSequence5, textPaint2, nl.M(1000.0f), Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
+        invalidate();
+    }
+
+    public final void u(boolean z, boolean z2) {
+        if (this.A0 == z) {
+            return;
+        }
+        this.C0 = System.currentTimeMillis();
+        this.A0 = z;
+        if (!z2) {
+            this.B0 = z ? 1.0f : 0.0f;
+        }
+        invalidate();
+    }
+
+    public final void v(int i, int i2, int i3) {
+        this.I0 = true;
+        Drawable drawable = getContext().getResources().getDrawable(R.drawable.search_dark);
+        Rect rect = this.j1;
+        drawable.getPadding(rect);
+        setPadding(rect.left, rect.top, rect.right, rect.bottom);
+        this.J0 = i;
+        this.K0 = i2;
+        this.h0.setColor(i2);
+        this.L0 = i3;
+        this.i0.setColor(i3);
+        invalidate();
+    }
+
+    public final void w(boolean z, boolean z2) {
+        if (this.h1 != z) {
+            this.h1 = z;
+            int i = 0;
+            ArrayList arrayList = this.g1;
+            if (z) {
+                int size = arrayList.size();
+                while (i < size) {
+                    Object obj = arrayList.get(i);
+                    i++;
+                    super.removeTextChangedListener((TextWatcher) obj);
+                }
+                return;
+            }
+            int size2 = arrayList.size();
+            int i2 = 0;
+            while (i2 < size2) {
+                Object obj2 = arrayList.get(i2);
+                i2++;
+                TextWatcher textWatcher = (TextWatcher) obj2;
+                super.addTextChangedListener(textWatcher);
+                if (z2) {
+                    textWatcher.beforeTextChanged("", 0, length(), length());
+                    textWatcher.onTextChanged(getText(), 0, length(), length());
+                    textWatcher.afterTextChanged(getText());
+                }
+            }
+        }
+    }
+
+    public final boolean x() {
+        Editable text;
+        if (!hasSelection() || getSelectionStart() < 0 || getSelectionEnd() < 0 || getSelectionStart() == getSelectionEnd() || (text = getText()) == null) {
+            return false;
+        }
+        wy8[] wy8VarArr = (wy8[]) text.getSpans(getSelectionStart(), getSelectionEnd(), wy8.class);
+        return wy8VarArr == null || wy8VarArr.length == 0;
+    }
+
+    public final void y(Canvas canvas, Rect rect) {
+        if (!this.o1) {
+            this.p1 = Float.NaN;
+            return;
+        }
+        long uptimeMillis = SystemClock.uptimeMillis();
+        if (Float.isNaN(this.p1)) {
+            this.p1 = rect.left;
+            this.q1 = rect.top;
+        } else {
+            float exp = 1.0f - ((float) Math.exp((-Math.min(64L, uptimeMillis - this.r1)) / 60.0f));
+            float f = this.p1;
+            float f2 = rect.left;
+            float z = xf4.z(f2, f, exp, f);
+            this.p1 = z;
+            float f3 = this.q1;
+            this.q1 = xf4.z(rect.top, f3, exp, f3);
+            if (Math.abs(f2 - z) >= 0.5f || Math.abs(rect.top - this.q1) >= 0.5f) {
+                postInvalidateOnAnimation();
+            } else {
+                this.p1 = rect.left;
+                this.q1 = rect.top;
+            }
+        }
+        this.r1 = uptimeMillis;
+        canvas.translate(this.p1 - rect.left, this.q1 - rect.top);
+    }
+
+    public final void z() {
+        int i;
+        Layout layout = getLayout();
+        int length = this.E0 ? layout.getText().length() : getSelectionStart();
+        int lineForOffset = layout.getLineForOffset(length);
+        int lineTop = layout.getLineTop(lineForOffset);
+        int lineTop2 = layout.getLineTop(lineForOffset + 1);
+        float max = Math.max(0.5f, layout.getPrimaryHorizontal(length) - 0.5f);
+        Rect rect = this.s1;
+        if (rect == null) {
+            rect = new Rect();
+            this.s1 = rect;
+        }
+        GradientDrawable gradientDrawable = this.c0;
+        if (gradientDrawable != null) {
+            gradientDrawable.getPadding(rect);
+            i = gradientDrawable.getIntrinsicWidth();
+        } else {
+            rect.setEmpty();
+            i = 0;
+        }
+        int scrollX = getScrollX();
+        float f = max - scrollX;
+        int width = (getWidth() - getCompoundPaddingLeft()) - getCompoundPaddingRight();
+        float f2 = width;
+        int i2 = f >= f2 - 1.0f ? (width + scrollX) - (i - this.s1.right) : (Math.abs(f) <= 1.0f || (TextUtils.isEmpty(getText()) && ((float) (TLObject.FLAG_20 - scrollX)) <= f2 + 1.0f && max <= 1.0f)) ? scrollX - this.s1.left : ((int) max) - this.s1.left;
+        int M = nl.M(this.F0);
+        Rect rect2 = this.s1;
+        gradientDrawable.setBounds(i2, lineTop - rect2.top, M + i2, lineTop2 + rect2.bottom);
+        layout.getText();
+    }
+
+    @Override // android.widget.EditText
+    public void setSelection(int i) {
+        try {
+            super.setSelection(i);
+        } catch (Exception e) {
+            f84.g(e);
+        }
+    }
+
+    public void o(ActionMode actionMode, Menu menu) {
+    }
+
+    @Override // android.view.View
+    public ActionMode startActionMode(ActionMode.Callback callback, int i) {
+        if (this.b1 == null && this.c1 == null) {
+            return super.startActionMode(callback, i);
+        }
+        return startActionMode(callback);
+    }
+}

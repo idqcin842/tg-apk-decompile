@@ -1,0 +1,869 @@
+package defpackage;
+
+import android.graphics.Point;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.cast.MediaError;
+import com.google.android.gms.cast.MediaInfo;
+import com.google.android.gms.cast.MediaTrack;
+import com.google.android.gms.identity.intents.model.UserAddress;
+import java.util.ArrayList;
+import java.util.regex.Pattern;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public final class pad implements Parcelable.Creator {
+    public final /* synthetic */ byte a;
+
+    public /* synthetic */ pad(byte b) {
+        this.a = b;
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final Object createFromParcel(Parcel parcel) {
+        JSONObject jSONObject;
+        boolean z = false;
+        int i = 0;
+        boolean z2 = false;
+        int i2 = 0;
+        int i3 = 0;
+        boolean z3 = false;
+        boolean z4 = false;
+        int i4 = 0;
+        String str = null;
+        String str2 = null;
+        String str3 = null;
+        mfd mfdVar = null;
+        ArrayList arrayList = null;
+        String str4 = null;
+        String str5 = null;
+        String str6 = null;
+        String str7 = null;
+        String str8 = null;
+        String str9 = null;
+        String str10 = null;
+        String str11 = null;
+        rad radVar = null;
+        String str12 = null;
+        byte[] bArr = null;
+        switch (this.a) {
+            case 0:
+                int z5 = use.z(parcel);
+                String str13 = null;
+                while (parcel.dataPosition() < z5) {
+                    int readInt = parcel.readInt();
+                    char c = (char) readInt;
+                    if (c == 1) {
+                        str = use.h(parcel, readInt);
+                    } else if (c != 2) {
+                        use.y(parcel, readInt);
+                    } else {
+                        str13 = use.h(parcel, readInt);
+                    }
+                }
+                use.m(parcel, z5);
+                return new yy2(str, str13);
+            case 1:
+                try {
+                    return ov8.a(parcel.readString());
+                } catch (nv8 e) {
+                    xub.m(e);
+                    return null;
+                }
+            case 2:
+                int z6 = use.z(parcel);
+                String str14 = null;
+                String str15 = null;
+                String str16 = null;
+                while (parcel.dataPosition() < z6) {
+                    int readInt2 = parcel.readInt();
+                    char c2 = (char) readInt2;
+                    if (c2 == 2) {
+                        bArr = use.b(parcel, readInt2);
+                    } else if (c2 == 3) {
+                        str14 = use.h(parcel, readInt2);
+                    } else if (c2 == 4) {
+                        str15 = use.h(parcel, readInt2);
+                    } else if (c2 != 5) {
+                        use.y(parcel, readInt2);
+                    } else {
+                        str16 = use.h(parcel, readInt2);
+                    }
+                }
+                use.m(parcel, z6);
+                return new pv8(str14, bArr, str15, str16);
+            case 3:
+                int z7 = use.z(parcel);
+                float f = 0.0f;
+                float f2 = 0.0f;
+                float f3 = 0.0f;
+                while (parcel.dataPosition() < z7) {
+                    int readInt3 = parcel.readInt();
+                    char c3 = (char) readInt3;
+                    if (c3 == 2) {
+                        f = use.r(parcel, readInt3);
+                    } else if (c3 == 3) {
+                        f2 = use.r(parcel, readInt3);
+                    } else if (c3 != 4) {
+                        use.y(parcel, readInt3);
+                    } else {
+                        f3 = use.r(parcel, readInt3);
+                    }
+                }
+                use.m(parcel, z7);
+                return new rad(f, f2, f3);
+            case 4:
+                int z8 = use.z(parcel);
+                Bundle bundle = null;
+                while (parcel.dataPosition() < z8) {
+                    int readInt4 = parcel.readInt();
+                    char c4 = (char) readInt4;
+                    if (c4 == 2) {
+                        str12 = use.h(parcel, readInt4);
+                    } else if (c4 != 3) {
+                        use.y(parcel, readInt4);
+                    } else {
+                        bundle = use.a(parcel, readInt4);
+                    }
+                }
+                use.m(parcel, z8);
+                dbd dbdVar = new dbd();
+                dbdVar.a = str12;
+                dbdVar.b = bundle;
+                return dbdVar;
+            case 5:
+                String readString = parcel.readString();
+                if (readString == null) {
+                    readString = "";
+                }
+                try {
+                    return qa9.a(readString);
+                } catch (pa9 e2) {
+                    xub.m(e2);
+                    return null;
+                }
+            case 6:
+                int z9 = use.z(parcel);
+                rad radVar2 = null;
+                while (parcel.dataPosition() < z9) {
+                    int readInt5 = parcel.readInt();
+                    char c5 = (char) readInt5;
+                    if (c5 == 2) {
+                        radVar = (rad) use.g(parcel, readInt5, rad.CREATOR);
+                    } else if (c5 != 3) {
+                        use.y(parcel, readInt5);
+                    } else {
+                        radVar2 = (rad) use.g(parcel, readInt5, rad.CREATOR);
+                    }
+                }
+                use.m(parcel, z9);
+                return new fbd(radVar, radVar2);
+            case 7:
+                int z10 = use.z(parcel);
+                while (parcel.dataPosition() < z10) {
+                    int readInt6 = parcel.readInt();
+                    if (((char) readInt6) != 1) {
+                        use.y(parcel, readInt6);
+                    } else {
+                        str11 = use.h(parcel, readInt6);
+                    }
+                }
+                use.m(parcel, z10);
+                return new lbd(str11);
+            case 8:
+                try {
+                    return bqb.a(parcel.readString());
+                } catch (cqb e3) {
+                    xub.m(e3);
+                    return null;
+                }
+            case 9:
+                int z11 = use.z(parcel);
+                String str17 = null;
+                while (parcel.dataPosition() < z11) {
+                    int readInt7 = parcel.readInt();
+                    char c6 = (char) readInt7;
+                    if (c6 == 2) {
+                        str10 = use.h(parcel, readInt7);
+                    } else if (c6 != 3) {
+                        use.y(parcel, readInt7);
+                    } else {
+                        str17 = use.h(parcel, readInt7);
+                    }
+                }
+                use.m(parcel, z11);
+                return new dqb(str10, str17);
+            case 10:
+                try {
+                    return fz.a(parcel.readString());
+                } catch (ez e4) {
+                    xub.m(e4);
+                    return null;
+                }
+            case 11:
+                int z12 = use.z(parcel);
+                String str18 = null;
+                String str19 = null;
+                String str20 = null;
+                String str21 = null;
+                String str22 = null;
+                String str23 = null;
+                String str24 = null;
+                String str25 = null;
+                String str26 = null;
+                String str27 = null;
+                String str28 = null;
+                String str29 = null;
+                String str30 = null;
+                while (parcel.dataPosition() < z12) {
+                    int readInt8 = parcel.readInt();
+                    boolean z13 = z;
+                    switch ((char) readInt8) {
+                        case 2:
+                            str9 = use.h(parcel, readInt8);
+                            break;
+                        case 3:
+                            str18 = use.h(parcel, readInt8);
+                            break;
+                        case 4:
+                            str19 = use.h(parcel, readInt8);
+                            break;
+                        case 5:
+                            str20 = use.h(parcel, readInt8);
+                            break;
+                        case 6:
+                            str21 = use.h(parcel, readInt8);
+                            break;
+                        case 7:
+                            str22 = use.h(parcel, readInt8);
+                            break;
+                        case '\b':
+                            str23 = use.h(parcel, readInt8);
+                            break;
+                        case '\t':
+                            str24 = use.h(parcel, readInt8);
+                            break;
+                        case '\n':
+                            str25 = use.h(parcel, readInt8);
+                            break;
+                        case 11:
+                            str26 = use.h(parcel, readInt8);
+                            break;
+                        case '\f':
+                            str27 = use.h(parcel, readInt8);
+                            break;
+                        case '\r':
+                            str28 = use.h(parcel, readInt8);
+                            break;
+                        case 14:
+                            z = use.n(parcel, readInt8);
+                            continue;
+                        case 15:
+                            str29 = use.h(parcel, readInt8);
+                            break;
+                        case 16:
+                            str30 = use.h(parcel, readInt8);
+                            break;
+                        default:
+                            use.y(parcel, readInt8);
+                            break;
+                    }
+                    z = z13;
+                }
+                use.m(parcel, z12);
+                UserAddress userAddress = new UserAddress();
+                userAddress.a = str9;
+                userAddress.b = str18;
+                userAddress.c = str19;
+                userAddress.d = str20;
+                userAddress.e = str21;
+                userAddress.f = str22;
+                userAddress.h = str23;
+                userAddress.n = str24;
+                userAddress.r = str25;
+                userAddress.s = str26;
+                userAddress.w = str27;
+                userAddress.x = str28;
+                userAddress.y = z;
+                userAddress.E = str29;
+                userAddress.F = str30;
+                return userAddress;
+            case 12:
+                int z14 = use.z(parcel);
+                String str31 = null;
+                while (parcel.dataPosition() < z14) {
+                    int readInt9 = parcel.readInt();
+                    char c7 = (char) readInt9;
+                    if (c7 == 1) {
+                        str8 = use.h(parcel, readInt9);
+                    } else if (c7 != 2) {
+                        use.y(parcel, readInt9);
+                    } else {
+                        str31 = use.h(parcel, readInt9);
+                    }
+                }
+                use.m(parcel, z14);
+                q04 q04Var = new q04();
+                q04Var.a = str8;
+                q04Var.b = str31;
+                return q04Var;
+            case 13:
+                int z15 = use.z(parcel);
+                while (parcel.dataPosition() < z15) {
+                    int readInt10 = parcel.readInt();
+                    if (((char) readInt10) != 2) {
+                        use.y(parcel, readInt10);
+                    } else {
+                        str7 = use.h(parcel, readInt10);
+                    }
+                }
+                use.m(parcel, z15);
+                return new h6d(str7);
+            case 14:
+                int z16 = use.z(parcel);
+                int i5 = 0;
+                boolean z17 = false;
+                String str32 = null;
+                Point[] pointArr = null;
+                fc0 fc0Var = null;
+                ic0 ic0Var = null;
+                jc0 jc0Var = null;
+                lc0 lc0Var = null;
+                kc0 kc0Var = null;
+                gc0 gc0Var = null;
+                byte[] bArr2 = null;
+                dc0 dc0Var = null;
+                cc0 cc0Var = null;
+                ec0 ec0Var = null;
+                while (parcel.dataPosition() < z16) {
+                    int readInt11 = parcel.readInt();
+                    gc0 gc0Var2 = gc0Var;
+                    switch ((char) readInt11) {
+                        case 2:
+                            i4 = use.u(parcel, readInt11);
+                            break;
+                        case 3:
+                            str6 = use.h(parcel, readInt11);
+                            break;
+                        case 4:
+                            str32 = use.h(parcel, readInt11);
+                            break;
+                        case 5:
+                            i5 = use.u(parcel, readInt11);
+                            break;
+                        case 6:
+                            pointArr = (Point[]) use.k(parcel, readInt11, Point.CREATOR);
+                            break;
+                        case 7:
+                            fc0Var = (fc0) use.g(parcel, readInt11, fc0.CREATOR);
+                            break;
+                        case '\b':
+                            ic0Var = (ic0) use.g(parcel, readInt11, ic0.CREATOR);
+                            break;
+                        case '\t':
+                            jc0Var = (jc0) use.g(parcel, readInt11, jc0.CREATOR);
+                            break;
+                        case '\n':
+                            lc0Var = (lc0) use.g(parcel, readInt11, lc0.CREATOR);
+                            break;
+                        case 11:
+                            kc0Var = (kc0) use.g(parcel, readInt11, kc0.CREATOR);
+                            break;
+                        case '\f':
+                            gc0Var = (gc0) use.g(parcel, readInt11, gc0.CREATOR);
+                            continue;
+                        case '\r':
+                            cc0Var = (cc0) use.g(parcel, readInt11, cc0.CREATOR);
+                            break;
+                        case 14:
+                            dc0Var = (dc0) use.g(parcel, readInt11, dc0.CREATOR);
+                            break;
+                        case 15:
+                            ec0Var = (ec0) use.g(parcel, readInt11, ec0.CREATOR);
+                            break;
+                        case 16:
+                            bArr2 = use.b(parcel, readInt11);
+                            break;
+                        case 17:
+                            z17 = use.n(parcel, readInt11);
+                            break;
+                        default:
+                            use.y(parcel, readInt11);
+                            break;
+                    }
+                    gc0Var = gc0Var2;
+                }
+                use.m(parcel, z16);
+                mc0 mc0Var = new mc0();
+                mc0Var.a = i4;
+                mc0Var.b = str6;
+                mc0Var.F = bArr2;
+                mc0Var.c = str32;
+                mc0Var.d = i5;
+                mc0Var.e = pointArr;
+                mc0Var.G = z17;
+                mc0Var.f = fc0Var;
+                mc0Var.h = ic0Var;
+                mc0Var.n = jc0Var;
+                mc0Var.r = lc0Var;
+                mc0Var.s = kc0Var;
+                mc0Var.w = gc0Var;
+                mc0Var.x = cc0Var;
+                mc0Var.y = dc0Var;
+                mc0Var.E = ec0Var;
+                return mc0Var;
+            case 15:
+                int z18 = use.z(parcel);
+                String str33 = null;
+                String str34 = null;
+                String str35 = null;
+                String str36 = null;
+                String str37 = null;
+                String str38 = null;
+                String str39 = null;
+                String str40 = null;
+                String str41 = null;
+                while (parcel.dataPosition() < z18) {
+                    int readInt12 = parcel.readInt();
+                    switch ((char) readInt12) {
+                        case 2:
+                            str5 = use.h(parcel, readInt12);
+                            break;
+                        case 3:
+                            str33 = use.h(parcel, readInt12);
+                            break;
+                        case 4:
+                            str34 = use.h(parcel, readInt12);
+                            break;
+                        case 5:
+                            str35 = use.h(parcel, readInt12);
+                            break;
+                        case 6:
+                            str36 = use.h(parcel, readInt12);
+                            break;
+                        case 7:
+                            str37 = use.h(parcel, readInt12);
+                            break;
+                        case '\b':
+                            str38 = use.h(parcel, readInt12);
+                            break;
+                        case '\t':
+                            str39 = use.h(parcel, readInt12);
+                            break;
+                        case '\n':
+                            str40 = use.h(parcel, readInt12);
+                            break;
+                        case 11:
+                            z4 = use.n(parcel, readInt12);
+                            break;
+                        case '\f':
+                            str41 = use.h(parcel, readInt12);
+                            break;
+                        default:
+                            use.y(parcel, readInt12);
+                            break;
+                    }
+                }
+                use.m(parcel, z18);
+                k6d k6dVar = new k6d();
+                k6dVar.a = str5;
+                k6dVar.b = str33;
+                k6dVar.c = str34;
+                k6dVar.d = str35;
+                k6dVar.e = str36;
+                k6dVar.f = str37;
+                k6dVar.h = str38;
+                k6dVar.n = str39;
+                k6dVar.r = str40;
+                k6dVar.s = z4;
+                k6dVar.w = str41;
+                return k6dVar;
+            case 16:
+                int z19 = use.z(parcel);
+                while (parcel.dataPosition() < z19) {
+                    int readInt13 = parcel.readInt();
+                    if (((char) readInt13) != 2) {
+                        use.y(parcel, readInt13);
+                    } else {
+                        str4 = use.h(parcel, readInt13);
+                    }
+                }
+                use.m(parcel, z19);
+                return new o6d(str4);
+            case 17:
+                return new snd(parcel.readStrongBinder());
+            case 18:
+                int z20 = use.z(parcel);
+                long j = -1;
+                int i6 = 0;
+                boolean z21 = false;
+                String str42 = null;
+                while (parcel.dataPosition() < z20) {
+                    int readInt14 = parcel.readInt();
+                    char c8 = (char) readInt14;
+                    if (c8 == 1) {
+                        str42 = use.h(parcel, readInt14);
+                    } else if (c8 == 2) {
+                        i6 = use.u(parcel, readInt14);
+                    } else if (c8 == 3) {
+                        j = use.w(parcel, readInt14);
+                    } else if (c8 != 4) {
+                        use.y(parcel, readInt14);
+                    } else {
+                        z21 = use.n(parcel, readInt14);
+                    }
+                }
+                use.m(parcel, z20);
+                return new a44(str42, i6, j, z21);
+            case 19:
+                int z22 = use.z(parcel);
+                long j2 = 0;
+                long j3 = 0;
+                boolean z23 = false;
+                boolean z24 = false;
+                boolean z25 = false;
+                String str43 = null;
+                String[] strArr = null;
+                while (parcel.dataPosition() < z22) {
+                    int readInt15 = parcel.readInt();
+                    switch ((char) readInt15) {
+                        case 2:
+                            j2 = use.w(parcel, readInt15);
+                            break;
+                        case 3:
+                            str43 = use.h(parcel, readInt15);
+                            break;
+                        case 4:
+                            j3 = use.w(parcel, readInt15);
+                            break;
+                        case 5:
+                            z23 = use.n(parcel, readInt15);
+                            break;
+                        case 6:
+                            strArr = use.i(parcel, readInt15);
+                            break;
+                        case 7:
+                            z24 = use.n(parcel, readInt15);
+                            break;
+                        case '\b':
+                            z25 = use.n(parcel, readInt15);
+                            break;
+                        default:
+                            use.y(parcel, readInt15);
+                            break;
+                    }
+                }
+                use.m(parcel, z22);
+                return new z9(j2, str43, j3, z23, strArr, z24, z25);
+            case 20:
+                int z26 = use.z(parcel);
+                while (parcel.dataPosition() < z26) {
+                    int readInt16 = parcel.readInt();
+                    if (((char) readInt16) != 1) {
+                        use.y(parcel, readInt16);
+                    } else {
+                        z3 = use.n(parcel, readInt16);
+                    }
+                }
+                use.m(parcel, z26);
+                return new z7c(z3);
+            case 21:
+                try {
+                    return a8c.a(parcel.readString());
+                } catch (hdd e5) {
+                    xub.m(e5);
+                    return null;
+                }
+            case 22:
+                int z27 = use.z(parcel);
+                while (parcel.dataPosition() < z27) {
+                    int readInt17 = parcel.readInt();
+                    if (((char) readInt17) != 1) {
+                        use.y(parcel, readInt17);
+                    } else {
+                        arrayList = use.l(parcel, readInt17, b9c.CREATOR);
+                    }
+                }
+                use.m(parcel, z27);
+                return new a9c(arrayList);
+            case 23:
+                int z28 = use.z(parcel);
+                short s = 0;
+                short s2 = 0;
+                while (parcel.dataPosition() < z28) {
+                    int readInt18 = parcel.readInt();
+                    char c9 = (char) readInt18;
+                    if (c9 == 1) {
+                        i3 = use.u(parcel, readInt18);
+                    } else if (c9 == 2) {
+                        use.A(parcel, readInt18, 4);
+                        s = (short) parcel.readInt();
+                    } else if (c9 != 3) {
+                        use.y(parcel, readInt18);
+                    } else {
+                        use.A(parcel, readInt18, 4);
+                        s2 = (short) parcel.readInt();
+                    }
+                }
+                use.m(parcel, z28);
+                return new b9c(i3, s, s2);
+            case 24:
+                int z29 = use.z(parcel);
+                int i7 = 0;
+                int i8 = 0;
+                while (parcel.dataPosition() < z29) {
+                    int readInt19 = parcel.readInt();
+                    char c10 = (char) readInt19;
+                    if (c10 == 2) {
+                        mfdVar = (mfd) use.g(parcel, readInt19, mfd.CREATOR);
+                    } else if (c10 == 3) {
+                        i2 = use.u(parcel, readInt19);
+                    } else if (c10 == 4) {
+                        i7 = use.u(parcel, readInt19);
+                    } else if (c10 != 5) {
+                        use.y(parcel, readInt19);
+                    } else {
+                        i8 = use.u(parcel, readInt19);
+                    }
+                }
+                use.m(parcel, z29);
+                return new udd(mfdVar, i2, i7, i8);
+            case 25:
+                int z30 = use.z(parcel);
+                String str44 = null;
+                String str45 = null;
+                while (parcel.dataPosition() < z30) {
+                    int readInt20 = parcel.readInt();
+                    char c11 = (char) readInt20;
+                    if (c11 == 2) {
+                        str3 = use.h(parcel, readInt20);
+                    } else if (c11 == 3) {
+                        str44 = use.h(parcel, readInt20);
+                    } else if (c11 != 4) {
+                        use.y(parcel, readInt20);
+                    } else {
+                        str45 = use.h(parcel, readInt20);
+                    }
+                }
+                use.m(parcel, z30);
+                return new mfd(str3, str44, str45);
+            case 26:
+                int z31 = use.z(parcel);
+                boolean z32 = false;
+                yy2 yy2Var = null;
+                while (parcel.dataPosition() < z31) {
+                    int readInt21 = parcel.readInt();
+                    char c12 = (char) readInt21;
+                    if (c12 == 2) {
+                        z2 = use.n(parcel, readInt21);
+                    } else if (c12 == 3) {
+                        str2 = use.h(parcel, readInt21);
+                    } else if (c12 == 4) {
+                        z32 = use.n(parcel, readInt21);
+                    } else if (c12 != 5) {
+                        use.y(parcel, readInt21);
+                    } else {
+                        yy2Var = (yy2) use.g(parcel, readInt21, yy2.CREATOR);
+                    }
+                }
+                use.m(parcel, z31);
+                return new ly5(z2, str2, z32, yy2Var);
+            case 27:
+                int z33 = use.z(parcel);
+                while (parcel.dataPosition() < z33) {
+                    int readInt22 = parcel.readInt();
+                    if (((char) readInt22) != 2) {
+                        use.y(parcel, readInt22);
+                    } else {
+                        i = use.u(parcel, readInt22);
+                    }
+                }
+                use.m(parcel, z33);
+                return new pgd(i);
+            case 28:
+                int z34 = use.z(parcel);
+                long j4 = 0;
+                String str46 = null;
+                String str47 = null;
+                Integer num = null;
+                String str48 = null;
+                while (parcel.dataPosition() < z34) {
+                    int readInt23 = parcel.readInt();
+                    char c13 = (char) readInt23;
+                    if (c13 == 2) {
+                        str47 = use.h(parcel, readInt23);
+                    } else if (c13 == 3) {
+                        j4 = use.w(parcel, readInt23);
+                    } else if (c13 == 4) {
+                        num = use.v(parcel, readInt23);
+                    } else if (c13 == 5) {
+                        str48 = use.h(parcel, readInt23);
+                    } else if (c13 != 6) {
+                        use.y(parcel, readInt23);
+                    } else {
+                        str46 = use.h(parcel, readInt23);
+                    }
+                }
+                use.m(parcel, z34);
+                Pattern pattern = pa1.a;
+                if (str46 != null) {
+                    try {
+                        jSONObject = new JSONObject(str46);
+                    } catch (JSONException unused) {
+                    }
+                    return new MediaError(str47, j4, num, str48, jSONObject);
+                }
+                jSONObject = null;
+                return new MediaError(str47, j4, num, str48, jSONObject);
+            default:
+                int z35 = use.z(parcel);
+                long j5 = 0;
+                long j6 = 0;
+                int i9 = 0;
+                String str49 = null;
+                String str50 = null;
+                jp6 jp6Var = null;
+                ArrayList arrayList2 = null;
+                bjb bjbVar = null;
+                String str51 = null;
+                ArrayList arrayList3 = null;
+                ArrayList arrayList4 = null;
+                String str52 = null;
+                h9c h9cVar = null;
+                String str53 = null;
+                String str54 = null;
+                String str55 = null;
+                String str56 = null;
+                while (parcel.dataPosition() < z35) {
+                    int readInt24 = parcel.readInt();
+                    switch ((char) readInt24) {
+                        case 2:
+                            str49 = use.h(parcel, readInt24);
+                            break;
+                        case 3:
+                            i9 = use.u(parcel, readInt24);
+                            break;
+                        case 4:
+                            str50 = use.h(parcel, readInt24);
+                            break;
+                        case 5:
+                            jp6Var = (jp6) use.g(parcel, readInt24, jp6.CREATOR);
+                            break;
+                        case 6:
+                            j5 = use.w(parcel, readInt24);
+                            break;
+                        case 7:
+                            arrayList2 = use.l(parcel, readInt24, MediaTrack.CREATOR);
+                            break;
+                        case '\b':
+                            bjbVar = (bjb) use.g(parcel, readInt24, bjb.CREATOR);
+                            break;
+                        case '\t':
+                            str51 = use.h(parcel, readInt24);
+                            break;
+                        case '\n':
+                            arrayList3 = use.l(parcel, readInt24, z9.CREATOR);
+                            break;
+                        case 11:
+                            arrayList4 = use.l(parcel, readInt24, y9.CREATOR);
+                            break;
+                        case '\f':
+                            str52 = use.h(parcel, readInt24);
+                            break;
+                        case '\r':
+                            h9cVar = (h9c) use.g(parcel, readInt24, h9c.CREATOR);
+                            break;
+                        case 14:
+                            j6 = use.w(parcel, readInt24);
+                            break;
+                        case 15:
+                            str53 = use.h(parcel, readInt24);
+                            break;
+                        case 16:
+                            str54 = use.h(parcel, readInt24);
+                            break;
+                        case 17:
+                            str55 = use.h(parcel, readInt24);
+                            break;
+                        case 18:
+                            str56 = use.h(parcel, readInt24);
+                            break;
+                        default:
+                            use.y(parcel, readInt24);
+                            break;
+                    }
+                }
+                use.m(parcel, z35);
+                return new MediaInfo(str49, i9, str50, jp6Var, j5, arrayList2, bjbVar, str51, arrayList3, arrayList4, str52, h9cVar, j6, str53, str54, str55, str56);
+        }
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        switch (this.a) {
+            case 0:
+                return new yy2[i];
+            case 1:
+                return new ov8[i];
+            case 2:
+                return new pv8[i];
+            case 3:
+                return new rad[i];
+            case 4:
+                return new dbd[i];
+            case 5:
+                return new qa9[i];
+            case 6:
+                return new fbd[i];
+            case 7:
+                return new lbd[i];
+            case 8:
+                return new bqb[i];
+            case 9:
+                return new dqb[i];
+            case 10:
+                return new fz[i];
+            case 11:
+                return new UserAddress[i];
+            case 12:
+                return new q04[i];
+            case 13:
+                return new h6d[i];
+            case 14:
+                return new mc0[i];
+            case 15:
+                return new k6d[i];
+            case 16:
+                return new o6d[i];
+            case 17:
+                return new snd[i];
+            case 18:
+                return new a44[i];
+            case 19:
+                return new z9[i];
+            case 20:
+                return new z7c[i];
+            case 21:
+                return new a8c[i];
+            case 22:
+                return new a9c[i];
+            case 23:
+                return new b9c[i];
+            case 24:
+                return new udd[i];
+            case 25:
+                return new mfd[i];
+            case 26:
+                return new ly5[i];
+            case 27:
+                return new pgd[i];
+            case 28:
+                return new MediaError[i];
+            default:
+                return new MediaInfo[i];
+        }
+    }
+}

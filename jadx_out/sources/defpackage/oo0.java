@@ -1,0 +1,249 @@
+package defpackage;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextPaint;
+import android.text.TextUtils;
+import android.view.MotionEvent;
+import android.view.View;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.ui.ActionBar.e;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class oo0 extends View {
+    public final ni0 a;
+    public final TextPaint b;
+    public final TextPaint c;
+    public final RectF d;
+    public final RectF e;
+    public StaticLayout f;
+    public StaticLayout h;
+    public float n;
+    public float r;
+    public float s;
+    public final /* synthetic */ po0 w;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public oo0(po0 po0Var, Context context, qd0 qd0Var) {
+        super(context);
+        this.w = po0Var;
+        TextPaint textPaint = new TextPaint(1);
+        this.b = textPaint;
+        TextPaint textPaint2 = new TextPaint(1);
+        this.c = textPaint2;
+        this.d = new RectF();
+        this.e = new RectF();
+        this.s = 1.0f;
+        ni0 c = qd0Var.c.c(this, null, false);
+        this.a = c;
+        c.s(nl.M(23.0f));
+        textPaint.setTypeface(nl.o());
+        textPaint.setTextSize(nl.M(16.0f));
+        textPaint2.setTextSize(nl.M(13.0f));
+        setOnClickListener(new h1(this, (byte) 21));
+    }
+
+    public static void a(Canvas canvas, View view, RectF rectF, float f, float f2, float f3) {
+        if (view == null || rectF.isEmpty() || f2 <= 0.0f) {
+            return;
+        }
+        canvas.saveLayerAlpha((rectF.left + f) - rectF.width(), (rectF.top + 0.0f) - rectF.height(), rectF.width() + rectF.right + f, rectF.height() + rectF.bottom + 0.0f, (int) (f2 * 255.0f));
+        canvas.translate(rectF.left + f, rectF.top + 0.0f);
+        canvas.scale(f3, f3, rectF.width() / 2.0f, rectF.height() / 2.0f);
+        view.draw(canvas);
+        canvas.restore();
+    }
+
+    public final void b() {
+        tha thaVar;
+        tha thaVar2;
+        tha thaVar3;
+        po0 po0Var = this.w;
+        thaVar = ((e) po0Var).simpleActionBar;
+        View backButton = thaVar.getBackButton();
+        if (backButton == null || this.f == null) {
+            return;
+        }
+        thaVar2 = ((e) po0Var).simpleActionBar;
+        if (thaVar2.getHeight() != 0) {
+            thaVar3 = ((e) po0Var).simpleActionBar;
+            float height = (backButton.getHeight() / 2.0f) + backButton.getY() + thaVar3.getTop();
+            float height2 = backButton.getHeight();
+            float max = (Math.max(this.n, this.r) + nl.M(36.0f)) / 2.0f;
+            float f = height2 / 2.0f;
+            this.d.set((getWidth() / 2.0f) - max, height - f, (getWidth() / 2.0f) + max, height + f);
+            invalidate();
+        }
+    }
+
+    public final void c() {
+        String r;
+        String p;
+        po0 po0Var = this.w;
+        TLRPC.User X1 = po0Var.getMessagesController().X1(Long.valueOf(po0Var.a));
+        int themedColor = po0Var.getThemedColor(gkb.G6);
+        TextPaint textPaint = this.b;
+        textPaint.setColor(themedColor);
+        int themedColor2 = po0Var.getThemedColor(gkb.y6);
+        TextPaint textPaint2 = this.c;
+        textPaint2.setColor(themedColor2);
+        if (X1 == null) {
+            r = "";
+            p = null;
+        } else {
+            r = r7c.r(X1);
+            p = r7c.p(X1);
+        }
+        String M0 = TextUtils.isEmpty(p) ? s76.M0(2131753142, null) : pw.k("@", p);
+        float e = pw.e(156.0f, getWidth(), nl.M(40.0f));
+        TextUtils.TruncateAt truncateAt = TextUtils.TruncateAt.END;
+        CharSequence ellipsize = TextUtils.ellipsize(r, textPaint, e, truncateAt);
+        CharSequence ellipsize2 = TextUtils.ellipsize(M0, textPaint2, e, truncateAt);
+        this.n = textPaint.measureText(ellipsize, 0, ellipsize.length());
+        this.r = textPaint2.measureText(ellipsize2, 0, ellipsize2.length());
+        int ceil = ((int) Math.ceil(this.n)) + 1;
+        Layout.Alignment alignment = Layout.Alignment.ALIGN_NORMAL;
+        this.f = new StaticLayout(ellipsize, textPaint, ceil, alignment, 1.0f, 0.0f, false);
+        this.h = new StaticLayout(ellipsize2, textPaint2, ((int) Math.ceil(this.r)) + 1, alignment, 1.0f, 0.0f, false);
+        b();
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        float f;
+        float f2;
+        float f3;
+        TextPaint textPaint;
+        float f4;
+        RectF rectF;
+        float f5;
+        float f6;
+        float f7;
+        Canvas canvas2 = canvas;
+        if (this.f != null) {
+            RectF rectF2 = this.d;
+            if (rectF2.isEmpty()) {
+                return;
+            }
+            po0 po0Var = this.w;
+            pp ppVar = po0Var.s;
+            RectF rectF3 = this.e;
+            if (ppVar == null) {
+                rectF3.set(rectF2);
+                f = 1.0f;
+                f2 = 1.0f;
+            } else {
+                if (!po0Var.w) {
+                    return;
+                }
+                float f8 = po0Var.x;
+                float interpolation = d03.g.getInterpolation(Math.min(1.0f, 1.15f * f8));
+                RectF rectF4 = (RectF) ppVar.a;
+                rectF3.set(nl.U1(rectF4.left, rectF2.left, interpolation), nl.U1(rectF4.top, rectF2.top, interpolation), nl.U1(rectF4.right, rectF2.right, interpolation), nl.U1(rectF4.bottom, rectF2.bottom, interpolation));
+                f = f8;
+                f2 = interpolation;
+            }
+            int M = nl.M(6.0f);
+            float height = rectF3.height() / 2.0f;
+            ni0 ni0Var = this.a;
+            ni0Var.s(height);
+            ni0Var.setBounds(((int) rectF3.left) - M, ((int) rectF3.top) - M, ((int) rectF3.right) + M, ((int) rectF3.bottom) + M);
+            ni0Var.draw(canvas2);
+            float centerY = rectF3.centerY() - ((this.h.getHeight() + this.f.getHeight()) / 2.0f);
+            float centerX = rectF3.centerX() - (this.n / 2.0f);
+            float centerX2 = rectF3.centerX() - (this.r / 2.0f);
+            canvas2.save();
+            canvas2.clipRect(rectF3);
+            TextPaint textPaint2 = this.c;
+            TextPaint textPaint3 = this.b;
+            if (ppVar != null) {
+                RectF rectF5 = (RectF) ppVar.c;
+                float min = 1.0f - Math.min(1.0f, 1.6f * f);
+                float f9 = rectF3.left - ((RectF) ppVar.a).left;
+                if (min > 0.0f) {
+                    f3 = 2.0f;
+                    textPaint = textPaint3;
+                    rectF = rectF5;
+                    f4 = 0.0f;
+                    a(canvas, ((mn1) ppVar.f).e, (RectF) ppVar.b, f9, min, nl.U1(1.0f, 0.6f, 1.0f - min));
+                    a(canvas, ((mn1) ppVar.f).getSubtitleTextView(), (RectF) ppVar.d, f9, min, 1.0f);
+                } else {
+                    textPaint = textPaint3;
+                    f4 = 0.0f;
+                    f3 = 2.0f;
+                    rectF = rectF5;
+                }
+                oia titleTextView = ((mn1) ppVar.f).getTitleTextView();
+                float textSize = titleTextView.getTextPaint().getTextSize();
+                float textSize2 = textSize > f4 ? textPaint.getTextSize() / textSize : 1.0f;
+                float textWidth = (titleTextView.getTextWidth() / f3) + rectF.left + titleTextView.getPaddingLeft();
+                float centerY2 = rectF.centerY();
+                float height2 = (this.f.getHeight() / f3) + centerY;
+                float U1 = nl.U1(textWidth, rectF3.centerX(), f2);
+                float U12 = nl.U1(centerY2, height2, f2);
+                float f10 = 1.0f;
+                float min2 = Math.min(1.0f, 2.4f * f);
+                if (min2 < 1.0f) {
+                    f6 = U12;
+                    f7 = f;
+                    f5 = textSize2;
+                    canvas2 = canvas;
+                    canvas2.saveLayerAlpha(rectF3.left, rectF3.top, rectF3.right, rectF3.bottom, (int) ((1.0f - min2) * 255.0f));
+                    float U13 = nl.U1(1.0f, f5, f2);
+                    canvas2.translate(U1, f6);
+                    canvas2.scale(U13, U13);
+                    canvas2.translate(-((titleTextView.getTextWidth() / f3) + titleTextView.getPaddingLeft()), (-rectF.height()) / f3);
+                    titleTextView.draw(canvas2);
+                    canvas2.restore();
+                    f10 = 1.0f;
+                } else {
+                    f5 = textSize2;
+                    f6 = U12;
+                    f7 = f;
+                    canvas2 = canvas;
+                }
+                this.s = nl.U1(f10 / f5, f10, f2);
+                centerX = U1 - (this.n / f3);
+                centerY = f6 - (this.f.getHeight() / f3);
+                textPaint.setAlpha((int) (min2 * 255.0f));
+                textPaint2.setAlpha((int) (Math.max(0.0f, (f7 - 0.25f) / 0.75f) * 255.0f));
+            } else {
+                f3 = 2.0f;
+                textPaint3.setAlpha(zk7.d4);
+                textPaint2.setAlpha(zk7.d4);
+            }
+            canvas2.save();
+            canvas2.translate(centerX, centerY);
+            float f11 = this.s;
+            canvas2.scale(f11, f11, this.n / f3, this.f.getHeight() / f3);
+            this.f.draw(canvas2);
+            canvas2.restore();
+            this.s = 1.0f;
+            canvas2.save();
+            canvas2.translate(centerX2, centerY + this.f.getHeight());
+            this.h.draw(canvas2);
+            canvas2.restore();
+            canvas2.restore();
+        }
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        if (i != i3) {
+            c();
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        if (this.e.contains(motionEvent.getX(), motionEvent.getY()) || motionEvent.getAction() != 0) {
+            return super.onTouchEvent(motionEvent);
+        }
+        return false;
+    }
+}

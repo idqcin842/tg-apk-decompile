@@ -1,0 +1,34 @@
+package j$.util.stream;
+
+import java.util.function.LongConsumer;
+import java.util.function.LongFunction;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes4.dex */
+public final class e1 extends i5 {
+    public final /* synthetic */ byte b;
+    public final /* synthetic */ a c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ e1(a aVar, n5 n5Var, byte b) {
+        super(n5Var);
+        this.b = b;
+        this.c = aVar;
+    }
+
+    @Override // j$.util.stream.m5, j$.util.stream.n5
+    public final void accept(long j) {
+        byte b = this.b;
+        n5 n5Var = this.a;
+        a aVar = this.c;
+        switch (b) {
+            case 0:
+                n5Var.accept((n5) ((LongFunction) ((s) aVar).m).apply(j));
+                break;
+            default:
+                ((LongConsumer) ((h1) aVar).m).accept(j);
+                n5Var.accept(j);
+                break;
+        }
+    }
+}

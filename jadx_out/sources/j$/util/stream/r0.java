@@ -1,0 +1,38 @@
+package j$.util.stream;
+
+import j$.util.Spliterator;
+import java.util.function.Consumer;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes4.dex */
+public final class r0 extends s0 {
+    public final Consumer b;
+
+    public r0(Consumer consumer, boolean z) {
+        super(z);
+        this.b = consumer;
+    }
+
+    @Override // j$.util.stream.h8
+    public final Object a(a aVar, Spliterator spliterator) {
+        aVar.Q(spliterator, this);
+        return null;
+    }
+
+    @Override // java.util.function.Consumer
+    /* renamed from: accept */
+    public final void x(Object obj) {
+        this.b.x(obj);
+    }
+
+    @Override // j$.util.stream.h8
+    public final /* bridge */ /* synthetic */ Object b(a aVar, Spliterator spliterator) {
+        d(aVar, spliterator);
+        return null;
+    }
+
+    @Override // java.util.function.Supplier
+    public final Object get() {
+        return null;
+    }
+}

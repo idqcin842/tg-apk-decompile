@@ -1,0 +1,156 @@
+package org.telegram.messenger;
+
+import android.content.ContentProvider;
+import android.content.ContentValues;
+import android.content.UriMatcher;
+import android.database.Cursor;
+import android.net.Uri;
+import android.os.ParcelFileDescriptor;
+import android.text.TextUtils;
+import defpackage.cy0;
+import defpackage.e7c;
+import defpackage.f84;
+import defpackage.nl;
+import defpackage.vk7;
+import defpackage.zk7;
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public class NotificationImageProvider extends ContentProvider implements vk7 {
+    public static String d;
+    public static UriMatcher e;
+    public final HashSet a = new HashSet();
+    public final Object b = new Object();
+    public final HashMap c = new HashMap();
+
+    @Override // android.content.ContentProvider
+    public final int delete(Uri uri, String str, String[] strArr) {
+        return 0;
+    }
+
+    @Override // defpackage.vk7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i == zk7.Z1) {
+            synchronized (this.b) {
+                String str = (String) objArr[0];
+                if (this.a.remove(str)) {
+                    this.c.remove(str);
+                    this.b.notifyAll();
+                }
+            }
+        }
+    }
+
+    @Override // android.content.ContentProvider
+    public final String[] getStreamTypes(Uri uri, String str) {
+        if (str.startsWith("*/") || str.startsWith("image/")) {
+            return new String[]{"image/jpeg", "image/png", "image/webp"};
+        }
+        return null;
+    }
+
+    @Override // android.content.ContentProvider
+    public final String getType(Uri uri) {
+        return null;
+    }
+
+    @Override // android.content.ContentProvider
+    public final Uri insert(Uri uri, ContentValues contentValues) {
+        return null;
+    }
+
+    @Override // android.content.ContentProvider
+    public final boolean onCreate() {
+        for (int i = 0; i < e7c.c(); i++) {
+            zk7.f(i).a(this, zk7.Z1);
+        }
+        return true;
+    }
+
+    @Override // android.content.ContentProvider
+    public final ParcelFileDescriptor openFile(Uri uri, String str) {
+        if (!"r".equals(str)) {
+            throw new SecurityException("Can only open files for read");
+        }
+        if (e == null) {
+            UriMatcher uriMatcher = new UriMatcher(-1);
+            e = uriMatcher;
+            String str2 = d;
+            if (str2 == null) {
+                a.d();
+                str2 = "org.telegram.messenger.web.notification_image_provider";
+                d = "org.telegram.messenger.web.notification_image_provider";
+            }
+            uriMatcher.addURI(str2, "msg_media_raw/#/*", 1);
+        }
+        if (e.match(uri) != 1) {
+            throw new FileNotFoundException("Invalid URI");
+        }
+        List<String> pathSegments = uri.getPathSegments();
+        Integer.parseInt(pathSegments.get(1));
+        String str3 = pathSegments.get(2);
+        String queryParameter = uri.getQueryParameter("final_path");
+        String queryParameter2 = uri.getQueryParameter("fallback");
+        File file = new File(queryParameter);
+        a.u();
+        if (nl.J1(Uri.fromFile(file), 0)) {
+            throw new SecurityException("trying to read internal file");
+        }
+        if (!file.exists()) {
+            Long l = (Long) this.c.get(str3);
+            long longValue = l != null ? l.longValue() : System.currentTimeMillis();
+            if (l == null) {
+                this.c.put(str3, Long.valueOf(longValue));
+            }
+            while (!file.exists()) {
+                if (System.currentTimeMillis() - longValue >= 3000) {
+                    if (cy0.a) {
+                        f84.l("Waiting for " + str3 + " to download timed out");
+                    }
+                    if (TextUtils.isEmpty(queryParameter2)) {
+                        throw new FileNotFoundException("Download timed out");
+                    }
+                    File file2 = new File(queryParameter2);
+                    if (nl.J1(Uri.fromFile(file2), 0)) {
+                        throw new SecurityException("trying to read internal file");
+                    }
+                    return ParcelFileDescriptor.open(file2, TLObject.FLAG_28);
+                }
+                synchronized (this.b) {
+                    this.a.add(str3);
+                    try {
+                        this.b.wait(1000L);
+                    } catch (InterruptedException unused) {
+                    }
+                }
+            }
+            if (nl.J1(Uri.fromFile(file), 0)) {
+                throw new SecurityException("trying to read internal file");
+            }
+        }
+        return ParcelFileDescriptor.open(file, TLObject.FLAG_28);
+    }
+
+    @Override // android.content.ContentProvider
+    public final Cursor query(Uri uri, String[] strArr, String str, String[] strArr2, String str2) {
+        return null;
+    }
+
+    @Override // android.content.ContentProvider
+    public final void shutdown() {
+        for (int i = 0; i < e7c.c(); i++) {
+            zk7.f(i).n(this, zk7.Z1);
+        }
+    }
+
+    @Override // android.content.ContentProvider
+    public final int update(Uri uri, ContentValues contentValues, String str, String[] strArr) {
+        return 0;
+    }
+}

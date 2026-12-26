@@ -1,0 +1,92 @@
+package defpackage;
+
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import org.telegram.ui.Components.ChatActivityEnterView;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class dv1 extends AnimatorListenerAdapter {
+    public final /* synthetic */ boolean a;
+    public final /* synthetic */ float b;
+    public final /* synthetic */ float c;
+    public final /* synthetic */ float d;
+    public final /* synthetic */ float e;
+    public final /* synthetic */ ChatActivityEnterView f;
+
+    public dv1(ChatActivityEnterView chatActivityEnterView, boolean z, float f, float f2, float f3, float f4) {
+        this.f = chatActivityEnterView;
+        this.a = z;
+        this.b = f;
+        this.c = f2;
+        this.d = f3;
+        this.e = f4;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        float f;
+        ChatActivityEnterView chatActivityEnterView = this.f;
+        boolean z = this.a;
+        if (z) {
+            int i = ChatActivityEnterView.W7;
+            chatActivityEnterView.i0();
+        }
+        t5a t5aVar = chatActivityEnterView.q0;
+        if (t5aVar != null) {
+            t5aVar.setVisibility(z ? 0 : 8);
+            chatActivityEnterView.q0.setAlpha(this.d);
+            chatActivityEnterView.q0.setTranslationX(this.e);
+            f = chatActivityEnterView.q0.getTranslationX();
+        } else {
+            f = 0.0f;
+        }
+        chatActivityEnterView.R0.setTranslationX(f);
+        chatActivityEnterView.H = f;
+        chatActivityEnterView.z2();
+        chatActivityEnterView.requestLayout();
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        if (this.a) {
+            return;
+        }
+        ChatActivityEnterView chatActivityEnterView = this.f;
+        t5a t5aVar = chatActivityEnterView.q0;
+        if (t5aVar != null) {
+            t5aVar.setVisibility(8);
+        }
+        chatActivityEnterView.R0.setTranslationX(0.0f);
+        chatActivityEnterView.H = 0.0f;
+        chatActivityEnterView.z2();
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        float f;
+        boolean z = this.a;
+        ChatActivityEnterView chatActivityEnterView = this.f;
+        if (z) {
+            int i = ChatActivityEnterView.W7;
+            chatActivityEnterView.i0();
+            chatActivityEnterView.q0.setVisibility(0);
+        }
+        t5a t5aVar = chatActivityEnterView.q0;
+        if (t5aVar != null) {
+            t5aVar.setAlpha(this.b);
+            chatActivityEnterView.q0.setTranslationX(this.c);
+            f = chatActivityEnterView.q0.getTranslationX();
+        } else {
+            f = 0.0f;
+        }
+        chatActivityEnterView.R0.setTranslationX(f);
+        chatActivityEnterView.H = f;
+        chatActivityEnterView.z2();
+        cm0 cm0Var = chatActivityEnterView.m0;
+        if (cm0Var == null || cm0Var.getTag() != null) {
+            return;
+        }
+        chatActivityEnterView.C0.clear();
+    }
+}

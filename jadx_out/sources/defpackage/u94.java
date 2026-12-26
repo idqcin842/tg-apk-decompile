@@ -1,0 +1,165 @@
+package defpackage;
+
+import android.util.SparseArray;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.recyclerview.widget.RecyclerView;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public class u94 extends c16 {
+    public final SparseArray I;
+    public int J;
+    public int K;
+    public int L;
+    public int M;
+    public final h49 N;
+    public boolean O;
+    public boolean P;
+    public final boolean Q;
+    public boolean R;
+    public int S;
+    public final boolean T;
+
+    public u94(int i, int i2, h49 h49Var) {
+        super(1, false);
+        this.I = new SparseArray();
+        this.J = -1;
+        this.P = true;
+        this.Q = true;
+        this.T = true;
+        this.N = h49Var;
+        this.M = i;
+    }
+
+    @Override // defpackage.u49
+    public final void O(View view) {
+        if (this.T) {
+            h49 h49Var = this.N;
+            View G = h49Var.G(view);
+            if ((G == null ? null : h49Var.U(G)).b() == A() - 1) {
+                ((ViewGroup.MarginLayoutParams) ((v49) view.getLayoutParams())).height = Math.max(this.J, 0);
+            }
+        }
+        super.O(view);
+    }
+
+    @Override // defpackage.u49
+    public final void P() {
+        this.I.clear();
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void U(RecyclerView recyclerView, int i, int i2) {
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void V(RecyclerView recyclerView) {
+        this.I.clear();
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void W(RecyclerView recyclerView, int i, int i2) {
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void X(RecyclerView recyclerView, int i, int i2) {
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void Y() {
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void Z(RecyclerView recyclerView, int i, int i2, Object obj) {
+        o1();
+        o1();
+    }
+
+    @Override // defpackage.u49
+    public final void c0(ye2 ye2Var, g59 g59Var, int i, int i2) {
+        int i3 = this.K;
+        this.L = View.MeasureSpec.getSize(i);
+        int size = View.MeasureSpec.getSize(i2);
+        this.K = size;
+        if (i3 != size) {
+            o1();
+        }
+        super.c0(ye2Var, g59Var, i, i2);
+    }
+
+    @Override // defpackage.c16, defpackage.u49
+    public final boolean e() {
+        return this.Q;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final void o1() {
+        h49 h49Var;
+        m49 adapter;
+        if (this.K <= 0 || (adapter = (h49Var = this.N).getAdapter()) == null) {
+            return;
+        }
+        int b = adapter.b() - 1;
+        int i = 0;
+        int i2 = 0;
+        for (int i3 = this.O; i3 < b; i3++) {
+            int d = adapter.d(i3);
+            SparseArray sparseArray = this.I;
+            j59 j59Var = (j59) sparseArray.get(d, null);
+            if (j59Var == null) {
+                j59Var = adapter.a(h49Var, d);
+                View view = j59Var.a;
+                sparseArray.put(d, j59Var);
+                if (view.getLayoutParams() == null) {
+                    view.setLayoutParams(n());
+                }
+            }
+            View view2 = j59Var.a;
+            if (this.P) {
+                adapter.t(j59Var, i3);
+            }
+            v49 v49Var = (v49) view2.getLayoutParams();
+            view2.measure(u49.s(d(), this.L, this.k, D() + C() + ((ViewGroup.MarginLayoutParams) v49Var).leftMargin + ((ViewGroup.MarginLayoutParams) v49Var).rightMargin, ((ViewGroup.MarginLayoutParams) v49Var).width), u49.s(this.Q, this.K, this.l, B() + E() + ((ViewGroup.MarginLayoutParams) v49Var).topMargin + ((ViewGroup.MarginLayoutParams) v49Var).bottomMargin, ((ViewGroup.MarginLayoutParams) v49Var).height));
+            i += view2.getMeasuredHeight();
+            if (i3 == 0) {
+                i2 = view2.getMeasuredHeight();
+            }
+            boolean z = this.R;
+            int i4 = this.K;
+            if (!z) {
+                if (i >= i4) {
+                    break;
+                }
+            } else {
+                if (i >= i4 + i2) {
+                    break;
+                }
+            }
+        }
+        boolean z2 = this.R;
+        int i5 = this.S;
+        int i6 = this.K - i;
+        if (z2) {
+            this.J = Math.max(i5, ((i6 - this.M) - h49Var.getPaddingBottom()) + i2);
+        } else {
+            this.J = Math.max(i5, (i6 - this.M) - h49Var.getPaddingBottom());
+        }
+    }
+
+    public u94(int i, h49 h49Var) {
+        this.I = new SparseArray();
+        this.J = -1;
+        this.P = true;
+        this.Q = true;
+        this.T = true;
+        this.N = h49Var;
+        this.M = i;
+    }
+}

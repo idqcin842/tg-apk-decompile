@@ -1,0 +1,35 @@
+package defpackage;
+
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.tl.TL_account;
+import org.telegram.ui.p;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class yz7 implements q08 {
+    public final /* synthetic */ p a;
+
+    public yz7(p pVar) {
+        this.a = pVar;
+    }
+
+    @Override // defpackage.q08
+    public final boolean c(String str, String str2, boolean z, TLRPC.TL_inputPaymentCredentialsGooglePay tL_inputPaymentCredentialsGooglePay, TLRPC.TL_paymentSavedCredentialsCard tL_paymentSavedCredentialsCard) {
+        return false;
+    }
+
+    @Override // defpackage.q08
+    public final void d(TLRPC.TL_payments_validateRequestedInfo tL_payments_validateRequestedInfo) {
+        p pVar = this.a;
+        pVar.J0 = tL_payments_validateRequestedInfo;
+        pVar.H0(tL_payments_validateRequestedInfo.info);
+    }
+
+    @Override // defpackage.q08
+    public final void a(TL_account.Password password) {
+    }
+
+    @Override // defpackage.q08
+    public final void b() {
+    }
+}

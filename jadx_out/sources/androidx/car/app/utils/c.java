@@ -18,14 +18,18 @@ public final /* synthetic */ class c implements d79 {
 
     @Override // defpackage.d79
     public final Object a() {
+        Object lambda$onVisibleAreaChanged$1;
+        Object lambda$onStableAreaChanged$2;
         byte b = this.a;
         Rect rect = this.c;
         RemoteUtils$SurfaceCallbackStub remoteUtils$SurfaceCallbackStub = this.b;
         switch (b) {
             case 0:
-                return remoteUtils$SurfaceCallbackStub.lambda$onVisibleAreaChanged$1(rect);
+                lambda$onVisibleAreaChanged$1 = remoteUtils$SurfaceCallbackStub.lambda$onVisibleAreaChanged$1(rect);
+                return lambda$onVisibleAreaChanged$1;
             default:
-                return remoteUtils$SurfaceCallbackStub.lambda$onStableAreaChanged$2(rect);
+                lambda$onStableAreaChanged$2 = remoteUtils$SurfaceCallbackStub.lambda$onStableAreaChanged$2(rect);
+                return lambda$onStableAreaChanged$2;
         }
     }
 }

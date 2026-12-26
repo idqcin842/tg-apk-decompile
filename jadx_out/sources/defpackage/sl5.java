@@ -1,0 +1,21 @@
+package defpackage;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public final class sl5 implements tl5 {
+    public final gk7 a;
+
+    public sl5(gk7 gk7Var) {
+        this.a = gk7Var;
+    }
+
+    @Override // defpackage.tl5
+    public final gk7 b() {
+        return this.a;
+    }
+
+    @Override // defpackage.tl5
+    public final boolean isActive() {
+        return false;
+    }
+}

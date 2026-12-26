@@ -1,0 +1,332 @@
+package defpackage;
+
+import android.content.Context;
+import android.media.AudioManager;
+import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.a;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.tl.TL_phone;
+import org.telegram.tgnet.tl.TL_stories;
+import org.webrtc.MediaStreamTrack;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public abstract class b66 implements vk7 {
+    public static b66 N;
+    public int E;
+    public volatile boolean F;
+    public volatile boolean G;
+    public boolean I;
+    public Runnable J;
+    public Runnable K;
+    public ArrayList L;
+    public ArrayList M;
+    public final TL_stories.StoryItem a;
+    public final long b;
+    public final int c;
+    public final Context d;
+    public final int e;
+    public final TLRPC.InputGroupCall f;
+    public final boolean h;
+    public boolean n;
+    public TLRPC.GroupCall s;
+    public boolean x;
+    public TLRPC.GroupCallParticipant y;
+    public boolean r = false;
+    public boolean w = false;
+    public float H = 1.0f;
+
+    public b66(Context context, int i, TL_stories.StoryItem storyItem, long j, int i2, boolean z, TLRPC.InputGroupCall inputGroupCall, boolean z2) {
+        this.d = context;
+        this.e = i;
+        this.f = inputGroupCall;
+        this.a = storyItem;
+        this.b = j;
+        this.c = i2;
+        this.h = z;
+        this.n = z2;
+        f84.b("[LivePlayer] setup to call " + inputGroupCall.id);
+        zk7.f(i).a(this, zk7.x2);
+    }
+
+    public static b66 g(Context context, int i, TL_stories.StoryItem storyItem, long j, int i2, boolean z, TLRPC.InputGroupCall inputGroupCall, boolean z2, boolean z3) {
+        b66 bn9Var;
+        if (!z || z2) {
+            bn9Var = new bn9(context, i, storyItem, j, i2, z, inputGroupCall, z2, z3);
+        } else {
+            bn9Var = new in9(context, i, storyItem, j, i2, true, inputGroupCall, false);
+            in9.Z.add(bn9Var);
+            AudioManager audioManager = (AudioManager) context.getSystemService(MediaStreamTrack.AUDIO_TRACK_KIND);
+            audioManager.setMode(0);
+            audioManager.setBluetoothScoOn(false);
+        }
+        bn9Var.n();
+        return bn9Var;
+    }
+
+    public final void A() {
+        this.J = null;
+        if (this.w) {
+            return;
+        }
+        z(a.n());
+        TL_phone.checkGroupCall checkgroupcall = new TL_phone.checkGroupCall();
+        checkgroupcall.call = this.f;
+        int i = this.E;
+        checkgroupcall.sources.add(Integer.valueOf(i));
+        ConnectionsManager.getInstance(this.e).sendRequest(checkgroupcall, new a66(this, i, (byte) 0));
+    }
+
+    public final void B() {
+        this.K = null;
+        if (this.w) {
+            return;
+        }
+        TL_phone.getGroupCall getgroupcall = new TL_phone.getGroupCall();
+        getgroupcall.call = this.f;
+        ConnectionsManager.getInstance(this.e).sendRequest(getgroupcall, new y56(this, (byte) 1));
+    }
+
+    public final void C(boolean z) {
+        if (this.w || this.r == z) {
+            return;
+        }
+        if (this.n && z) {
+            return;
+        }
+        this.r = z;
+        zk7.f(this.e).k(zk7.G2, Long.valueOf(j()));
+    }
+
+    public final void E(boolean z) {
+        if (this.w) {
+            z = false;
+        }
+        if (this.I != z) {
+            this.I = z;
+            Runnable runnable = this.J;
+            if (!z) {
+                if (runnable != null) {
+                    nl.r(runnable);
+                    this.J = null;
+                }
+                Runnable runnable2 = this.K;
+                if (runnable2 != null) {
+                    nl.r(runnable2);
+                    this.K = null;
+                    return;
+                }
+                return;
+            }
+            if (runnable != null) {
+                nl.r(runnable);
+            }
+            z56 z56Var = new z56(this, (byte) 1);
+            this.J = z56Var;
+            nl.f3(z56Var, 4000L);
+            Runnable runnable3 = this.K;
+            if (runnable3 != null) {
+                nl.r(runnable3);
+            }
+            z56 z56Var2 = new z56(this, (byte) 2);
+            this.K = z56Var2;
+            nl.f3(z56Var2, o() ? 5000 : 20000);
+        }
+    }
+
+    public final void F(float f) {
+        ic8 ic8Var;
+        float l = Utilities.l(f);
+        g66 g66Var = g66.E;
+        if (g66Var != null && g66Var.b == this && (ic8Var = g66Var.a) != null && ic8Var.f() && g66Var.a.c != 0) {
+            g66 g66Var2 = g66.E;
+            l = (g66Var2 == null || !g66Var2.y) ? 1.0f : 0.0f;
+        }
+        f84.b("setVolume(" + l + ")");
+        if (Math.abs(l - this.H) >= 0.01f) {
+            this.H = l;
+            if (this.w) {
+                return;
+            }
+            a();
+        }
+    }
+
+    public final void G() {
+        TL_stories.TL_updateStory tL_updateStory = new TL_stories.TL_updateStory();
+        int i = this.e;
+        tL_updateStory.peer = d97.s1(i).y1(this.b);
+        TL_stories.TL_storyItemDeleted tL_storyItemDeleted = new TL_stories.TL_storyItemDeleted();
+        tL_updateStory.story = tL_storyItemDeleted;
+        tL_storyItemDeleted.id = this.c;
+        d97.s1(i).O1().b0(tL_updateStory);
+        h();
+    }
+
+    public abstract void a();
+
+    public boolean b() {
+        return false;
+    }
+
+    public boolean c() {
+        return true;
+    }
+
+    public abstract void d();
+
+    @Override // defpackage.vk7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i == zk7.x2) {
+            long longValue = ((Long) objArr[0]).longValue();
+            TLRPC.GroupCall groupCall = (TLRPC.GroupCall) objArr[1];
+            if (this.b == longValue) {
+                epb.a(this.s, groupCall);
+                this.s = groupCall;
+                zk7.f(this.e).k(zk7.G2, Long.valueOf(groupCall.id));
+            }
+        }
+    }
+
+    public final boolean e() {
+        if (this.s == null || o()) {
+            return false;
+        }
+        return !this.s.messages_enabled;
+    }
+
+    public final void h() {
+        if (this.w) {
+            return;
+        }
+        this.w = true;
+        E(false);
+        int i = this.e;
+        zk7.f(i).n(this, zk7.x2);
+        f84.b("[LivePlayer] destroyed");
+        if (this.x) {
+            TL_phone.leaveGroupCall leavegroupcall = new TL_phone.leaveGroupCall();
+            leavegroupcall.call = this.f;
+            leavegroupcall.source = this.E;
+            ConnectionsManager.getInstance(i).sendRequest(leavegroupcall, new y56(this, (byte) 3));
+        }
+        t();
+        if (N == this) {
+            N = null;
+            zk7.f(i).k(zk7.G2, Long.valueOf(j()));
+        }
+    }
+
+    public final boolean i(TLRPC.InputGroupCall inputGroupCall) {
+        TLRPC.InputGroupCall inputGroupCall2 = this.f;
+        return inputGroupCall2 == inputGroupCall || inputGroupCall2.id == inputGroupCall.id;
+    }
+
+    public final long j() {
+        TLRPC.GroupCall groupCall = this.s;
+        if (groupCall != null) {
+            return groupCall.id;
+        }
+        TLRPC.InputGroupCall inputGroupCall = this.f;
+        if (inputGroupCall != null) {
+            return inputGroupCall.id;
+        }
+        return 0L;
+    }
+
+    public final int k() {
+        TLRPC.GroupCall groupCall = this.s;
+        return (groupCall == null || (groupCall.flags & 16) == 0) ? ConnectionsManager.DEFAULT_DATACENTER_ID : groupCall.stream_dc_id;
+    }
+
+    public final TLRPC.Peer l() {
+        TLRPC.GroupCall groupCall = this.s;
+        if (groupCall == null) {
+            return null;
+        }
+        return groupCall.default_send_as;
+    }
+
+    public final long m() {
+        TLRPC.GroupCall groupCall = this.s;
+        if (groupCall == null) {
+            return 0L;
+        }
+        return groupCall.send_paid_messages_stars;
+    }
+
+    public void n() {
+        if (this.w) {
+            return;
+        }
+        int nextInt = (Utilities.b.nextInt() & ConnectionsManager.DEFAULT_DATACENTER_ID) | 1;
+        s(nextInt, "{\"fingerprints\": [], \"ufrag\": \"\", \"pwd\": \"\", \"ssrc\": " + nextInt + ", \"ssrc-groups\": []}");
+    }
+
+    public final boolean o() {
+        TLRPC.GroupCall groupCall = this.s;
+        if (groupCall != null && groupCall.creator) {
+            return true;
+        }
+        long j = this.b;
+        int i = this.e;
+        return j >= 0 ? e7c.h(i).e() == j : ha2.w(14, d97.s1(i).M0(Long.valueOf(-j)));
+    }
+
+    public final boolean p() {
+        return !this.w && this.r;
+    }
+
+    public boolean q() {
+        return false;
+    }
+
+    public boolean r() {
+        return false;
+    }
+
+    public final void s(int i, String str) {
+        this.E = i;
+        this.F = true;
+        TL_phone.joinGroupCall joingroupcall = new TL_phone.joinGroupCall();
+        boolean z = !this.n;
+        joingroupcall.muted = z;
+        joingroupcall.video_stopped = z;
+        joingroupcall.call = this.f;
+        TLRPC.TL_dataJSON tL_dataJSON = new TLRPC.TL_dataJSON();
+        joingroupcall.params = tL_dataJSON;
+        tL_dataJSON.data = str;
+        TLRPC.TL_inputPeerUser tL_inputPeerUser = new TLRPC.TL_inputPeerUser();
+        joingroupcall.join_as = tL_inputPeerUser;
+        tL_inputPeerUser.user_id = e7c.h(i5.a(this.e).a).e();
+        ConnectionsManager.getInstance(this.e).sendRequest(joingroupcall, new a66(this, i, (byte) 1));
+    }
+
+    public abstract void t();
+
+    public abstract void x();
+
+    public abstract void y(TLRPC.TL_dataJSON tL_dataJSON, boolean z);
+
+    public abstract void z(boolean z);
+
+    public void H() {
+    }
+
+    public void f() {
+    }
+
+    public void u() {
+    }
+
+    public void v() {
+    }
+
+    public void D(boolean z) {
+    }
+
+    public void w(TLRPC.TL_error tL_error) {
+    }
+}
