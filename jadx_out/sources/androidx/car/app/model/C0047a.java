@@ -25,13 +25,15 @@ public final /* synthetic */ class C0047a implements d79 {
     @Override // p000.d79
     /* renamed from: a */
     public final Object mo1388a() {
+        Object lambda$onAlertDismissed$1;
         Object lambda$onClick$0;
         Object lambda$onContentRefreshRequested$0;
         byte b = this.f2741a;
         Binder binder = this.f2742b;
         switch (b) {
             case 0:
-                return ((AlertCallbackDelegateImpl.AlertCallbackStub) binder).lambda$onAlertDismissed$1();
+                lambda$onAlertDismissed$1 = ((AlertCallbackDelegateImpl.AlertCallbackStub) binder).lambda$onAlertDismissed$1();
+                return lambda$onAlertDismissed$1;
             case 1:
                 lambda$onClick$0 = ((OnClickDelegateImpl.OnClickListenerStub) binder).lambda$onClick$0();
                 return lambda$onClick$0;

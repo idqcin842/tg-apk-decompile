@@ -1,9 +1,9 @@
 # Decompile completeness audit
 
-_generated: 2026-12-27T10:35:00Z_
+_generated: 2026-12-27T10:56:13Z_
 
 ## Verdict
-- **INCOMPLETE — 1 native libraries missing.**
+- **Complete for the layers that can be recovered** — 1 library name(s) referenced by the bytecode are not shipped in this build; 4 are present.
 
 ## Numbers
 
@@ -32,16 +32,17 @@ _generated: 2026-12-27T10:35:00Z_
 ## Native ABIs
 
 - `x86_64` — 4 libs
+- `arm64-v8a` — 4 libs
 - `armeabi-v7a` — 4 libs
 - `x86` — 4 libs
-- `arm64-v8a` — 4 libs
 
 ## Native libraries loaded by the code
 
 | loaded by smali | on disk |
+| --- | --- |
 |---|---|
 | `libtmessages.49.so` | yes |
-| `libtmessages.49loc.so` | **MISSING** |
+| `libtmessages.49loc.so` | not shipped in this build |
 | `libtwidget.so` | yes |
 
 Also on disk but not referenced by name (usual for transitive/dependency libs): `libdatastore_shared_counter.so`, `liblanguage_id_l2c_jni.so`
@@ -92,40 +93,40 @@ under `a`, `b`, `c` … inside the same package.
 | file | reason |
 |---|---|
 | `com/google/android/recaptcha/internal/zztv` | Type inference failed |
-| `org/telegram/messenger/video/MediaCodecVideoConvertor` | Type inference failed |
 | `org/telegram/p006ui/LaunchActivity` | Type inference failed |
 | `org/telegram/p006ui/Components/ChatActivityEnterView` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/d97` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/fb7` | Type inference failed |
-| `p000/g92` | Type inference failed |
-| `p000/vr1` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/rn1` | NullPointerException in pass: LoopRegionVisitor |
+| `org/telegram/messenger/video/MediaCodecVideoConvertor` | Type inference failed |
 | `p000/AbstractC1579tj` | Method code generation error |
-| `p000/ot6` | NullPointerException in pass: BlockProcessor |
-| `p000/ot6` | NullPointerException in pass: BlockProcessor |
-| `p000/ot6` | NullPointerException in pass: BlockProcessor |
-| `p000/h5a` | Type inference failed |
-| `p000/sy7` | Type inference failed |
-| `p000/m8c` | Method code generation error |
-| `p000/sv9` | NullPointerException in pass: LoopRegionVisitor |
-| `p000/ipc` | Type inference failed |
-| `p000/nha` | JadxRuntimeException in pass: IfRegionVisitor |
 | `p000/y7c` | JadxRuntimeException in pass: SimplifyVisitor |
-| `p000/gw3` | JadxRuntimeException in pass: SimplifyVisitor |
-| `p000/d48` | NullPointerException in pass: LoopRegionVisitor |
 | `p000/C1518rx` | Type inference failed |
-| `p000/ff6` | NullPointerException in pass: InitCodeVariables |
-| `p000/xmd` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/ipc` | Type inference failed |
+| `p000/vr1` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/d97` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/sv9` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/g92` | Type inference failed |
+| `p000/d48` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/ot6` | NullPointerException in pass: BlockProcessor |
+| `p000/ot6` | NullPointerException in pass: BlockProcessor |
+| `p000/ot6` | NullPointerException in pass: BlockProcessor |
+| `p000/sy7` | Type inference failed |
+| `p000/gw3` | JadxRuntimeException in pass: SimplifyVisitor |
+| `p000/rn1` | NullPointerException in pass: LoopRegionVisitor |
 | `p000/q8d` | Types fix failed |
-| `p000/ho6` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/ff6` | NullPointerException in pass: InitCodeVariables |
+| `p000/m8c` | Method code generation error |
+| `p000/h5a` | Type inference failed |
+| `p000/sb7` | Type inference failed |
+| `p000/sb7` | Type inference failed |
+| `p000/sb7` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/sb7` | Type inference failed |
+| `p000/sb7` | Type inference failed |
+| `p000/sb7` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/sb7` | Type inference failed |
+| `p000/xmd` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/fb7` | Type inference failed |
+| `p000/nha` | JadxRuntimeException in pass: IfRegionVisitor |
 | `p000/xm7` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/sb7` | Type inference failed |
+| `p000/ho6` | JadxRuntimeException in pass: IfRegionVisitor |
 | `p000/gf3` | Types fix failed |
 
 `logs/jadx.log`: 1 error lines

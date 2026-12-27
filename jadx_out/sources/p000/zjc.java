@@ -213,7 +213,7 @@ public final class zjc implements qj3 {
                     }
                 }
                 v8cVar2 = v8cVar;
-                arrayList.add(new wjc(qi3.m22694S(m19433v0), arrayList2, i3, new hm2(str, m2790d, v8cVar2, i2, (byte) 8)));
+                arrayList.add(new wjc(qi3.m22694S(m19433v0), arrayList2, i3, new hm2((Object) str, (Object) m2790d, (Object) v8cVar2, i2, (byte) 8)));
             }
             v8cVar = v8cVar2;
             i = i2;
