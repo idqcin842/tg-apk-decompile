@@ -124,4 +124,6 @@ jobs:
           # overwrote README.md with jadx's own
           git add -A apktool_out jadx_out natives logs AUDIT.md APK-INFO.md missing-classes.txt
           git commit -m "decompile: $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "nothing to commit"
+          # never lose a run because a documentation commit landed during the build
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
           git push

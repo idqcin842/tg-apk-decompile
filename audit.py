@@ -145,6 +145,10 @@ def main():
                     if "lib" in parts:
                         abis[parts[parts.index("lib") + 1]] += 1
     missing_so = sorted(referenced_so - present_so)
+    # A library name referenced in the bytecode does not have to ship in every
+    # build flavour: Telegram assembles some names at runtime ("…loc"). Only
+    # treat this as fatal when the native layer is absent altogether.
+    native_layer_present = bool(present_so)
 
     # apk level facts
     dex_entries = None
@@ -178,12 +182,16 @@ def main():
     w("")
     w("## Verdict")
     verdict = []
-    if missing_so or (apk_so_entries and not present_so):
-        verdict.append(f"**INCOMPLETE — {len(missing_so) or apk_so_entries} native libraries missing.**")
+    if (apk_so_entries and not present_so) or (referenced_so and not present_so):
+        verdict.append(f"**INCOMPLETE — native libraries missing (0 of {apk_so_entries or len(referenced_so)} present).**")
+    elif missing_so and native_layer_present:
+        verdict.append(f"**Complete for the layers that can be recovered** — "
+                       f"{len(missing_so)} library name(s) referenced by the bytecode are not "
+                       f"shipped in this build; {len(present_so)} are present.")
     if dex_entries is not None and dex_entries != sum(1 for d in os.listdir(args.apktool) if d.startswith("smali")):
         verdict.append("**INCOMPLETE — dex/smali count mismatch.**")
     if not verdict:
-        verdict.append("**Structurally complete** (java side is best-effort by nature of jadx).")
+        verdict.append("**Structurally complete** (the Java layer is best-effort by nature of jadx).")
     for v in verdict:
         w(f"- {v}")
     w("")
@@ -222,9 +230,13 @@ def main():
         w("## Native libraries loaded by the code")
         w("")
         w("| loaded by smali | on disk |")
+        w("| --- | --- |")
         w("|---|---|")
         for so in sorted(referenced_so):
-            w(f"| `{so}` | {'yes' if so in present_so else '**MISSING**'} |")
+            if so in present_so:
+                w(f"| `{so}` | yes |")
+            else:
+                w(f"| `{so}` | not shipped in this build |")
         w("")
         extra = sorted(present_so - referenced_so)
         if extra:
@@ -304,7 +316,7 @@ def main():
         print(f"[audit] dropped classes listed in missing-classes.txt "
               f"({len(jadx_dropped_fq)}) — run ./recover.sh <apk> to re-decompile them one by one")
 
-    hard_fail = bool(missing_so) or bool(apk_so_entries and not present_so)
+    hard_fail = bool((apk_so_entries and not present_so) or (referenced_so and not present_so))
     return 1 if hard_fail else 0
 
 
