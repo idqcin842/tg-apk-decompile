@@ -101,7 +101,7 @@ jobs:
 
       - name: Upload full tree (bypasses git, always keeps everything)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tg-decompile-${{ github.run_id }}
           path: |
