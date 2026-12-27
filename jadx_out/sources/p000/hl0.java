@@ -114,10 +114,8 @@ public final class hl0 extends FrameLayout {
 
     @Override // android.view.ViewGroup, android.view.View
     public final void dispatchDraw(Canvas canvas) {
-        float globalXOffset;
         ValueAnimator valueAnimator;
         ValueAnimator valueAnimator2;
-        float globalXOffset2;
         byte b = this.f27359a;
         Object obj = this.f27361c;
         Object obj2 = this.f27360b;
@@ -164,18 +162,10 @@ public final class hl0 extends FrameLayout {
                         for (View view = this; view != viewGroup; view = (View) view.getParent()) {
                             f3 += view.getY();
                         }
-                        ui8 m26731d = ui8.m26731d();
-                        int measuredWidth = viewGroup.getMeasuredWidth();
-                        int measuredHeight = viewGroup.getMeasuredHeight();
-                        globalXOffset2 = limitPreviewView.getGlobalXOffset();
-                        m26731d.m26735f(globalXOffset2 - getLeft(), -f3, measuredWidth, measuredHeight);
+                        ui8.m26731d().m26735f(limitPreviewView.getGlobalXOffset() - getLeft(), -f3, viewGroup.getMeasuredWidth(), viewGroup.getMeasuredHeight());
                     }
                 } else {
-                    ui8 m26731d2 = ui8.m26731d();
-                    int measuredWidth2 = limitPreviewView.getMeasuredWidth();
-                    int measuredHeight2 = limitPreviewView.getMeasuredHeight();
-                    globalXOffset = limitPreviewView.getGlobalXOffset();
-                    m26731d2.m26735f(globalXOffset - getLeft(), -getTop(), measuredWidth2, measuredHeight2);
+                    ui8.m26731d().m26735f(limitPreviewView.getGlobalXOffset() - getLeft(), -getTop(), limitPreviewView.getMeasuredWidth(), limitPreviewView.getMeasuredHeight());
                 }
                 int alpha = m26734e.getAlpha();
                 if (limitPreviewView.f51894W && (valueAnimator2 = limitPreviewView.f51911j0) != null) {
@@ -221,12 +211,12 @@ public final class hl0 extends FrameLayout {
                 Paint paint3 = (Paint) obj;
                 PhotoViewer photoViewer = (PhotoViewer) this.f27363e;
                 if (!photoViewer.f52970R4) {
-                    int measuredHeight3 = photoViewer.f53193o0.getVisibility() == 0 ? getMeasuredHeight() - AbstractC1097nl.m16645M(48.0f) : 0;
+                    int measuredHeight = photoViewer.f53193o0.getVisibility() == 0 ? getMeasuredHeight() - AbstractC1097nl.m16645M(48.0f) : 0;
                     int i = photoViewer.f53091d2;
                     if (i == 0 || i == 2 || i == -1) {
                         matrix2.reset();
-                        float min = Math.min(AbstractC1097nl.m16645M(40.0f), getMeasuredHeight() - measuredHeight3);
-                        matrix2.postTranslate(0.0f, measuredHeight3);
+                        float min = Math.min(AbstractC1097nl.m16645M(40.0f), getMeasuredHeight() - measuredHeight);
+                        matrix2.postTranslate(0.0f, measuredHeight);
                         matrix2.postScale(1.0f, min / 16.0f);
                         linearGradient.setLocalMatrix(matrix2);
                         paint3.setShader(linearGradient);
@@ -234,7 +224,7 @@ public final class hl0 extends FrameLayout {
                         paint3.setShader(null);
                         paint3.setColor(2130706432);
                     }
-                    canvas.drawRect(0.0f, measuredHeight3, getMeasuredWidth(), getMeasuredHeight(), paint3);
+                    canvas.drawRect(0.0f, measuredHeight, getMeasuredWidth(), getMeasuredHeight(), paint3);
                 }
                 super.dispatchDraw(canvas);
                 break;

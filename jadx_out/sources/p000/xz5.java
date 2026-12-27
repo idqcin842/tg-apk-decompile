@@ -126,39 +126,29 @@ public final class xz5 extends View {
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
-        float globalXOffset;
-        float globalXOffset2;
         int measuredHeight = getMeasuredHeight() - AbstractC1097nl.m16645M(8.0f);
         LimitPreviewView limitPreviewView = this.f85462E;
         Paint paint = limitPreviewView.f51883L;
         if (limitPreviewView.f51882K) {
             measuredHeight = getMeasuredHeight();
-            ui8 m26731d = ui8.m26731d();
-            int measuredWidth = limitPreviewView.getMeasuredWidth();
-            int measuredHeight2 = limitPreviewView.getMeasuredHeight();
-            globalXOffset2 = limitPreviewView.getGlobalXOffset();
-            m26731d.m26735f(globalXOffset2 - getX(), -getTop(), measuredWidth, measuredHeight2);
+            ui8.m26731d().m26735f(limitPreviewView.getGlobalXOffset() - getX(), -getTop(), limitPreviewView.getMeasuredWidth(), limitPreviewView.getMeasuredHeight());
             RectF rectF = AbstractC1097nl.f46076P;
             rectF.set(0.0f, AbstractC1097nl.m16645M(3.0f), getMeasuredWidth(), measuredHeight - AbstractC1097nl.m16645M(3.0f));
             float f = measuredHeight / 2.0f;
-            ui8 m26731d2 = ui8.m26731d();
-            Paint paint2 = m26731d2.f73340c;
+            ui8 m26731d = ui8.m26731d();
+            Paint paint2 = m26731d.f73340c;
             if (paint2 == null) {
                 paint2 = new Paint(1);
-                m26731d2.f73340c = paint2;
+                m26731d.f73340c = paint2;
             }
             paint2.setColor(gkb.m9656x0(null, gkb.f23147Di, false));
-            canvas.drawRoundRect(rectF, f, f, m26731d2.f73340c);
+            canvas.drawRoundRect(rectF, f, f, m26731d.f73340c);
         } else {
             if (this.f85473w) {
                 this.f85473w = false;
                 m31211b();
             }
-            ui8 m26731d3 = ui8.m26731d();
-            int measuredWidth2 = limitPreviewView.getMeasuredWidth();
-            int measuredHeight3 = limitPreviewView.getMeasuredHeight();
-            globalXOffset = limitPreviewView.getGlobalXOffset();
-            m26731d3.m26735f(globalXOffset - getX(), -getTop(), measuredWidth2, measuredHeight3);
+            ui8.m26731d().m26735f(limitPreviewView.getGlobalXOffset() - getX(), -getTop(), limitPreviewView.getMeasuredWidth(), limitPreviewView.getMeasuredHeight());
             RectF rectF2 = AbstractC1097nl.f46076P;
             float f2 = measuredHeight;
             rectF2.set(0.0f, 0.0f, getMeasuredWidth(), f2);
@@ -189,14 +179,14 @@ public final class xz5 extends View {
         if (limitPreviewView.m19182e()) {
             canvas.saveLayer(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight(), this.f85474x, 31);
         }
-        float measuredWidth3 = (getMeasuredWidth() - this.f85467e) / 2.0f;
+        float measuredWidth = (getMeasuredWidth() - this.f85467e) / 2.0f;
         float height = (i - this.f85466d.getHeight()) / 2.0f;
         if (this.f85471r) {
             canvas.save();
             canvas.clipRect(0, 0, getMeasuredWidth(), getMeasuredHeight() - AbstractC1097nl.m16645M(8.0f));
             if (this.f85470n != null) {
                 canvas.save();
-                canvas.translate(measuredWidth3, height);
+                canvas.translate(measuredWidth, height);
                 this.f85470n.draw(canvas);
                 canvas.restore();
             }
@@ -211,7 +201,7 @@ public final class xz5 extends View {
                 boolean z2 = wz5Var.f82067a;
                 ArrayList arrayList2 = wz5Var.f82068b;
                 if (z2) {
-                    canvas.translate(wz5Var.f82071e + measuredWidth3, ((i * wz5Var.f82069c) + height) - ((1 - arrayList2.size()) * i));
+                    canvas.translate(wz5Var.f82071e + measuredWidth, ((i * wz5Var.f82069c) + height) - ((1 - arrayList2.size()) * i));
                     for (int i3 = 0; i3 < arrayList2.size(); i3++) {
                         canvas.translate(0.0f, -i);
                         ((StaticLayout) arrayList2.get(i3)).draw(canvas);
@@ -220,7 +210,7 @@ public final class xz5 extends View {
                     boolean z3 = wz5Var.f82070d;
                     float f4 = wz5Var.f82071e;
                     float f5 = wz5Var.f82069c;
-                    float f6 = f4 + measuredWidth3;
+                    float f6 = f4 + measuredWidth;
                     if (z3) {
                         canvas.translate(f6, (height - ((i * 10) * f5)) + ((10 - arrayList2.size()) * i));
                         for (int i4 = 0; i4 < arrayList2.size(); i4++) {
@@ -241,7 +231,7 @@ public final class xz5 extends View {
             canvas.restore();
         } else if (this.f85466d != null) {
             canvas.save();
-            canvas.translate(measuredWidth3, height);
+            canvas.translate(measuredWidth, height);
             this.f85466d.draw(canvas);
             canvas.restore();
         }

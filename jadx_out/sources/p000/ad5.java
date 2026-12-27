@@ -36,7 +36,7 @@ public final class ad5 extends r5c {
     public iza f1547y;
 
     /* renamed from: f */
-    public ArrayList f1540f = wod.m29692a(new lf3(this, (byte) 18));
+    public ArrayList f1540f = wod.m29692a(new lf3(this, 18));
 
     /* renamed from: h */
     public final ArrayList f1541h = new ArrayList();

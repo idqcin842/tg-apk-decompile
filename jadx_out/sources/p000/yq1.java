@@ -23,41 +23,42 @@ public final class yq1 extends jx0 {
     /* renamed from: c */
     public final void mo3157c(boolean z) {
         byte b = this.f87976d;
+        byte b2 = 8;
         fr1 fr1Var = this.f87978f;
         switch (b) {
             case 0:
                 if (!z) {
-                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, (byte) 8), 250L);
+                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, b2), 250L);
                     break;
                 }
                 break;
             case 1:
                 if (!z) {
-                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, (byte) 8), 250L);
+                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, b2), 250L);
                     break;
                 }
                 break;
             case 2:
                 if (!z) {
-                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, (byte) 8), 250L);
+                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, b2), 250L);
                     break;
                 }
                 break;
             case 3:
                 if (!z) {
-                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, (byte) 8), 250L);
+                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, b2), 250L);
                     break;
                 }
                 break;
             case 4:
                 if (!z) {
-                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, (byte) 8), 250L);
+                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, b2), 250L);
                     break;
                 }
                 break;
             default:
                 if (!z) {
-                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, (byte) 8), 250L);
+                    AbstractC1097nl.m16744f3(new xl1(fr1Var.f19399a, b2), 250L);
                     break;
                 }
                 break;

@@ -1383,7 +1383,7 @@ public final class nxb extends FrameLayout implements vk7, s34, zjb {
         dxbVar.setClipToPadding(false);
         dxbVar.setClipChildren(false);
         viewGroup2.addView(dxbVar, ame.m1237d(-1, -1.0f, zk7.f90513C1, 0.0f, m23399x ? 90.0f : 48.0f, 0.0f, 0.0f));
-        dxbVar.m1578j(new cxb(this, z2 ? (byte) 1 : (byte) 0));
+        dxbVar.m1578j(new cxb(this, (byte) 1));
         final byte b5 = 0;
         ImageView m17110g = m17110g(activity, R.drawable.menu_sidebar_left, new View.OnClickListener(this) { // from class: ywb
 

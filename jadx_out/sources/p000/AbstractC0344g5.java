@@ -60,7 +60,6 @@ public abstract class AbstractC0344g5 {
             return;
         }
         byte b = 1;
-        byte b2 = 0;
         lu0 m26547g = ug9.m26547g(1, ckbVar, context, false);
         ib7 ib7Var = new ib7(i, context, r5, b);
         LinearLayout m26549i = ug9.m26549i(context, 1);
@@ -91,7 +90,7 @@ public abstract class AbstractC0344g5 {
         m26549i.addView(a21Var, ame.m1253t(-1, 48, 7, 0, 13, 0, 4));
         a21 a21Var2 = new a21(ckbVar, context, false);
         a21Var2.m130i(s76.m24195M0(2131754692, null), false, true);
-        a21Var2.setOnClickListener(new ViewOnClickListenerC0270e5(r5, b2));
+        a21Var2.setOnClickListener(new ViewOnClickListenerC0270e5(r5, (byte) 0));
         m26549i.addView(a21Var2, ame.m1253t(-1, 48, 7, 0, 0, 0, 0));
         m26547g.f40317N = m26549i;
         lu0[] lu0VarArr = {m26547g};
@@ -99,6 +98,6 @@ public abstract class AbstractC0344g5 {
         m26547g.m15143F();
         f20517a = true;
         lu0VarArr[0].show();
-        lu0VarArr[0].setOnDismissListener(new DialogInterfaceOnDismissListenerC0307f5(b2));
+        lu0VarArr[0].setOnDismissListener(new DialogInterfaceOnDismissListenerC0307f5((byte) 0));
     }
 }

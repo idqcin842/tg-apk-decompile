@@ -95,7 +95,7 @@ public final class l11 extends r5c implements vk7 {
         if (z) {
             f38211e = dialogC1536sd;
             dialogC1536sdArr[0] = dialogC1536sd;
-            dialogC1536sd.setOnDismissListener(new g11(currentFocus, b2));
+            dialogC1536sd.setOnDismissListener(new g11(currentFocus, (byte) 0));
             f38211e.setOnShowListener(new DialogInterfaceOnShowListenerC1539sg(i11Var, (byte) 2));
             f38211e.mo24549t(250L);
         } else {
