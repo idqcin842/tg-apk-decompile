@@ -231,7 +231,6 @@ def main():
         w("")
         w("| loaded by smali | on disk |")
         w("| --- | --- |")
-        w("|---|---|")
         for so in sorted(referenced_so):
             if so in present_so:
                 w(f"| `{so}` | yes |")
