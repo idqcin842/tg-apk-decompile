@@ -1,10 +1,15 @@
-# downloaded binaries / heavy artifacts (re-fetched by the workflow)
+# ---- downloaded binaries / tools (re-fetched by the workflow) --------------
 telegram.apk
 jadx.zip
 apktool.jar
-bin/
-lib/
-*.log
+tools/
 
-# os / misc
+# jadx's own lib/ lives in tools/ now, so a bare `lib/` rule is no longer
+# needed — and it used to silently delete apktool_out/lib (all native .so).
+# Do NOT re-add `lib/` here.
+
+# ---- logs are kept on purpose: they are the evidence of what jadx missed ---
+# *.log
+
+# ---- os / misc -------------------------------------------------------------
 .DS_Store

@@ -1,29 +1,47 @@
-name: Decompile Official Telegram APK
+name: Decompile Telegram APK
 
 on:
   workflow_dispatch:
     inputs:
       apk_url:
-        description: "Official Telegram APK URL"
+        description: "APK URL — official direct build keeps class names, the Play build is R8-minified"
         required: false
         default: "https://telegram.org/dl/android/apk"
+      deobf:
+        description: "jadx deobfuscation pass"
+        type: choice
+        options: ["1", "0"]
+        default: "1"
       commit_results:
-        description: "Commit decompiled output back to repo"
-        required: false
+        description: "Commit the decoded tree back to the repository"
+        type: choice
+        options: ["true", "false"]
         default: "true"
+  schedule:
+    # monthly refresh, so the tree never drifts far behind the published app
+    - cron: "0 4 1 * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: decompile
+  cancel-in-progress: false
+
+env:
+  JADX_VERSION: "1.5.1"
+  APKTOOL_VERSION: "2.11.1"
+
 jobs:
   decompile:
+    name: decompile · audit · publish
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
 
       - name: Set up Java 21
         uses: actions/setup-java@v4
@@ -31,39 +49,79 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Install tools (apktool + jadx)
+      - name: Disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android/sdk/ndk /opt/hostedtoolcache/CodeQL || true
+          df -h /
+
+      - name: Install toolchain into tools/
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq unzip wget curl python3
-          # apktool
-          wget -q "https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar" -O apktool.jar
-          echo "apktool downloaded"
-          # jadx
-          wget -q "https://github.com/skylot/jadx/releases/download/v1.5.1/jadx-1.5.1.zip" -O jadx.zip
-          unzip -q jadx.zip
-          chmod +x bin/jadx
-          echo "jadx ready"
+          mkdir -p tools
+          wget -q "https://github.com/iBotPeaches/Apktool/releases/download/v${APKTOOL_VERSION}/apktool_${APKTOOL_VERSION}.jar" -O tools/apktool.jar
+          wget -q "https://github.com/skylot/jadx/releases/download/v${JADX_VERSION}/jadx-${JADX_VERSION}.zip" -O tools/jadx.zip
+          unzip -q tools/jadx.zip -d tools/jadx
+          chmod +x tools/jadx/bin/jadx
+          java -jar tools/apktool.jar --version
+          tools/jadx/bin/jadx --version
 
-      - name: Download official Telegram APK
+      - name: Download APK
         run: |
           URL="${{ github.event.inputs.apk_url }}"
           [ -z "$URL" ] && URL="https://telegram.org/dl/android/apk"
-          echo "Downloading: $URL"
-          curl -sL --max-time 300 -o telegram.apk "$URL"
-          ls -la telegram.apk
-          file telegram.apk
+          echo "downloading $URL"
+          curl -sSL --max-time 900 -o telegram.apk "$URL"
+          ls -la telegram.apk && file telegram.apk && sha256sum telegram.apk
+          echo "dex entries : $(unzip -l telegram.apk | grep -cE 'classes[0-9]*\.dex$' || true)"
+          echo "so entries  : $(unzip -l telegram.apk | grep -c ' lib/[^ ]*\.so$' || true)"
 
-      - name: Run decompile
+      - name: Run pipeline
+        env:
+          JADX_BIN: ./tools/jadx/bin/jadx
+          APKTOOL_JAR: ./tools/apktool.jar
+          DEOBF: ${{ github.event.inputs.deobf || '1' }}
+          JAVA_OPTS: -Xmx6g
         run: |
-          export JADX_OPTS="-Xmx6g"
-          chmod +x decompile.sh
-          ./decompile.sh
+          chmod +x decompile.sh recover.sh
+          ./decompile.sh telegram.apk
+          # second pass for anything jadx refused
+          if [ -s missing-classes.txt ]; then ./recover.sh telegram.apk missing-classes.txt; fi
 
-      - name: Commit results to repo
-        if: ${{ github.event.inputs.commit_results != 'false' }}
+      - name: Job summary
+        if: always()
         run: |
-          git config user.name "tg-decompile-bot"
-          git config user.email "bot@local"
-          git add -A
-          git commit -m "full decompile: $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "nothing to commit"
+          {
+            echo "## Telegram APK decompile"
+            echo
+            [ -f APK-INFO.md ] && cat APK-INFO.md
+            echo
+            [ -f AUDIT.md ] && cat AUDIT.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload full tree (bypasses git, always keeps everything)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tg-decompile-${{ github.run_id }}
+          path: |
+            apktool_out
+            jadx_out
+            natives
+            logs
+            AUDIT.md
+            APK-INFO.md
+            missing-classes.txt
+          retention-days: 90
+          compression-level: 0
+
+      - name: Commit results
+        if: ${{ github.event.inputs.commit_results != 'false' && success() }}
+        run: |
+          git config user.name  "tg-decompile-bot"
+          git config user.email "bot@users.noreply.github.com"
+          # explicit paths only — `git add -A` once committed the toolchain and
+          # overwrote README.md with jadx's own
+          git add -A apktool_out jadx_out natives logs AUDIT.md APK-INFO.md missing-classes.txt
+          git commit -m "decompile: $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "nothing to commit"
           git push

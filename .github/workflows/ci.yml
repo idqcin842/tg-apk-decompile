@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "decompile.sh"
+      - "audit.py"
+      - "recover.sh"
+      - "Makefile"
+      - ".github/**"
+      - "docs/**"
+      - "*.md"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: lint pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: bash syntax
+        run: |
+          bash -n decompile.sh
+          bash -n recover.sh
+
+      - name: shellcheck
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq shellcheck
+          shellcheck --severity=error decompile.sh recover.sh
+
+      - name: python
+        run: |
+          python3 -m py_compile audit.py
+          python3 audit.py --help
+
+      - name: yaml
+        run: |
+          python3 -c "import yaml,glob;[yaml.safe_load(open(f)) for f in glob.glob('.github/**/*.yml',recursive=True)];print('yml ok')"
+
+      - name: no generated tree in diff
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --name-only origin/${{ github.base_ref }}...HEAD | grep -qE '^(apktool_out|jadx_out|natives|logs)/'; then
+            echo "::error::generated trees must not be hand-edited in a PR"; exit 1
+          fi

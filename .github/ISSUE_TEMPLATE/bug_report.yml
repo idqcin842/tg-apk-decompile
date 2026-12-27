@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the pipeline, the audit, or the generated tree is wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not paste APKs, tokens, or personal data. Generated numbers come from `AUDIT.md`.
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Which layer is affected?
+      options:
+        - apktool_out (manifest / resources / smali)
+        - jadx_out (java sources)
+        - natives (lib/*.so)
+        - AUDIT.md / audit.py
+        - decompile.sh / recover.sh / workflow
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you expect, what did you get?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Exact commands and the tool versions from `logs/`.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: audit
+    attributes:
+      label: Relevant AUDIT.md lines
+      render: markdown
+  - type: input
+    id: run
+    attributes:
+      label: Workflow run / commit
+      placeholder: "run id or commit sha, plus APK sha256 from APK-INFO.md"

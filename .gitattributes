@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# generated trees: keep bytes exactly as the tools wrote them
+apktool_out/** -text
+jadx_out/**    -text
+natives/**     -text
+logs/**        -text
+
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf

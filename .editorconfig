@@ -1,0 +1,26 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+[*.sh]
+indent_size = 2
+switch_case_indent = true
+
+[*.py]
+indent_size = 4
+max_line_length = 100
+
+[*.md]
+trim_trailing_whitespace = false
+
+# decoded / generated trees: never reformat, never "fix" line endings
+[{apktool_out,jadx_out,natives,logs}/**]
+generated_code = true
+insert_final_newline = unset
+trim_trailing_whitespace = false

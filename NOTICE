@@ -1,0 +1,19 @@
+tg-apk-decompile
+================
+
+This repository contains a decoded copy of the Telegram Android application,
+produced from the publicly distributed APK by the pipeline in decompile.sh.
+
+Telegram and the Telegram logo are trademarks of Telegram FZ-LLC.
+This project is not affiliated with, endorsed by, or supported by Telegram.
+
+The decoded resources, assets and native libraries remain the property of
+their respective rights holders and are subject to their own licenses.
+Nothing in this repository grants any additional rights to them.
+
+The pipeline scripts (decompile.sh, audit.py, recover.sh, Makefile) and the
+documentation are licensed under the Apache License 2.0 — see LICENSE.
+
+Upstream tools bundled or downloaded at run time:
+  apktool  — Apache License 2.0 — https://github.com/iBotPeaches/Apktool
+  jadx     — Apache License 2.0 — https://github.com/skylot/jadx

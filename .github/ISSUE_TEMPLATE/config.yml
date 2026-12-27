@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Completeness audit
+    url: https://github.com/idqcin842/tg-apk-decompile/blob/main/AUDIT.md
+    about: What is present, what jadx dropped, which native libraries exist.
+  - name: Pipeline documentation
+    url: https://github.com/idqcin842/tg-apk-decompile/blob/main/docs/PIPELINE.md
+    about: Stages, flags and why each one is set the way it is.
+  - name: jadx issues
+    url: https://github.com/skylot/jadx/issues
+    about: If a class fails to decompile, the decompiler's tracker is the right place.
+  - name: apktool issues
+    url: https://github.com/iBotPeaches/Apktool/issues
+    about: Resource or manifest decoding problems belong here.

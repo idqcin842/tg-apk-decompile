@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "tg-apk-decompile: a reproducible full decompilation of the Telegram Android APK"
+message: "If you reference this dataset, please cite it as below."
+type: dataset
+authors:
+  - alias: idqcin842
+    name: idqcin842
+repository-code: "https://github.com/idqcin842/tg-apk-decompile"
+license: Apache-2.0
+keywords:
+  - android
+  - reverse-engineering
+  - decompilation
+  - apktool
+  - jadx
+  - telegram
+  - smali

@@ -1,0 +1,26 @@
+name: Feature request
+description: A stage, check, or artifact this pipeline should produce
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or unverifiable today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should the pipeline do?
+      description: Which stage would it touch, and what would it add to AUDIT.md?
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost
+      options:
+        - no extra runtime
+        - a few minutes
+        - doubles the run
+        - unsure
