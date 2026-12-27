@@ -2,14 +2,6 @@ package org.telegram.messenger.voip;
 
 import android.graphics.Typeface;
 import android.text.TextUtils;
-import defpackage.b84;
-import defpackage.cy0;
-import defpackage.dhc;
-import defpackage.f84;
-import defpackage.lp9;
-import defpackage.nl;
-import defpackage.pw;
-import defpackage.zob;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.File;
@@ -25,7 +17,15 @@ import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.RequestDelegate;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.tl.TL_phone;
+import org.telegram.tgnet.p005tl.TL_phone;
+import p000.AbstractC1097nl;
+import p000.AbstractC1442pw;
+import p000.b84;
+import p000.cy0;
+import p000.dhc;
+import p000.f84;
+import p000.lp9;
+import p000.zob;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -50,13 +50,13 @@ public class VoIPDebugToSend {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$done$1(File file, TL_phone.saveCallDebug savecalldebug) {
-        b84.H(this.currentAccount).h0(new lp9(this, savecalldebug, (byte) 20), file.getAbsolutePath());
+        b84.m2447H(this.currentAccount).m2493h0(new lp9(this, savecalldebug, (byte) 20), file.getAbsolutePath());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void lambda$done$2(Data data, File file, TL_phone.saveCallDebug savecalldebug) {
         File file2 = new File(data.logPath);
-        Typeface typeface = nl.a;
+        Typeface typeface = AbstractC1097nl.f46087a;
         try {
             BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(file2));
             try {
@@ -68,7 +68,7 @@ public class VoIPDebugToSend {
                         if (read == -1) {
                             gZIPOutputStream.close();
                             bufferedInputStream.close();
-                            nl.e3(new zob((Object) this, (Object) file, (Object) savecalldebug, (byte) 19));
+                            AbstractC1097nl.m16739e3(new zob((Object) this, (Object) file, (Object) savecalldebug, (byte) 19));
                             return;
                         }
                         gZIPOutputStream.write(bArr, 0, read);
@@ -78,22 +78,22 @@ public class VoIPDebugToSend {
             } finally {
             }
         } catch (FileNotFoundException e) {
-            f84.g(e);
+            f84.m7252g(e);
         } catch (IOException e2) {
-            f84.g(e2);
+            f84.m7252g(e2);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$done$3(final Data data, final TL_phone.saveCallDebug savecalldebug, TLObject tLObject, TLRPC.TL_error tL_error) {
-        if (cy0.a) {
-            f84.b("Sent debug logs, response = " + tLObject);
+        if (cy0.f10488a) {
+            f84.m7247b("Sent debug logs, response = " + tLObject);
         }
         if (!(tLObject instanceof TLRPC.TL_boolFalse) || TextUtils.isEmpty(data.logPath)) {
             return;
         }
-        final File file = new File(pw.m(new StringBuilder(), data.logPath, ".gzip"));
-        Utilities.g.b(new Runnable() { // from class: org.telegram.messenger.voip.c
+        final File file = new File(AbstractC1442pw.m22210m(new StringBuilder(), data.logPath, ".gzip"));
+        Utilities.f50157g.m10678b(new Runnable() { // from class: org.telegram.messenger.voip.c
             @Override // java.lang.Runnable
             public final void run() {
                 VoIPDebugToSend.this.lambda$done$2(data, file, savecalldebug);
@@ -113,7 +113,7 @@ public class VoIPDebugToSend {
         TLRPC.TL_inputPhoneCall tL_inputPhoneCall = new TLRPC.TL_inputPhoneCall();
         savecalldebug.peer = tL_inputPhoneCall;
         tL_inputPhoneCall.access_hash = remove.access_hash;
-        tL_inputPhoneCall.id = remove.callId;
+        tL_inputPhoneCall.f50337id = remove.callId;
         ConnectionsManager.getInstance(this.currentAccount).sendRequest(savecalldebug, new RequestDelegate() { // from class: org.telegram.messenger.voip.d
             @Override // org.telegram.tgnet.RequestDelegate
             public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
@@ -125,7 +125,7 @@ public class VoIPDebugToSend {
     public void push(long j, long j2, Instance.FinalState finalState, String str) {
         if (TextUtils.isEmpty(finalState.debugLog)) {
             try {
-                finalState.debugLog = VoIPService.getStringFromFile(dhc.d(String.valueOf(j), true));
+                finalState.debugLog = VoIPService.getStringFromFile(dhc.m5666d(String.valueOf(j), true));
             } catch (Exception e) {
                 e.printStackTrace();
             }

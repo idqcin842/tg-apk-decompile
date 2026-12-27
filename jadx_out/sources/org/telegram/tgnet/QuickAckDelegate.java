@@ -4,5 +4,5 @@ package org.telegram.tgnet;
 /* loaded from: classes.dex */
 public interface QuickAckDelegate {
     /* renamed from: run */
-    void mo10run();
+    void mo32731run();
 }

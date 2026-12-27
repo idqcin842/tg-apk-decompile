@@ -1,11 +1,5 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bve;
-import defpackage.eqb;
-import defpackage.ix5;
-import defpackage.p0d;
-import defpackage.sw8;
-import defpackage.zk7;
 import java.lang.reflect.Field;
 import java.util.Arrays;
 import java.util.Iterator;
@@ -13,6 +7,12 @@ import java.util.List;
 import java.util.Map;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLObject;
+import p000.bve;
+import p000.eqb;
+import p000.ix5;
+import p000.p0d;
+import p000.sw8;
+import p000.zk7;
 import sun.misc.Unsafe;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -97,9 +97,9 @@ final class zztv<T> implements zzug<T> {
             }
             String name = cls.getName();
             String arrays = Arrays.toString(declaredFields);
-            StringBuilder l = eqb.l("Field ", str, " for ", name, " not found. Known fields are ");
-            l.append(arrays);
-            throw new RuntimeException(l.toString(), e);
+            StringBuilder m6862l = eqb.m6862l("Field ", str, " for ", name, " not found. Known fields are ");
+            m6862l.append(arrays);
+            throw new RuntimeException(m6862l.toString(), e);
         }
     }
 
@@ -107,7 +107,7 @@ final class zztv<T> implements zzug<T> {
         if (zzQ(obj)) {
             return;
         }
-        ix5.k("Mutating immutable message: ".concat(String.valueOf(obj)));
+        ix5.m12226k("Mutating immutable message: ".concat(String.valueOf(obj)));
     }
 
     private final void zzE(Object obj, Object obj2, int i) {
@@ -117,7 +117,7 @@ final class zztv<T> implements zzug<T> {
             long j = zzu;
             Object object = unsafe.getObject(obj2, j);
             if (object == null) {
-                p0d.e(this.zzc[i], obj2);
+                p0d.m21367e(this.zzc[i], obj2);
                 return;
             }
             zzug zzx = zzx(i);
@@ -152,7 +152,7 @@ final class zztv<T> implements zzug<T> {
             long j = zzu;
             Object object = unsafe.getObject(obj2, j);
             if (object == null) {
-                p0d.e(iArr[i], obj2);
+                p0d.m21367e(iArr[i], obj2);
                 return;
             }
             zzug zzx = zzx(i);
@@ -253,7 +253,7 @@ final class zztv<T> implements zzug<T> {
                 if (zzf instanceof zzqm) {
                     return !zzqm.zzb.equals(zzf);
                 }
-                sw8.e();
+                sw8.m24981e();
                 return false;
             case 9:
                 return zzvc.zzf(obj, j2) != null;
@@ -274,7 +274,7 @@ final class zztv<T> implements zzug<T> {
             case 17:
                 return zzvc.zzf(obj, j2) != null;
             default:
-                sw8.e();
+                sw8.m24981e();
                 return false;
         }
     }
@@ -332,14 +332,631 @@ final class zztv<T> implements zzug<T> {
     /* JADX WARN: Removed duplicated region for block: B:84:0x0274  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public static com.google.android.recaptcha.internal.zztv zzm(java.lang.Class r32, com.google.android.recaptcha.internal.zztp r33, com.google.android.recaptcha.internal.zzty r34, com.google.android.recaptcha.internal.zztf r35, com.google.android.recaptcha.internal.zzuv r36, com.google.android.recaptcha.internal.zzrz r37, com.google.android.recaptcha.internal.zztn r38) {
-        /*
-            Method dump skipped, instructions count: 1063
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zztv.zzm(java.lang.Class, com.google.android.recaptcha.internal.zztp, com.google.android.recaptcha.internal.zzty, com.google.android.recaptcha.internal.zztf, com.google.android.recaptcha.internal.zzuv, com.google.android.recaptcha.internal.zzrz, com.google.android.recaptcha.internal.zztn):com.google.android.recaptcha.internal.zztv");
+    public static zztv zzm(Class cls, zztp zztpVar, zzty zztyVar, zztf zztfVar, zzuv zzuvVar, zzrz zzrzVar, zztn zztnVar) {
+        int i;
+        int charAt;
+        int i2;
+        int i3;
+        int i4;
+        int i5;
+        int i6;
+        int[] iArr;
+        int i7;
+        int i8;
+        char charAt2;
+        int i9;
+        char charAt3;
+        int i10;
+        char charAt4;
+        int i11;
+        char charAt5;
+        int i12;
+        char charAt6;
+        int i13;
+        char charAt7;
+        int i14;
+        char charAt8;
+        int i15;
+        char charAt9;
+        int i16;
+        int i17;
+        int i18;
+        int i19;
+        int i20;
+        Object[] objArr;
+        int i21;
+        int i22;
+        int objectFieldOffset;
+        int i23;
+        String str;
+        char c;
+        int i24;
+        int i25;
+        int i26;
+        int i27;
+        int i28;
+        Field zzC;
+        int i29;
+        char charAt10;
+        int i30;
+        int i31;
+        int i32;
+        int i33;
+        int i34;
+        int i35;
+        int i36;
+        Object obj;
+        Field zzC2;
+        Object obj2;
+        Field zzC3;
+        int i37;
+        char charAt11;
+        int i38;
+        char charAt12;
+        int i39;
+        char charAt13;
+        int i40;
+        char charAt14;
+        if (!(zztpVar instanceof zzue)) {
+            throw null;
+        }
+        zzue zzueVar = (zzue) zztpVar;
+        String zzd = zzueVar.zzd();
+        int length = zzd.length();
+        char c2 = 55296;
+        if (zzd.charAt(0) >= 55296) {
+            int i41 = 1;
+            while (true) {
+                i = i41 + 1;
+                if (zzd.charAt(i41) < 55296) {
+                    break;
+                }
+                i41 = i;
+            }
+        } else {
+            i = 1;
+        }
+        int i42 = i + 1;
+        int charAt15 = zzd.charAt(i);
+        if (charAt15 >= 55296) {
+            int i43 = charAt15 & 8191;
+            int i44 = 13;
+            while (true) {
+                i40 = i42 + 1;
+                charAt14 = zzd.charAt(i42);
+                if (charAt14 < 55296) {
+                    break;
+                }
+                i43 |= (charAt14 & 8191) << i44;
+                i44 += 13;
+                i42 = i40;
+            }
+            charAt15 = i43 | (charAt14 << i44);
+            i42 = i40;
+        }
+        if (charAt15 == 0) {
+            i3 = 0;
+            i6 = 0;
+            charAt = 0;
+            i2 = 0;
+            i4 = 0;
+            i5 = 0;
+            iArr = zza;
+            i7 = 0;
+        } else {
+            int i45 = i42 + 1;
+            int charAt16 = zzd.charAt(i42);
+            if (charAt16 >= 55296) {
+                int i46 = charAt16 & 8191;
+                int i47 = 13;
+                while (true) {
+                    i15 = i45 + 1;
+                    charAt9 = zzd.charAt(i45);
+                    if (charAt9 < 55296) {
+                        break;
+                    }
+                    i46 |= (charAt9 & 8191) << i47;
+                    i47 += 13;
+                    i45 = i15;
+                }
+                charAt16 = i46 | (charAt9 << i47);
+                i45 = i15;
+            }
+            int i48 = i45 + 1;
+            int charAt17 = zzd.charAt(i45);
+            if (charAt17 >= 55296) {
+                int i49 = charAt17 & 8191;
+                int i50 = 13;
+                while (true) {
+                    i14 = i48 + 1;
+                    charAt8 = zzd.charAt(i48);
+                    if (charAt8 < 55296) {
+                        break;
+                    }
+                    i49 |= (charAt8 & 8191) << i50;
+                    i50 += 13;
+                    i48 = i14;
+                }
+                charAt17 = i49 | (charAt8 << i50);
+                i48 = i14;
+            }
+            int i51 = i48 + 1;
+            int charAt18 = zzd.charAt(i48);
+            if (charAt18 >= 55296) {
+                int i52 = charAt18 & 8191;
+                int i53 = 13;
+                while (true) {
+                    i13 = i51 + 1;
+                    charAt7 = zzd.charAt(i51);
+                    if (charAt7 < 55296) {
+                        break;
+                    }
+                    i52 |= (charAt7 & 8191) << i53;
+                    i53 += 13;
+                    i51 = i13;
+                }
+                charAt18 = i52 | (charAt7 << i53);
+                i51 = i13;
+            }
+            int i54 = i51 + 1;
+            int charAt19 = zzd.charAt(i51);
+            if (charAt19 >= 55296) {
+                int i55 = charAt19 & 8191;
+                int i56 = 13;
+                while (true) {
+                    i12 = i54 + 1;
+                    charAt6 = zzd.charAt(i54);
+                    if (charAt6 < 55296) {
+                        break;
+                    }
+                    i55 |= (charAt6 & 8191) << i56;
+                    i56 += 13;
+                    i54 = i12;
+                }
+                charAt19 = i55 | (charAt6 << i56);
+                i54 = i12;
+            }
+            int i57 = i54 + 1;
+            charAt = zzd.charAt(i54);
+            if (charAt >= 55296) {
+                int i58 = charAt & 8191;
+                int i59 = 13;
+                while (true) {
+                    i11 = i57 + 1;
+                    charAt5 = zzd.charAt(i57);
+                    if (charAt5 < 55296) {
+                        break;
+                    }
+                    i58 |= (charAt5 & 8191) << i59;
+                    i59 += 13;
+                    i57 = i11;
+                }
+                charAt = i58 | (charAt5 << i59);
+                i57 = i11;
+            }
+            int i60 = i57 + 1;
+            int charAt20 = zzd.charAt(i57);
+            if (charAt20 >= 55296) {
+                int i61 = charAt20 & 8191;
+                int i62 = 13;
+                while (true) {
+                    i10 = i60 + 1;
+                    charAt4 = zzd.charAt(i60);
+                    if (charAt4 < 55296) {
+                        break;
+                    }
+                    i61 |= (charAt4 & 8191) << i62;
+                    i62 += 13;
+                    i60 = i10;
+                }
+                charAt20 = i61 | (charAt4 << i62);
+                i60 = i10;
+            }
+            int i63 = i60 + 1;
+            int charAt21 = zzd.charAt(i60);
+            if (charAt21 >= 55296) {
+                int i64 = charAt21 & 8191;
+                int i65 = 13;
+                while (true) {
+                    i9 = i63 + 1;
+                    charAt3 = zzd.charAt(i63);
+                    if (charAt3 < 55296) {
+                        break;
+                    }
+                    i64 |= (charAt3 & 8191) << i65;
+                    i65 += 13;
+                    i63 = i9;
+                }
+                charAt21 = i64 | (charAt3 << i65);
+                i63 = i9;
+            }
+            int i66 = i63 + 1;
+            int charAt22 = zzd.charAt(i63);
+            if (charAt22 >= 55296) {
+                int i67 = charAt22 & 8191;
+                int i68 = 13;
+                while (true) {
+                    i8 = i66 + 1;
+                    charAt2 = zzd.charAt(i66);
+                    if (charAt2 < 55296) {
+                        break;
+                    }
+                    i67 |= (charAt2 & 8191) << i68;
+                    i68 += 13;
+                    i66 = i8;
+                }
+                charAt22 = i67 | (charAt2 << i68);
+                i66 = i8;
+            }
+            int i69 = (charAt16 << 1) + charAt17;
+            int[] iArr2 = new int[charAt22 + charAt20 + charAt21];
+            int i70 = charAt20;
+            i2 = charAt18;
+            i3 = i70;
+            i4 = charAt19;
+            i5 = charAt22;
+            i6 = i69;
+            iArr = iArr2;
+            i7 = charAt16;
+            i42 = i66;
+        }
+        Unsafe unsafe = zzb;
+        Object[] zze = zzueVar.zze();
+        Class<?> cls2 = zzueVar.zza().getClass();
+        int i71 = i5 + i3;
+        int i72 = charAt << 1;
+        int[] iArr3 = new int[charAt * 3];
+        Object[] objArr2 = new Object[i72];
+        int i73 = i5;
+        int i74 = i71;
+        int i75 = 0;
+        int i76 = 0;
+        while (i42 < length) {
+            int i77 = i42 + 1;
+            int charAt23 = zzd.charAt(i42);
+            if (charAt23 >= c2) {
+                int i78 = charAt23 & 8191;
+                int i79 = i77;
+                int i80 = 13;
+                while (true) {
+                    i39 = i79 + 1;
+                    charAt13 = zzd.charAt(i79);
+                    if (charAt13 < c2) {
+                        break;
+                    }
+                    i78 |= (charAt13 & 8191) << i80;
+                    i80 += 13;
+                    i79 = i39;
+                }
+                charAt23 = i78 | (charAt13 << i80);
+                i16 = i39;
+            } else {
+                i16 = i77;
+            }
+            int i81 = i16 + 1;
+            int charAt24 = zzd.charAt(i16);
+            if (charAt24 >= c2) {
+                int i82 = charAt24 & 8191;
+                int i83 = i81;
+                int i84 = 13;
+                while (true) {
+                    i38 = i83 + 1;
+                    charAt12 = zzd.charAt(i83);
+                    if (charAt12 < c2) {
+                        break;
+                    }
+                    i82 |= (charAt12 & 8191) << i84;
+                    i84 += 13;
+                    i83 = i38;
+                }
+                charAt24 = i82 | (charAt12 << i84);
+                i17 = i38;
+            } else {
+                i17 = i81;
+            }
+            if ((charAt24 & 1024) != 0) {
+                iArr[i75] = i76;
+                i75++;
+            }
+            int i85 = charAt24 & zk7.f90703d4;
+            zzue zzueVar2 = zzueVar;
+            int i86 = charAt24 & 2048;
+            if (i85 >= 51) {
+                int i87 = i17 + 1;
+                int charAt25 = zzd.charAt(i17);
+                char c3 = 55296;
+                if (charAt25 >= 55296) {
+                    int i88 = charAt25 & 8191;
+                    int i89 = i87;
+                    int i90 = 13;
+                    while (true) {
+                        i37 = i89 + 1;
+                        charAt11 = zzd.charAt(i89);
+                        if (charAt11 < c3) {
+                            break;
+                        }
+                        i88 |= (charAt11 & 8191) << i90;
+                        i90 += 13;
+                        i89 = i37;
+                        c3 = 55296;
+                    }
+                    charAt25 = i88 | (charAt11 << i90);
+                    i33 = i37;
+                } else {
+                    i33 = i87;
+                }
+                int i91 = i33;
+                int i92 = i85 - 51;
+                i18 = length;
+                if (i92 == 9 || i92 == 17) {
+                    i34 = 1;
+                    i35 = i6 + 1;
+                    objArr2[((i76 / 3) << 1) + 1] = zze[i6];
+                } else if (i92 == 12) {
+                    i34 = 1;
+                    if (zzueVar2.zzc() == 1 || i86 != 0) {
+                        i35 = i6 + 1;
+                        objArr2[((i76 / 3) << 1) + 1] = zze[i6];
+                    } else {
+                        i36 = 0;
+                        int i93 = charAt25 << i34;
+                        obj = zze[i93];
+                        int i94 = i36;
+                        if (obj instanceof Field) {
+                            zzC2 = (Field) obj;
+                        } else {
+                            zzC2 = zzC(cls2, (String) obj);
+                            zze[i93] = zzC2;
+                        }
+                        int i95 = i7;
+                        objectFieldOffset = (int) unsafe.objectFieldOffset(zzC2);
+                        int i96 = i93 + 1;
+                        obj2 = zze[i96];
+                        i19 = i95;
+                        if (obj2 instanceof Field) {
+                            zzC3 = (Field) obj2;
+                        } else {
+                            zzC3 = zzC(cls2, (String) obj2);
+                            zze[i96] = zzC3;
+                        }
+                        int objectFieldOffset2 = (int) unsafe.objectFieldOffset(zzC3);
+                        str = zzd;
+                        objArr = objArr2;
+                        i24 = i91;
+                        i26 = 0;
+                        c = 55296;
+                        i27 = objectFieldOffset2;
+                        i28 = i94;
+                    }
+                } else {
+                    i34 = 1;
+                    i36 = i86;
+                    int i932 = charAt25 << i34;
+                    obj = zze[i932];
+                    int i942 = i36;
+                    if (obj instanceof Field) {
+                    }
+                    int i952 = i7;
+                    objectFieldOffset = (int) unsafe.objectFieldOffset(zzC2);
+                    int i962 = i932 + 1;
+                    obj2 = zze[i962];
+                    i19 = i952;
+                    if (obj2 instanceof Field) {
+                    }
+                    int objectFieldOffset22 = (int) unsafe.objectFieldOffset(zzC3);
+                    str = zzd;
+                    objArr = objArr2;
+                    i24 = i91;
+                    i26 = 0;
+                    c = 55296;
+                    i27 = objectFieldOffset22;
+                    i28 = i942;
+                }
+                i6 = i35;
+                i36 = i86;
+                int i9322 = charAt25 << i34;
+                obj = zze[i9322];
+                int i9422 = i36;
+                if (obj instanceof Field) {
+                }
+                int i9522 = i7;
+                objectFieldOffset = (int) unsafe.objectFieldOffset(zzC2);
+                int i9622 = i9322 + 1;
+                obj2 = zze[i9622];
+                i19 = i9522;
+                if (obj2 instanceof Field) {
+                }
+                int objectFieldOffset222 = (int) unsafe.objectFieldOffset(zzC3);
+                str = zzd;
+                objArr = objArr2;
+                i24 = i91;
+                i26 = 0;
+                c = 55296;
+                i27 = objectFieldOffset222;
+                i28 = i9422;
+            } else {
+                i18 = length;
+                i19 = i7;
+                int i97 = i6 + 1;
+                Field zzC4 = zzC(cls2, (String) zze[i6]);
+                if (i85 == 9 || i85 == 17) {
+                    i20 = i97;
+                    objArr2[((i76 / 3) << 1) + 1] = zzC4.getType();
+                } else {
+                    if (i85 == 27) {
+                        i30 = i97;
+                        i31 = 1;
+                        i32 = i6 + 2;
+                    } else if (i85 == 49) {
+                        i32 = i6 + 2;
+                        i30 = i97;
+                        i31 = 1;
+                    } else {
+                        if (i85 == 12 || i85 == 30 || i85 == 44) {
+                            if (zzueVar2.zzc() == 1 || i86 != 0) {
+                                i32 = i6 + 2;
+                                objArr2[((i76 / 3) << 1) + 1] = zze[i97];
+                                objArr = objArr2;
+                                i21 = i86;
+                                i22 = i32;
+                                objectFieldOffset = (int) unsafe.objectFieldOffset(zzC4);
+                                if ((charAt24 & TLObject.FLAG_12) != 0 || i85 > 17) {
+                                    i23 = i21;
+                                    str = zzd;
+                                    c = 55296;
+                                    i24 = i17;
+                                    i25 = 1048575;
+                                    i26 = 0;
+                                } else {
+                                    i24 = i17 + 1;
+                                    int charAt26 = zzd.charAt(i17);
+                                    if (charAt26 >= 55296) {
+                                        int i98 = charAt26 & 8191;
+                                        int i99 = 13;
+                                        while (true) {
+                                            i29 = i24 + 1;
+                                            charAt10 = zzd.charAt(i24);
+                                            if (charAt10 < 55296) {
+                                                break;
+                                            }
+                                            i98 |= (charAt10 & 8191) << i99;
+                                            i99 += 13;
+                                            i24 = i29;
+                                        }
+                                        charAt26 = i98 | (charAt10 << i99);
+                                        i24 = i29;
+                                    }
+                                    int i100 = (charAt26 / 32) + (i19 << 1);
+                                    Object obj3 = zze[i100];
+                                    i23 = i21;
+                                    if (obj3 instanceof Field) {
+                                        zzC = (Field) obj3;
+                                    } else {
+                                        zzC = zzC(cls2, (String) obj3);
+                                        zze[i100] = zzC;
+                                    }
+                                    str = zzd;
+                                    i25 = (int) unsafe.objectFieldOffset(zzC);
+                                    i26 = charAt26 % 32;
+                                    c = 55296;
+                                }
+                                if (i85 >= 18 || i85 > 49) {
+                                    i27 = i25;
+                                    i6 = i22;
+                                } else {
+                                    iArr[i74] = objectFieldOffset;
+                                    i74++;
+                                    i6 = i22;
+                                    i27 = i25;
+                                }
+                                i28 = i23;
+                            } else {
+                                objArr = objArr2;
+                                i22 = i97;
+                            }
+                        } else if (i85 == 50) {
+                            int i101 = i6 + 2;
+                            int i102 = i73 + 1;
+                            iArr[i73] = i76;
+                            int i103 = (i76 / 3) << 1;
+                            objArr2[i103] = zze[i97];
+                            if (i86 != 0) {
+                                objArr2[i103 + 1] = zze[i101];
+                                i22 = i6 + 3;
+                                i21 = i86;
+                                objArr = objArr2;
+                                i73 = i102;
+                                objectFieldOffset = (int) unsafe.objectFieldOffset(zzC4);
+                                if ((charAt24 & TLObject.FLAG_12) != 0) {
+                                }
+                                i23 = i21;
+                                str = zzd;
+                                c = 55296;
+                                i24 = i17;
+                                i25 = 1048575;
+                                i26 = 0;
+                                if (i85 >= 18) {
+                                }
+                                i27 = i25;
+                                i6 = i22;
+                                i28 = i23;
+                            } else {
+                                i22 = i101;
+                                objArr = objArr2;
+                                i73 = i102;
+                            }
+                        } else {
+                            i20 = i97;
+                        }
+                        i21 = 0;
+                        objectFieldOffset = (int) unsafe.objectFieldOffset(zzC4);
+                        if ((charAt24 & TLObject.FLAG_12) != 0) {
+                        }
+                        i23 = i21;
+                        str = zzd;
+                        c = 55296;
+                        i24 = i17;
+                        i25 = 1048575;
+                        i26 = 0;
+                        if (i85 >= 18) {
+                        }
+                        i27 = i25;
+                        i6 = i22;
+                        i28 = i23;
+                    }
+                    objArr2[((i76 / 3) << i31) + i31] = zze[i30];
+                    objArr = objArr2;
+                    i21 = i86;
+                    i22 = i32;
+                    objectFieldOffset = (int) unsafe.objectFieldOffset(zzC4);
+                    if ((charAt24 & TLObject.FLAG_12) != 0) {
+                    }
+                    i23 = i21;
+                    str = zzd;
+                    c = 55296;
+                    i24 = i17;
+                    i25 = 1048575;
+                    i26 = 0;
+                    if (i85 >= 18) {
+                    }
+                    i27 = i25;
+                    i6 = i22;
+                    i28 = i23;
+                }
+                objArr = objArr2;
+                i21 = i86;
+                i22 = i20;
+                objectFieldOffset = (int) unsafe.objectFieldOffset(zzC4);
+                if ((charAt24 & TLObject.FLAG_12) != 0) {
+                }
+                i23 = i21;
+                str = zzd;
+                c = 55296;
+                i24 = i17;
+                i25 = 1048575;
+                i26 = 0;
+                if (i85 >= 18) {
+                }
+                i27 = i25;
+                i6 = i22;
+                i28 = i23;
+            }
+            int i104 = i76 + 1;
+            iArr3[i76] = charAt23;
+            int i105 = i76 + 2;
+            iArr3[i104] = ((charAt24 & 512) != 0 ? TLObject.FLAG_29 : 0) | ((charAt24 & 256) != 0 ? TLObject.FLAG_28 : 0) | (i28 != 0 ? TLObject.FLAG_31 : 0) | (i85 << 20) | objectFieldOffset;
+            i76 += 3;
+            iArr3[i105] = (i26 << 20) | i27;
+            i42 = i24;
+            c2 = c;
+            zzueVar = zzueVar2;
+            zzd = str;
+            length = i18;
+            objArr2 = objArr;
+            i7 = i19;
+        }
+        return new zztv(iArr3, objArr2, i2, i4, zzueVar.zza(), false, iArr, i5, i71, zztyVar, zztfVar, zzuvVar, zzrzVar, zztnVar);
     }
 
     private static double zzn(Object obj, long j) {
@@ -385,7 +1002,7 @@ final class zztv<T> implements zzug<T> {
     }
 
     private static int zzt(int i) {
-        return (i >>> 20) & zk7.d4;
+        return (i >>> 20) & zk7.f90703d4;
     }
 
     private final int zzu(int i) {
@@ -499,14 +1116,14 @@ final class zztv<T> implements zzug<T> {
             switch (zzt) {
                 case 0:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 8, i7);
+                        i7 = bve.m3323a(i11 << 3, 8, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
                 case 1:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 4, i7);
+                        i7 = bve.m3323a(i11 << 3, 4, i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -547,7 +1164,7 @@ final class zztv<T> implements zzug<T> {
                     i4 = 1048575;
                 case 5:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 8, i7);
+                        i7 = bve.m3323a(i11 << 3, 8, i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -555,7 +1172,7 @@ final class zztv<T> implements zzug<T> {
                     i4 = 1048575;
                 case 6:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 4, i7);
+                        i7 = bve.m3323a(i11 << 3, 4, i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -563,7 +1180,7 @@ final class zztv<T> implements zzug<T> {
                     i4 = 1048575;
                 case 7:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 1, i7);
+                        i7 = bve.m3323a(i11 << 3, 1, i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -612,7 +1229,7 @@ final class zztv<T> implements zzug<T> {
                     i4 = 1048575;
                 case 11:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(unsafe.getInt(obj2, j), zzqv.zzA(i11 << 3), i7);
+                        i7 = bve.m3323a(unsafe.getInt(obj2, j), zzqv.zzA(i11 << 3), i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -631,7 +1248,7 @@ final class zztv<T> implements zzug<T> {
                     i4 = 1048575;
                 case 13:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 4, i7);
+                        i7 = bve.m3323a(i11 << 3, 4, i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -639,7 +1256,7 @@ final class zztv<T> implements zzug<T> {
                     i4 = 1048575;
                 case 14:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
-                        i7 = bve.a(i11 << 3, 8, i7);
+                        i7 = bve.m3323a(i11 << 3, 8, i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -648,7 +1265,7 @@ final class zztv<T> implements zzug<T> {
                 case 15:
                     if (zztvVar.zzO(obj2, i5, i8, i6, i)) {
                         int i16 = unsafe.getInt(obj2, j);
-                        i7 = bve.a((i16 << 1) ^ (i16 >> 31), zzqv.zzA(i11 << 3), i7);
+                        i7 = bve.m3323a((i16 << 1) ^ (i16 >> 31), zzqv.zzA(i11 << 3), i7);
                     }
                     zztvVar = this;
                     i5 += 3;
@@ -772,7 +1389,7 @@ final class zztv<T> implements zzug<T> {
                                 Object zzc2 = zzteVar.zzc();
                                 if (zzc2 instanceof zzqm) {
                                     int zzd3 = ((zzqm) zzc2).zzd();
-                                    zzA4 = bve.a(zzd3, zzd3, zzA4);
+                                    zzA4 = bve.m3323a(zzd3, zzd3, zzA4);
                                 } else {
                                     zzA4 = zzqv.zzz((String) zzc2) + zzA4;
                                 }
@@ -782,7 +1399,7 @@ final class zztv<T> implements zzug<T> {
                                 Object obj3 = list5.get(i23);
                                 if (obj3 instanceof zzqm) {
                                     int zzd4 = ((zzqm) obj3).zzd();
-                                    zzA4 = bve.a(zzd4, zzd4, zzA4);
+                                    zzA4 = bve.m3323a(zzd4, zzd4, zzA4);
                                 } else {
                                     zzA4 = zzqv.zzz((String) obj3) + zzA4;
                                 }
@@ -811,7 +1428,7 @@ final class zztv<T> implements zzug<T> {
                             Object obj4 = list6.get(i25);
                             if (obj4 instanceof zztd) {
                                 int zza3 = ((zztd) obj4).zza();
-                                zzA6 = bve.a(zza3, zza3, zzA6);
+                                zzA6 = bve.m3323a(zza3, zza3, zzA6);
                             } else {
                                 zzA6 = zzqv.zzy((zzts) obj4, zzx) + zzA6;
                             }
@@ -829,7 +1446,7 @@ final class zztv<T> implements zzug<T> {
                         zzA4 = zzqv.zzA(i11 << 3) * size5;
                         for (int i27 = 0; i27 < list7.size(); i27++) {
                             int zzd5 = ((zzqm) list7.get(i27)).zzd();
-                            zzA4 = bve.a(zzd5, zzd5, zzA4);
+                            zzA4 = bve.m3323a(zzd5, zzd5, zzA4);
                         }
                         i7 += zzA4;
                         i5 += 3;
@@ -859,7 +1476,7 @@ final class zztv<T> implements zzug<T> {
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.R /* 30 */:
+                case zk7.f90616R /* 30 */:
                     List list9 = (List) unsafe.getObject(obj2, j);
                     int i29 = zzui.zza;
                     size = list9.size();
@@ -1170,21 +1787,21 @@ final class zztv<T> implements zzug<T> {
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.m0 /* 51 */:
+                case zk7.f90753m0 /* 51 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 8, i7);
+                        i7 = bve.m3323a(i11 << 3, 8, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.n0 /* 52 */:
+                case zk7.f90759n0 /* 52 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 4, i7);
+                        i7 = bve.m3323a(i11 << 3, 4, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.o0 /* 53 */:
+                case zk7.f90765o0 /* 53 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         long zzv = zzv(obj2, j);
                         zzA9 = zzqv.zzA(i11 << 3);
@@ -1198,7 +1815,7 @@ final class zztv<T> implements zzug<T> {
                         obj2 = obj;
                         i4 = 1048575;
                     }
-                case zk7.p0 /* 54 */:
+                case zk7.f90771p0 /* 54 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         long zzv2 = zzv(obj2, j);
                         zzA9 = zzqv.zzA(i11 << 3);
@@ -1212,7 +1829,7 @@ final class zztv<T> implements zzug<T> {
                         obj2 = obj;
                         i4 = 1048575;
                     }
-                case zk7.q0 /* 55 */:
+                case zk7.f90778q0 /* 55 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         long zzp = zzp(obj2, j);
                         zzA9 = zzqv.zzA(i11 << 3);
@@ -1228,26 +1845,26 @@ final class zztv<T> implements zzug<T> {
                     }
                 case 56:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 8, i7);
+                        i7 = bve.m3323a(i11 << 3, 8, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.s0 /* 57 */:
+                case zk7.f90792s0 /* 57 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 4, i7);
+                        i7 = bve.m3323a(i11 << 3, 4, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.t0 /* 58 */:
+                case zk7.f90799t0 /* 58 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 1, i7);
+                        i7 = bve.m3323a(i11 << 3, 1, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.u0 /* 59 */:
+                case zk7.f90806u0 /* 59 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         int i35 = i11 << 3;
                         Object object2 = unsafe.getObject(obj2, j);
@@ -1272,7 +1889,7 @@ final class zztv<T> implements zzug<T> {
                         obj2 = obj;
                         i4 = 1048575;
                     }
-                case zk7.v0 /* 60 */:
+                case zk7.f90813v0 /* 60 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         zzh = zzui.zzh(i11, unsafe.getObject(obj2, j), zztvVar.zzx(i5));
                         i7 += zzh;
@@ -1284,7 +1901,7 @@ final class zztv<T> implements zzug<T> {
                         obj2 = obj;
                         i4 = 1048575;
                     }
-                case zk7.w0 /* 61 */:
+                case zk7.f90820w0 /* 61 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         zzqm zzqmVar2 = (zzqm) unsafe.getObject(obj2, j);
                         zzA10 = zzqv.zzA(i11 << 3);
@@ -1300,14 +1917,14 @@ final class zztv<T> implements zzug<T> {
                         obj2 = obj;
                         i4 = 1048575;
                     }
-                case zk7.x0 /* 62 */:
+                case zk7.f90827x0 /* 62 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(zzp(obj2, j), zzqv.zzA(i11 << 3), i7);
+                        i7 = bve.m3323a(zzp(obj2, j), zzqv.zzA(i11 << 3), i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.y0 /* 63 */:
+                case zk7.f90834y0 /* 63 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         long zzp2 = zzp(obj2, j);
                         zzA9 = zzqv.zzA(i11 << 3);
@@ -1323,27 +1940,27 @@ final class zztv<T> implements zzug<T> {
                     }
                 case 64:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 4, i7);
+                        i7 = bve.m3323a(i11 << 3, 4, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
                 case 65:
                     if (zztvVar.zzR(obj2, i11, i5)) {
-                        i7 = bve.a(i11 << 3, 8, i7);
+                        i7 = bve.m3323a(i11 << 3, 8, i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.B0 /* 66 */:
+                case zk7.f90505B0 /* 66 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         int zzp3 = zzp(obj2, j);
-                        i7 = bve.a((zzp3 << 1) ^ (zzp3 >> 31), zzqv.zzA(i11 << 3), i7);
+                        i7 = bve.m3323a((zzp3 << 1) ^ (zzp3 >> 31), zzqv.zzA(i11 << 3), i7);
                     }
                     i5 += 3;
                     obj2 = obj;
                     i4 = 1048575;
-                case zk7.C0 /* 67 */:
+                case zk7.f90512C0 /* 67 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         long zzv3 = zzv(obj2, j);
                         zzA9 = zzqv.zzA(i11 << 3);
@@ -1357,7 +1974,7 @@ final class zztv<T> implements zzug<T> {
                         obj2 = obj;
                         i4 = 1048575;
                     }
-                case zk7.D0 /* 68 */:
+                case zk7.f90519D0 /* 68 */:
                     if (zztvVar.zzR(obj2, i11, i5)) {
                         zzw = zzqv.zzw(i11, (zzts) unsafe.getObject(obj2, j), zztvVar.zzx(i5));
                         i7 += zzw;
@@ -1520,7 +2137,7 @@ final class zztv<T> implements zzug<T> {
                 case 27:
                 case 28:
                 case 29:
-                case zk7.R /* 30 */:
+                case zk7.f90616R /* 30 */:
                 case 31:
                 case 32:
                 case 33:
@@ -1549,7 +2166,7 @@ final class zztv<T> implements zzug<T> {
                     floatToIntBits = zzvc.zzf(obj, j).hashCode();
                     i5 = floatToIntBits + i2;
                     break;
-                case zk7.m0 /* 51 */:
+                case zk7.f90753m0 /* 51 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1560,7 +2177,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.n0 /* 52 */:
+                case zk7.f90759n0 /* 52 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1569,7 +2186,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = floatToIntBits + i2;
                         break;
                     }
-                case zk7.o0 /* 53 */:
+                case zk7.f90765o0 /* 53 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1580,7 +2197,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.p0 /* 54 */:
+                case zk7.f90771p0 /* 54 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1591,7 +2208,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.q0 /* 55 */:
+                case zk7.f90778q0 /* 55 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1611,7 +2228,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.s0 /* 57 */:
+                case zk7.f90792s0 /* 57 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1620,7 +2237,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.t0 /* 58 */:
+                case zk7.f90799t0 /* 58 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1629,7 +2246,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = floatToIntBits + i2;
                         break;
                     }
-                case zk7.u0 /* 59 */:
+                case zk7.f90806u0 /* 59 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1638,7 +2255,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = floatToIntBits + i2;
                         break;
                     }
-                case zk7.v0 /* 60 */:
+                case zk7.f90813v0 /* 60 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1647,7 +2264,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = floatToIntBits + i2;
                         break;
                     }
-                case zk7.w0 /* 61 */:
+                case zk7.f90820w0 /* 61 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1656,7 +2273,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = floatToIntBits + i2;
                         break;
                     }
-                case zk7.x0 /* 62 */:
+                case zk7.f90827x0 /* 62 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1665,7 +2282,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.y0 /* 63 */:
+                case zk7.f90834y0 /* 63 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1694,7 +2311,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.B0 /* 66 */:
+                case zk7.f90505B0 /* 66 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1703,7 +2320,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.C0 /* 67 */:
+                case zk7.f90512C0 /* 67 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1714,7 +2331,7 @@ final class zztv<T> implements zzug<T> {
                         i5 = i + zzc;
                         break;
                     }
-                case zk7.D0 /* 68 */:
+                case zk7.f90519D0 /* 68 */:
                     if (!zzR(obj, i7, i4)) {
                         break;
                     } else {
@@ -1778,7 +2395,7 @@ final class zztv<T> implements zzug<T> {
                             case 27:
                             case 28:
                             case 29:
-                            case zk7.R /* 30 */:
+                            case zk7.f90616R /* 30 */:
                             case 31:
                             case 32:
                             case 33:
@@ -1993,7 +2610,7 @@ final class zztv<T> implements zzug<T> {
                 case 27:
                 case 28:
                 case 29:
-                case zk7.R /* 30 */:
+                case zk7.f90616R /* 30 */:
                 case 31:
                 case 32:
                 case 33:
@@ -2032,15 +2649,15 @@ final class zztv<T> implements zzug<T> {
                     int i4 = zzui.zza;
                     zzvc.zzs(obj, j, zztn.zzb(zzvc.zzf(obj, j), zzvc.zzf(obj2, j)));
                     break;
-                case zk7.m0 /* 51 */:
-                case zk7.n0 /* 52 */:
-                case zk7.o0 /* 53 */:
-                case zk7.p0 /* 54 */:
-                case zk7.q0 /* 55 */:
+                case zk7.f90753m0 /* 51 */:
+                case zk7.f90759n0 /* 52 */:
+                case zk7.f90765o0 /* 53 */:
+                case zk7.f90771p0 /* 54 */:
+                case zk7.f90778q0 /* 55 */:
                 case 56:
-                case zk7.s0 /* 57 */:
-                case zk7.t0 /* 58 */:
-                case zk7.u0 /* 59 */:
+                case zk7.f90792s0 /* 57 */:
+                case zk7.f90799t0 /* 58 */:
+                case zk7.f90806u0 /* 59 */:
                     if (!zzR(obj2, i3, i)) {
                         break;
                     } else {
@@ -2048,16 +2665,16 @@ final class zztv<T> implements zzug<T> {
                         zzI(obj, i3, i);
                         break;
                     }
-                case zk7.v0 /* 60 */:
+                case zk7.f90813v0 /* 60 */:
                     zzF(obj, obj2, i);
                     break;
-                case zk7.w0 /* 61 */:
-                case zk7.x0 /* 62 */:
-                case zk7.y0 /* 63 */:
+                case zk7.f90820w0 /* 61 */:
+                case zk7.f90827x0 /* 62 */:
+                case zk7.f90834y0 /* 63 */:
                 case 64:
                 case 65:
-                case zk7.B0 /* 66 */:
-                case zk7.C0 /* 67 */:
+                case zk7.f90505B0 /* 66 */:
+                case zk7.f90512C0 /* 67 */:
                     if (!zzR(obj2, i3, i)) {
                         break;
                     } else {
@@ -2065,7 +2682,7 @@ final class zztv<T> implements zzug<T> {
                         zzI(obj, i3, i);
                         break;
                     }
-                case zk7.D0 /* 68 */:
+                case zk7.f90519D0 /* 68 */:
                     zzF(obj, obj2, i);
                     break;
             }
@@ -2083,14 +2700,1063 @@ final class zztv<T> implements zzug<T> {
     @Override // com.google.android.recaptcha.internal.zzug
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final void zzh(java.lang.Object r18, com.google.android.recaptcha.internal.zzuf r19, com.google.android.recaptcha.internal.zzry r20) {
-        /*
-            Method dump skipped, instructions count: 2272
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zztv.zzh(java.lang.Object, com.google.android.recaptcha.internal.zzuf, com.google.android.recaptcha.internal.zzry):void");
+    public final void zzh(Object obj, zzuf zzufVar, zzry zzryVar) {
+        Object obj2;
+        zztv<T> zztvVar;
+        Object obj3;
+        int i;
+        zzuv zzuvVar;
+        Object obj4;
+        zzuv zzuvVar2;
+        Object obj5;
+        Object valueOf;
+        int ordinal;
+        Object zze;
+        Object obj6;
+        zztv<T> zztvVar2 = this;
+        zzryVar.getClass();
+        zzD(obj);
+        zzuv zzuvVar3 = zztvVar2.zzm;
+        Object obj7 = null;
+        zzsd zzsdVar = null;
+        while (true) {
+            try {
+                int zzc = zzufVar.zzc();
+                int zzq = zztvVar2.zzq(zzc);
+                if (zzq >= 0) {
+                    obj5 = obj;
+                    zzuvVar2 = zzuvVar3;
+                    obj4 = obj7;
+                    try {
+                        int zzu = zztvVar2.zzu(zzq);
+                        try {
+                        } catch (zzsw unused) {
+                            zztvVar = zztvVar2;
+                            obj3 = obj4;
+                            zzuvVar3 = zzuvVar2;
+                            obj2 = obj5;
+                        }
+                        switch (zzt(zzu)) {
+                            case 0:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzo(obj5, zzu & 1048575, zzufVar.zza());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 1:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzp(obj5, zzu & 1048575, zzufVar.zzb());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 2:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzr(obj5, zzu & 1048575, zzufVar.zzl());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 3:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzr(obj5, zzu & 1048575, zzufVar.zzo());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 4:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzq(obj5, zzu & 1048575, zzufVar.zzg());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 5:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzr(obj5, zzu & 1048575, zzufVar.zzk());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 6:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzq(obj5, zzu & 1048575, zzufVar.zzf());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 7:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzm(obj5, zzu & 1048575, zzufVar.zzN());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 8:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zztvVar.zzG(obj5, zzu, zzufVar);
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 9:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzts zztsVar = (zzts) zztvVar.zzA(obj5, zzq);
+                                zzufVar.zzu(zztsVar, zztvVar.zzx(zzq), zzryVar);
+                                zztvVar.zzJ(obj5, zzq, zztsVar);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 10:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, zzufVar.zzp());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 11:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzq(obj5, zzu & 1048575, zzufVar.zzj());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 12:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                int zze2 = zzufVar.zze();
+                                zzsr zzw = zztvVar.zzw(zzq);
+                                if (zzw == null || zzw.zza(zze2)) {
+                                    zzvc.zzq(obj5, zzu & 1048575, zze2);
+                                    zztvVar.zzH(obj5, zzq);
+                                    obj7 = obj3;
+                                    zztvVar2 = zztvVar;
+                                } else {
+                                    obj7 = zzui.zzo(obj5, zzc, zze2, obj3, zzuvVar3);
+                                    zztvVar2 = zztvVar;
+                                }
+                                break;
+                            case 13:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzq(obj5, zzu & 1048575, zzufVar.zzh());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 14:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzr(obj5, zzu & 1048575, zzufVar.zzm());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 15:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzq(obj5, zzu & 1048575, zzufVar.zzi());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 16:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzvc.zzr(obj5, zzu & 1048575, zzufVar.zzn());
+                                zztvVar.zzH(obj5, zzq);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 17:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzts zztsVar2 = (zzts) zztvVar.zzA(obj5, zzq);
+                                zzufVar.zzt(zztsVar2, zztvVar.zzx(zzq), zzryVar);
+                                zztvVar.zzJ(obj5, zzq, zztsVar2);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 18:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzx(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 19:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzB(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 20:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzE(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 21:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzM(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 22:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzD(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 23:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzA(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 24:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzz(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 25:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzv(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 26:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                boolean zzM = zzM(zzu);
+                                int i2 = zzu & 1048575;
+                                if (zzM) {
+                                    ((zzqr) zzufVar).zzK(zztf.zza(obj5, i2), true);
+                                } else {
+                                    ((zzqr) zzufVar).zzK(zztf.zza(obj5, i2), false);
+                                }
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 27:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzF(zztf.zza(obj5, zzu & 1048575), zztvVar.zzx(zzq), zzryVar);
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 28:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzw(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 29:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzL(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90616R /* 30 */:
+                                zztvVar = zztvVar2;
+                                List zza2 = zztf.zza(obj5, zzu & 1048575);
+                                zzufVar.zzy(zza2);
+                                obj7 = zzui.zzn(obj5, zzc, zza2, zztvVar.zzw(zzq), obj4, zzuvVar2);
+                                zzuvVar3 = zzuvVar2;
+                                zztvVar2 = zztvVar;
+                            case 31:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzG(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 32:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzH(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 33:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzI(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 34:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzJ(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 35:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzx(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 36:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzB(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 37:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzE(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 38:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzM(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 39:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzD(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 40:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzA(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 41:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzz(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 42:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                zzufVar.zzv(zztf.zza(obj5, zzu & 1048575));
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 43:
+                                zztvVar = zztvVar2;
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar2;
+                                obj2 = obj5;
+                                try {
+                                    zzufVar.zzL(zztf.zza(obj2, zzu & 1048575));
+                                    obj7 = obj3;
+                                } catch (zzsw unused2) {
+                                    obj7 = obj3;
+                                    if (obj7 == null) {
+                                    }
+                                    if (!zzuvVar3.zzk(obj7, zzufVar, 0)) {
+                                    }
+                                    zztvVar2 = zztvVar;
+                                } catch (Throwable th) {
+                                    th = th;
+                                    obj7 = obj3;
+                                    i = zztvVar.zzk;
+                                    while (i < zztvVar.zzl) {
+                                    }
+                                    if (obj7 != null) {
+                                    }
+                                    throw th;
+                                }
+                                zztvVar2 = zztvVar;
+                                break;
+                            case 44:
+                                zztvVar = zztvVar2;
+                                List zza3 = zztf.zza(obj5, zzu & 1048575);
+                                zzufVar.zzy(zza3);
+                                obj7 = zzui.zzn(obj5, zzc, zza3, zztvVar.zzw(zzq), obj4, zzuvVar2);
+                                zzuvVar3 = zzuvVar2;
+                                zztvVar2 = zztvVar;
+                            case 45:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzufVar.zzG(zztf.zza(obj5, zzu & 1048575));
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 46:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzufVar.zzH(zztf.zza(obj5, zzu & 1048575));
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 47:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzufVar.zzI(zztf.zza(obj5, zzu & 1048575));
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 48:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzufVar.zzJ(zztf.zza(obj5, zzu & 1048575));
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 49:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzufVar.zzC(zztf.zza(obj5, zzu & 1048575), zztvVar.zzx(zzq), zzryVar);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 50:
+                                zztvVar = zztvVar2;
+                                obj6 = obj5;
+                                zzuvVar = zzuvVar2;
+                                Object zzz = zztvVar.zzz(zzq);
+                                long zzu2 = zztvVar.zzu(zzq) & 1048575;
+                                Object zzf = zzvc.zzf(obj6, zzu2);
+                                if (zzf == null) {
+                                    zzf = zztm.zza().zzb();
+                                    zzvc.zzs(obj6, zzu2, zzf);
+                                } else if (zztn.zza(zzf)) {
+                                    Object zzb2 = zztm.zza().zzb();
+                                    zztn.zzb(zzb2, zzf);
+                                    zzvc.zzs(obj6, zzu2, zzb2);
+                                    zzf = zzb2;
+                                }
+                                throw null;
+                                break;
+                            case zk7.f90753m0 /* 51 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Double.valueOf(zzufVar.zza()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90759n0 /* 52 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Float.valueOf(zzufVar.zzb()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90765o0 /* 53 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Long.valueOf(zzufVar.zzl()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90771p0 /* 54 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Long.valueOf(zzufVar.zzo()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90778q0 /* 55 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Integer.valueOf(zzufVar.zzg()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 56:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Long.valueOf(zzufVar.zzk()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90792s0 /* 57 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Integer.valueOf(zzufVar.zzf()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90799t0 /* 58 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Boolean.valueOf(zzufVar.zzN()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90806u0 /* 59 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zztvVar.zzG(obj5, zzu, zzufVar);
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90813v0 /* 60 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzts zztsVar3 = (zzts) zztvVar.zzB(obj5, zzc, zzq);
+                                zzufVar.zzu(zztsVar3, zztvVar.zzx(zzq), zzryVar);
+                                zztvVar.zzK(obj5, zzc, zzq, zztsVar3);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90820w0 /* 61 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, zzufVar.zzp());
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90827x0 /* 62 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Integer.valueOf(zzufVar.zzj()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90834y0 /* 63 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                int zze3 = zzufVar.zze();
+                                zzsr zzw2 = zztvVar.zzw(zzq);
+                                if (zzw2 == null || zzw2.zza(zze3)) {
+                                    zzvc.zzs(obj5, zzu & 1048575, Integer.valueOf(zze3));
+                                    zztvVar.zzI(obj5, zzc, zzq);
+                                    obj3 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    obj7 = obj3;
+                                    zztvVar2 = zztvVar;
+                                } else {
+                                    obj7 = zzui.zzo(obj5, zzc, zze3, obj4, zzuvVar);
+                                    zzuvVar3 = zzuvVar;
+                                    zztvVar2 = zztvVar;
+                                }
+                                break;
+                            case 64:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Integer.valueOf(zzufVar.zzh()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case 65:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Long.valueOf(zzufVar.zzm()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90505B0 /* 66 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Integer.valueOf(zzufVar.zzi()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90512C0 /* 67 */:
+                                zztvVar = zztvVar2;
+                                zzuvVar = zzuvVar2;
+                                zzvc.zzs(obj5, zzu & 1048575, Long.valueOf(zzufVar.zzn()));
+                                zztvVar.zzI(obj5, zzc, zzq);
+                                obj3 = obj4;
+                                zzuvVar3 = zzuvVar;
+                                obj7 = obj3;
+                                zztvVar2 = zztvVar;
+                            case zk7.f90519D0 /* 68 */:
+                                zztvVar = zztvVar2;
+                                obj6 = obj5;
+                                zzuvVar = zzuvVar2;
+                                try {
+                                    zzts zztsVar4 = (zzts) zztvVar.zzB(obj6, zzc, zzq);
+                                    zzufVar.zzt(zztsVar4, zztvVar.zzx(zzq), zzryVar);
+                                    zztvVar.zzK(obj6, zzc, zzq, zztsVar4);
+                                    obj3 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    obj7 = obj3;
+                                } catch (zzsw unused3) {
+                                    obj2 = obj6;
+                                    obj3 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    obj7 = obj3;
+                                    if (obj7 == null) {
+                                        try {
+                                            obj7 = zzuvVar3.zza(obj2);
+                                        } catch (Throwable th2) {
+                                            th = th2;
+                                            i = zztvVar.zzk;
+                                            while (i < zztvVar.zzl) {
+                                                zztvVar.zzy(obj2, zztvVar.zzj[i], obj7, zzuvVar3, obj);
+                                                i++;
+                                                zztvVar = this;
+                                            }
+                                            if (obj7 != null) {
+                                                zzuvVar3.zzj(obj2, obj7);
+                                            }
+                                            throw th;
+                                        }
+                                    }
+                                    if (!zzuvVar3.zzk(obj7, zzufVar, 0)) {
+                                        for (int i3 = zztvVar.zzk; i3 < zztvVar.zzl; i3++) {
+                                            zztvVar.zzy(obj2, zztvVar.zzj[i3], obj7, zzuvVar3, obj);
+                                        }
+                                        if (obj7 == null) {
+                                        }
+                                    }
+                                    zztvVar2 = zztvVar;
+                                } catch (Throwable th3) {
+                                    th = th3;
+                                    obj2 = obj6;
+                                    obj3 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    obj7 = obj3;
+                                    i = zztvVar.zzk;
+                                    while (i < zztvVar.zzl) {
+                                    }
+                                    if (obj7 != null) {
+                                    }
+                                    throw th;
+                                }
+                                zztvVar2 = zztvVar;
+                                break;
+                            default:
+                                obj7 = obj4 == null ? zzuvVar2.zza(obj5) : obj4;
+                                try {
+                                } catch (zzsw unused4) {
+                                    zztvVar = zztvVar2;
+                                    obj2 = obj5;
+                                    zzuvVar3 = zzuvVar2;
+                                    if (obj7 == null) {
+                                    }
+                                    if (!zzuvVar3.zzk(obj7, zzufVar, 0)) {
+                                    }
+                                    zztvVar2 = zztvVar;
+                                } catch (Throwable th4) {
+                                    th = th4;
+                                    zztvVar = zztvVar2;
+                                    obj2 = obj5;
+                                    zzuvVar3 = zzuvVar2;
+                                    i = zztvVar.zzk;
+                                    while (i < zztvVar.zzl) {
+                                    }
+                                    if (obj7 != null) {
+                                    }
+                                    throw th;
+                                }
+                                if (!zzuvVar2.zzk(obj7, zzufVar, 0)) {
+                                    int i4 = zztvVar2.zzk;
+                                    while (i4 < zztvVar2.zzl) {
+                                        zzuv zzuvVar4 = zzuvVar2;
+                                        zztvVar2.zzy(obj, zztvVar2.zzj[i4], obj7, zzuvVar4, obj);
+                                        i4++;
+                                        obj5 = obj;
+                                        zztvVar2 = zztvVar2;
+                                        zzuvVar2 = zzuvVar4;
+                                    }
+                                    obj2 = obj5;
+                                    break;
+                                } else {
+                                    zztvVar = zztvVar2;
+                                    zzuvVar = zzuvVar2;
+                                    zzuvVar3 = zzuvVar;
+                                    zztvVar2 = zztvVar;
+                                }
+                                break;
+                        }
+                    } catch (Throwable th5) {
+                        th = th5;
+                        zzuv zzuvVar5 = zzuvVar2;
+                        zztvVar = zztvVar2;
+                        obj3 = obj4;
+                        zzuvVar3 = zzuvVar5;
+                        obj2 = obj5;
+                        obj7 = obj3;
+                        i = zztvVar.zzk;
+                        while (i < zztvVar.zzl) {
+                        }
+                        if (obj7 != null) {
+                        }
+                        throw th;
+                    }
+                } else if (zzc == Integer.MAX_VALUE) {
+                    int i5 = zztvVar2.zzk;
+                    while (i5 < zztvVar2.zzl) {
+                        zztvVar2.zzy(obj, zztvVar2.zzj[i5], obj7, zzuvVar3, obj);
+                        i5++;
+                        zzuvVar3 = zzuvVar3;
+                    }
+                    obj2 = obj;
+                    zzuvVar3 = zzuvVar3;
+                } else {
+                    Object obj8 = obj;
+                    zzuvVar = zzuvVar3;
+                    obj4 = obj7;
+                    try {
+                        zzsm zza4 = !zztvVar2.zzh ? null : zzryVar.zza(zztvVar2.zzg, zzc);
+                        if (zza4 != null) {
+                            if (zzsdVar == null) {
+                                try {
+                                    zzsdVar = ((zzsk) obj8).zzi();
+                                } catch (Throwable th6) {
+                                    th = th6;
+                                    zztvVar = zztvVar2;
+                                    obj2 = obj8;
+                                    obj3 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    obj7 = obj3;
+                                    i = zztvVar.zzk;
+                                    while (i < zztvVar.zzl) {
+                                    }
+                                    if (obj7 != null) {
+                                    }
+                                    throw th;
+                                }
+                            }
+                            zzsl zzslVar = zza4.zza;
+                            zzvg zzvgVar = zzvg.zzn;
+                            zzvg zzvgVar2 = zzslVar.zzb;
+                            if (zzvgVar2 == zzvgVar) {
+                                zzufVar.zzg();
+                                throw null;
+                            }
+                            switch (zzvgVar2.ordinal()) {
+                                case 0:
+                                    valueOf = Double.valueOf(zzufVar.zza());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if ((ordinal != 9 || ordinal == 10) && (zze = zzsdVar.zze(zzslVar)) != null) {
+                                        byte[] bArr = zzsv.zzb;
+                                        valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    }
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 1:
+                                    valueOf = Float.valueOf(zzufVar.zzb());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                        break;
+                                    }
+                                    byte[] bArr2 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 2:
+                                    valueOf = Long.valueOf(zzufVar.zzl());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr22 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 3:
+                                    valueOf = Long.valueOf(zzufVar.zzo());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 4:
+                                    valueOf = Integer.valueOf(zzufVar.zzg());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr2222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 5:
+                                    valueOf = Long.valueOf(zzufVar.zzk());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr22222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 6:
+                                    valueOf = Integer.valueOf(zzufVar.zzf());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 7:
+                                    valueOf = Boolean.valueOf(zzufVar.zzN());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr2222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 8:
+                                    valueOf = zzufVar.zzr();
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr22222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 9:
+                                    Object zze4 = zzsdVar.zze(zzslVar);
+                                    if (!(zze4 instanceof zzsn)) {
+                                        throw null;
+                                    }
+                                    zzug zzb3 = zzuc.zza().zzb(zze4.getClass());
+                                    if (!((zzsn) zze4).zzL()) {
+                                        Object zze5 = zzb3.zze();
+                                        zzb3.zzg(zze5, zze4);
+                                        zzsdVar.zzi(zzslVar, zze5);
+                                        zze4 = zze5;
+                                    }
+                                    zzufVar.zzt(zze4, zzb3, zzryVar);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 10:
+                                    Object zze6 = zzsdVar.zze(zzslVar);
+                                    if (!(zze6 instanceof zzsn)) {
+                                        throw null;
+                                    }
+                                    zzug zzb4 = zzuc.zza().zzb(zze6.getClass());
+                                    if (!((zzsn) zze6).zzL()) {
+                                        Object zze7 = zzb4.zze();
+                                        zzb4.zzg(zze7, zze6);
+                                        zzsdVar.zzi(zzslVar, zze7);
+                                        zze6 = zze7;
+                                    }
+                                    zzufVar.zzu(zze6, zzb4, zzryVar);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 11:
+                                    valueOf = zzufVar.zzp();
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 12:
+                                    valueOf = Integer.valueOf(zzufVar.zzj());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr2222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 13:
+                                    throw new IllegalStateException("Shouldn't reach here.");
+                                case 14:
+                                    valueOf = Integer.valueOf(zzufVar.zzh());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr22222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 15:
+                                    valueOf = Long.valueOf(zzufVar.zzm());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr222222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 16:
+                                    valueOf = Integer.valueOf(zzufVar.zzi());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr2222222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                case 17:
+                                    valueOf = Long.valueOf(zzufVar.zzn());
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr22222222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                                default:
+                                    valueOf = null;
+                                    ordinal = zzvgVar2.ordinal();
+                                    if (ordinal != 9) {
+                                    }
+                                    byte[] bArr222222222222222 = zzsv.zzb;
+                                    valueOf = ((zzts) zze).zzag().zzc((zzts) valueOf).zzl();
+                                    zzsdVar.zzi(zzslVar, valueOf);
+                                    obj7 = obj4;
+                                    zzuvVar3 = zzuvVar;
+                                    break;
+                            }
+                        } else {
+                            obj7 = obj4 == null ? zzuvVar.zza(obj8) : obj4;
+                            try {
+                                if (zzuvVar.zzk(obj7, zzufVar, 0)) {
+                                    zzuvVar3 = zzuvVar;
+                                } else {
+                                    int i6 = zztvVar2.zzk;
+                                    while (i6 < zztvVar2.zzl) {
+                                        zzuv zzuvVar6 = zzuvVar;
+                                        Object obj9 = obj8;
+                                        zztvVar2.zzy(obj9, zztvVar2.zzj[i6], obj7, zzuvVar6, obj);
+                                        i6++;
+                                        obj8 = obj9;
+                                        zzuvVar = zzuvVar6;
+                                    }
+                                    zzuvVar2 = zzuvVar;
+                                    obj2 = obj8;
+                                }
+                            } catch (Throwable th7) {
+                                th = th7;
+                                obj2 = obj8;
+                                zzuvVar3 = zzuvVar;
+                                zztvVar = zztvVar2;
+                                i = zztvVar.zzk;
+                                while (i < zztvVar.zzl) {
+                                }
+                                if (obj7 != null) {
+                                }
+                                throw th;
+                            }
+                        }
+                    } catch (Throwable th8) {
+                        th = th8;
+                        zzuvVar2 = zzuvVar;
+                        obj5 = obj8;
+                        zzuv zzuvVar52 = zzuvVar2;
+                        zztvVar = zztvVar2;
+                        obj3 = obj4;
+                        zzuvVar3 = zzuvVar52;
+                        obj2 = obj5;
+                        obj7 = obj3;
+                        i = zztvVar.zzk;
+                        while (i < zztvVar.zzl) {
+                        }
+                        if (obj7 != null) {
+                        }
+                        throw th;
+                    }
+                }
+            } catch (Throwable th9) {
+                th = th9;
+                obj2 = obj;
+                zztvVar = zztvVar2;
+                obj3 = obj7;
+            }
+        }
+        zzuvVar3 = zzuvVar2;
+        if (obj7 == null) {
+            zzuvVar3.zzj(obj2, obj7);
+        }
     }
 
     @Override // com.google.android.recaptcha.internal.zzug
@@ -2103,14 +3769,720 @@ final class zztv<T> implements zzug<T> {
     @Override // com.google.android.recaptcha.internal.zzug
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final void zzj(java.lang.Object r22, com.google.android.recaptcha.internal.zzvi r23) {
-        /*
-            Method dump skipped, instructions count: 1442
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zztv.zzj(java.lang.Object, com.google.android.recaptcha.internal.zzvi):void");
+    public final void zzj(Object obj, zzvi zzviVar) {
+        Map.Entry entry;
+        Iterator it;
+        int[] iArr;
+        int i;
+        boolean z;
+        Map.Entry entry2;
+        int i2;
+        int i3;
+        int i4;
+        int i5;
+        zztv<T> zztvVar = this;
+        if (zztvVar.zzh) {
+            zzsd zzsdVar = ((zzsk) obj).zzb;
+            if (!zzsdVar.zza.isEmpty()) {
+                Iterator zzf = zzsdVar.zzf();
+                entry = (Map.Entry) zzf.next();
+                it = zzf;
+                iArr = zztvVar.zzc;
+                Unsafe unsafe = zzb;
+                int i6 = 1048575;
+                int i7 = 1048575;
+                i = 0;
+                int i8 = 0;
+                while (i < iArr.length) {
+                    int zzu = zztvVar.zzu(i);
+                    int zzt = zzt(zzu);
+                    int i9 = iArr[i];
+                    if (zzt <= 17) {
+                        int i10 = iArr[i + 2];
+                        z = true;
+                        int i11 = i10 & i6;
+                        if (i11 != i7) {
+                            i8 = i11 == i6 ? 0 : unsafe.getInt(obj, i11);
+                            i7 = i11;
+                        }
+                        int i12 = 1 << (i10 >>> 20);
+                        entry2 = entry;
+                        i2 = i7;
+                        i3 = i8;
+                        i4 = i12;
+                    } else {
+                        z = true;
+                        entry2 = entry;
+                        i2 = i7;
+                        i3 = i8;
+                        i4 = 0;
+                    }
+                    while (true) {
+                        if (entry2 != null) {
+                            zzrz zzrzVar = zztvVar.zzn;
+                            i5 = i6;
+                            if (((zzsl) entry2.getKey()).zza <= i9) {
+                                zzrzVar.zzb(zzviVar, entry2);
+                                entry2 = it.hasNext() ? (Map.Entry) it.next() : null;
+                                i6 = i5;
+                            }
+                        } else {
+                            i5 = i6;
+                        }
+                    }
+                    long j = zzu & i5;
+                    switch (zzt) {
+                        case 0:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzf(i9, zzvc.zza(obj, j));
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 1:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzo(i9, zzvc.zzb(obj, j));
+                                break;
+                            }
+                            break;
+                        case 2:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzt(i9, unsafe.getLong(obj, j));
+                                break;
+                            }
+                            break;
+                        case 3:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzK(i9, unsafe.getLong(obj, j));
+                                break;
+                            }
+                            break;
+                        case 4:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzr(i9, unsafe.getInt(obj, j));
+                                break;
+                            }
+                            break;
+                        case 5:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzm(i9, unsafe.getLong(obj, j));
+                                break;
+                            }
+                            break;
+                        case 6:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzk(i9, unsafe.getInt(obj, j));
+                                break;
+                            }
+                            break;
+                        case 7:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzb(i9, zzvc.zzw(obj, j));
+                                break;
+                            }
+                            break;
+                        case 8:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzT(i9, unsafe.getObject(obj, j), zzviVar);
+                                break;
+                            }
+                            break;
+                        case 9:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzv(i9, unsafe.getObject(obj, j), zztvVar.zzx(i));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 10:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzd(i9, (zzqm) unsafe.getObject(obj, j));
+                                break;
+                            }
+                            break;
+                        case 11:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzI(i9, unsafe.getInt(obj, j));
+                                break;
+                            }
+                            break;
+                        case 12:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzi(i9, unsafe.getInt(obj, j));
+                                break;
+                            }
+                            break;
+                        case 13:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzx(i9, unsafe.getInt(obj, j));
+                                break;
+                            }
+                            break;
+                        case 14:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzz(i9, unsafe.getLong(obj, j));
+                                break;
+                            }
+                            break;
+                        case 15:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzB(i9, unsafe.getInt(obj, j));
+                                break;
+                            }
+                            break;
+                        case 16:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzD(i9, unsafe.getLong(obj, j));
+                                break;
+                            }
+                            break;
+                        case 17:
+                            if (zztvVar.zzO(obj, i, i2, i3, i4)) {
+                                zzviVar.zzq(i9, unsafe.getObject(obj, j), zztvVar.zzx(i));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 18:
+                            zzui.zzs(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 19:
+                            zzui.zzw(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 20:
+                            zzui.zzy(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 21:
+                            zzui.zzE(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 22:
+                            zzui.zzx(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 23:
+                            zzui.zzv(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 24:
+                            zzui.zzu(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 25:
+                            zzui.zzr(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 26:
+                            int i13 = iArr[i];
+                            List list = (List) unsafe.getObject(obj, j);
+                            int i14 = zzui.zza;
+                            if (list == null) {
+                                continue;
+                            } else if (!list.isEmpty()) {
+                                zzviVar.zzH(i13, list);
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 27:
+                            int i15 = iArr[i];
+                            List list2 = (List) unsafe.getObject(obj, j);
+                            zzug zzx = zztvVar.zzx(i);
+                            int i16 = zzui.zza;
+                            if (list2 == null) {
+                                continue;
+                            } else if (!list2.isEmpty()) {
+                                for (int i17 = 0; i17 < list2.size(); i17++) {
+                                    ((zzqw) zzviVar).zzv(i15, list2.get(i17), zzx);
+                                }
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 28:
+                            int i18 = iArr[i];
+                            List list3 = (List) unsafe.getObject(obj, j);
+                            int i19 = zzui.zza;
+                            if (list3 == null) {
+                                continue;
+                            } else if (!list3.isEmpty()) {
+                                zzviVar.zze(i18, list3);
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 29:
+                            zzui.zzD(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90616R /* 30 */:
+                            zzui.zzt(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 31:
+                            zzui.zzz(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 32:
+                            zzui.zzA(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 33:
+                            zzui.zzB(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 34:
+                            zzui.zzC(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, false);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 35:
+                            zzui.zzs(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 36:
+                            zzui.zzw(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 37:
+                            zzui.zzy(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 38:
+                            zzui.zzE(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 39:
+                            zzui.zzx(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 40:
+                            zzui.zzv(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 41:
+                            zzui.zzu(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 42:
+                            zzui.zzr(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 43:
+                            zzui.zzD(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 44:
+                            zzui.zzt(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 45:
+                            zzui.zzz(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 46:
+                            zzui.zzA(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 47:
+                            zzui.zzB(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 48:
+                            zzui.zzC(iArr[i], (List) unsafe.getObject(obj, j), zzviVar, z);
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 49:
+                            int i20 = iArr[i];
+                            List list4 = (List) unsafe.getObject(obj, j);
+                            zzug zzx2 = zztvVar.zzx(i);
+                            int i21 = zzui.zza;
+                            if (list4 == null) {
+                                continue;
+                            } else if (!list4.isEmpty()) {
+                                for (int i22 = 0; i22 < list4.size(); i22++) {
+                                    ((zzqw) zzviVar).zzq(i20, list4.get(i22), zzx2);
+                                }
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 50:
+                            if (unsafe.getObject(obj, j) != null) {
+                                throw null;
+                            }
+                            continue;
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90753m0 /* 51 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzf(i9, zzn(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90759n0 /* 52 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzo(i9, zzo(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90765o0 /* 53 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzt(i9, zzv(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90771p0 /* 54 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzK(i9, zzv(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90778q0 /* 55 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzr(i9, zzp(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 56:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzm(i9, zzv(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90792s0 /* 57 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzk(i9, zzp(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90799t0 /* 58 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzb(i9, zzS(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90806u0 /* 59 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzT(i9, unsafe.getObject(obj, j), zzviVar);
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90813v0 /* 60 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzv(i9, unsafe.getObject(obj, j), zztvVar.zzx(i));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90820w0 /* 61 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzd(i9, (zzqm) unsafe.getObject(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90827x0 /* 62 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzI(i9, zzp(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90834y0 /* 63 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzi(i9, zzp(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 64:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzx(i9, zzp(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case 65:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzz(i9, zzv(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90505B0 /* 66 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzB(i9, zzp(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90512C0 /* 67 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzD(i9, zzv(obj, j));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        case zk7.f90519D0 /* 68 */:
+                            if (zztvVar.zzR(obj, i9, i)) {
+                                zzviVar.zzq(i9, unsafe.getObject(obj, j), zztvVar.zzx(i));
+                            } else {
+                                continue;
+                            }
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                        default:
+                            i += 3;
+                            i8 = i3;
+                            i6 = i5;
+                            i7 = i2;
+                            entry = entry2;
+                    }
+                    zztvVar = this;
+                    i += 3;
+                    i8 = i3;
+                    i6 = i5;
+                    i7 = i2;
+                    entry = entry2;
+                }
+                while (entry != null) {
+                    zztvVar.zzn.zzb(zzviVar, entry);
+                    entry = it.hasNext() ? (Map.Entry) it.next() : null;
+                }
+                ((zzsn) obj).zzc.zzl(zzviVar);
+            }
+        }
+        entry = null;
+        it = null;
+        iArr = zztvVar.zzc;
+        Unsafe unsafe2 = zzb;
+        int i62 = 1048575;
+        int i72 = 1048575;
+        i = 0;
+        int i82 = 0;
+        while (i < iArr.length) {
+        }
+        while (entry != null) {
+        }
+        ((zzsn) obj).zzc.zzl(zzviVar);
     }
 
     @Override // com.google.android.recaptcha.internal.zzug
@@ -2222,7 +4594,7 @@ final class zztv<T> implements zzug<T> {
                 case 27:
                 case 28:
                 case 29:
-                case zk7.R /* 30 */:
+                case zk7.f90616R /* 30 */:
                 case 31:
                 case 32:
                 case 33:
@@ -2247,24 +4619,24 @@ final class zztv<T> implements zzug<T> {
                 case 50:
                     zzF = zzui.zzF(zzvc.zzf(obj, j), zzvc.zzf(obj2, j));
                     break;
-                case zk7.m0 /* 51 */:
-                case zk7.n0 /* 52 */:
-                case zk7.o0 /* 53 */:
-                case zk7.p0 /* 54 */:
-                case zk7.q0 /* 55 */:
+                case zk7.f90753m0 /* 51 */:
+                case zk7.f90759n0 /* 52 */:
+                case zk7.f90765o0 /* 53 */:
+                case zk7.f90771p0 /* 54 */:
+                case zk7.f90778q0 /* 55 */:
                 case 56:
-                case zk7.s0 /* 57 */:
-                case zk7.t0 /* 58 */:
-                case zk7.u0 /* 59 */:
-                case zk7.v0 /* 60 */:
-                case zk7.w0 /* 61 */:
-                case zk7.x0 /* 62 */:
-                case zk7.y0 /* 63 */:
+                case zk7.f90792s0 /* 57 */:
+                case zk7.f90799t0 /* 58 */:
+                case zk7.f90806u0 /* 59 */:
+                case zk7.f90813v0 /* 60 */:
+                case zk7.f90820w0 /* 61 */:
+                case zk7.f90827x0 /* 62 */:
+                case zk7.f90834y0 /* 63 */:
                 case 64:
                 case 65:
-                case zk7.B0 /* 66 */:
-                case zk7.C0 /* 67 */:
-                case zk7.D0 /* 68 */:
+                case zk7.f90505B0 /* 66 */:
+                case zk7.f90512C0 /* 67 */:
+                case zk7.f90519D0 /* 68 */:
                     long zzr = zzr(i) & 1048575;
                     if (zzvc.zzc(obj, zzr) == zzvc.zzc(obj2, zzr) && zzui.zzF(zzvc.zzf(obj, j), zzvc.zzf(obj2, j))) {
                         continue;

@@ -3,17 +3,17 @@ package androidx.car.app.hardware.common;
 import android.os.IBinder;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.hardware.ICarHardwareResult;
-import androidx.car.app.utils.e;
-import defpackage.e01;
-import defpackage.jp7;
-import defpackage.lh;
-import defpackage.r91;
-import defpackage.uj0;
-import defpackage.wz0;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.Executor;
+import p000.C1019lh;
+import p000.e01;
+import p000.jp7;
+import p000.r91;
+import p000.uj0;
+import p000.wz0;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -36,7 +36,7 @@ public class CarResultStub<T> extends ICarHardwareResult.Stub {
     }
 
     private T convertAndRecast(e01 e01Var) {
-        return (T) e01Var.a();
+        return (T) e01Var.m6056a();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -69,7 +69,7 @@ public class CarResultStub<T> extends ICarHardwareResult.Stub {
 
     @Override // androidx.car.app.hardware.ICarHardwareResult
     public void onCarHardwareResult(int i, boolean z, e01 e01Var, IBinder iBinder) {
-        e.c(IOnDoneCallback.Stub.asInterface(iBinder), "onCarHardwareResult", new lh((Object) this, z, (Object) e01Var, (byte) 3));
+        AbstractC0060e.m1417c(IOnDoneCallback.Stub.asInterface(iBinder), "onCarHardwareResult", new C1019lh((Object) this, z, (Object) e01Var, (byte) 3));
     }
 
     public boolean removeListener(jp7 jp7Var) {
@@ -86,7 +86,7 @@ public class CarResultStub<T> extends ICarHardwareResult.Stub {
         int i = this.mResultType;
         e01 e01Var = this.mBundle;
         r91Var.getClass();
-        e.d("unsubscribeCarHardwareResult", new uj0(r91Var, i, e01Var));
+        AbstractC0060e.m1418d("unsubscribeCarHardwareResult", new uj0(r91Var, i, e01Var));
         return true;
     }
 }

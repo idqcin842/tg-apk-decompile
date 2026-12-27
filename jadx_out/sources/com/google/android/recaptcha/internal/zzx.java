@@ -2,10 +2,10 @@ package com.google.android.recaptcha.internal;
 
 import android.content.ContentResolver;
 import android.os.Build;
-import defpackage.bme;
-import defpackage.cdb;
-import defpackage.ju2;
-import defpackage.ny5;
+import p000.bme;
+import p000.cdb;
+import p000.ju2;
+import p000.ny5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -14,11 +14,11 @@ public final class zzx implements zzar {
 
     public zzx() {
         int i = zzby.zza;
-        this.zza = bme.a(zzw.zza);
+        this.zza = bme.m3023a(zzw.zza);
     }
 
     public static final /* synthetic */ ContentResolver zzb(zzx zzxVar) {
-        return (ContentResolver) ((cdb) zzxVar.zza).a();
+        return (ContentResolver) ((cdb) zzxVar.zza).m3964a();
     }
 
     @Override // com.google.android.recaptcha.internal.zzar

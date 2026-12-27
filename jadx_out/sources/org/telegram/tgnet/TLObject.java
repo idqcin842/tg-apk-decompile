@@ -1,7 +1,7 @@
 package org.telegram.tgnet;
 
-import defpackage.lod;
 import org.telegram.tgnet.Vector;
+import p000.lod;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -67,11 +67,11 @@ public class TLObject {
     }
 
     public static boolean hasFlag(int i, int i2) {
-        return lod.a(i, i2);
+        return lod.m15046a(i, i2);
     }
 
     public static int setFlag(int i, int i2, boolean z) {
-        return lod.b(i, i2, z);
+        return lod.m15047b(i, i2, z);
     }
 
     public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {

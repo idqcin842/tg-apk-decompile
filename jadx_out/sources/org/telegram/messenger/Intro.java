@@ -5,7 +5,8 @@ import android.graphics.Color;
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes2.dex */
 public class Intro {
-    public static void a(int i) {
+    /* renamed from: a */
+    public static void m18016a(int i) {
         setBackgroundColor(Color.red(i) / 255.0f, Color.green(i) / 255.0f, Color.blue(i) / 255.0f, Color.alpha(i) / 255.0f);
     }
 

@@ -2,8 +2,8 @@ package org.telegram.messenger.voip;
 
 import android.content.Intent;
 import android.media.projection.MediaProjection;
-import defpackage.f84;
 import org.webrtc.ScreenCapturerAndroid;
+import p000.f84;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -23,7 +23,7 @@ final class ScreenCapturer extends ScreenCapturerAndroid {
         try {
             super.startCapture(i, i2, i3);
         } catch (Throwable th) {
-            f84.g(th);
+            f84.m7252g(th);
             this.callback.onStop();
         }
     }

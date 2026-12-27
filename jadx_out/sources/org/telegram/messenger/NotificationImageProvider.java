@@ -7,41 +7,51 @@ import android.database.Cursor;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
 import android.text.TextUtils;
-import defpackage.cy0;
-import defpackage.e7c;
-import defpackage.f84;
-import defpackage.nl;
-import defpackage.vk7;
-import defpackage.zk7;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import org.telegram.tgnet.TLObject;
+import p000.AbstractC1097nl;
+import p000.cy0;
+import p000.e7c;
+import p000.f84;
+import p000.vk7;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class NotificationImageProvider extends ContentProvider implements vk7 {
-    public static String d;
-    public static UriMatcher e;
-    public final HashSet a = new HashSet();
-    public final Object b = new Object();
-    public final HashMap c = new HashMap();
+
+    /* renamed from: d */
+    public static String f50137d;
+
+    /* renamed from: e */
+    public static UriMatcher f50138e;
+
+    /* renamed from: a */
+    public final HashSet f50139a = new HashSet();
+
+    /* renamed from: b */
+    public final Object f50140b = new Object();
+
+    /* renamed from: c */
+    public final HashMap f50141c = new HashMap();
 
     @Override // android.content.ContentProvider
     public final int delete(Uri uri, String str, String[] strArr) {
         return 0;
     }
 
-    @Override // defpackage.vk7
+    @Override // p000.vk7
     public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        if (i == zk7.Z1) {
-            synchronized (this.b) {
+        if (i == zk7.f90674Z1) {
+            synchronized (this.f50140b) {
                 String str = (String) objArr[0];
-                if (this.a.remove(str)) {
-                    this.c.remove(str);
-                    this.b.notifyAll();
+                if (this.f50139a.remove(str)) {
+                    this.f50141c.remove(str);
+                    this.f50140b.notifyAll();
                 }
             }
         }
@@ -67,8 +77,8 @@ public class NotificationImageProvider extends ContentProvider implements vk7 {
 
     @Override // android.content.ContentProvider
     public final boolean onCreate() {
-        for (int i = 0; i < e7c.c(); i++) {
-            zk7.f(i).a(this, zk7.Z1);
+        for (int i = 0; i < e7c.m6211c(); i++) {
+            zk7.m32464f(i).m32466a(this, zk7.f90674Z1);
         }
         return true;
     }
@@ -78,18 +88,18 @@ public class NotificationImageProvider extends ContentProvider implements vk7 {
         if (!"r".equals(str)) {
             throw new SecurityException("Can only open files for read");
         }
-        if (e == null) {
+        if (f50138e == null) {
             UriMatcher uriMatcher = new UriMatcher(-1);
-            e = uriMatcher;
-            String str2 = d;
+            f50138e = uriMatcher;
+            String str2 = f50137d;
             if (str2 == null) {
-                a.d();
+                AbstractApplicationC1159a.m18176d();
                 str2 = "org.telegram.messenger.web.notification_image_provider";
-                d = "org.telegram.messenger.web.notification_image_provider";
+                f50137d = "org.telegram.messenger.web.notification_image_provider";
             }
             uriMatcher.addURI(str2, "msg_media_raw/#/*", 1);
         }
-        if (e.match(uri) != 1) {
+        if (f50138e.match(uri) != 1) {
             throw new FileNotFoundException("Invalid URI");
         }
         List<String> pathSegments = uri.getPathSegments();
@@ -98,39 +108,39 @@ public class NotificationImageProvider extends ContentProvider implements vk7 {
         String queryParameter = uri.getQueryParameter("final_path");
         String queryParameter2 = uri.getQueryParameter("fallback");
         File file = new File(queryParameter);
-        a.u();
-        if (nl.J1(Uri.fromFile(file), 0)) {
+        AbstractApplicationC1159a.m18191u();
+        if (AbstractC1097nl.m16632J1(Uri.fromFile(file), 0)) {
             throw new SecurityException("trying to read internal file");
         }
         if (!file.exists()) {
-            Long l = (Long) this.c.get(str3);
+            Long l = (Long) this.f50141c.get(str3);
             long longValue = l != null ? l.longValue() : System.currentTimeMillis();
             if (l == null) {
-                this.c.put(str3, Long.valueOf(longValue));
+                this.f50141c.put(str3, Long.valueOf(longValue));
             }
             while (!file.exists()) {
                 if (System.currentTimeMillis() - longValue >= 3000) {
-                    if (cy0.a) {
-                        f84.l("Waiting for " + str3 + " to download timed out");
+                    if (cy0.f10488a) {
+                        f84.m7256l("Waiting for " + str3 + " to download timed out");
                     }
                     if (TextUtils.isEmpty(queryParameter2)) {
                         throw new FileNotFoundException("Download timed out");
                     }
                     File file2 = new File(queryParameter2);
-                    if (nl.J1(Uri.fromFile(file2), 0)) {
+                    if (AbstractC1097nl.m16632J1(Uri.fromFile(file2), 0)) {
                         throw new SecurityException("trying to read internal file");
                     }
                     return ParcelFileDescriptor.open(file2, TLObject.FLAG_28);
                 }
-                synchronized (this.b) {
-                    this.a.add(str3);
+                synchronized (this.f50140b) {
+                    this.f50139a.add(str3);
                     try {
-                        this.b.wait(1000L);
+                        this.f50140b.wait(1000L);
                     } catch (InterruptedException unused) {
                     }
                 }
             }
-            if (nl.J1(Uri.fromFile(file), 0)) {
+            if (AbstractC1097nl.m16632J1(Uri.fromFile(file), 0)) {
                 throw new SecurityException("trying to read internal file");
             }
         }
@@ -144,8 +154,8 @@ public class NotificationImageProvider extends ContentProvider implements vk7 {
 
     @Override // android.content.ContentProvider
     public final void shutdown() {
-        for (int i = 0; i < e7c.c(); i++) {
-            zk7.f(i).n(this, zk7.Z1);
+        for (int i = 0; i < e7c.m6211c(); i++) {
+            zk7.m32464f(i).m32476n(this, zk7.f90674Z1);
         }
     }
 

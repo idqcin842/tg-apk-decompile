@@ -1,7 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.im4;
-import defpackage.p0d;
+import p000.im4;
+import p000.p0d;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -30,7 +31,7 @@ final class zzvf {
             i3 = i6 << 8;
         } else {
             if (i4 != 2) {
-                im4.i();
+                im4.m11829i();
                 return 0;
             }
             int i7 = bArr[i];
@@ -50,14 +51,67 @@ final class zzvf {
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public static int zzb(java.lang.String r9, byte[] r10, int r11, int r12) {
-        /*
-            Method dump skipped, instructions count: 231
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzvf.zzb(java.lang.String, byte[], int, int):int");
+    public static int zzb(String str, byte[] bArr, int i, int i2) {
+        int i3;
+        int i4;
+        int i5;
+        char charAt;
+        int length = str.length();
+        int i6 = 0;
+        while (true) {
+            i3 = i + i2;
+            if (i6 >= length || (i5 = i6 + i) >= i3 || (charAt = str.charAt(i6)) >= 128) {
+                break;
+            }
+            bArr[i5] = (byte) charAt;
+            i6++;
+        }
+        int i7 = i + i6;
+        while (i6 < length) {
+            char charAt2 = str.charAt(i6);
+            if (charAt2 < 128 && i7 < i3) {
+                bArr[i7] = (byte) charAt2;
+                i7++;
+            } else if (charAt2 < 2048 && i7 <= i3 - 2) {
+                bArr[i7] = (byte) ((charAt2 >>> 6) | 960);
+                bArr[i7 + 1] = (byte) ((charAt2 & '?') | 128);
+                i7 += 2;
+            } else {
+                if ((charAt2 >= 55296 && charAt2 <= 57343) || i7 > i3 - 3) {
+                    if (i7 > i3 - 4) {
+                        if (charAt2 >= 55296 && charAt2 <= 57343 && ((i4 = i6 + 1) == str.length() || !Character.isSurrogatePair(charAt2, str.charAt(i4)))) {
+                            throw new zzve(i6, length);
+                        }
+                        p0d.m21373k(charAt2, i7);
+                        return 0;
+                    }
+                    int i8 = i6 + 1;
+                    if (i8 != str.length()) {
+                        char charAt3 = str.charAt(i8);
+                        if (Character.isSurrogatePair(charAt2, charAt3)) {
+                            int i9 = i7 + 3;
+                            int codePoint = Character.toCodePoint(charAt2, charAt3);
+                            bArr[i7] = (byte) ((codePoint >>> 18) | zk7.f90599O3);
+                            bArr[i7 + 1] = (byte) (((codePoint >>> 12) & 63) | 128);
+                            bArr[i7 + 2] = (byte) (((codePoint >>> 6) & 63) | 128);
+                            i7 += 4;
+                            bArr[i9] = (byte) ((codePoint & 63) | 128);
+                            i6 = i8;
+                        } else {
+                            i6 = i8;
+                        }
+                    }
+                    throw new zzve(i6 - 1, length);
+                }
+                bArr[i7] = (byte) ((charAt2 >>> '\f') | 480);
+                bArr[i7 + 1] = (byte) (((charAt2 >>> 6) & 63) | 128);
+                bArr[i7 + 2] = (byte) ((charAt2 & '?') | 128);
+                i7 += 3;
+            }
+            i6++;
+        }
+        return i7;
     }
 
     public static int zzc(String str) {
@@ -99,7 +153,7 @@ final class zzvf {
         if (i2 >= length) {
             return i2;
         }
-        p0d.g(i2 + 4294967296L);
+        p0d.m21369g(i2 + 4294967296L);
         return 0;
     }
 
@@ -140,7 +194,7 @@ final class zzvf {
             } else {
                 if (b2 < -32) {
                     if (i7 >= i4) {
-                        p0d.l("Protocol message had invalid UTF-8.");
+                        p0d.m21374l("Protocol message had invalid UTF-8.");
                         return null;
                     }
                     i3 = i6 + 1;
@@ -148,7 +202,7 @@ final class zzvf {
                     zzvd.zzc(b2, bArr[i7], cArr, i6);
                 } else if (b2 < -16) {
                     if (i7 >= i4 - 1) {
-                        p0d.l("Protocol message had invalid UTF-8.");
+                        p0d.m21374l("Protocol message had invalid UTF-8.");
                         return null;
                     }
                     i3 = i6 + 1;
@@ -157,7 +211,7 @@ final class zzvf {
                     zzvd.zzb(b2, bArr[i7], bArr[i8], cArr, i6);
                 } else {
                     if (i7 >= i4 - 2) {
-                        p0d.l("Protocol message had invalid UTF-8.");
+                        p0d.m21374l("Protocol message had invalid UTF-8.");
                         return null;
                     }
                     byte b4 = bArr[i7];
@@ -177,86 +231,75 @@ final class zzvf {
     /* JADX WARN: Removed duplicated region for block: B:44:0x0070 A[ORIG_RETURN, RETURN] */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public static boolean zze(byte[] r6, int r7, int r8) {
-        /*
-        L0:
-            if (r7 >= r8) goto L74
-            r0 = r6[r7]
-            if (r0 < 0) goto L9
-            int r7 = r7 + 1
-            goto L0
-        L9:
-            if (r7 >= r8) goto L74
-            int r0 = r7 + 1
-            r1 = r6[r7]
-            if (r1 >= 0) goto L72
-            r2 = -32
-            r3 = -65
-            if (r1 >= r2) goto L24
-            if (r0 >= r8) goto L52
-            r2 = -62
-            if (r1 < r2) goto L70
-            int r7 = r7 + 2
-            r0 = r6[r0]
-            if (r0 <= r3) goto L9
-            goto L70
-        L24:
-            r4 = -16
-            if (r1 >= r4) goto L4a
-            int r4 = r8 + (-1)
-            if (r0 < r4) goto L31
-            int r1 = zza(r6, r0, r8)
-            goto L52
-        L31:
-            int r4 = r7 + 2
-            r0 = r6[r0]
-            if (r0 > r3) goto L70
-            r5 = -96
-            if (r1 != r2) goto L3d
-            if (r0 < r5) goto L70
-        L3d:
-            r2 = -19
-            if (r1 != r2) goto L43
-            if (r0 >= r5) goto L70
-        L43:
-            int r7 = r7 + 3
-            r0 = r6[r4]
-            if (r0 <= r3) goto L9
-            goto L70
-        L4a:
-            int r2 = r8 + (-2)
-            if (r0 < r2) goto L55
-            int r1 = zza(r6, r0, r8)
-        L52:
-            if (r1 == 0) goto L74
-            goto L70
-        L55:
-            int r2 = r7 + 2
-            r0 = r6[r0]
-            if (r0 > r3) goto L70
-            int r1 = r1 << 28
-            int r0 = r0 + 112
-            int r0 = r0 + r1
-            int r0 = r0 >> 30
-            if (r0 != 0) goto L70
-            int r0 = r7 + 3
-            r1 = r6[r2]
-            if (r1 > r3) goto L70
-            int r7 = r7 + 4
-            r0 = r6[r0]
-            if (r0 <= r3) goto L9
-        L70:
-            r6 = 0
-            return r6
-        L72:
-            r7 = r0
-            goto L9
-        L74:
-            r6 = 1
-            return r6
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzvf.zze(byte[], int, int):boolean");
+    public static boolean zze(byte[] bArr, int i, int i2) {
+        while (i < i2) {
+            if (bArr[i] < 0) {
+                while (i < i2) {
+                    int i3 = i + 1;
+                    int i4 = bArr[i];
+                    if (i4 >= 0) {
+                        i = i3;
+                    } else if (i4 < -32) {
+                        if (i3 >= i2) {
+                            return i4 == 0;
+                        }
+                        if (i4 < -62) {
+                            return false;
+                        }
+                        i += 2;
+                        if (bArr[i3] > 65471) {
+                            return false;
+                        }
+                    } else if (i4 < -16) {
+                        if (i3 >= i2 - 1) {
+                            i4 = zza(bArr, i3, i2);
+                            if (i4 == 0) {
+                            }
+                        } else {
+                            int i5 = i + 2;
+                            char c = bArr[i3];
+                            if (c > 65471) {
+                                return false;
+                            }
+                            if (i4 == -32 && c < 65440) {
+                                return false;
+                            }
+                            if (i4 == -19 && c >= 65440) {
+                                return false;
+                            }
+                            i += 3;
+                            if (bArr[i5] > 65471) {
+                                return false;
+                            }
+                        }
+                    } else if (i3 >= i2 - 2) {
+                        i4 = zza(bArr, i3, i2);
+                        if (i4 == 0) {
+                        }
+                    } else {
+                        int i6 = i + 2;
+                        int i7 = bArr[i3];
+                        if (i7 > -65) {
+                            return false;
+                        }
+                        if ((((i7 + zk7.f90814v1) + (i4 << 28)) >> 30) != 0) {
+                            return false;
+                        }
+                        int i8 = i + 3;
+                        if (bArr[i6] > 65471) {
+                            return false;
+                        }
+                        i += 4;
+                        if (bArr[i8] > 65471) {
+                            return false;
+                        }
+                    }
+                }
+                return true;
+            }
+            i++;
+        }
+        return true;
     }
 }

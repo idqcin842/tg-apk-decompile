@@ -1,10 +1,14 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ev2;
-import defpackage.hcb;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
+import android.webkit.WebView;
+import p000.bse;
+import p000.cn2;
+import p000.ev2;
+import p000.fv2;
+import p000.hcb;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -24,23 +28,23 @@ final class zzlv extends hcb implements tn4 {
         this.zzg = zzgrVar;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         return new zzlv(this.zzf, this.zzg, ju2Var);
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzlv) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzlv) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:13:0x00e5, code lost:
     
-        return defpackage.k5c.a;
+        return p000.k5c.f35904a;
      */
     /* JADX WARN: Code restructure failed: missing block: B:15:0x00d0, code lost:
     
-        if (((defpackage.dn2) r10).h(r9) != r6) goto L30;
+        if (((p000.dn2) r10).m6906h(r9) != r6) goto L30;
      */
     /* JADX WARN: Code restructure failed: missing block: B:18:0x00b3, code lost:
     
@@ -64,16 +68,85 @@ final class zzlv extends hcb implements tn4 {
     
         if (r10.zzc(r0, r9) == r6) goto L34;
      */
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r10) {
-        /*
-            Method dump skipped, instructions count: 231
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzlv.invokeSuspend(java.lang.Object):java.lang.Object");
+    public final Object invokeSuspend(Object obj) {
+        zzly zzlyVar;
+        zzxn zzxnVar;
+        zzdo zzdoVar;
+        zzxn zzxnVar2;
+        zzxn zzxnVar3;
+        zzly zzlyVar2;
+        zzmf zzmfVar;
+        zzmf zzmfVar2;
+        zzgr zzgrVar;
+        zzxn zzxnVar4;
+        int i = this.zze;
+        fv2 fv2Var = fv2.f19799a;
+        if (i == 0) {
+            bse.m3238b(obj);
+            zzlyVar = this.zzf;
+            zzxnVar = zzlyVar.zze;
+            if (zzxnVar == null) {
+                zzxnVar = null;
+            }
+            zzxnVar2 = zzlyVar.zze;
+            if (zzxnVar2 == null) {
+                zzxnVar2 = null;
+            }
+            zzdoVar = new zzdo(zzxnVar2.zzf());
+            this.zza = zzlyVar;
+            this.zzb = zzlyVar;
+            this.zzc = zzxnVar;
+            this.zzd = zzdoVar;
+            this.zze = 1;
+            Object zzv = zzlyVar.zzv(this);
+            if (zzv != fv2Var) {
+                zzxnVar3 = zzxnVar;
+                obj = zzv;
+                zzlyVar2 = zzlyVar;
+            }
+            return fv2Var;
+        }
+        if (i == 1) {
+            zzdoVar = (zzdo) this.zzd;
+            zzxnVar3 = (zzxn) this.zzc;
+            zzlyVar = (zzly) this.zzb;
+            zzlyVar2 = (zzly) this.zza;
+            bse.m3238b(obj);
+        } else if (i != 2) {
+            bse.m3238b(obj);
+            if (i != 3) {
+            }
+            zzly zzlyVar3 = this.zzf;
+            new Integer(zzlyVar3.zzz().hashCode());
+            cn2 zzz = zzlyVar3.zzz();
+            this.zze = 4;
+        } else {
+            zzgrVar = (zzgr) this.zza;
+            bse.m3238b(obj);
+            this.zza = null;
+            this.zze = 3;
+        }
+        zzlyVar2.zzb = zzlyVar.zzB(zzxnVar3, zzdoVar, (WebView) obj);
+        zzly zzlyVar4 = this.zzf;
+        new Integer(zzlyVar4.zzz().hashCode());
+        zzmfVar = zzlyVar4.zzg;
+        zzmfVar.zzd();
+        zzmfVar2 = zzlyVar4.zzg;
+        zzmfVar2.zze();
+        zzgrVar = this.zzg;
+        zzxnVar4 = zzlyVar4.zze;
+        if (zzxnVar4 == null) {
+            zzxnVar4 = null;
+        }
+        this.zza = zzgrVar;
+        this.zzb = null;
+        this.zzc = null;
+        this.zzd = null;
+        this.zze = 2;
+        obj = new zzhg(new zzlh(zzlyVar4, zzxnVar4, null));
     }
 }

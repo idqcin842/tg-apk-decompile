@@ -2,41 +2,52 @@ package android.support.v4.media.session;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.bh5;
-import defpackage.eac;
-import defpackage.jt6;
+import p000.bh5;
+import p000.eac;
+import p000.jt6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public final class MediaSessionCompat$Token implements Parcelable {
     public static final Parcelable.Creator<MediaSessionCompat$Token> CREATOR = new jt6(3);
-    public final Parcelable b;
-    public bh5 c;
-    public final Object a = new Object();
-    public eac d = null;
 
-    public MediaSessionCompat$Token(Parcelable parcelable, d dVar) {
-        this.b = parcelable;
-        this.c = dVar;
+    /* renamed from: b */
+    public final Parcelable f2477b;
+
+    /* renamed from: c */
+    public bh5 f2478c;
+
+    /* renamed from: a */
+    public final Object f2476a = new Object();
+
+    /* renamed from: d */
+    public eac f2479d = null;
+
+    public MediaSessionCompat$Token(Parcelable parcelable, BinderC0029d binderC0029d) {
+        this.f2477b = parcelable;
+        this.f2478c = binderC0029d;
     }
 
-    public final bh5 a() {
+    /* renamed from: a */
+    public final bh5 m1296a() {
         bh5 bh5Var;
-        synchronized (this.a) {
-            bh5Var = this.c;
+        synchronized (this.f2476a) {
+            bh5Var = this.f2478c;
         }
         return bh5Var;
     }
 
-    public final void b(bh5 bh5Var) {
-        synchronized (this.a) {
-            this.c = bh5Var;
+    /* renamed from: b */
+    public final void m1297b(bh5 bh5Var) {
+        synchronized (this.f2476a) {
+            this.f2478c = bh5Var;
         }
     }
 
-    public final void c(eac eacVar) {
-        synchronized (this.a) {
-            this.d = eacVar;
+    /* renamed from: c */
+    public final void m1298c(eac eacVar) {
+        synchronized (this.f2476a) {
+            this.f2479d = eacVar;
         }
     }
 
@@ -52,8 +63,8 @@ public final class MediaSessionCompat$Token implements Parcelable {
         if (!(obj instanceof MediaSessionCompat$Token)) {
             return false;
         }
-        Parcelable parcelable = ((MediaSessionCompat$Token) obj).b;
-        Parcelable parcelable2 = this.b;
+        Parcelable parcelable = ((MediaSessionCompat$Token) obj).f2477b;
+        Parcelable parcelable2 = this.f2477b;
         if (parcelable2 == null) {
             return parcelable == null;
         }
@@ -64,7 +75,7 @@ public final class MediaSessionCompat$Token implements Parcelable {
     }
 
     public final int hashCode() {
-        Parcelable parcelable = this.b;
+        Parcelable parcelable = this.f2477b;
         if (parcelable == null) {
             return 0;
         }
@@ -73,6 +84,6 @@ public final class MediaSessionCompat$Token implements Parcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeParcelable(this.b, i);
+        parcel.writeParcelable(this.f2477b, i);
     }
 }

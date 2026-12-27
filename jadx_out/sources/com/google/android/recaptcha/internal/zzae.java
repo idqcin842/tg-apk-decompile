@@ -1,11 +1,13 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ev2;
-import defpackage.hcb;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
 import java.util.List;
+import p000.bse;
+import p000.ev2;
+import p000.fv2;
+import p000.hcb;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -26,14 +28,14 @@ final class zzae extends hcb implements tn4 {
         this.zzf = list;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         return new zzae(this.zzc, this.zzd, this.zze, this.zzf, ju2Var);
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzae) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzae) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:10:0x0034, code lost:
@@ -48,52 +50,33 @@ final class zzae extends hcb implements tn4 {
     
         if (r5 != r2) goto L9;
      */
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r5) {
-        /*
-            r4 = this;
-            int r0 = r4.zzb
-            r1 = 1
-            fv2 r2 = defpackage.fv2.a
-            if (r0 == 0) goto L15
-            if (r0 == r1) goto Ld
-            defpackage.bse.b(r5)
-            goto L36
-        Ld:
-            java.lang.Object r0 = r4.zza
-            com.google.android.recaptcha.internal.zzhk r0 = (com.google.android.recaptcha.internal.zzhk) r0
-            defpackage.bse.b(r5)
-            goto L28
-        L15:
-            defpackage.bse.b(r5)
-            com.google.android.recaptcha.internal.zzhk r0 = r4.zzc
-            com.google.android.recaptcha.internal.zzar r5 = r4.zzd
-            java.lang.String r3 = r4.zze
-            r4.zza = r0
-            r4.zzb = r1
-            java.lang.Object r5 = r5.zzc(r3, r4)
-            if (r5 == r2) goto L40
-        L28:
-            com.google.android.recaptcha.internal.zzhg r5 = (com.google.android.recaptcha.internal.zzhg) r5
-            r1 = 0
-            r4.zza = r1
-            r1 = 2
-            r4.zzb = r1
-            java.lang.Object r5 = r5.zza(r0, r4)
-            if (r5 == r2) goto L40
-        L36:
-            java.util.List r4 = r4.zzf
-            com.google.android.recaptcha.internal.zzat r5 = (com.google.android.recaptcha.internal.zzat) r5
-            r4.add(r5)
-            k5c r4 = defpackage.k5c.a
-            return r4
-        L40:
-            return r2
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzae.invokeSuspend(java.lang.Object):java.lang.Object");
+    public final Object invokeSuspend(Object obj) {
+        zzhk zzhkVar;
+        int i = this.zzb;
+        fv2 fv2Var = fv2.f19799a;
+        if (i == 0) {
+            bse.m3238b(obj);
+            zzhkVar = this.zzc;
+            zzar zzarVar = this.zzd;
+            String str = this.zze;
+            this.zza = zzhkVar;
+            this.zzb = 1;
+            obj = zzarVar.zzc(str, this);
+        } else {
+            if (i != 1) {
+                bse.m3238b(obj);
+                this.zzf.add((zzat) obj);
+                return k5c.f35904a;
+            }
+            zzhkVar = (zzhk) this.zza;
+            bse.m3238b(obj);
+        }
+        this.zza = null;
+        this.zzb = 2;
+        obj = ((zzhg) obj).zza(zzhkVar, this);
     }
 }

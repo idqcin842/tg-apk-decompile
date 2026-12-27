@@ -3,11 +3,12 @@ package androidx.car.app.model;
 import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.ISearchCallback;
-import defpackage.fu9;
-import defpackage.ht9;
-import defpackage.pp7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.fu9;
+import p000.ht9;
+import p000.pp7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -34,12 +35,12 @@ public class SearchCallbackDelegateImpl implements ht9 {
 
         @Override // androidx.car.app.model.ISearchCallback
         public void onSearchSubmitted(String str, IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onSearchSubmitted", new f(this, str, (byte) 0));
+            AbstractC0060e.m1417c(iOnDoneCallback, "onSearchSubmitted", new C0052f(this, str, (byte) 0));
         }
 
         @Override // androidx.car.app.model.ISearchCallback
         public void onSearchTextChanged(String str, IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onSearchTextChanged", new f(this, str, (byte) 1));
+            AbstractC0060e.m1417c(iOnDoneCallback, "onSearchTextChanged", new C0052f(this, str, (byte) 1));
         }
     }
 
@@ -55,9 +56,9 @@ public class SearchCallbackDelegateImpl implements ht9 {
         try {
             ISearchCallback iSearchCallback = this.mStubCallback;
             Objects.requireNonNull(iSearchCallback);
-            iSearchCallback.onSearchSubmitted(str, androidx.car.app.utils.e.a());
+            iSearchCallback.onSearchSubmitted(str, AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 
@@ -65,9 +66,9 @@ public class SearchCallbackDelegateImpl implements ht9 {
         try {
             ISearchCallback iSearchCallback = this.mStubCallback;
             Objects.requireNonNull(iSearchCallback);
-            iSearchCallback.onSearchTextChanged(str, androidx.car.app.utils.e.a());
+            iSearchCallback.onSearchTextChanged(str, AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

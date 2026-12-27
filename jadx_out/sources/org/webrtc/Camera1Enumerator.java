@@ -2,13 +2,13 @@ package org.webrtc;
 
 import android.hardware.Camera;
 import android.os.SystemClock;
-import defpackage.ix5;
-import defpackage.pw;
-import defpackage.ug9;
 import java.util.ArrayList;
 import java.util.List;
 import org.webrtc.CameraEnumerationAndroid;
 import org.webrtc.CameraVideoCapturer;
+import p000.AbstractC1442pw;
+import p000.ix5;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -39,12 +39,12 @@ public class Camera1Enumerator implements CameraEnumerator {
 
     private static List<CameraEnumerationAndroid.CaptureFormat> enumerateFormats(int i) {
         int i2;
-        Logging.d(TAG, "Get supported formats for camera index " + i + ".");
+        Logging.m20926d(TAG, "Get supported formats for camera index " + i + ".");
         long elapsedRealtime = SystemClock.elapsedRealtime();
         Camera camera = null;
         try {
             try {
-                Logging.d(TAG, "Opening camera with index " + i);
+                Logging.m20926d(TAG, "Opening camera with index " + i);
                 camera = Camera.open(i);
                 Camera.Parameters parameters = camera.getParameters();
                 camera.release();
@@ -63,16 +63,16 @@ public class Camera1Enumerator implements CameraEnumerator {
                         arrayList.add(new CameraEnumerationAndroid.CaptureFormat(size.width, size.height, i3, i2));
                     }
                 } catch (Exception e) {
-                    Logging.e(TAG, "getSupportedFormats() failed on camera index " + i, e);
+                    Logging.m20928e(TAG, "getSupportedFormats() failed on camera index " + i, e);
                 }
                 long elapsedRealtime2 = SystemClock.elapsedRealtime();
-                StringBuilder l = ug9.l(i, "Get supported formats for camera index ", " done. Time spent: ");
-                l.append(elapsedRealtime2 - elapsedRealtime);
-                l.append(" ms.");
-                Logging.d(TAG, l.toString());
+                StringBuilder m26552l = ug9.m26552l(i, "Get supported formats for camera index ", " done. Time spent: ");
+                m26552l.append(elapsedRealtime2 - elapsedRealtime);
+                m26552l.append(" ms.");
+                Logging.m20926d(TAG, m26552l.toString());
                 return arrayList;
             } catch (RuntimeException e2) {
-                Logging.e(TAG, "Open camera failed on camera index " + i, e2);
+                Logging.m20928e(TAG, "Open camera failed on camera index " + i, e2);
                 ArrayList arrayList2 = new ArrayList();
                 if (camera != null) {
                     camera.release();
@@ -88,13 +88,13 @@ public class Camera1Enumerator implements CameraEnumerator {
     }
 
     public static int getCameraIndex(String str) {
-        Logging.d(TAG, "getCameraIndex: " + str);
+        Logging.m20926d(TAG, "getCameraIndex: " + str);
         for (int i = 0; i < Camera.getNumberOfCameras(); i++) {
             if (str.equals(getDeviceName(i))) {
                 return i;
             }
         }
-        ix5.k(pw.k("No such camera: ", str));
+        ix5.m12226k(AbstractC1442pw.m22208k("No such camera: ", str));
         return 0;
     }
 
@@ -104,7 +104,7 @@ public class Camera1Enumerator implements CameraEnumerator {
             Camera.getCameraInfo(i, cameraInfo);
             return cameraInfo;
         } catch (Exception e) {
-            Logging.e(TAG, "getCameraInfo failed on index " + i, e);
+            Logging.m20928e(TAG, "getCameraInfo failed on index " + i, e);
             return null;
         }
     }
@@ -143,9 +143,9 @@ public class Camera1Enumerator implements CameraEnumerator {
             String deviceName = getDeviceName(i);
             if (deviceName != null) {
                 arrayList.add(deviceName);
-                Logging.d(TAG, "Index: " + i + ". " + deviceName);
+                Logging.m20926d(TAG, "Index: " + i + ". " + deviceName);
             } else {
-                Logging.e(TAG, "Index: " + i + ". Failed to query camera name.");
+                Logging.m20927e(TAG, "Index: " + i + ". Failed to query camera name.");
             }
         }
         return (String[]) arrayList.toArray(new String[arrayList.size()]);

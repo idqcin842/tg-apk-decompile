@@ -1,12 +1,12 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.cj2;
-import defpackage.dj2;
-import defpackage.v9b;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
+import p000.cj2;
+import p000.dj2;
+import p000.v9b;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -20,19 +20,19 @@ public final class zziq {
         List list;
         str.getClass();
         String valueOf = String.valueOf(new char[]{'.'}[0]);
-        int b = v9b.b(0, str, valueOf, false);
-        if (b != -1) {
+        int m27385b = v9b.m27385b(0, str, valueOf, false);
+        if (m27385b != -1) {
             ArrayList arrayList = new ArrayList(10);
             int i = 0;
             do {
-                arrayList.add(str.subSequence(i, b).toString());
-                i = valueOf.length() + b;
-                b = v9b.b(i, str, valueOf, false);
-            } while (b != -1);
+                arrayList.add(str.subSequence(i, m27385b).toString());
+                i = valueOf.length() + m27385b;
+                m27385b = v9b.m27385b(i, str, valueOf, false);
+            } while (m27385b != -1);
             arrayList.add(str.subSequence(i, str.length()).toString());
             list = arrayList;
         } else {
-            list = dj2.a(str.toString());
+            list = dj2.m5720a(str.toString());
         }
         Iterator it = list.iterator();
         String str2 = "";
@@ -47,8 +47,8 @@ public final class zziq {
     }
 
     public final void zza(zzxg zzxgVar) {
-        this.zza = cj2.m(zzxgVar.zzf().zzi());
-        this.zzb = cj2.m(zzxgVar.zzg().zzi());
+        this.zza = cj2.m4175m(zzxgVar.zzf().zzi());
+        this.zzb = cj2.m4175m(zzxgVar.zzg().zzi());
     }
 
     public final boolean zzb(String str) {

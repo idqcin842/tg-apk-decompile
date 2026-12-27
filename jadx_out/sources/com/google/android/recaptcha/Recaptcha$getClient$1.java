@@ -1,10 +1,10 @@
 package com.google.android.recaptcha;
 
-import defpackage.fv2;
-import defpackage.ib9;
-import defpackage.ju2;
-import defpackage.ku2;
 import org.telegram.tgnet.TLObject;
+import p000.fv2;
+import p000.ib9;
+import p000.ju2;
+import p000.ku2;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -19,11 +19,11 @@ final class Recaptcha$getClient$1 extends ku2 {
         this.zzb = recaptcha;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final Object invokeSuspend(Object obj) {
         this.zza = obj;
         this.zzc |= TLObject.FLAG_31;
-        Object m5getClientBWLJW6A = this.zzb.m5getClientBWLJW6A(null, null, 0L, this);
-        return m5getClientBWLJW6A == fv2.a ? m5getClientBWLJW6A : new ib9(m5getClientBWLJW6A);
+        Object m32728getClientBWLJW6A = this.zzb.m32728getClientBWLJW6A(null, null, 0L, this);
+        return m32728getClientBWLJW6A == fv2.f19799a ? m32728getClientBWLJW6A : new ib9(m32728getClientBWLJW6A);
     }
 }

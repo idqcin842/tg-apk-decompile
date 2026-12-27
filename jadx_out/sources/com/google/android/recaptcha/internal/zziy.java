@@ -1,7 +1,7 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bme;
-import defpackage.p0d;
+import p000.bme;
+import p000.p0d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -16,24 +16,24 @@ public final class zziy {
             if (cls != null) {
                 return cls;
             }
-            p0d.d(4, 6, null);
+            p0d.m21366d(4, 6, null);
             return null;
         }
         if (!(obj instanceof String)) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return null;
         }
         try {
             String str = (String) obj;
             Class<?> cls2 = Class.forName(str);
             int i = zzby.zza;
-            if (((zziq) bme.a(zzix.zza).a()).zzb(str)) {
+            if (((zziq) bme.m3023a(zzix.zza).m3964a()).zzb(str)) {
                 return cls2;
             }
-            p0d.d(6, 47, null);
+            p0d.m21366d(6, 47, null);
             return null;
         } catch (Exception e) {
-            p0d.d(6, 8, e);
+            p0d.m21366d(6, 8, e);
             return null;
         }
     }

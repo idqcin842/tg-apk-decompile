@@ -3,10 +3,10 @@ package androidx.car.app.messaging.model;
 import android.net.Uri;
 import android.os.Bundle;
 import androidx.car.app.model.CarText;
-import defpackage.r48;
-import defpackage.rqe;
-import defpackage.u91;
-import j$.util.Objects;
+import p000.r48;
+import p000.rqe;
+import p000.u91;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -35,7 +35,7 @@ public class CarMessage {
             return false;
         }
         CarMessage carMessage = (CarMessage) obj;
-        return rqe.a(getSender(), carMessage.getSender()) && Objects.equals(this.mBody, carMessage.mBody) && this.mReceivedTimeEpochMillis == carMessage.mReceivedTimeEpochMillis && this.mIsRead == carMessage.mIsRead;
+        return rqe.m23818a(getSender(), carMessage.getSender()) && Objects.equals(this.mBody, carMessage.mBody) && this.mReceivedTimeEpochMillis == carMessage.mReceivedTimeEpochMillis && this.mIsRead == carMessage.mIsRead;
     }
 
     public CarText getBody() {
@@ -59,11 +59,11 @@ public class CarMessage {
         if (bundle == null) {
             return null;
         }
-        return r48.a(bundle);
+        return r48.m23303a(bundle);
     }
 
     public int hashCode() {
-        return Objects.hash(Integer.valueOf(rqe.b(getSender())), this.mBody, Long.valueOf(this.mReceivedTimeEpochMillis), Boolean.valueOf(this.mIsRead));
+        return Objects.hash(Integer.valueOf(rqe.m23819b(getSender())), this.mBody, Long.valueOf(this.mReceivedTimeEpochMillis), Boolean.valueOf(this.mIsRead));
     }
 
     public boolean isRead() {

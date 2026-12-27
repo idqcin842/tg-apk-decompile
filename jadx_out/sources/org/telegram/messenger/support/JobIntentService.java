@@ -13,12 +13,12 @@ import android.os.AsyncTask;
 import android.os.Build;
 import android.os.IBinder;
 import android.os.PowerManager;
-import defpackage.f84;
-import defpackage.ix5;
-import defpackage.rwc;
-import defpackage.ug9;
 import java.util.ArrayList;
 import java.util.HashMap;
+import p000.f84;
+import p000.ix5;
+import p000.rwc;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -100,7 +100,7 @@ public abstract class JobIntentService extends Service {
                         this.mRunWakeLock.acquire(120000L);
                         this.mLaunchWakeLock.release();
                     } catch (Throwable th) {
-                        f84.g(th);
+                        f84.m7252g(th);
                         this.mServiceProcessing = JobIntentService.DEBUG;
                     }
                 }
@@ -250,7 +250,7 @@ public abstract class JobIntentService extends Service {
 
     public static void enqueueWork(Context context, ComponentName componentName, int i, Intent intent) {
         if (intent == null) {
-            ix5.k("work must not be null");
+            ix5.m12226k("work must not be null");
             return;
         }
         synchronized (sLock) {
@@ -271,7 +271,7 @@ public abstract class JobIntentService extends Service {
             compatWorkEnqueuer = new CompatWorkEnqueuer(context, componentName);
         } else {
             if (!z) {
-                ix5.k("Can't be here without a job id");
+                ix5.m12226k("Can't be here without a job id");
                 return null;
             }
             compatWorkEnqueuer = new JobWorkEnqueuer(context, componentName, i);
@@ -443,7 +443,7 @@ public abstract class JobIntentService extends Service {
                 if (this.mJobId == i) {
                     return;
                 }
-                rwc.b(this.mJobId, ug9.l(i, "Given job ID ", " is different than previous "));
+                rwc.m23951b(this.mJobId, ug9.m26552l(i, "Given job ID ", " is different than previous "));
             }
         }
 

@@ -5,8 +5,9 @@ import android.content.ContentValues;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
-import defpackage.pw;
 import java.io.FileNotFoundException;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import p000.AbstractC1442pw;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -34,9 +35,9 @@ public class CallNotificationSoundProvider extends ContentProvider {
     @Override // android.content.ContentProvider
     public ParcelFileDescriptor openFile(Uri uri, String str) {
         if (!"r".equals(str)) {
-            throw new SecurityException(pw.k("Unexpected file mode ", str));
+            throw new SecurityException(AbstractC1442pw.m22208k("Unexpected file mode ", str));
         }
-        if (org.telegram.messenger.a.b == null) {
+        if (AbstractApplicationC1159a.f50188b == null) {
             throw new FileNotFoundException("Unexpected application state");
         }
         try {

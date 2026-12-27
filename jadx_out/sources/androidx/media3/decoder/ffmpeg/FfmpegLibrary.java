@@ -1,21 +1,28 @@
 package androidx.media3.decoder.ffmpeg;
 
-import defpackage.dp6;
-import defpackage.pbd;
+import p000.dp6;
+import p000.pbd;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public final class FfmpegLibrary {
-    public static String a;
-    public static int b;
-    public static String c;
+
+    /* renamed from: a */
+    public static String f2934a;
+
+    /* renamed from: b */
+    public static int f2935b;
+
+    /* renamed from: c */
+    public static String f2936c;
 
     static {
-        dp6.a("media3.decoder.ffmpeg");
-        b = -1;
+        dp6.m5855a("media3.decoder.ffmpeg");
+        f2935b = -1;
     }
 
-    public static String a(String str) {
+    /* renamed from: a */
+    public static String m1508a(String str) {
         str.getClass();
         switch (str) {
             case "audio/eac3-joc":
@@ -27,12 +34,12 @@ public final class FfmpegLibrary {
             case "video/3gpp":
                 return "h263";
             case "video/av01":
-                String str2 = c;
+                String str2 = f2936c;
                 if (str2 != null) {
                     return str2;
                 }
                 String ffmpegGetAv1DecoderName = ffmpegGetAv1DecoderName();
-                c = ffmpegGetAv1DecoderName;
+                f2936c = ffmpegGetAv1DecoderName;
                 return ffmpegGetAv1DecoderName;
             case "video/divx":
             case "video/mp4v-es":
@@ -98,35 +105,38 @@ public final class FfmpegLibrary {
         }
     }
 
-    public static int b() {
-        int i = b;
+    /* renamed from: b */
+    public static int m1509b() {
+        int i = f2935b;
         if (i != -1) {
             return i;
         }
         int ffmpegGetInputBufferPaddingSize = ffmpegGetInputBufferPaddingSize();
-        b = ffmpegGetInputBufferPaddingSize;
+        f2935b = ffmpegGetInputBufferPaddingSize;
         return ffmpegGetInputBufferPaddingSize;
     }
 
-    public static String c() {
-        String str = a;
+    /* renamed from: c */
+    public static String m1510c() {
+        String str = f2934a;
         if (str != null) {
             return str;
         }
         String ffmpegGetVersion = ffmpegGetVersion();
-        a = ffmpegGetVersion;
+        f2934a = ffmpegGetVersion;
         return ffmpegGetVersion;
     }
 
-    public static boolean d(String str) {
-        String a2;
-        if (str == null || (a2 = a(str)) == null) {
+    /* renamed from: d */
+    public static boolean m1511d(String str) {
+        String m1508a;
+        if (str == null || (m1508a = m1508a(str)) == null) {
             return false;
         }
-        if (ffmpegHasDecoder(a2)) {
+        if (ffmpegHasDecoder(m1508a)) {
             return true;
         }
-        pbd.f("FfmpegLibrary", "No " + a2 + " decoder available. Check the FFmpeg build configuration.");
+        pbd.m21635f("FfmpegLibrary", "No " + m1508a + " decoder available. Check the FFmpeg build configuration.");
         return false;
     }
 

@@ -1,11 +1,13 @@
 package org.webrtc;
 
-import defpackage.pw;
+import p000.AbstractC1442pw;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
 public class StatsReport {
-    public final String id;
+
+    /* renamed from: id */
+    public final String f55099id;
     public final double timestamp;
     public final String type;
     public final Value[] values;
@@ -24,12 +26,12 @@ public class StatsReport {
             StringBuilder sb = new StringBuilder("[");
             sb.append(this.name);
             sb.append(": ");
-            return pw.m(sb, this.value, "]");
+            return AbstractC1442pw.m22210m(sb, this.value, "]");
         }
     }
 
     public StatsReport(String str, String str2, double d, Value[] valueArr) {
-        this.id = str;
+        this.f55099id = str;
         this.type = str2;
         this.timestamp = d;
         this.values = valueArr;
@@ -37,7 +39,7 @@ public class StatsReport {
 
     public String toString() {
         StringBuilder sb = new StringBuilder("id: ");
-        sb.append(this.id);
+        sb.append(this.f55099id);
         sb.append(", type: ");
         sb.append(this.type);
         sb.append(", timestamp: ");

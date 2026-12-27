@@ -1,7 +1,7 @@
 package org.webrtc;
 
-import defpackage.wdb;
 import java.util.concurrent.atomic.AtomicInteger;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -18,7 +18,7 @@ class RefCountDelegate implements RefCounted {
         Runnable runnable;
         int decrementAndGet = this.refCount.decrementAndGet();
         if (decrementAndGet < 0) {
-            wdb.b("release() called on an object with refcount < 1");
+            wdb.m29485b("release() called on an object with refcount < 1");
         } else {
             if (decrementAndGet != 0 || (runnable = this.releaseCallback) == null) {
                 return;
@@ -32,7 +32,7 @@ class RefCountDelegate implements RefCounted {
         if (this.refCount.incrementAndGet() >= 2) {
             return;
         }
-        wdb.b("retain() called on an object with refcount < 1");
+        wdb.m29485b("retain() called on an object with refcount < 1");
     }
 
     public boolean safeRetain() {

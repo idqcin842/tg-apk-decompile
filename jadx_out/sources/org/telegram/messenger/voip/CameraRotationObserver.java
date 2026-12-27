@@ -1,10 +1,11 @@
 package org.telegram.messenger.voip;
 
 import android.view.WindowManager;
-import defpackage.b66;
-import defpackage.zk7;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.webrtc.CapturerObserver;
 import org.webrtc.VideoFrame;
+import p000.b66;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -19,17 +20,17 @@ final class CameraRotationObserver implements CapturerObserver {
     }
 
     private static int getDisplayRotation() {
-        int rotation = ((WindowManager) org.telegram.messenger.a.b.getSystemService("window")).getDefaultDisplay().getRotation();
+        int rotation = ((WindowManager) AbstractApplicationC1159a.f50188b.getSystemService("window")).getDefaultDisplay().getRotation();
         if (rotation == 1) {
             return 90;
         }
         if (rotation == 2) {
-            return zk7.I2;
+            return zk7.f90556I2;
         }
         if (rotation != 3) {
             return 0;
         }
-        return zk7.s4;
+        return zk7.f90796s4;
     }
 
     @Override // org.webrtc.CapturerObserver
@@ -68,7 +69,7 @@ final class CameraRotationObserver implements CapturerObserver {
             displayRotation = (360 - displayRotation) % 360;
         }
         synchronized (this) {
-            orientation = (b66.N != null || (orientationHelper = this.orientationHelper) == null) ? 0 : orientationHelper.getOrientation();
+            orientation = (b66.f4682N != null || (orientationHelper = this.orientationHelper) == null) ? 0 : orientationHelper.getOrientation();
         }
         OrientationHelper.cameraOrientation = orientation;
         if (z) {

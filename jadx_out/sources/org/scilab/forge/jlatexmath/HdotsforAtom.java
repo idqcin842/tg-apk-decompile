@@ -18,9 +18,9 @@ public class HdotsforAtom extends MulticolumnAtom {
         HorizontalBox horizontalBox = new HorizontalBox(strutBox);
         horizontalBox.add(ldotp.createBox(teXEnvironment));
         horizontalBox.add(strutBox);
-        if (this.w != 0.0f) {
+        if (this.f49783w != 0.0f) {
             float width = horizontalBox.getWidth();
-            float f = this.w;
+            float f = this.f49783w;
             if (width <= 0.0f || Float.isInfinite(width) || Float.isNaN(width) || f > 65536.0f) {
                 f = 0.0f;
             }

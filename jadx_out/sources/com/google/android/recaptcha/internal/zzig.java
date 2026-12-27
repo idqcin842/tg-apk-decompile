@@ -2,13 +2,13 @@ package com.google.android.recaptcha.internal;
 
 import android.net.Uri;
 import android.text.TextUtils;
-import defpackage.dj2;
-import defpackage.ej2;
-import defpackage.v9b;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
+import p000.dj2;
+import p000.ej2;
+import p000.v9b;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -16,7 +16,7 @@ public final class zzig {
     private final List zza;
 
     public zzig(boolean z) {
-        this.zza = zzf(dj2.b("www.recaptcha.net", "www.gstatic.com/recaptcha", "www.gstatic.cn/recaptcha"));
+        this.zza = zzf(dj2.m5721b("www.recaptcha.net", "www.gstatic.com/recaptcha", "www.gstatic.cn/recaptcha"));
     }
 
     public static final boolean zzc(Uri uri) {
@@ -30,7 +30,7 @@ public final class zzig {
         }
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            if (v9b.f(str, (String) it.next())) {
+            if (v9b.m27389f(str, (String) it.next())) {
                 return true;
             }
         }
@@ -43,7 +43,7 @@ public final class zzig {
 
     private static final List zzf(List list) {
         List list2 = list;
-        ArrayList arrayList = new ArrayList(ej2.c(list2));
+        ArrayList arrayList = new ArrayList(ej2.m6618c(list2));
         Iterator it = list2.iterator();
         while (it.hasNext()) {
             arrayList.add("https://" + ((String) it.next()) + "/");

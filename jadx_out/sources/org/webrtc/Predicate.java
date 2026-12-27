@@ -5,27 +5,28 @@ package org.webrtc;
 public interface Predicate<T> {
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.Predicate$1, reason: invalid class name */
-    class AnonymousClass1 implements Predicate {
+    /* renamed from: org.webrtc.Predicate$1 */
+    class C13681 implements Predicate {
         final /* synthetic */ Predicate val$other;
 
-        public AnonymousClass1(Predicate predicate) {
+        public C13681(Predicate predicate) {
             this.val$other = predicate;
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate and(Predicate predicate) {
-            return new AnonymousClass2(predicate);
+            return new C13692(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate negate() {
-            return new AnonymousClass3();
+            return new C13703();
         }
 
         @Override // org.webrtc.Predicate
-        public final Predicate or(Predicate predicate) {
-            return new AnonymousClass1(predicate);
+        /* renamed from: or */
+        public final Predicate mo20921or(Predicate predicate) {
+            return new C13681(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -35,27 +36,28 @@ public interface Predicate<T> {
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.Predicate$2, reason: invalid class name */
-    class AnonymousClass2 implements Predicate {
+    /* renamed from: org.webrtc.Predicate$2 */
+    class C13692 implements Predicate {
         final /* synthetic */ Predicate val$other;
 
-        public AnonymousClass2(Predicate predicate) {
+        public C13692(Predicate predicate) {
             this.val$other = predicate;
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate and(Predicate predicate) {
-            return new AnonymousClass2(predicate);
+            return new C13692(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate negate() {
-            return new AnonymousClass3();
+            return new C13703();
         }
 
         @Override // org.webrtc.Predicate
-        public final Predicate or(Predicate predicate) {
-            return new AnonymousClass1(predicate);
+        /* renamed from: or */
+        public final Predicate mo20921or(Predicate predicate) {
+            return new C13681(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -65,24 +67,25 @@ public interface Predicate<T> {
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.Predicate$3, reason: invalid class name */
-    class AnonymousClass3 implements Predicate {
-        public AnonymousClass3() {
+    /* renamed from: org.webrtc.Predicate$3 */
+    class C13703 implements Predicate {
+        public C13703() {
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate and(Predicate predicate) {
-            return new AnonymousClass2(predicate);
+            return new C13692(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate negate() {
-            return new AnonymousClass3();
+            return new C13703();
         }
 
         @Override // org.webrtc.Predicate
-        public final Predicate or(Predicate predicate) {
-            return new AnonymousClass1(predicate);
+        /* renamed from: or */
+        public final Predicate mo20921or(Predicate predicate) {
+            return new C13681(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -95,7 +98,8 @@ public interface Predicate<T> {
 
     Predicate<T> negate();
 
-    Predicate<T> or(Predicate<? super T> predicate);
+    /* renamed from: or */
+    Predicate<T> mo20921or(Predicate<? super T> predicate);
 
     boolean test(T t);
 }

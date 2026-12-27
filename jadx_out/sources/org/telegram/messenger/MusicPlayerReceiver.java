@@ -4,7 +4,7 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.view.KeyEvent;
-import defpackage.gba;
+import p000.gba;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -18,27 +18,27 @@ public class MusicPlayerReceiver extends BroadcastReceiver {
             }
             int keyCode = keyEvent.getKeyCode();
             if (keyCode == 79 || keyCode == 85) {
-                if (MediaController.z().G()) {
-                    MediaController.z().V(MediaController.z().v0);
+                if (MediaController.m18040z().m18051G()) {
+                    MediaController.m18040z().m18069V(MediaController.m18040z().f50107v0);
                     return;
                 } else {
-                    MediaController.z().U(MediaController.z().v0, true);
+                    MediaController.m18040z().m18068U(MediaController.m18040z().f50107v0, true);
                     return;
                 }
             }
             if (keyCode == 87) {
-                MediaController.z().X(false);
+                MediaController.m18040z().m18071X(false);
                 return;
             }
             if (keyCode == 88) {
-                MediaController.z().Y();
+                MediaController.m18040z().m18072Y();
                 return;
             } else if (keyCode == 126) {
-                MediaController.z().V(MediaController.z().v0);
+                MediaController.m18040z().m18069V(MediaController.m18040z().f50107v0);
                 return;
             } else {
                 if (keyCode == 127) {
-                    MediaController.z().U(MediaController.z().v0, true);
+                    MediaController.m18040z().m18068U(MediaController.m18040z().f50107v0, true);
                 }
                 return;
             }
@@ -47,30 +47,30 @@ public class MusicPlayerReceiver extends BroadcastReceiver {
         action.getClass();
         switch (action) {
             case "org.telegram.android.musicplayer.repeat":
-                gba.E((gba.N0 + 1) % 3);
+                gba.m8820E((gba.f21950N0 + 1) % 3);
                 break;
             case "org.telegram.android.musicplayer.close":
-                MediaController.z().m(true, true, false, false);
+                MediaController.m18040z().m18092m(true, true, false, false);
                 break;
             case "org.telegram.android.musicplayer.pause":
             case "android.media.AUDIO_BECOMING_NOISY":
-                MediaController.z().U(MediaController.z().v0, true);
+                MediaController.m18040z().m18068U(MediaController.m18040z().f50107v0, true);
                 break;
             case "org.telegram.android.musicplayer.next":
-                MediaController.z().X(false);
+                MediaController.m18040z().m18071X(false);
                 break;
             case "org.telegram.android.musicplayer.play":
-                MediaController.z().V(MediaController.z().v0);
+                MediaController.m18040z().m18069V(MediaController.m18040z().f50107v0);
                 break;
             case "org.telegram.android.musicplayer.previous":
-                MediaController.z().Y();
+                MediaController.m18040z().m18072Y();
                 break;
             case "org.telegram.android.musicplayer.shuffle":
-                if (!gba.I0) {
-                    MediaController.z().n0(2);
+                if (!gba.f21940I0) {
+                    MediaController.m18040z().m18095n0(2);
                     break;
                 } else {
-                    MediaController.z().n0(0);
+                    MediaController.m18040z().m18095n0(0);
                     break;
                 }
         }

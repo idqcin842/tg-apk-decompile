@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.os.Build;
-import defpackage.p0d;
+import p000.p0d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -16,7 +16,8 @@ public final class zzkx implements zzlb {
     }
 
     @Override // com.google.android.recaptcha.internal.zzlb
-    public final /* synthetic */ Object cs(Object[] objArr) {
+    /* renamed from: cs */
+    public final /* synthetic */ Object mo4487cs(Object[] objArr) {
         return zzla.zza(this, objArr);
     }
 
@@ -27,7 +28,7 @@ public final class zzkx implements zzlb {
         Context context = this.zza;
         Intent registerReceiver = i >= 33 ? context.registerReceiver(null, intentFilter, 4) : context.registerReceiver(null, intentFilter);
         if (registerReceiver == null) {
-            p0d.d(7, 19, null);
+            p0d.m21366d(7, 19, null);
             return null;
         }
         int intExtra = registerReceiver.getIntExtra("health", -1);

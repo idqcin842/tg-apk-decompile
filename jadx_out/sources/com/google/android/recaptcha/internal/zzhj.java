@@ -1,9 +1,12 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.fv2;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
+import org.telegram.tgnet.TLObject;
+import p000.bse;
+import p000.fv2;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -17,54 +20,48 @@ public final class zzhj {
     /* JADX WARN: Removed duplicated region for block: B:9:0x0021  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object zzb(com.google.android.recaptcha.internal.zzhk r4, com.google.android.recaptcha.internal.zzhf r5, defpackage.ju2 r6) {
-        /*
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zzhi
-            if (r0 == 0) goto L13
-            r0 = r6
-            com.google.android.recaptcha.internal.zzhi r0 = (com.google.android.recaptcha.internal.zzhi) r0
-            int r1 = r0.zzb
-            r2 = -2147483648(0xffffffff80000000, float:-0.0)
-            r3 = r1 & r2
-            if (r3 == 0) goto L13
-            int r1 = r1 - r2
-            r0.zzb = r1
-            goto L18
-        L13:
-            com.google.android.recaptcha.internal.zzhi r0 = new com.google.android.recaptcha.internal.zzhi
-            r0.<init>(r6)
-        L18:
-            java.lang.Object r6 = r0.zza
-            int r1 = r0.zzb
-            k5c r2 = defpackage.k5c.a
-            r3 = 1
-            if (r1 == 0) goto L2e
-            if (r1 != r3) goto L27
-            defpackage.bse.b(r6)     // Catch: java.lang.Exception -> L3c
-            goto L3c
-        L27:
-            java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            defpackage.wdb.b(r4)
-            r4 = 0
-            return r4
-        L2e:
-            defpackage.bse.b(r6)
-            r0.zzb = r3     // Catch: java.lang.Exception -> L3c
-            java.lang.Object r4 = r5.zza(r4, r0)     // Catch: java.lang.Exception -> L3c
-            fv2 r5 = defpackage.fv2.a
-            if (r4 != r5) goto L3c
-            return r5
-        L3c:
-            return r2
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzhj.zzb(com.google.android.recaptcha.internal.zzhk, com.google.android.recaptcha.internal.zzhf, ju2):java.lang.Object");
+    public static final Object zzb(zzhk zzhkVar, zzhf zzhfVar, ju2 ju2Var) {
+        zzhi zzhiVar;
+        int i;
+        if (ju2Var instanceof zzhi) {
+            zzhiVar = (zzhi) ju2Var;
+            int i2 = zzhiVar.zzb;
+            if ((i2 & TLObject.FLAG_31) != 0) {
+                zzhiVar.zzb = i2 - TLObject.FLAG_31;
+                Object obj = zzhiVar.zza;
+                i = zzhiVar.zzb;
+                k5c k5cVar = k5c.f35904a;
+                if (i != 0) {
+                    bse.m3238b(obj);
+                    zzhiVar.zzb = 1;
+                    Object zza = zzhfVar.zza(zzhkVar, zzhiVar);
+                    Object obj2 = fv2.f19799a;
+                    if (zza == obj2) {
+                        return obj2;
+                    }
+                } else {
+                    if (i != 1) {
+                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    bse.m3238b(obj);
+                }
+                return k5cVar;
+            }
+        }
+        zzhiVar = new zzhi(ju2Var);
+        Object obj3 = zzhiVar.zza;
+        i = zzhiVar.zzb;
+        k5c k5cVar2 = k5c.f35904a;
+        if (i != 0) {
+        }
+        return k5cVar2;
     }
 
     public static final Object zzc(zzgr zzgrVar, zzhg zzhgVar, ju2 ju2Var) {
         Object zza = zzhgVar.zza(zzgrVar.zza(), ju2Var);
-        return zza == fv2.a ? zza : k5c.a;
+        return zza == fv2.f19799a ? zza : k5c.f35904a;
     }
 
     public static final Object zzd(int i, int i2, tn4 tn4Var, ju2 ju2Var) {

@@ -1,10 +1,10 @@
 package org.webrtc;
 
-import defpackage.me9;
-import defpackage.qo9;
-import defpackage.r78;
-import defpackage.sw8;
 import org.webrtc.MediaStreamTrack;
+import p000.me9;
+import p000.qo9;
+import p000.r78;
+import p000.sw8;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -102,7 +102,8 @@ public class RtpReceiver {
         return (RtpParameters) this.lifecycleLock.call(new sw8((byte) 18));
     }
 
-    public String id() {
+    /* renamed from: id */
+    public String m21039id() {
         return (String) this.lifecycleLock.call(new sw8((byte) 19));
     }
 

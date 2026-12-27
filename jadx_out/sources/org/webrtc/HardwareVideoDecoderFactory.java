@@ -10,17 +10,18 @@ public class HardwareVideoDecoderFactory extends MediaCodecVideoDecoderFactory {
     private static final Predicate<MediaCodecInfo> defaultAllowedPredicate = new Predicate<MediaCodecInfo>() { // from class: org.webrtc.HardwareVideoDecoderFactory.1
         @Override // org.webrtc.Predicate
         public final Predicate<MediaCodecInfo> and(Predicate<? super MediaCodecInfo> predicate) {
-            return new Predicate.AnonymousClass2(predicate);
+            return new Predicate.C13692(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate<MediaCodecInfo> negate() {
-            return new Predicate.AnonymousClass3();
+            return new Predicate.C13703();
         }
 
         @Override // org.webrtc.Predicate
-        public final Predicate<MediaCodecInfo> or(Predicate<? super MediaCodecInfo> predicate) {
-            return new Predicate.AnonymousClass1(predicate);
+        /* renamed from: or */
+        public final Predicate<MediaCodecInfo> mo20921or(Predicate<? super MediaCodecInfo> predicate) {
+            return new Predicate.C13681(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -32,19 +33,10 @@ public class HardwareVideoDecoderFactory extends MediaCodecVideoDecoderFactory {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public HardwareVideoDecoderFactory(org.webrtc.EglBase.Context r2, org.webrtc.Predicate<android.media.MediaCodecInfo> r3) {
-        /*
-            r1 = this;
-            org.webrtc.Predicate<android.media.MediaCodecInfo> r0 = org.webrtc.HardwareVideoDecoderFactory.defaultAllowedPredicate
-            if (r3 == 0) goto L8
-            org.webrtc.Predicate r0 = r3.and(r0)
-        L8:
-            r1.<init>(r2, r0)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.webrtc.HardwareVideoDecoderFactory.<init>(org.webrtc.EglBase$Context, org.webrtc.Predicate):void");
+    public HardwareVideoDecoderFactory(EglBase.Context context, Predicate<MediaCodecInfo> predicate) {
+        super(context, predicate != null ? predicate.and(r0) : r0);
+        Predicate<MediaCodecInfo> predicate2 = defaultAllowedPredicate;
     }
 
     @Override // org.webrtc.MediaCodecVideoDecoderFactory, org.webrtc.VideoDecoderFactory

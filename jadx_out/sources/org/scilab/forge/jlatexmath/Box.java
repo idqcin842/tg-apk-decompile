@@ -1,7 +1,7 @@
 package org.scilab.forge.jlatexmath;
 
-import defpackage.uj0;
 import java.util.LinkedList;
+import p000.uj0;
 import ru.noties.jlatexmath.awt.BasicStroke;
 import ru.noties.jlatexmath.awt.Color;
 import ru.noties.jlatexmath.awt.Graphics2D;
@@ -45,7 +45,7 @@ public abstract class Box {
         if (i <= MAX_BOX_BUDGET) {
             return;
         }
-        uj0.i("Formula is too large to lay out!");
+        uj0.m26745i("Formula is too large to lay out!");
     }
 
     public static void resetBoxBudget() {

@@ -1,9 +1,5 @@
 package org.scilab.forge.jlatexmath;
 
-import defpackage.bi8;
-import defpackage.pw;
-import defpackage.t53;
-import defpackage.xf4;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -15,6 +11,10 @@ import org.w3c.dom.Element;
 import org.w3c.dom.NamedNodeMap;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
+import p000.AbstractC1442pw;
+import p000.bi8;
+import p000.t53;
+import p000.xf4;
 import ru.noties.jlatexmath.JLatexMathAndroid;
 import ru.noties.jlatexmath.awt.Font;
 
@@ -70,7 +70,7 @@ public class DefaultTeXFontParser {
     private static class NextLargerParser implements CharChildParser {
         @Override // org.scilab.forge.jlatexmath.DefaultTeXFontParser.CharChildParser
         public void parse(Element element, char c, FontInfo fontInfo) {
-            fontInfo.setNextLarger(c, (char) DefaultTeXFontParser.getIntAndCheck("code", element), DefaultTeXFontParser.Font_ID.indexOf(DefaultTeXFontParser.a(element)));
+            fontInfo.setNextLarger(c, (char) DefaultTeXFontParser.getIntAndCheck("code", element), DefaultTeXFontParser.Font_ID.indexOf(DefaultTeXFontParser.m17915a(element)));
         }
     }
 
@@ -90,7 +90,8 @@ public class DefaultTeXFontParser {
         }
     }
 
-    public static /* bridge */ /* synthetic */ String a(Element element) {
+    /* renamed from: a */
+    public static /* bridge */ /* synthetic */ String m17915a(Element element) {
         return getAttrValueAndCheckIfNotNull("fontId", element);
     }
 
@@ -103,7 +104,7 @@ public class DefaultTeXFontParser {
         if (!attribute.equals("")) {
             return attribute;
         }
-        t53.f(RESOURCE_NAME, element.getTagName(), str, null);
+        t53.m25528f(RESOURCE_NAME, element.getTagName(), str, null);
         return null;
     }
 
@@ -111,7 +112,7 @@ public class DefaultTeXFontParser {
         try {
             return (float) Double.parseDouble(getAttrValueAndCheckIfNotNull(str, element));
         } catch (NumberFormatException unused) {
-            t53.f(RESOURCE_NAME, element.getTagName(), str, "has an invalid real value!");
+            t53.m25528f(RESOURCE_NAME, element.getTagName(), str, "has an invalid real value!");
             return 0.0f;
         }
     }
@@ -120,7 +121,7 @@ public class DefaultTeXFontParser {
         try {
             return Integer.parseInt(getAttrValueAndCheckIfNotNull(str, element));
         } catch (NumberFormatException unused) {
-            t53.f(RESOURCE_NAME, element.getTagName(), str, "has an invalid integer value!");
+            t53.m25528f(RESOURCE_NAME, element.getTagName(), str, "has an invalid integer value!");
             return 0;
         }
     }
@@ -133,7 +134,7 @@ public class DefaultTeXFontParser {
         try {
             return (float) Double.parseDouble(attribute);
         } catch (NumberFormatException unused) {
-            t53.f(RESOURCE_NAME, element.getTagName(), str, "has an invalid float value!");
+            t53.m25528f(RESOURCE_NAME, element.getTagName(), str, "has an invalid float value!");
             return 0.0f;
         }
     }
@@ -146,7 +147,7 @@ public class DefaultTeXFontParser {
         try {
             return Integer.parseInt(attribute);
         } catch (NumberFormatException unused) {
-            t53.f(RESOURCE_NAME, element.getTagName(), str, "has an invalid integer value!");
+            t53.m25528f(RESOURCE_NAME, element.getTagName(), str, "has an invalid integer value!");
             return 0;
         }
     }
@@ -174,7 +175,7 @@ public class DefaultTeXFontParser {
                     String attrValueAndCheckIfNotNull3 = getAttrValueAndCheckIfNotNull("code", element3);
                     Integer num = rangeTypeMappings.get(attrValueAndCheckIfNotNull3);
                     if (num == null) {
-                        t53.f(RESOURCE_NAME, "MapRange", "code", xf4.x("contains an unknown \"range name\" '", attrValueAndCheckIfNotNull3, "'!"));
+                        t53.m25528f(RESOURCE_NAME, "MapRange", "code", xf4.m30593x("contains an unknown \"range name\" '", attrValueAndCheckIfNotNull3, "'!"));
                         return null;
                     }
                     if (str == null) {
@@ -234,18 +235,18 @@ public class DefaultTeXFontParser {
                 String attrValueAndCheckIfNotNull = getAttrValueAndCheckIfNotNull("code", element2);
                 Integer num = rangeTypeMappings.get(attrValueAndCheckIfNotNull);
                 if (num == null) {
-                    t53.f(RESOURCE_NAME, "MapStyle", "code", xf4.x("contains an unknown \"range name\" '", attrValueAndCheckIfNotNull, "'!"));
+                    t53.m25528f(RESOURCE_NAME, "MapStyle", "code", xf4.m30593x("contains an unknown \"range name\" '", attrValueAndCheckIfNotNull, "'!"));
                     return null;
                 }
                 String attrValueAndCheckIfNotNull2 = getAttrValueAndCheckIfNotNull("textStyle", element2);
                 if (this.parsedTextStyles.get(attrValueAndCheckIfNotNull2) == null) {
-                    t53.f(RESOURCE_NAME, "MapStyle", "textStyle", xf4.x("contains an unknown text style '", attrValueAndCheckIfNotNull2, "'!"));
+                    t53.m25528f(RESOURCE_NAME, "MapStyle", "textStyle", xf4.m30593x("contains an unknown text style '", attrValueAndCheckIfNotNull2, "'!"));
                     return null;
                 }
                 CharFont[] charFontArr = this.parsedTextStyles.get(attrValueAndCheckIfNotNull2);
                 int intValue = num.intValue();
                 if (charFontArr[intValue] == null) {
-                    throw new XMLResourceParseException(pw.l("DefaultTeXFont.xml: the default text style mapping '", attrValueAndCheckIfNotNull2, "' for the range '", attrValueAndCheckIfNotNull, "' contains no mapping for that range!"));
+                    throw new XMLResourceParseException(AbstractC1442pw.m22209l("DefaultTeXFont.xml: the default text style mapping '", attrValueAndCheckIfNotNull2, "' for the range '", attrValueAndCheckIfNotNull, "' contains no mapping for that range!"));
                 }
                 strArr[intValue] = attrValueAndCheckIfNotNull2;
             }
@@ -280,7 +281,7 @@ public class DefaultTeXFontParser {
             String attrValueAndCheckIfNotNull = getAttrValueAndCheckIfNotNull("name", documentElement);
             String attrValueAndCheckIfNotNull2 = getAttrValueAndCheckIfNotNull("id", documentElement);
             if (Font_ID.indexOf(attrValueAndCheckIfNotNull2) >= 0) {
-                throw new FontAlreadyLoadedException(xf4.x("Font ", attrValueAndCheckIfNotNull2, " is already loaded !"));
+                throw new FontAlreadyLoadedException(xf4.m30593x("Font ", attrValueAndCheckIfNotNull2, " is already loaded !"));
             }
             Font_ID.add(attrValueAndCheckIfNotNull2);
             float floatAndCheck = getFloatAndCheck("space", documentElement);
@@ -333,9 +334,9 @@ public class DefaultTeXFontParser {
             this.parsedTextStyles = parseStyleMappings();
             return (FontInfo[]) arrayList.toArray(fontInfoArr);
         } catch (Exception e) {
-            StringBuilder n = bi8.n("Cannot find the file ", str, "!");
-            n.append(e.toString());
-            throw new XMLResourceParseException(n.toString());
+            StringBuilder m2825n = bi8.m2825n("Cannot find the file ", str, "!");
+            m2825n.append(e.toString());
+            throw new XMLResourceParseException(m2825n.toString());
         }
     }
 
@@ -398,7 +399,7 @@ public class DefaultTeXFontParser {
                     }
                 }
             } catch (Exception unused2) {
-                throw new XMLResourceParseException(xf4.x("Cannot find the file ", attrValueAndCheckIfNotNull, "!"));
+                throw new XMLResourceParseException(xf4.m30593x("Cannot find the file ", attrValueAndCheckIfNotNull, "!"));
             }
         }
         return hashMap;

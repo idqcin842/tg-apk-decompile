@@ -8,14 +8,15 @@ import android.os.Build;
 import android.text.TextUtils;
 import android.view.OrientationEventListener;
 import android.view.WindowManager;
-import defpackage.cy0;
-import defpackage.f84;
-import defpackage.l71;
-import defpackage.wdb;
-import defpackage.zk7;
 import java.util.ArrayList;
 import java.util.List;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.voip.CallAudioDevice;
+import p000.cy0;
+import p000.f84;
+import p000.l71;
+import p000.wdb;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -55,8 +56,8 @@ public class CameraSession {
         this.pictureFormat = i;
         this.cameraInfo = cameraInfo;
         this.isRound = z;
-        this.currentFlashMode = org.telegram.messenger.a.b.getSharedPreferences("camera", 0).getString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", "off");
-        OrientationEventListener orientationEventListener = new OrientationEventListener(org.telegram.messenger.a.b) { // from class: org.telegram.messenger.camera.CameraSession.1
+        this.currentFlashMode = AbstractApplicationC1159a.f50188b.getSharedPreferences("camera", 0).getString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", "off");
+        OrientationEventListener orientationEventListener = new OrientationEventListener(AbstractApplicationC1159a.f50188b) { // from class: org.telegram.messenger.camera.CameraSession.1
             @Override // android.view.OrientationEventListener
             public void onOrientationChanged(int i2) {
                 if (CameraSession.this.orientationEventListener == null || !CameraSession.this.initied || i2 == -1) {
@@ -64,7 +65,7 @@ public class CameraSession {
                 }
                 CameraSession cameraSession = CameraSession.this;
                 cameraSession.jpegOrientation = cameraSession.roundOrientation(i2, cameraSession.jpegOrientation);
-                int rotation = ((WindowManager) org.telegram.messenger.a.b.getSystemService("window")).getDefaultDisplay().getRotation();
+                int rotation = ((WindowManager) AbstractApplicationC1159a.f50188b.getSystemService("window")).getDefaultDisplay().getRotation();
                 if (CameraSession.this.lastOrientation == CameraSession.this.jpegOrientation && rotation == CameraSession.this.lastDisplayOrientation) {
                     return;
                 }
@@ -88,13 +89,13 @@ public class CameraSession {
     }
 
     private int getDisplayOrientation(Camera.CameraInfo cameraInfo, boolean z) {
-        int rotation = ((WindowManager) org.telegram.messenger.a.b.getSystemService("window")).getDefaultDisplay().getRotation();
+        int rotation = ((WindowManager) AbstractApplicationC1159a.f50188b.getSystemService("window")).getDefaultDisplay().getRotation();
         int i = 0;
         if (rotation != 0) {
             if (rotation == 1) {
                 i = 90;
             } else if (rotation == 2) {
-                i = zk7.I2;
+                i = zk7.f90556I2;
             } else if (rotation == 3) {
                 i = 270;
             }
@@ -146,7 +147,7 @@ public class CameraSession {
             configureRoundCamera(false);
         } else {
             configurePhotoCamera();
-            org.telegram.messenger.a.b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
+            AbstractApplicationC1159a.f50188b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
         }
     }
 
@@ -159,7 +160,7 @@ public class CameraSession {
                 try {
                     parameters = camera.getParameters();
                 } catch (Exception e) {
-                    f84.g(e);
+                    f84.m7252g(e);
                     parameters = null;
                 }
                 updateCameraInfo();
@@ -217,7 +218,7 @@ public class CameraSession {
                 }
             }
         } catch (Throwable th) {
-            f84.g(th);
+            f84.m7252g(th);
         }
     }
 
@@ -239,7 +240,7 @@ public class CameraSession {
             mediaRecorder.setProfile(CamcorderProfile.get(this.cameraInfo.cameraId, high));
         } else {
             if (!hasProfile2) {
-                wdb.b("cannot find valid CamcorderProfile");
+                wdb.m29485b("cannot find valid CamcorderProfile");
                 return;
             }
             mediaRecorder.setProfile(CamcorderProfile.get(this.cameraInfo.cameraId, 0));
@@ -257,18 +258,18 @@ public class CameraSession {
                 try {
                     parameters = camera.getParameters();
                 } catch (Exception e) {
-                    f84.g(e);
+                    f84.m7252g(e);
                     parameters = null;
                 }
                 updateCameraInfo();
                 updateRotation();
                 if (parameters != null) {
-                    if (z && cy0.a) {
-                        f84.b("set preview size = " + this.previewSize.getWidth() + " " + this.previewSize.getHeight());
+                    if (z && cy0.f10488a) {
+                        f84.m7247b("set preview size = " + this.previewSize.getWidth() + " " + this.previewSize.getHeight());
                     }
                     parameters.setPreviewSize(this.previewSize.getWidth(), this.previewSize.getHeight());
-                    if (z && cy0.a) {
-                        f84.b("set picture size = " + this.pictureSize.getWidth() + " " + this.pictureSize.getHeight());
+                    if (z && cy0.f10488a) {
+                        f84.m7247b("set picture size = " + this.pictureSize.getWidth() + " " + this.pictureSize.getHeight());
                     }
                     parameters.setPictureSize(this.pictureSize.getWidth(), this.pictureSize.getHeight());
                     parameters.setPictureFormat(this.pictureFormat);
@@ -313,7 +314,7 @@ public class CameraSession {
             }
             return true;
         } catch (Throwable th) {
-            f84.g(th);
+            f84.m7252g(th);
             return false;
         }
     }
@@ -337,7 +338,7 @@ public class CameraSession {
                 try {
                     parameters = camera.getParameters();
                 } catch (Exception e) {
-                    f84.g(e);
+                    f84.m7252g(e);
                     parameters = null;
                 }
                 if (parameters != null) {
@@ -354,12 +355,12 @@ public class CameraSession {
                         camera.setParameters(parameters);
                         camera.autoFocus(this.autoFocusCallback);
                     } catch (Exception e2) {
-                        f84.g(e2);
+                        f84.m7252g(e2);
                     }
                 }
             }
         } catch (Exception e3) {
-            f84.g(e3);
+            f84.m7252g(e3);
         }
     }
 
@@ -421,7 +422,7 @@ public class CameraSession {
             configureRoundCamera(false);
         } else {
             configurePhotoCamera();
-            org.telegram.messenger.a.b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
+            AbstractApplicationC1159a.f50188b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
         }
     }
 
@@ -468,7 +469,7 @@ public class CameraSession {
                 configurePhotoCamera();
             }
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
         }
     }
 
@@ -496,95 +497,59 @@ public class CameraSession {
     /* JADX WARN: Removed duplicated region for block: B:39:0x0050  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
     public void updateRotation() {
-        /*
-            r7 = this;
-            org.telegram.messenger.camera.CameraInfo r0 = r7.cameraInfo
-            if (r0 == 0) goto L77
-            r7.updateCameraInfo()     // Catch: java.lang.Throwable -> L78
-            boolean r0 = r7.destroyed
-            if (r0 == 0) goto Ld
-            r0 = 0
-            goto L11
-        Ld:
-            org.telegram.messenger.camera.CameraInfo r0 = r7.cameraInfo
-            android.hardware.Camera r0 = r0.camera
-        L11:
-            android.hardware.Camera$CameraInfo r1 = r7.info
-            r2 = 1
-            int r1 = r7.getDisplayOrientation(r1, r2)
-            r7.displayOrientation = r1
-            java.lang.String r1 = "samsung"
-            java.lang.String r3 = android.os.Build.MANUFACTURER
-            boolean r1 = r1.equals(r3)
-            r3 = 0
-            if (r1 == 0) goto L2f
-            java.lang.String r1 = "sf2wifixx"
-            java.lang.String r4 = android.os.Build.PRODUCT
-            boolean r1 = r1.equals(r4)
-            if (r1 != 0) goto L63
-        L2f:
-            int r1 = r7.displayOrientation
-            if (r1 == 0) goto L44
-            if (r1 == r2) goto L41
-            r4 = 2
-            if (r1 == r4) goto L3e
-            r4 = 3
-            if (r1 != r4) goto L44
-            r1 = 270(0x10e, float:3.78E-43)
-            goto L45
-        L3e:
-            r1 = 180(0xb4, float:2.52E-43)
-            goto L45
-        L41:
-            r1 = 90
-            goto L45
-        L44:
-            r1 = r3
-        L45:
-            android.hardware.Camera$CameraInfo r4 = r7.info
-            int r5 = r4.orientation
-            int r6 = r5 % 90
-            if (r6 == 0) goto L50
-            r4.orientation = r3
-            goto L51
-        L50:
-            r3 = r5
-        L51:
-            int r4 = r4.facing
-            if (r4 != r2) goto L5e
-            int r3 = r3 + r1
-            int r3 = r3 % 360
-            int r1 = 360 - r3
-            int r1 = r1 % 360
-            r3 = r1
-            goto L63
-        L5e:
-            int r3 = r3 - r1
-            int r3 = r3 + 360
-            int r3 = r3 % 360
-        L63:
-            r7.currentOrientation = r3
-            if (r0 == 0) goto L6a
-            r0.setDisplayOrientation(r3)     // Catch: java.lang.Throwable -> L6a
-        L6a:
-            int r0 = r7.currentOrientation
-            int r1 = r7.displayOrientation
-            int r0 = r0 - r1
-            r7.diffOrientation = r0
-            if (r0 >= 0) goto L77
-            int r0 = r0 + 360
-            r7.diffOrientation = r0
-        L77:
-            return
-        L78:
-            r7 = move-exception
-            defpackage.f84.g(r7)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.telegram.messenger.camera.CameraSession.updateRotation():void");
+        int i;
+        int i2;
+        if (this.cameraInfo != null) {
+            try {
+                updateCameraInfo();
+                Camera camera = this.destroyed ? null : this.cameraInfo.camera;
+                this.displayOrientation = getDisplayOrientation(this.info, true);
+                int i3 = 0;
+                if (!"samsung".equals(Build.MANUFACTURER) || !"sf2wifixx".equals(Build.PRODUCT)) {
+                    int i4 = this.displayOrientation;
+                    if (i4 != 0) {
+                        if (i4 == 1) {
+                            i = 90;
+                        } else if (i4 == 2) {
+                            i = zk7.f90556I2;
+                        } else if (i4 == 3) {
+                            i = zk7.f90796s4;
+                        }
+                        Camera.CameraInfo cameraInfo = this.info;
+                        i2 = cameraInfo.orientation;
+                        if (i2 % 90 == 0) {
+                            cameraInfo.orientation = 0;
+                        } else {
+                            i3 = i2;
+                        }
+                        i3 = cameraInfo.facing != 1 ? (360 - ((i3 + i) % 360)) % 360 : ((i3 - i) + 360) % 360;
+                    }
+                    i = 0;
+                    Camera.CameraInfo cameraInfo2 = this.info;
+                    i2 = cameraInfo2.orientation;
+                    if (i2 % 90 == 0) {
+                    }
+                    if (cameraInfo2.facing != 1) {
+                    }
+                }
+                this.currentOrientation = i3;
+                if (camera != null) {
+                    try {
+                        camera.setDisplayOrientation(i3);
+                    } catch (Throwable unused) {
+                    }
+                }
+                int i5 = this.currentOrientation - this.displayOrientation;
+                this.diffOrientation = i5;
+                if (i5 < 0) {
+                    this.diffOrientation = i5 + 360;
+                }
+            } catch (Throwable th) {
+                f84.m7252g(th);
+            }
+        }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -596,7 +561,7 @@ public class CameraSession {
             updateCameraInfo();
             return getDisplayOrientation(this.info, true);
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return 0;
         }
     }

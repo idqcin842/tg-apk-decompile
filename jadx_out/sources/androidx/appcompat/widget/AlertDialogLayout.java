@@ -1,16 +1,20 @@
 package androidx.appcompat.widget;
 
 import android.content.Context;
+import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
+import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
-import defpackage.mdc;
-import defpackage.w06;
-import defpackage.x06;
 import java.util.WeakHashMap;
 import org.telegram.messenger.web.R;
 import org.telegram.tgnet.TLObject;
+import p000.bi8;
+import p000.mdc;
+import p000.w06;
+import p000.x06;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -19,8 +23,9 @@ public class AlertDialogLayout extends x06 {
         super(context, null, 0);
     }
 
-    public static int i(View view) {
-        WeakHashMap weakHashMap = mdc.a;
+    /* renamed from: i */
+    public static int m1340i(View view) {
+        WeakHashMap weakHashMap = mdc.f42107a;
         int minimumHeight = view.getMinimumHeight();
         if (minimumHeight > 0) {
             return minimumHeight;
@@ -28,123 +33,71 @@ public class AlertDialogLayout extends x06 {
         if (view instanceof ViewGroup) {
             ViewGroup viewGroup = (ViewGroup) view;
             if (viewGroup.getChildCount() == 1) {
-                return i(viewGroup.getChildAt(0));
+                return m1340i(viewGroup.getChildAt(0));
             }
         }
         return 0;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:25:0x009f  */
-    @Override // defpackage.x06, android.view.ViewGroup, android.view.View
+    @Override // p000.x06, android.view.ViewGroup, android.view.View
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final void onLayout(boolean r11, int r12, int r13, int r14, int r15) {
-        /*
-            r10 = this;
-            int r11 = r10.getPaddingLeft()
-            int r14 = r14 - r12
-            int r12 = r10.getPaddingRight()
-            int r12 = r14 - r12
-            int r14 = r14 - r11
-            int r0 = r10.getPaddingRight()
-            int r14 = r14 - r0
-            int r0 = r10.getMeasuredHeight()
-            int r1 = r10.getChildCount()
-            int r2 = r10.getGravity()
-            r3 = r2 & 112(0x70, float:1.57E-43)
-            r4 = 8388615(0x800007, float:1.1754953E-38)
-            r2 = r2 & r4
-            r4 = 16
-            r5 = 2
-            if (r3 == r4) goto L3a
-            r4 = 80
-            if (r3 == r4) goto L31
-            int r13 = r10.getPaddingTop()
-            goto L43
-        L31:
-            int r3 = r10.getPaddingTop()
-            int r3 = r3 + r15
-            int r3 = r3 - r13
-            int r13 = r3 - r0
-            goto L43
-        L3a:
-            int r3 = r10.getPaddingTop()
-            int r15 = r15 - r13
-            int r15 = r15 - r0
-            int r15 = r15 / r5
-            int r13 = r15 + r3
-        L43:
-            android.graphics.drawable.Drawable r15 = r10.getDividerDrawable()
-            r0 = 0
-            if (r15 != 0) goto L4c
-            r15 = r0
-            goto L50
-        L4c:
-            int r15 = r15.getIntrinsicHeight()
-        L50:
-            if (r0 >= r1) goto Lb1
-            android.view.View r3 = r10.getChildAt(r0)
-            if (r3 == 0) goto Lae
-            int r4 = r3.getVisibility()
-            r6 = 8
-            if (r4 == r6) goto Lae
-            int r4 = r3.getMeasuredWidth()
-            int r6 = r3.getMeasuredHeight()
-            android.view.ViewGroup$LayoutParams r7 = r3.getLayoutParams()
-            w06 r7 = (defpackage.w06) r7
-            int r8 = r7.gravity
-            if (r8 >= 0) goto L73
-            r8 = r2
-        L73:
-            java.util.WeakHashMap r9 = defpackage.mdc.a
-            int r9 = r10.getLayoutDirection()
-            int r8 = android.view.Gravity.getAbsoluteGravity(r8, r9)
-            r8 = r8 & 7
-            r9 = 1
-            if (r8 == r9) goto L8f
-            r9 = 5
-            if (r8 == r9) goto L89
-            int r8 = r7.leftMargin
-            int r8 = r8 + r11
-            goto L99
-        L89:
-            int r8 = r12 - r4
-            int r9 = r7.rightMargin
-        L8d:
-            int r8 = r8 - r9
-            goto L99
-        L8f:
-            int r8 = defpackage.bi8.f(r14, r4, r5, r11)
-            int r9 = r7.leftMargin
-            int r8 = r8 + r9
-            int r9 = r7.rightMargin
-            goto L8d
-        L99:
-            boolean r9 = r10.h(r0)
-            if (r9 == 0) goto La0
-            int r13 = r13 + r15
-        La0:
-            int r9 = r7.topMargin
-            int r13 = r13 + r9
-            int r4 = r4 + r8
-            int r9 = r13 + r6
-            r3.layout(r8, r13, r4, r9)
-            int r3 = r7.bottomMargin
-            int r6 = r6 + r3
-            int r6 = r6 + r13
-            r13 = r6
-        Lae:
-            int r0 = r0 + 1
-            goto L50
-        Lb1:
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.AlertDialogLayout.onLayout(boolean, int, int, int, int):void");
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        int m2817f;
+        int i5;
+        int i6;
+        int paddingLeft = getPaddingLeft();
+        int i7 = i3 - i;
+        int paddingRight = i7 - getPaddingRight();
+        int paddingRight2 = (i7 - paddingLeft) - getPaddingRight();
+        int measuredHeight = getMeasuredHeight();
+        int childCount = getChildCount();
+        int gravity = getGravity();
+        int i8 = gravity & zk7.f90814v1;
+        int i9 = gravity & 8388615;
+        int paddingTop = i8 != 16 ? i8 != 80 ? getPaddingTop() : ((getPaddingTop() + i4) - i2) - measuredHeight : (((i4 - i2) - measuredHeight) / 2) + getPaddingTop();
+        Drawable dividerDrawable = getDividerDrawable();
+        int intrinsicHeight = dividerDrawable == null ? 0 : dividerDrawable.getIntrinsicHeight();
+        for (int i10 = 0; i10 < childCount; i10++) {
+            View childAt = getChildAt(i10);
+            if (childAt != null && childAt.getVisibility() != 8) {
+                int measuredWidth = childAt.getMeasuredWidth();
+                int measuredHeight2 = childAt.getMeasuredHeight();
+                w06 w06Var = (w06) childAt.getLayoutParams();
+                int i11 = ((LinearLayout.LayoutParams) w06Var).gravity;
+                if (i11 < 0) {
+                    i11 = i9;
+                }
+                WeakHashMap weakHashMap = mdc.f42107a;
+                int absoluteGravity = Gravity.getAbsoluteGravity(i11, getLayoutDirection()) & 7;
+                if (absoluteGravity == 1) {
+                    m2817f = bi8.m2817f(paddingRight2, measuredWidth, 2, paddingLeft) + ((LinearLayout.LayoutParams) w06Var).leftMargin;
+                    i5 = ((LinearLayout.LayoutParams) w06Var).rightMargin;
+                } else if (absoluteGravity != 5) {
+                    i6 = ((LinearLayout.LayoutParams) w06Var).leftMargin + paddingLeft;
+                    if (m30011h(i10)) {
+                        paddingTop += intrinsicHeight;
+                    }
+                    int i12 = paddingTop + ((LinearLayout.LayoutParams) w06Var).topMargin;
+                    childAt.layout(i6, i12, measuredWidth + i6, i12 + measuredHeight2);
+                    paddingTop = measuredHeight2 + ((LinearLayout.LayoutParams) w06Var).bottomMargin + i12;
+                } else {
+                    m2817f = paddingRight - measuredWidth;
+                    i5 = ((LinearLayout.LayoutParams) w06Var).rightMargin;
+                }
+                i6 = m2817f - i5;
+                if (m30011h(i10)) {
+                }
+                int i122 = paddingTop + ((LinearLayout.LayoutParams) w06Var).topMargin;
+                childAt.layout(i6, i122, measuredWidth + i6, i122 + measuredHeight2);
+                paddingTop = measuredHeight2 + ((LinearLayout.LayoutParams) w06Var).bottomMargin + i122;
+            }
+        }
     }
 
-    @Override // defpackage.x06, android.view.View
+    @Override // p000.x06, android.view.View
     public final void onMeasure(int i, int i2) {
         int i3;
         int i4;
@@ -185,7 +138,7 @@ public class AlertDialogLayout extends x06 {
         }
         if (view2 != null) {
             view2.measure(i, 0);
-            i4 = i(view2);
+            i4 = m1340i(view2);
             i5 = view2.getMeasuredHeight() - i4;
             paddingBottom += i4;
             i3 = View.combineMeasuredStates(i3, view2.getMeasuredState());

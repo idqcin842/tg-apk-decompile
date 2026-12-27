@@ -2,35 +2,37 @@ package org.telegram.messenger.voip;
 
 import android.content.SharedPreferences;
 import android.os.SystemClock;
-import defpackage.b84;
-import defpackage.cv6;
-import defpackage.d97;
-import defpackage.dt0;
-import defpackage.e7c;
-import defpackage.et0;
-import defpackage.f47;
-import defpackage.f84;
-import defpackage.gba;
-import defpackage.nl;
-import defpackage.nq7;
-import defpackage.oq2;
-import defpackage.vk7;
-import defpackage.wb6;
-import defpackage.x25;
-import defpackage.xf4;
-import defpackage.xi3;
-import defpackage.yh3;
-import defpackage.zk7;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.security.MessageDigest;
 import java.util.ArrayList;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.Utilities;
 import org.telegram.messenger.voip.OpusDred;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
+import p000.AbstractC1097nl;
+import p000.b84;
+import p000.cv6;
+import p000.d97;
+import p000.dt0;
+import p000.e7c;
+import p000.et0;
+import p000.f47;
+import p000.f84;
+import p000.gba;
+import p000.nq7;
+import p000.oq2;
+import p000.vk7;
+import p000.wb6;
+import p000.x25;
+import p000.xf4;
+import p000.xi3;
+import p000.yh3;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -71,8 +73,8 @@ public final class OpusDred {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void download(int i) {
-        if (!e7c.h(i).o()) {
-            failed(xf4.n(i, "account ", " is not logged in"));
+        if (!e7c.m6212h(i).m6226o()) {
+            failed(xf4.m30583n(i, "account ", " is not logged in"));
             return;
         }
         TLRPC.TL_messages_getVoipModels tL_messages_getVoipModels = new TLRPC.TL_messages_getVoipModels();
@@ -102,7 +104,7 @@ public final class OpusDred {
     }
 
     private static void failed(String str) {
-        f84.d("OpusDred: no weights: " + str);
+        f84.m7249d("OpusDred: no weights: " + str);
         lastFailureTime = SystemClock.elapsedRealtime();
         downloadEnded();
     }
@@ -120,19 +122,19 @@ public final class OpusDred {
     }
 
     private static int groupLossPercent(int i) {
-        return d97.s1(i).n4.L.f();
+        return d97.m5125s1(i).f11979n4.f60557L.m16924f();
     }
 
     private static boolean isGroupReceiveKilled(int i) {
-        return d97.s1(i).n4.M.f;
+        return d97.m5125s1(i).f11979n4.f60562M.f19289f;
     }
 
     private static boolean isKilled(int i) {
-        return d97.s1(i).n4.N.f;
+        return d97.m5125s1(i).f11979n4.f60567N.f19289f;
     }
 
     private static boolean isLowEndDevice() {
-        return gba.o() == 0;
+        return gba.m8847o() == 0;
     }
 
     private static boolean isSavedBlob(File file) {
@@ -149,7 +151,7 @@ public final class OpusDred {
                     while (true) {
                         int read = fileInputStream.read(bArr);
                         if (read <= 0) {
-                            boolean equalsIgnoreCase = WEIGHTS_SHA256.equalsIgnoreCase(Utilities.f(messageDigest.digest()));
+                            boolean equalsIgnoreCase = WEIGHTS_SHA256.equalsIgnoreCase(Utilities.m18151f(messageDigest.digest()));
                             fileInputStream.close();
                             return equalsIgnoreCase;
                         }
@@ -158,7 +160,7 @@ public final class OpusDred {
                 } finally {
                 }
             } catch (Exception e) {
-                f84.g(e);
+                f84.m7252g(e);
             }
         }
         return false;
@@ -169,76 +171,54 @@ public final class OpusDred {
     /* JADX WARN: Removed duplicated region for block: B:18:0x0047  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public static /* synthetic */ void lambda$download$7(org.telegram.tgnet.TLObject r4, org.telegram.tgnet.TLRPC.TL_error r5, int r6) {
-        /*
-            boolean r0 = r4 instanceof org.telegram.tgnet.Vector
-            if (r0 == 0) goto L24
-            org.telegram.tgnet.Vector r4 = (org.telegram.tgnet.Vector) r4
-            java.util.ArrayList<T extends org.telegram.tgnet.TLObject> r0 = r4.objects
-            boolean r0 = r0.isEmpty()
-            if (r0 != 0) goto L24
-            java.util.ArrayList<T extends org.telegram.tgnet.TLObject> r0 = r4.objects
-            r1 = 0
-            java.lang.Object r0 = r0.get(r1)
-            boolean r0 = r0 instanceof org.telegram.tgnet.TLRPC.TL_voipModel
-            if (r0 == 0) goto L24
-            java.util.ArrayList<T extends org.telegram.tgnet.TLObject> r4 = r4.objects
-            java.lang.Object r4 = r4.get(r1)
-            org.telegram.tgnet.TLRPC$TL_voipModel r4 = (org.telegram.tgnet.TLRPC.TL_voipModel) r4
-            org.telegram.tgnet.TLRPC$Document r4 = r4.document
-            goto L25
-        L24:
-            r4 = 0
-        L25:
-            if (r4 == 0) goto L34
-            long r0 = r4.size
-            r2 = 1998208(0x1e7d80, double:9.87246E-318)
-            int r0 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
-            if (r0 != 0) goto L34
-            loadDocument(r6, r4)
-            return
-        L34:
-            if (r5 == 0) goto L47
-            java.lang.StringBuilder r4 = new java.lang.StringBuilder
-            java.lang.String r6 = ": "
-            r4.<init>(r6)
-            java.lang.String r5 = r5.text
-            r4.append(r5)
-            java.lang.String r4 = r4.toString()
-            goto L49
-        L47:
-            java.lang.String r4 = ""
-        L49:
-            java.lang.String r5 = "messages.getVoipModels gave no blob of 1998208 bytes"
-            java.lang.String r4 = r5.concat(r4)
-            failed(r4)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.telegram.messenger.voip.OpusDred.lambda$download$7(org.telegram.tgnet.TLObject, org.telegram.tgnet.TLRPC$TL_error, int):void");
+    public static /* synthetic */ void lambda$download$7(TLObject tLObject, TLRPC.TL_error tL_error, int i) {
+        TLRPC.Document document;
+        String str;
+        if (tLObject instanceof Vector) {
+            Vector vector = (Vector) tLObject;
+            if (!vector.objects.isEmpty() && (vector.objects.get(0) instanceof TLRPC.TL_voipModel)) {
+                document = ((TLRPC.TL_voipModel) vector.objects.get(0)).document;
+                if (document == null && document.size == WEIGHTS_SIZE) {
+                    loadDocument(i, document);
+                    return;
+                }
+                if (tL_error == null) {
+                    str = ": " + tL_error.text;
+                } else {
+                    str = "";
+                }
+                failed("messages.getVoipModels gave no blob of 1998208 bytes".concat(str));
+            }
+        }
+        document = null;
+        if (document == null) {
+        }
+        if (tL_error == null) {
+        }
+        failed("messages.getVoipModels gave no blob of 1998208 bytes".concat(str));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$download$8(int i, TLObject tLObject, TLRPC.TL_error tL_error) {
-        nl.e3(new x25((Object) tLObject, (Object) tL_error, i, (byte) 21));
+        AbstractC1097nl.m16739e3(new x25((Object) tLObject, (Object) tL_error, i, (byte) 21));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$loadDocument$10(File file) {
-        nl.e3(new yh3((byte) 4, save(file)));
+        AbstractC1097nl.m16739e3(new yh3((byte) 4, save(file)));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void lambda$loadDocument$11(String str, zk7 zk7Var, vk7[] vk7VarArr, int i, TLRPC.Document document, int i2, int i3, Object[] objArr) {
-        File L;
+        File m2451L;
         if (objArr.length < 1 || !str.equals(objArr[0])) {
             return;
         }
-        zk7Var.n(vk7VarArr[0], zk7.Z1);
+        zk7Var.m32476n(vk7VarArr[0], zk7.f90674Z1);
         vk7 vk7Var = vk7VarArr[0];
-        int i4 = zk7.a2;
-        zk7Var.n(vk7Var, i4);
+        int i4 = zk7.f90681a2;
+        zk7Var.m32476n(vk7Var, i4);
         if (i2 == i4) {
             failed("download failed");
             return;
@@ -246,19 +226,19 @@ public final class OpusDred {
         if (objArr.length > 1) {
             Object obj = objArr[1];
             if (obj instanceof File) {
-                L = (File) obj;
-                Utilities.e.b(new xi3(L, (byte) 3));
+                m2451L = (File) obj;
+                Utilities.f50155e.m10678b(new xi3(m2451L, (byte) 3));
             }
         }
-        b84.H(i);
-        L = b84.L(document, null, true, true);
-        Utilities.e.b(new xi3(L, (byte) 3));
+        b84.m2447H(i);
+        m2451L = b84.m2451L(document, null, true, true);
+        Utilities.f50155e.m10678b(new xi3(m2451L, (byte) 3));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void lambda$loadDocument$12(zk7 zk7Var, vk7[] vk7VarArr) {
-        zk7Var.n(vk7VarArr[0], zk7.Z1);
-        zk7Var.n(vk7VarArr[0], zk7.a2);
+        zk7Var.m32476n(vk7VarArr[0], zk7.f90674Z1);
+        zk7Var.m32476n(vk7VarArr[0], zk7.f90681a2);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -268,7 +248,7 @@ public final class OpusDred {
             return;
         }
         verifiedPath = weightsFile().getAbsolutePath();
-        f84.b("OpusDred: weights saved");
+        f84.m7247b("OpusDred: weights saved");
         downloadEnded();
     }
 
@@ -286,11 +266,11 @@ public final class OpusDred {
             File weightsFile = weightsFile();
             if (isSavedBlob(weightsFile) || (weightsFile.exists() && isTheBlob(weightsFile) && markSaved(weightsFile))) {
                 verifiedPath = weightsFile.getAbsolutePath();
-                nl.e3(new wb6((byte) 12));
+                AbstractC1097nl.m16739e3(new wb6((byte) 12));
                 return;
             }
         }
-        nl.e3(new et0(i, (byte) 10));
+        AbstractC1097nl.m16739e3(new et0(i, (byte) 10));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -302,8 +282,8 @@ public final class OpusDred {
             downloading = true;
             int i2 = downloadGeneration + 1;
             downloadGeneration = i2;
-            nl.f3(new et0(i2, (byte) 11), DOWNLOAD_TIMEOUT_MS);
-            Utilities.e.b(new et0(i, (byte) 8));
+            AbstractC1097nl.m16744f3(new et0(i2, (byte) 11), DOWNLOAD_TIMEOUT_MS);
+            Utilities.f50155e.m10678b(new et0(i, (byte) 8));
         }
     }
 
@@ -314,7 +294,7 @@ public final class OpusDred {
         }
         zArr[0] = true;
         waiters.remove(runnableArr[0]);
-        nl.r(runnableArr2[0]);
+        AbstractC1097nl.m16800r(runnableArr2[0]);
         runnable.run();
     }
 
@@ -324,7 +304,7 @@ public final class OpusDred {
             return;
         }
         waitedInVain = true;
-        f84.b("OpusDred: no weights after 2000 ms, the call starts without DRED");
+        f84.m7247b("OpusDred: no weights after 2000 ms, the call starts without DRED");
         runnableArr[0].run();
     }
 
@@ -339,23 +319,23 @@ public final class OpusDred {
         runnableArr[0] = new cv6(zArr, runnableArr, r4, runnable, (byte) 13);
         Runnable[] runnableArr2 = {new f47(zArr, runnableArr, (byte) 1)};
         waiters.add(runnableArr[0]);
-        nl.f3(runnableArr2[0], GROUP_CALL_WAIT_MS);
+        AbstractC1097nl.m16744f3(runnableArr2[0], GROUP_CALL_WAIT_MS);
     }
 
     private static void loadDocument(final int i, final TLRPC.Document document) {
-        final String s = b84.s(null, document);
-        final zk7 f = zk7.f(i);
+        final String m2465s = b84.m2465s(null, document);
+        final zk7 m32464f = zk7.m32464f(i);
         vk7 vk7Var = new vk7() { // from class: nr7
-            @Override // defpackage.vk7
+            @Override // p000.vk7
             public final void didReceivedNotification(int i2, int i3, Object[] objArr) {
-                OpusDred.lambda$loadDocument$11(s, f, r3, i, document, i2, i3, objArr);
+                OpusDred.lambda$loadDocument$11(m2465s, m32464f, r3, i, document, i2, i3, objArr);
             }
         };
         final vk7[] vk7VarArr = {vk7Var};
-        f.a(vk7Var, zk7.Z1);
-        f.a(vk7VarArr[0], zk7.a2);
-        downloadCleanup = new nq7(f, vk7VarArr);
-        b84.H(i).Z(document, null, 3, 1);
+        m32464f.m32466a(vk7Var, zk7.f90674Z1);
+        m32464f.m32466a(vk7VarArr[0], zk7.f90681a2);
+        downloadCleanup = new nq7(m32464f, vk7VarArr);
+        b84.m2447H(i).m2478Z(document, null, 3, 1);
     }
 
     private static boolean markSaved(File file) {
@@ -367,11 +347,11 @@ public final class OpusDred {
         if (verifiedPath != null || isKilled(i)) {
             return;
         }
-        nl.e3(new et0(i, (byte) 9));
+        AbstractC1097nl.m16739e3(new et0(i, (byte) 9));
     }
 
     private static SharedPreferences prefs() {
-        return d97.e1();
+        return d97.m5112e1();
     }
 
     private static boolean save(File file) {
@@ -408,7 +388,7 @@ public final class OpusDred {
                     } finally {
                     }
                 } catch (Exception e) {
-                    f84.g(e);
+                    f84.m7252g(e);
                     file2.delete();
                     return false;
                 }
@@ -418,7 +398,7 @@ public final class OpusDred {
     }
 
     private static File weightsDir() {
-        return new File(org.telegram.messenger.a.g(), "opus_dred");
+        return new File(AbstractApplicationC1159a.m18179g(), "opus_dred");
     }
 
     private static File weightsFile() {
@@ -438,7 +418,7 @@ public final class OpusDred {
             runnable.run();
         } else {
             prefetch(i);
-            nl.e3(new oq2(runnable, (byte) 3));
+            AbstractC1097nl.m16739e3(new oq2(runnable, (byte) 3));
         }
     }
 }

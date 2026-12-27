@@ -1,24 +1,25 @@
 package com.google.android.recaptcha.internal;
 
 import android.content.Context;
-import defpackage.ev7;
-import defpackage.p0d;
-import defpackage.tg6;
 import java.util.Map;
 import org.webrtc.MediaStreamTrack;
+import p000.ev7;
+import p000.p0d;
+import p000.tg6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public final class zzlc implements zzlb {
     private final Context zza;
-    private final Map zzb = tg6.b(new ev7(2, "activity"), new ev7(3, "phone"), new ev7(4, "input_method"), new ev7(5, MediaStreamTrack.AUDIO_TRACK_KIND));
+    private final Map zzb = tg6.m25720b(new ev7(2, "activity"), new ev7(3, "phone"), new ev7(4, "input_method"), new ev7(5, MediaStreamTrack.AUDIO_TRACK_KIND));
 
     public zzlc(Context context) {
         this.zza = context;
     }
 
     @Override // com.google.android.recaptcha.internal.zzlb
-    public final /* synthetic */ Object cs(Object[] objArr) {
+    /* renamed from: cs */
+    public final /* synthetic */ Object mo4487cs(Object[] objArr) {
         return zzla.zza(this, objArr);
     }
 
@@ -30,7 +31,7 @@ public final class zzlc implements zzlb {
         }
         Integer num = (Integer) obj;
         if (num == null) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return null;
         }
         Object obj2 = this.zzb.get(Integer.valueOf(num.intValue()));

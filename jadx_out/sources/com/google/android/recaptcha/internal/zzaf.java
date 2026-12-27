@@ -1,19 +1,19 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bse;
-import defpackage.dnd;
-import defpackage.ev2;
-import defpackage.fv2;
-import defpackage.gpd;
-import defpackage.hcb;
-import defpackage.ib9;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.qr5;
-import defpackage.tn4;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import p000.bse;
+import p000.dnd;
+import p000.ev2;
+import p000.fv2;
+import p000.gpd;
+import p000.hcb;
+import p000.ib9;
+import p000.ju2;
+import p000.k5c;
+import p000.qr5;
+import p000.tn4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -32,24 +32,24 @@ final class zzaf extends hcb implements tn4 {
         this.zzd = zzhkVar;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzaf zzafVar = new zzaf(this.zzb, this.zzc, this.zzd, ju2Var);
         zzafVar.zze = obj;
         return zzafVar;
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzaf) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzaf) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final Object invokeSuspend(Object obj) {
         zzxx zzp;
         List list;
         int i = this.zza;
-        bse.b(obj);
+        bse.m3238b(obj);
         if (i == 0) {
             ev2 ev2Var = (ev2) this.zze;
             ArrayList arrayList = new ArrayList();
@@ -66,14 +66,14 @@ final class zzaf extends hcb implements tn4 {
             }
             int size = arrayList3.size();
             for (int i2 = 0; i2 < size; i2++) {
-                arrayList2.add(gpd.b(ev2Var, new zzae(this.zzd, (zzar) arrayList3.get(i2), str, arrayList, null)));
+                arrayList2.add(gpd.m9762b(ev2Var, new zzae(this.zzd, (zzar) arrayList3.get(i2), str, arrayList, null)));
             }
             qr5[] qr5VarArr = (qr5[]) arrayList2.toArray(new qr5[0]);
             qr5[] qr5VarArr2 = (qr5[]) Arrays.copyOf(qr5VarArr, qr5VarArr.length);
             this.zza = 1;
-            Object c = dnd.c(qr5VarArr2, this);
-            fv2 fv2Var = fv2.a;
-            if (c == fv2Var) {
+            Object m5814c = dnd.m5814c(qr5VarArr2, this);
+            fv2 fv2Var = fv2.f19799a;
+            if (m5814c == fv2Var) {
                 return fv2Var;
             }
         }

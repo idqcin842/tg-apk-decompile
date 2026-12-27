@@ -1,16 +1,17 @@
 package org.telegram.messenger.voip;
 
-import defpackage.cy0;
-import defpackage.f84;
-import defpackage.m8c;
-import defpackage.pw;
-import defpackage.wdb;
 import java.util.Arrays;
 import org.json.JSONException;
 import org.json.JSONObject;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.voip.NativeInstance;
 import org.webrtc.ContextUtils;
 import org.webrtc.VideoSink;
+import p000.AbstractC1442pw;
+import p000.cy0;
+import p000.f84;
+import p000.m8c;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -64,8 +65,12 @@ public final class Instance {
         public final String component;
         public final String foundation;
         public final String generation;
-        public final String id;
-        public final String ip;
+
+        /* renamed from: id */
+        public final String f50231id;
+
+        /* renamed from: ip */
+        public final String f50232ip;
         public final String network;
         public final String port;
         public final String priority;
@@ -80,11 +85,11 @@ public final class Instance {
             this.protocol = str2;
             this.network = str3;
             this.generation = str4;
-            this.id = str5;
+            this.f50231id = str5;
             this.component = str6;
             this.foundation = str7;
             this.priority = str8;
-            this.ip = str9;
+            this.f50232ip = str9;
             this.type = str10;
             this.tcpType = str11;
             this.relAddr = str12;
@@ -92,7 +97,7 @@ public final class Instance {
         }
 
         public String toString() {
-            return "Candidate{port=" + this.port + ", protocol=" + this.protocol + ", network=" + this.network + ", generation=" + this.generation + ", id=" + this.id + ", component=" + this.component + ", foundation=" + this.foundation + ", priority=" + this.priority + ", ip=" + this.ip + ", type=" + this.type + ", tcpType=" + this.tcpType + ", relAddr=" + this.relAddr + ", relPort=" + this.relPort + '}';
+            return "Candidate{port=" + this.port + ", protocol=" + this.protocol + ", network=" + this.network + ", generation=" + this.generation + ", id=" + this.f50231id + ", component=" + this.component + ", foundation=" + this.foundation + ", priority=" + this.priority + ", ip=" + this.f50232ip + ", type=" + this.type + ", tcpType=" + this.tcpType + ", relAddr=" + this.relAddr + ", relPort=" + this.relPort + '}';
         }
     }
 
@@ -150,7 +155,9 @@ public final class Instance {
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static final class Endpoint {
-        public final long id;
+
+        /* renamed from: id */
+        public final long f50233id;
         public final String ipv4;
         public final String ipv6;
         public final boolean isRtc;
@@ -166,7 +173,7 @@ public final class Instance {
 
         public Endpoint(boolean z, long j, String str, String str2, int i, int i2, byte[] bArr, boolean z2, boolean z3, String str3, String str4, boolean z4) {
             this.isRtc = z;
-            this.id = j;
+            this.f50233id = j;
             this.ipv4 = str;
             this.ipv6 = str2;
             this.port = i;
@@ -179,7 +186,7 @@ public final class Instance {
                 this.password = str4;
             } else if (bArr != null) {
                 this.username = "reflector";
-                this.password = m8c.g0(bArr);
+                this.password = m8c.m15424g0(bArr);
             } else {
                 this.username = null;
                 this.password = null;
@@ -188,7 +195,7 @@ public final class Instance {
         }
 
         public String toString() {
-            return "Endpoint{id=" + this.id + ", ipv4='" + this.ipv4 + "', ipv6='" + this.ipv6 + "', port=" + this.port + ", type=" + this.type + ", peerTag=" + Arrays.toString(this.peerTag) + ", turn=" + this.turn + ", stun=" + this.stun + ", username=" + this.username + ", password=" + this.password + ", tcp=" + this.tcp + '}';
+            return "Endpoint{id=" + this.f50233id + ", ipv4='" + this.ipv4 + "', ipv6='" + this.ipv6 + "', port=" + this.port + ", type=" + this.type + ", peerTag=" + Arrays.toString(this.peerTag) + ", turn=" + this.turn + ", stun=" + this.stun + ", username=" + this.username + ", password=" + this.password + ", tcp=" + this.tcp + '}';
         }
     }
 
@@ -270,7 +277,7 @@ public final class Instance {
             sb.append(", login='");
             sb.append(this.login);
             sb.append("', password='");
-            return pw.m(sb, this.password, "'}");
+            return AbstractC1442pw.m22210m(sb, this.password, "'}");
         }
     }
 
@@ -300,7 +307,7 @@ public final class Instance {
         if (instance != null) {
             return;
         }
-        wdb.b("tgvoip version is not set");
+        wdb.m29485b("tgvoip version is not set");
     }
 
     public static void destroyInstance() {
@@ -317,7 +324,7 @@ public final class Instance {
 
     public static NativeInstance makeInstance(String str, Config config, String str2, Endpoint[] endpointArr, Proxy proxy, int i, EncryptionKey encryptionKey, VideoSink videoSink, long j, NativeInstance.AudioLevelsCallback audioLevelsCallback, int i2, String str3) {
         if (!"2.4.4".equals(str)) {
-            ContextUtils.initialize(org.telegram.messenger.a.b);
+            ContextUtils.initialize(AbstractApplicationC1159a.f50188b);
         }
         instance = NativeInstance.make(str, config, str2, endpointArr, proxy, i, encryptionKey, videoSink, j, audioLevelsCallback, i2, str3);
         setGlobalServerConfig(globalServerConfig.jsonObject.toString());
@@ -341,8 +348,8 @@ public final class Instance {
                 nativeInstance.setGlobalServerConfig(str);
             }
         } catch (JSONException e) {
-            if (cy0.a) {
-                f84.e("failed to parse tgvoip server config", e);
+            if (cy0.f10488a) {
+                f84.m7250e("failed to parse tgvoip server config", e);
             }
         }
     }

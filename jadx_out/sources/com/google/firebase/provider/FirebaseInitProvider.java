@@ -8,23 +8,27 @@ import android.database.Cursor;
 import android.net.Uri;
 import android.os.SystemClock;
 import android.util.Log;
-import defpackage.e80;
-import defpackage.ie4;
-import defpackage.vqe;
-import defpackage.wdb;
 import java.util.concurrent.atomic.AtomicBoolean;
+import p000.e80;
+import p000.ie4;
+import p000.vqe;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class FirebaseInitProvider extends ContentProvider {
-    public static final e80 a = new e80(System.currentTimeMillis(), SystemClock.elapsedRealtime(), SystemClock.uptimeMillis());
-    public static final AtomicBoolean b = new AtomicBoolean(false);
+
+    /* renamed from: a */
+    public static final e80 f9849a = new e80(System.currentTimeMillis(), SystemClock.elapsedRealtime(), SystemClock.uptimeMillis());
+
+    /* renamed from: b */
+    public static final AtomicBoolean f9850b = new AtomicBoolean(false);
 
     @Override // android.content.ContentProvider
     public final void attachInfo(Context context, ProviderInfo providerInfo) {
-        vqe.i(providerInfo, "FirebaseInitProvider ProviderInfo cannot be null.");
+        vqe.m27775i(providerInfo, "FirebaseInitProvider ProviderInfo cannot be null.");
         if ("com.google.firebase.firebaseinitprovider".equals(providerInfo.authority)) {
-            wdb.b("Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application's build.gradle.");
+            wdb.m29485b("Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application's build.gradle.");
         } else {
             super.attachInfo(context, providerInfo);
         }
@@ -47,10 +51,10 @@ public class FirebaseInitProvider extends ContentProvider {
 
     @Override // android.content.ContentProvider
     public final boolean onCreate() {
-        AtomicBoolean atomicBoolean = b;
+        AtomicBoolean atomicBoolean = f9850b;
         try {
             atomicBoolean.set(true);
-            if (ie4.f(getContext()) == null) {
+            if (ie4.m11654f(getContext()) == null) {
                 Log.i("FirebaseInitProvider", "FirebaseApp initialization unsuccessful");
             } else {
                 Log.i("FirebaseInitProvider", "FirebaseApp initialization successful");

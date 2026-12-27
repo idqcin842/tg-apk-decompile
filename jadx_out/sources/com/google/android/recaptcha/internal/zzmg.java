@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.pw;
-import defpackage.xf4;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import p000.AbstractC1442pw;
+import p000.xf4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -12,7 +12,7 @@ public final class zzmg {
         int length;
         int length2;
         int indexOf;
-        String l;
+        String m22209l;
         int i = 0;
         int i2 = 0;
         while (true) {
@@ -22,17 +22,17 @@ public final class zzmg {
             }
             Object obj = objArr[i2];
             if (obj == null) {
-                l = "null";
+                m22209l = "null";
             } else {
                 try {
-                    l = obj.toString();
+                    m22209l = obj.toString();
                 } catch (Exception e) {
-                    String x = xf4.x(obj.getClass().getName(), "@", Integer.toHexString(System.identityHashCode(obj)));
-                    Logger.getLogger("com.google.common.base.Strings").logp(Level.WARNING, "com.google.common.base.Strings", "lenientToString", "Exception during lenientFormat for ".concat(x), (Throwable) e);
-                    l = pw.l("<", x, " threw ", e.getClass().getName(), ">");
+                    String m30593x = xf4.m30593x(obj.getClass().getName(), "@", Integer.toHexString(System.identityHashCode(obj)));
+                    Logger.getLogger("com.google.common.base.Strings").logp(Level.WARNING, "com.google.common.base.Strings", "lenientToString", "Exception during lenientFormat for ".concat(m30593x), (Throwable) e);
+                    m22209l = AbstractC1442pw.m22209l("<", m30593x, " threw ", e.getClass().getName(), ">");
                 }
             }
-            objArr[i2] = l;
+            objArr[i2] = m22209l;
             i2++;
         }
         StringBuilder sb = new StringBuilder(str.length() + (length << 4));

@@ -4,13 +4,13 @@ import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.navigation.model.IPanModeListener;
 import androidx.car.app.navigation.model.PanModeDelegateImpl;
-import androidx.car.app.utils.e;
-import defpackage.d79;
-import defpackage.jv7;
-import defpackage.kv7;
-import defpackage.pp7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.d79;
+import p000.jv7;
+import p000.kv7;
+import p000.pp7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -32,9 +32,10 @@ public class PanModeDelegateImpl implements jv7 {
 
         @Override // androidx.car.app.navigation.model.IPanModeListener
         public void onPanModeChanged(final boolean z, IOnDoneCallback iOnDoneCallback) {
-            e.c(iOnDoneCallback, "onPanModeChanged", new d79() { // from class: androidx.car.app.navigation.model.a
-                @Override // defpackage.d79
-                public final Object a() {
+            AbstractC0060e.m1417c(iOnDoneCallback, "onPanModeChanged", new d79() { // from class: androidx.car.app.navigation.model.a
+                @Override // p000.d79
+                /* renamed from: a */
+                public final Object mo1388a() {
                     Object lambda$onPanModeChanged$0;
                     lambda$onPanModeChanged$0 = PanModeDelegateImpl.PanModeListenerStub.this.lambda$onPanModeChanged$0(z);
                     return lambda$onPanModeChanged$0;
@@ -55,9 +56,9 @@ public class PanModeDelegateImpl implements jv7 {
         try {
             IPanModeListener iPanModeListener = this.mStub;
             Objects.requireNonNull(iPanModeListener);
-            iPanModeListener.onPanModeChanged(z, e.a());
+            iPanModeListener.onPanModeChanged(z, AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

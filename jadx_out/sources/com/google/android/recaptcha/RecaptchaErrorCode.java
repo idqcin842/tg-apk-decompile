@@ -1,7 +1,7 @@
 package com.google.android.recaptcha;
 
-import defpackage.pz3;
-import defpackage.qz3;
+import p000.pz3;
+import p000.qz3;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */

@@ -3,11 +3,12 @@ package androidx.car.app.model;
 import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnContentRefreshListener;
-import defpackage.np7;
-import defpackage.op7;
-import defpackage.pp7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.np7;
+import p000.op7;
+import p000.pp7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -29,7 +30,7 @@ public class OnContentRefreshDelegateImpl implements np7 {
 
         @Override // androidx.car.app.model.IOnContentRefreshListener
         public void onContentRefreshRequested(IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onClick", new a(this, (byte) 2));
+            AbstractC0060e.m1417c(iOnDoneCallback, "onClick", new C0047a(this, (byte) 2));
         }
     }
 
@@ -45,9 +46,9 @@ public class OnContentRefreshDelegateImpl implements np7 {
         try {
             IOnContentRefreshListener iOnContentRefreshListener = this.mListener;
             Objects.requireNonNull(iOnContentRefreshListener);
-            iOnContentRefreshListener.onContentRefreshRequested(androidx.car.app.utils.e.a());
+            iOnContentRefreshListener.onContentRefreshRequested(AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

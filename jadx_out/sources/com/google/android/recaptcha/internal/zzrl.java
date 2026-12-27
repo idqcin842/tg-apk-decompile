@@ -6,16 +6,11 @@ public final class zzrl extends zzsh implements zztt {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public /* synthetic */ zzrl(com.google.android.recaptcha.internal.zzrr r1) {
-        /*
-            r0 = this;
-            com.google.android.recaptcha.internal.zzrm r1 = com.google.android.recaptcha.internal.zzrm.zzf()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzrl.<init>(com.google.android.recaptcha.internal.zzrr):void");
+    public /* synthetic */ zzrl(zzrr zzrrVar) {
+        super(r1);
+        zzrm zzrmVar;
+        zzrmVar = zzrm.zzb;
     }
 
     private zzrl() {

@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ix5;
-import defpackage.sw8;
-import defpackage.wdb;
+import p000.ix5;
+import p000.sw8;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -11,21 +11,21 @@ public final class zzmd {
         if (z) {
             return;
         }
-        sw8.e();
+        sw8.m24981e();
     }
 
     public static void zzb(boolean z, Object obj) {
         if (z) {
             return;
         }
-        ix5.k((String) obj);
+        ix5.m12226k((String) obj);
     }
 
     public static void zzc(boolean z, String str, char c) {
         if (z) {
             return;
         }
-        ix5.k(zzmg.zza(str, Character.valueOf(c)));
+        ix5.m12226k(zzmg.zza(str, Character.valueOf(c)));
     }
 
     public static void zzd(int i, int i2, int i3) {
@@ -38,7 +38,7 @@ public final class zzmd {
         if (z) {
             return;
         }
-        wdb.b((String) obj);
+        wdb.m29485b((String) obj);
     }
 
     private static String zzf(int i, int i2, String str) {

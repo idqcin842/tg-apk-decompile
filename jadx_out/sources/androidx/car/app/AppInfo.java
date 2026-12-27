@@ -3,11 +3,11 @@ package androidx.car.app;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
-import defpackage.ix5;
-import defpackage.k91;
-import defpackage.ug9;
-import j$.util.Objects;
 import org.telegram.messenger.web.R;
+import p000.ix5;
+import p000.k91;
+import p000.ug9;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -25,13 +25,13 @@ public final class AppInfo {
 
     public static AppInfo create(Context context) {
         int retrieveMinCarAppApiLevel = retrieveMinCarAppApiLevel(context);
-        if (retrieveMinCarAppApiLevel >= 1 && retrieveMinCarAppApiLevel <= k91.b()) {
-            return new AppInfo(retrieveMinCarAppApiLevel, k91.b(), context.getResources().getString(R.string.car_app_library_version));
+        if (retrieveMinCarAppApiLevel >= 1 && retrieveMinCarAppApiLevel <= k91.m13817b()) {
+            return new AppInfo(retrieveMinCarAppApiLevel, k91.m13817b(), context.getResources().getString(R.string.car_app_library_version));
         }
-        StringBuilder l = ug9.l(retrieveMinCarAppApiLevel, "Min API level (androidx.car.app.minCarApiLevel=", ") is out of range (1-");
-        l.append(k91.b());
-        l.append(")");
-        throw new IllegalArgumentException(l.toString());
+        StringBuilder m26552l = ug9.m26552l(retrieveMinCarAppApiLevel, "Min API level (androidx.car.app.minCarApiLevel=", ") is out of range (1-");
+        m26552l.append(k91.m13817b());
+        m26552l.append(")");
+        throw new IllegalArgumentException(m26552l.toString());
     }
 
     public static int retrieveMinCarAppApiLevel(Context context) {
@@ -43,7 +43,7 @@ public final class AppInfo {
             }
             throw new IllegalArgumentException("Min API level not declared in manifest (androidx.car.app.minCarApiLevel)");
         } catch (PackageManager.NameNotFoundException unused) {
-            ix5.k("Unable to read min API level from manifest");
+            ix5.m12226k("Unable to read min API level from manifest");
             return 0;
         }
     }

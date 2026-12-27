@@ -1,6 +1,11 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.tn4;
+import org.telegram.tgnet.TLObject;
+import p000.bse;
+import p000.fv2;
+import p000.ju2;
+import p000.tn4;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -19,68 +24,62 @@ public final class zzhf {
     /* JADX WARN: Removed duplicated region for block: B:8:0x001f  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object zza(com.google.android.recaptcha.internal.zzhk r5, defpackage.ju2 r6) {
-        /*
-            r4 = this;
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zzhe
-            if (r0 == 0) goto L13
-            r0 = r6
-            com.google.android.recaptcha.internal.zzhe r0 = (com.google.android.recaptcha.internal.zzhe) r0
-            int r1 = r0.zzc
-            r2 = -2147483648(0xffffffff80000000, float:-0.0)
-            r3 = r1 & r2
-            if (r3 == 0) goto L13
-            int r1 = r1 - r2
-            r0.zzc = r1
-            goto L18
-        L13:
-            com.google.android.recaptcha.internal.zzhe r0 = new com.google.android.recaptcha.internal.zzhe
-            r0.<init>(r4, r6)
-        L18:
-            java.lang.Object r6 = r0.zza
-            int r1 = r0.zzc
-            r2 = 1
-            if (r1 == 0) goto L2e
-            if (r1 != r2) goto L27
-            com.google.android.recaptcha.internal.zzgr r4 = r0.zzd
-            defpackage.bse.b(r6)     // Catch: com.google.android.recaptcha.internal.zzcg -> L4d
-            goto L49
-        L27:
-            java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            defpackage.wdb.b(r4)
-            r4 = 0
-            return r4
-        L2e:
-            defpackage.bse.b(r6)
-            int r6 = r4.zzc
-            java.lang.Integer r1 = r4.zzb
-            com.google.android.recaptcha.internal.zzgr r3 = new com.google.android.recaptcha.internal.zzgr
-            r3.<init>(r5, r6, r1)
-            tn4 r4 = r4.zza     // Catch: com.google.android.recaptcha.internal.zzcg -> L50
-            r0.zzd = r3     // Catch: com.google.android.recaptcha.internal.zzcg -> L50
-            r0.zzc = r2     // Catch: com.google.android.recaptcha.internal.zzcg -> L50
-            java.lang.Object r6 = r4.invoke(r3, r0)     // Catch: com.google.android.recaptcha.internal.zzcg -> L50
-            fv2 r4 = defpackage.fv2.a
-            if (r6 == r4) goto L4f
-            r4 = r3
-        L49:
-            r4.zzb()     // Catch: com.google.android.recaptcha.internal.zzcg -> L4d
-            return r6
-        L4d:
-            r5 = move-exception
-            goto L53
-        L4f:
-            return r4
-        L50:
-            r4 = move-exception
-            r5 = r4
-            r4 = r3
-        L53:
-            r4.zzc(r5)
-            throw r5
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzhf.zza(com.google.android.recaptcha.internal.zzhk, ju2):java.lang.Object");
+    public final Object zza(zzhk zzhkVar, ju2 ju2Var) {
+        zzhe zzheVar;
+        int i;
+        zzcg e;
+        zzgr zzgrVar;
+        if (ju2Var instanceof zzhe) {
+            zzheVar = (zzhe) ju2Var;
+            int i2 = zzheVar.zzc;
+            if ((i2 & TLObject.FLAG_31) != 0) {
+                zzheVar.zzc = i2 - TLObject.FLAG_31;
+                Object obj = zzheVar.zza;
+                i = zzheVar.zzc;
+                if (i != 0) {
+                    bse.m3238b(obj);
+                    zzgr zzgrVar2 = new zzgr(zzhkVar, this.zzc, this.zzb);
+                    try {
+                        tn4 tn4Var = this.zza;
+                        zzheVar.zzd = zzgrVar2;
+                        zzheVar.zzc = 1;
+                        obj = tn4Var.invoke(zzgrVar2, zzheVar);
+                        fv2 fv2Var = fv2.f19799a;
+                        if (obj == fv2Var) {
+                            return fv2Var;
+                        }
+                        zzgrVar = zzgrVar2;
+                    } catch (zzcg e2) {
+                        e = e2;
+                        zzgrVar = zzgrVar2;
+                        zzgrVar.zzc(e);
+                        throw e;
+                    }
+                } else {
+                    if (i != 1) {
+                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    zzgrVar = zzheVar.zzd;
+                    try {
+                        bse.m3238b(obj);
+                    } catch (zzcg e3) {
+                        e = e3;
+                        zzgrVar.zzc(e);
+                        throw e;
+                    }
+                }
+                zzgrVar.zzb();
+                return obj;
+            }
+        }
+        zzheVar = new zzhe(this, ju2Var);
+        Object obj2 = zzheVar.zza;
+        i = zzheVar.zzc;
+        if (i != 0) {
+        }
+        zzgrVar.zzb();
+        return obj2;
     }
 }

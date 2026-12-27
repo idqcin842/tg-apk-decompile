@@ -10,13 +10,15 @@ import android.os.ResultReceiver;
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class PlayCoreDialogWrapperActivity extends Activity {
-    public ResultReceiver a;
+
+    /* renamed from: a */
+    public ResultReceiver f9688a;
 
     @Override // android.app.Activity
     public final void onActivityResult(int i, int i2, Intent intent) {
         ResultReceiver resultReceiver;
         super.onActivityResult(i, i2, intent);
-        if (i == 0 && (resultReceiver = this.a) != null) {
+        if (i == 0 && (resultReceiver = this.f9688a) != null) {
             if (i2 == -1) {
                 resultReceiver.send(1, new Bundle());
             } else if (i2 == 0) {
@@ -41,14 +43,14 @@ public class PlayCoreDialogWrapperActivity extends Activity {
         }
         super.onCreate(bundle);
         if (bundle != null) {
-            this.a = (ResultReceiver) bundle.getParcelable("result_receiver");
+            this.f9688a = (ResultReceiver) bundle.getParcelable("result_receiver");
             return;
         }
-        this.a = (ResultReceiver) getIntent().getParcelableExtra("result_receiver");
+        this.f9688a = (ResultReceiver) getIntent().getParcelableExtra("result_receiver");
         Bundle extras = getIntent().getExtras();
         PendingIntent pendingIntent = extras != null ? (PendingIntent) extras.get("confirmation_intent") : null;
         if (extras == null || pendingIntent == null) {
-            ResultReceiver resultReceiver = this.a;
+            ResultReceiver resultReceiver = this.f9688a;
             if (resultReceiver != null) {
                 resultReceiver.send(3, new Bundle());
             }
@@ -60,7 +62,7 @@ public class PlayCoreDialogWrapperActivity extends Activity {
             try {
                 playCoreDialogWrapperActivity.startIntentSenderForResult(pendingIntent.getIntentSender(), 0, intent, 0, 0, 0);
             } catch (IntentSender.SendIntentException unused) {
-                ResultReceiver resultReceiver2 = playCoreDialogWrapperActivity.a;
+                ResultReceiver resultReceiver2 = playCoreDialogWrapperActivity.f9688a;
                 if (resultReceiver2 != null) {
                     resultReceiver2.send(3, new Bundle());
                 }
@@ -73,6 +75,6 @@ public class PlayCoreDialogWrapperActivity extends Activity {
 
     @Override // android.app.Activity
     public final void onSaveInstanceState(Bundle bundle) {
-        bundle.putParcelable("result_receiver", this.a);
+        bundle.putParcelable("result_receiver", this.f9688a);
     }
 }

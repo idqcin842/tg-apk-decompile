@@ -9,10 +9,6 @@ import android.media.AudioRecordingConfiguration;
 import android.media.AudioTimestamp;
 import android.os.Build;
 import android.os.Process;
-import defpackage.ix5;
-import defpackage.nw6;
-import defpackage.ug9;
-import defpackage.xub;
 import java.nio.ByteBuffer;
 import java.util.Arrays;
 import java.util.Iterator;
@@ -28,6 +24,10 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.webrtc.Logging;
 import org.webrtc.ThreadUtils;
 import org.webrtc.audio.JavaAudioDeviceModule;
+import p000.ix5;
+import p000.nw6;
+import p000.ug9;
+import p000.xub;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -77,7 +77,7 @@ class WebRtcAudioRecord {
         @Override // java.lang.Thread, java.lang.Runnable
         public void run() {
             Process.setThreadPriority(-19);
-            Logging.d(WebRtcAudioRecord.TAG, "AudioRecordThread" + WebRtcAudioUtils.getThreadInfo());
+            Logging.m20926d(WebRtcAudioRecord.TAG, "AudioRecordThread" + WebRtcAudioUtils.getThreadInfo());
             WebRtcAudioRecord.assertTrue(WebRtcAudioRecord.this.audioRecord.getRecordingState() == 3);
             WebRtcAudioRecord.this.doAudioRecordStateCallback(0);
             AudioTimestamp audioTimestamp = Build.VERSION.SDK_INT >= 24 ? new AudioTimestamp() : null;
@@ -96,7 +96,7 @@ class WebRtcAudioRecord {
                     }
                 } else {
                     String str = "AudioRecord.read failed: " + read;
-                    Logging.e(WebRtcAudioRecord.TAG, str);
+                    Logging.m20927e(WebRtcAudioRecord.TAG, str);
                     if (read == -3) {
                         this.keepAlive = false;
                         WebRtcAudioRecord.this.reportWebRtcAudioRecordError(str);
@@ -109,12 +109,12 @@ class WebRtcAudioRecord {
                     WebRtcAudioRecord.this.doAudioRecordStateCallback(1);
                 }
             } catch (IllegalStateException e) {
-                Logging.e(WebRtcAudioRecord.TAG, "AudioRecord.stop failed: " + e.getMessage());
+                Logging.m20927e(WebRtcAudioRecord.TAG, "AudioRecord.stop failed: " + e.getMessage());
             }
         }
 
         public void stopThread() {
-            Logging.d(WebRtcAudioRecord.TAG, "stopThread");
+            Logging.m20926d(WebRtcAudioRecord.TAG, "stopThread");
             this.keepAlive = false;
         }
     }
@@ -133,11 +133,11 @@ class WebRtcAudioRecord {
         this.threadChecker = threadChecker;
         threadChecker.detachThread();
         if (z && !WebRtcAudioEffects.isAcousticEchoCancelerSupported()) {
-            ix5.k("HW AEC not supported");
+            ix5.m12226k("HW AEC not supported");
             throw null;
         }
         if (z2 && !WebRtcAudioEffects.isNoiseSuppressorSupported()) {
-            ix5.k("HW NS not supported");
+            ix5.m12226k("HW NS not supported");
             throw null;
         }
         this.context = context;
@@ -150,7 +150,7 @@ class WebRtcAudioRecord {
         this.audioSamplesReadyCallback = samplesReadyCallback;
         this.isAcousticEchoCancelerSupported = z;
         this.isNoiseSuppressorSupported = z2;
-        Logging.d(TAG, "ctor" + WebRtcAudioUtils.getThreadInfo());
+        Logging.m20926d(TAG, "ctor" + WebRtcAudioUtils.getThreadInfo());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -158,7 +158,7 @@ class WebRtcAudioRecord {
         if (z) {
             return;
         }
-        nw6.f("Expected condition to be true");
+        nw6.m17088f("Expected condition to be true");
     }
 
     private static String audioStateToString(int i) {
@@ -174,13 +174,13 @@ class WebRtcAudioRecord {
     }
 
     private static AudioRecord createAudioRecordOnLowerThanM(int i, int i2, int i3, int i4, int i5) {
-        Logging.d(TAG, "createAudioRecordOnLowerThanM");
+        Logging.m20926d(TAG, "createAudioRecordOnLowerThanM");
         return new AudioRecord(i, i2, i3, i4, i5);
     }
 
     private AudioRecord createAudioRecordOnMOrHigher(int i, int i2, int i3, int i4, int i5) {
         Context context;
-        Logging.d(TAG, "createAudioRecordOnMOrHigher");
+        Logging.m20926d(TAG, "createAudioRecordOnMOrHigher");
         AudioRecord.Builder bufferSizeInBytes = new AudioRecord.Builder().setAudioSource(i).setAudioFormat(new AudioFormat.Builder().setEncoding(i4).setSampleRate(i2).setChannelMask(i3).build()).setBufferSizeInBytes(i5);
         if (Build.VERSION.SDK_INT >= 34 && (context = this.context) != null) {
             bufferSizeInBytes.setContext(context);
@@ -190,7 +190,7 @@ class WebRtcAudioRecord {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void doAudioRecordStateCallback(int i) {
-        Logging.d(TAG, "doAudioRecordStateCallback: " + audioStateToString(i));
+        Logging.m20926d(TAG, "doAudioRecordStateCallback: " + audioStateToString(i));
         JavaAudioDeviceModule.AudioRecordStateCallback audioRecordStateCallback = this.stateCallback;
         if (audioRecordStateCallback != null) {
             if (i == 0) {
@@ -198,20 +198,20 @@ class WebRtcAudioRecord {
             } else if (i == 1) {
                 audioRecordStateCallback.onWebRtcAudioRecordStop();
             } else {
-                Logging.e(TAG, "Invalid audio state");
+                Logging.m20927e(TAG, "Invalid audio state");
             }
         }
     }
 
     private boolean enableBuiltInAEC(boolean z) {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "enableBuiltInAEC(" + z + ")");
+        Logging.m20926d(TAG, "enableBuiltInAEC(" + z + ")");
         return this.effects.setAEC(z);
     }
 
     private boolean enableBuiltInNS(boolean z) {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "enableBuiltInNS(" + z + ")");
+        Logging.m20926d(TAG, "enableBuiltInNS(" + z + ")");
         return this.effects.setNS(z);
     }
 
@@ -222,7 +222,7 @@ class WebRtcAudioRecord {
                 i2 = 4;
                 if (i != 4) {
                     if (i != 13) {
-                        ix5.k(ug9.j(i, "Bad audio format "));
+                        ix5.m12226k(ug9.m26550j(i, "Bad audio format "));
                         return 0;
                     }
                 }
@@ -236,7 +236,7 @@ class WebRtcAudioRecord {
         WebRtcAudioRecord webRtcAudioRecord;
         try {
             this.threadChecker.checkIsOnValidThread();
-            Logging.d(TAG, "initRecording(sampleRate=" + i + ", channels=" + i2 + ")");
+            Logging.m20926d(TAG, "initRecording(sampleRate=" + i + ", channels=" + i2 + ")");
             if (this.audioRecord != null) {
                 reportWebRtcAudioRecordInitError("InitRecording called twice without StopRecording.");
                 return -1;
@@ -249,18 +249,18 @@ class WebRtcAudioRecord {
                     reportWebRtcAudioRecordInitError("ByteBuffer does not have backing array.");
                     return -1;
                 }
-                Logging.d(TAG, "byteBuffer.capacity: " + this.byteBuffer.capacity());
+                Logging.m20926d(TAG, "byteBuffer.capacity: " + this.byteBuffer.capacity());
                 this.emptyBytes = new byte[this.byteBuffer.capacity()];
                 WebRtcAudioRecordJni.get().cacheDirectBufferAddress(this.nativeAudioRecord, this, this.byteBuffer);
                 int channelCountToConfiguration = channelCountToConfiguration(i2);
                 int minBufferSize = AudioRecord.getMinBufferSize(i, channelCountToConfiguration, this.audioFormat);
                 if (minBufferSize == -1 || minBufferSize == -2) {
-                    reportWebRtcAudioRecordInitError(ug9.j(minBufferSize, "AudioRecord.getMinBufferSize failed: "));
+                    reportWebRtcAudioRecordInitError(ug9.m26550j(minBufferSize, "AudioRecord.getMinBufferSize failed: "));
                     return -1;
                 }
-                Logging.d(TAG, "AudioRecord.getMinBufferSize: " + minBufferSize);
+                Logging.m20926d(TAG, "AudioRecord.getMinBufferSize: " + minBufferSize);
                 int max = Math.max(minBufferSize << 1, this.byteBuffer.capacity());
-                Logging.d(TAG, "bufferSizeInBytes: " + max);
+                Logging.m20926d(TAG, "bufferSizeInBytes: " + max);
                 try {
                     webRtcAudioRecord = this;
                 } catch (IllegalArgumentException e) {
@@ -297,7 +297,7 @@ class WebRtcAudioRecord {
                     webRtcAudioRecord.logMainParametersExtended();
                     int logRecordingConfigurations = webRtcAudioRecord.logRecordingConfigurations(webRtcAudioRecord.audioRecord, false);
                     if (logRecordingConfigurations != 0) {
-                        Logging.w(TAG, "Potential microphone conflict. Active sessions: " + logRecordingConfigurations);
+                        Logging.m20930w(TAG, "Potential microphone conflict. Active sessions: " + logRecordingConfigurations);
                     }
                     return i3;
                 } catch (IllegalArgumentException e3) {
@@ -333,24 +333,24 @@ class WebRtcAudioRecord {
             logRecordingConfigurations(audioRecord, true);
             return "Scheduled task is done";
         }
-        Logging.d(TAG, "audio record has changed");
+        Logging.m20926d(TAG, "audio record has changed");
         return "Scheduled task is done";
     }
 
     private static boolean logActiveRecordingConfigs(int i, List<AudioRecordingConfiguration> list) {
         assertTrue(!list.isEmpty());
         Iterator<AudioRecordingConfiguration> it = list.iterator();
-        Logging.d(TAG, "AudioRecordingConfigurations: ");
+        Logging.m20926d(TAG, "AudioRecordingConfigurations: ");
         while (it.hasNext()) {
-            AudioRecordingConfiguration b = xub.b(it.next());
+            AudioRecordingConfiguration m31017b = xub.m31017b(it.next());
             StringBuilder sb = new StringBuilder("  client audio source=");
-            sb.append(WebRtcAudioUtils.audioSourceToString(b.getClientAudioSource()));
+            sb.append(WebRtcAudioUtils.audioSourceToString(m31017b.getClientAudioSource()));
             sb.append(", client session id=");
-            sb.append(b.getClientAudioSessionId());
+            sb.append(m31017b.getClientAudioSessionId());
             sb.append(" (");
             sb.append(i);
             sb.append(")\n  Device AudioFormat: channel count=");
-            AudioFormat format = b.getFormat();
+            AudioFormat format = m31017b.getFormat();
             sb.append(format.getChannelCount());
             sb.append(", channel index mask=");
             sb.append(format.getChannelIndexMask());
@@ -361,7 +361,7 @@ class WebRtcAudioRecord {
             sb.append(", sample rate=");
             sb.append(format.getSampleRate());
             sb.append("\n  Client AudioFormat: channel count=");
-            AudioFormat clientFormat = b.getClientFormat();
+            AudioFormat clientFormat = m31017b.getClientFormat();
             sb.append(clientFormat.getChannelCount());
             sb.append(", channel index mask=");
             sb.append(clientFormat.getChannelIndexMask());
@@ -372,7 +372,7 @@ class WebRtcAudioRecord {
             sb.append(", sample rate=");
             sb.append(clientFormat.getSampleRate());
             sb.append("\n");
-            AudioDeviceInfo audioDevice = b.getAudioDevice();
+            AudioDeviceInfo audioDevice = m31017b.getAudioDevice();
             if (audioDevice != null) {
                 assertTrue(audioDevice.isSource());
                 sb.append("  AudioDevice: type=");
@@ -380,22 +380,22 @@ class WebRtcAudioRecord {
                 sb.append(", id=");
                 sb.append(audioDevice.getId());
             }
-            Logging.d(TAG, sb.toString());
+            Logging.m20926d(TAG, sb.toString());
         }
         return true;
     }
 
     private void logMainParameters() {
-        Logging.d(TAG, "AudioRecord: session ID: " + this.audioRecord.getAudioSessionId() + ", channels: " + this.audioRecord.getChannelCount() + ", sample rate: " + this.audioRecord.getSampleRate());
+        Logging.m20926d(TAG, "AudioRecord: session ID: " + this.audioRecord.getAudioSessionId() + ", channels: " + this.audioRecord.getChannelCount() + ", sample rate: " + this.audioRecord.getSampleRate());
     }
 
     private void logMainParametersExtended() {
-        Logging.d(TAG, "AudioRecord: buffer size in frames: " + this.audioRecord.getBufferSizeInFrames());
+        Logging.m20926d(TAG, "AudioRecord: buffer size in frames: " + this.audioRecord.getBufferSizeInFrames());
     }
 
     private int logRecordingConfigurations(AudioRecord audioRecord, boolean z) {
         if (Build.VERSION.SDK_INT < 24) {
-            Logging.w(TAG, "AudioManager#getActiveRecordingConfigurations() requires N or higher");
+            Logging.m20930w(TAG, "AudioManager#getActiveRecordingConfigurations() requires N or higher");
             return 0;
         }
         if (audioRecord == null) {
@@ -403,7 +403,7 @@ class WebRtcAudioRecord {
         }
         List<AudioRecordingConfiguration> activeRecordingConfigurations = this.audioManager.getActiveRecordingConfigurations();
         int size = activeRecordingConfigurations.size();
-        Logging.d(TAG, "Number of active recording sessions: " + size);
+        Logging.m20926d(TAG, "Number of active recording sessions: " + size);
         if (size > 0) {
             logActiveRecordingConfigs(audioRecord.getAudioSessionId(), activeRecordingConfigurations);
             if (z) {
@@ -426,7 +426,7 @@ class WebRtcAudioRecord {
     }
 
     private void releaseAudioResources() {
-        Logging.d(TAG, "releaseAudioResources");
+        Logging.m20926d(TAG, "releaseAudioResources");
         AudioRecord audioRecord = this.audioRecord;
         if (audioRecord != null) {
             audioRecord.release();
@@ -437,7 +437,7 @@ class WebRtcAudioRecord {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void reportWebRtcAudioRecordError(String str) {
-        Logging.e(TAG, "Run-time recording error: " + str);
+        Logging.m20927e(TAG, "Run-time recording error: " + str);
         WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         JavaAudioDeviceModule.AudioRecordErrorCallback audioRecordErrorCallback = this.errorCallback;
         if (audioRecordErrorCallback != null) {
@@ -446,7 +446,7 @@ class WebRtcAudioRecord {
     }
 
     private void reportWebRtcAudioRecordInitError(String str) {
-        Logging.e(TAG, "Init recording error: " + str);
+        Logging.m20927e(TAG, "Init recording error: " + str);
         WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         logRecordingConfigurations(this.audioRecord, false);
         JavaAudioDeviceModule.AudioRecordErrorCallback audioRecordErrorCallback = this.errorCallback;
@@ -456,7 +456,7 @@ class WebRtcAudioRecord {
     }
 
     private void reportWebRtcAudioRecordStartError(JavaAudioDeviceModule.AudioRecordStartErrorCode audioRecordStartErrorCode, String str) {
-        Logging.e(TAG, "Start recording error: " + audioRecordStartErrorCode + ". " + str);
+        Logging.m20927e(TAG, "Start recording error: " + audioRecordStartErrorCode + ". " + str);
         WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         logRecordingConfigurations(this.audioRecord, false);
         JavaAudioDeviceModule.AudioRecordErrorCallback audioRecordErrorCallback = this.errorCallback;
@@ -466,7 +466,7 @@ class WebRtcAudioRecord {
     }
 
     private void scheduleLogRecordingConfigurationsTask(final AudioRecord audioRecord) {
-        Logging.d(TAG, "scheduleLogRecordingConfigurationsTask");
+        Logging.m20926d(TAG, "scheduleLogRecordingConfigurationsTask");
         if (Build.VERSION.SDK_INT < 24) {
             return;
         }
@@ -487,7 +487,7 @@ class WebRtcAudioRecord {
 
     private boolean startRecording() {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "startRecording");
+        Logging.m20926d(TAG, "startRecording");
         assertTrue(this.audioRecord != null);
         assertTrue(this.audioThread == null);
         try {
@@ -509,7 +509,7 @@ class WebRtcAudioRecord {
 
     private boolean stopRecording() {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "stopRecording");
+        Logging.m20926d(TAG, "stopRecording");
         assertTrue(this.audioThread != null);
         ScheduledFuture<String> scheduledFuture = this.future;
         if (scheduledFuture != null) {
@@ -520,7 +520,7 @@ class WebRtcAudioRecord {
         }
         this.audioThread.stopThread();
         if (!ThreadUtils.joinUninterruptibly(this.audioThread, AUDIO_RECORD_THREAD_JOIN_TIMEOUT_MS)) {
-            Logging.e(TAG, "Join of AudioRecordJavaThread timed out");
+            Logging.m20927e(TAG, "Join of AudioRecordJavaThread timed out");
             WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         }
         this.audioThread = null;
@@ -533,16 +533,16 @@ class WebRtcAudioRecord {
         assertTrue(!list.isEmpty());
         Iterator<AudioRecordingConfiguration> it = list.iterator();
         while (it.hasNext()) {
-            AudioRecordingConfiguration b = xub.b(it.next());
-            AudioDeviceInfo audioDevice = b.getAudioDevice();
-            if (audioDevice != null && b.getClientAudioSource() == i && b.getClientAudioSessionId() == i2 && b.getClientFormat().getEncoding() == audioFormat.getEncoding() && b.getClientFormat().getSampleRate() == audioFormat.getSampleRate() && b.getClientFormat().getChannelMask() == audioFormat.getChannelMask() && b.getClientFormat().getChannelIndexMask() == audioFormat.getChannelIndexMask() && b.getFormat().getEncoding() != 0 && b.getFormat().getSampleRate() > 0 && (b.getFormat().getChannelMask() != 0 || b.getFormat().getChannelIndexMask() != 0)) {
+            AudioRecordingConfiguration m31017b = xub.m31017b(it.next());
+            AudioDeviceInfo audioDevice = m31017b.getAudioDevice();
+            if (audioDevice != null && m31017b.getClientAudioSource() == i && m31017b.getClientAudioSessionId() == i2 && m31017b.getClientFormat().getEncoding() == audioFormat.getEncoding() && m31017b.getClientFormat().getSampleRate() == audioFormat.getSampleRate() && m31017b.getClientFormat().getChannelMask() == audioFormat.getChannelMask() && m31017b.getClientFormat().getChannelIndexMask() == audioFormat.getChannelIndexMask() && m31017b.getFormat().getEncoding() != 0 && m31017b.getFormat().getSampleRate() > 0 && (m31017b.getFormat().getChannelMask() != 0 || m31017b.getFormat().getChannelIndexMask() != 0)) {
                 if (checkDeviceMatch(audioDevice, audioDeviceInfo)) {
-                    Logging.d(TAG, "verifyAudioConfig: PASS");
+                    Logging.m20926d(TAG, "verifyAudioConfig: PASS");
                     return true;
                 }
             }
         }
-        Logging.e(TAG, "verifyAudioConfig: FAILED");
+        Logging.m20927e(TAG, "verifyAudioConfig: FAILED");
         return false;
     }
 
@@ -559,7 +559,7 @@ class WebRtcAudioRecord {
         if (bool != null) {
             return bool.booleanValue();
         }
-        Logging.w(TAG, "Audio configuration has not yet been verified");
+        Logging.m20930w(TAG, "Audio configuration has not yet been verified");
         return false;
     }
 
@@ -568,7 +568,7 @@ class WebRtcAudioRecord {
     }
 
     public void setMicrophoneMute(boolean z) {
-        Logging.w(TAG, "setMicrophoneMute(" + z + ")");
+        Logging.m20930w(TAG, "setMicrophoneMute(" + z + ")");
         this.microphoneMute = z;
     }
 
@@ -578,23 +578,23 @@ class WebRtcAudioRecord {
 
     public boolean setNoiseSuppressorEnabled(boolean z) {
         if (!WebRtcAudioEffects.isNoiseSuppressorSupported()) {
-            Logging.e(TAG, "Noise suppressor is not supported.");
+            Logging.m20927e(TAG, "Noise suppressor is not supported.");
             return false;
         }
-        Logging.w(TAG, "SetNoiseSuppressorEnabled(" + z + ")");
+        Logging.m20930w(TAG, "SetNoiseSuppressorEnabled(" + z + ")");
         return this.effects.toggleNS(z);
     }
 
     public void setPreferredDevice(AudioDeviceInfo audioDeviceInfo) {
         StringBuilder sb = new StringBuilder("setPreferredDevice ");
         sb.append(audioDeviceInfo != null ? Integer.valueOf(audioDeviceInfo.getId()) : null);
-        Logging.d(TAG, sb.toString());
+        Logging.m20926d(TAG, sb.toString());
         this.preferredDevice = audioDeviceInfo;
         AudioRecord audioRecord = this.audioRecord;
         if (audioRecord == null || audioRecord.setPreferredDevice(audioDeviceInfo)) {
             return;
         }
-        Logging.e(TAG, "setPreferredDevice failed");
+        Logging.m20927e(TAG, "setPreferredDevice failed");
     }
 
     public WebRtcAudioRecord(Context context, AudioManager audioManager) {

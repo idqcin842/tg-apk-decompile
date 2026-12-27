@@ -2,22 +2,22 @@ package com.google.android.recaptcha.internal;
 
 import android.app.Application;
 import com.google.android.gms.tasks.Task;
-import defpackage.a44;
-import defpackage.bm5;
-import defpackage.bse;
-import defpackage.egb;
-import defpackage.fgb;
-import defpackage.hb9;
-import defpackage.hcb;
-import defpackage.hw4;
-import defpackage.ib9;
-import defpackage.io;
-import defpackage.jfd;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
-import defpackage.u64;
-import defpackage.yb9;
+import p000.InterfaceC0436io;
+import p000.a44;
+import p000.bm5;
+import p000.bse;
+import p000.egb;
+import p000.fgb;
+import p000.hb9;
+import p000.hcb;
+import p000.hw4;
+import p000.ib9;
+import p000.jfd;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
+import p000.u64;
+import p000.yb9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -32,20 +32,20 @@ final class zzs extends hcb implements tn4 {
         this.zzb = zzxnVar;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         return new zzs(this.zza, this.zzb, ju2Var);
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzs) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzs) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final Object invokeSuspend(Object obj) {
         zzcz zzczVar;
-        bse.b(obj);
+        bse.m3238b(obj);
         zzu zzuVar = this.zza;
         zzczVar = zzuVar.zza;
         if (!zzczVar.zzb(zzu.zzl(zzuVar))) {
@@ -59,14 +59,14 @@ final class zzs extends hcb implements tn4 {
         bm5 bm5Var = new bm5();
         Application zzl = zzu.zzl(zzuVar);
         zzl.getClass();
-        u64 u64Var = new u64(zzl, u64.s, io.g, hw4.c);
-        egb b = fgb.b();
-        b.c = new a44[]{jfd.b};
-        b.a = new yb9(bm5Var, (byte) 28);
-        b.d = (char) 34001;
-        Task e = u64Var.e(0, b.a());
-        e.getClass();
-        zzuVar.zzc = zzdf.zza(e);
-        return new ib9(k5c.a);
+        u64 u64Var = new u64(zzl, u64.f72356s, InterfaceC0436io.f30617g, hw4.f28270c);
+        egb m7516b = fgb.m7516b();
+        m7516b.f15462c = new a44[]{jfd.f34049b};
+        m7516b.f15460a = new yb9(bm5Var, (byte) 28);
+        m7516b.f15463d = (char) 34001;
+        Task m12192e = u64Var.m12192e(0, m7516b.m6562a());
+        m12192e.getClass();
+        zzuVar.zzc = zzdf.zza(m12192e);
+        return new ib9(k5c.f35904a);
     }
 }

@@ -2,10 +2,6 @@ package org.webrtc;
 
 import android.content.Context;
 import android.os.SystemClock;
-import defpackage.im4;
-import defpackage.ix5;
-import defpackage.pw;
-import defpackage.xub;
 import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.nio.ByteBuffer;
@@ -14,6 +10,10 @@ import java.nio.charset.Charset;
 import java.util.Timer;
 import java.util.TimerTask;
 import java.util.concurrent.TimeUnit;
+import p000.AbstractC1442pw;
+import p000.im4;
+import p000.ix5;
+import p000.xub;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -56,7 +56,7 @@ public class FileVideoCapturer implements VideoCapturer {
             while (true) {
                 int read = this.mediaFile.read();
                 if (read == -1) {
-                    im4.l(pw.k("Found end of file before end of header for file: ", str));
+                    im4.m11831l(AbstractC1442pw.m22208k("Found end of file before end of header for file: ", str));
                     throw null;
                 }
                 if (read == 10) {
@@ -74,18 +74,18 @@ public class FileVideoCapturer implements VideoCapturer {
                             i = Integer.parseInt(str3.substring(1));
                         }
                     }
-                    Logging.d(TAG, "Color space: " + str2);
+                    Logging.m20926d(TAG, "Color space: " + str2);
                     if (!str2.equals("420") && !str2.equals("420mpeg2")) {
-                        ix5.k("Does not support any other color space than I420 or I420mpeg2");
+                        ix5.m12226k("Does not support any other color space than I420 or I420mpeg2");
                         throw null;
                     }
                     if (i % 2 == 1 || i2 % 2 == 1) {
-                        ix5.k("Does not support odd width or height");
+                        ix5.m12226k("Does not support odd width or height");
                         throw null;
                     }
                     this.frameWidth = i;
                     this.frameHeight = i2;
-                    Logging.d(TAG, "frame dim: (" + i + ", " + i2 + ")");
+                    Logging.m20926d(TAG, "frame dim: (" + i + ", " + i2 + ")");
                     return;
                 }
                 sb.append((char) read);
@@ -97,7 +97,7 @@ public class FileVideoCapturer implements VideoCapturer {
             try {
                 this.mediaFile.close();
             } catch (IOException e) {
-                Logging.e(TAG, "Problem closing file", e);
+                Logging.m20928e(TAG, "Problem closing file", e);
             }
         }
 
@@ -126,7 +126,7 @@ public class FileVideoCapturer implements VideoCapturer {
                 }
                 throw new RuntimeException("Frames should be delimited by FRAME plus newline, found delimter was: '" + str + "'");
             } catch (IOException e) {
-                xub.m(e);
+                xub.m31024m(e);
                 return null;
             }
         }
@@ -136,7 +136,7 @@ public class FileVideoCapturer implements VideoCapturer {
         try {
             this.videoReader = new VideoReaderY4M(str);
         } catch (IOException e) {
-            Logging.d(TAG, "Could not open video file: " + str);
+            Logging.m20926d(TAG, "Could not open video file: " + str);
             throw e;
         }
     }

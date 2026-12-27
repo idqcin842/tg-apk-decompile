@@ -1,9 +1,10 @@
 package org.telegram.messenger.voip;
 
-import defpackage.b29;
-import defpackage.lod;
 import java.util.ArrayList;
 import org.telegram.tgnet.TLRPC;
+import p000.b29;
+import p000.ho6;
+import p000.lod;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -25,82 +26,53 @@ public class GroupCallMessage {
     /* JADX WARN: Removed duplicated region for block: B:14:0x0040  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public GroupCallMessage(int r3, long r4, long r6, org.telegram.tgnet.TLRPC.TL_textWithEntities r8) {
-        /*
-            r2 = this;
-            r2.<init>()
-            java.util.ArrayList r0 = new java.util.ArrayList
-            r0.<init>()
-            r2.listeners = r0
-            r2.currentAccount = r3
-            r2.fromId = r4
-            r2.randomId = r6
-            r2.message = r8
-            java.util.ArrayList<org.telegram.tgnet.TLRPC$MessageEntity> r4 = r8.entities
-            r5 = 0
-            if (r4 == 0) goto L31
-            int r4 = r4.size()
-            r7 = 1
-            if (r4 != r7) goto L31
-            java.util.ArrayList<org.telegram.tgnet.TLRPC$MessageEntity> r4 = r8.entities
-            r7 = 0
-            java.lang.Object r4 = r4.get(r7)
-            org.telegram.tgnet.TLRPC$MessageEntity r4 = (org.telegram.tgnet.TLRPC.MessageEntity) r4
-            boolean r7 = r4 instanceof org.telegram.tgnet.TLRPC.TL_messageEntityCustomEmoji
-            if (r7 == 0) goto L31
-            org.telegram.tgnet.TLRPC$TL_messageEntityCustomEmoji r4 = (org.telegram.tgnet.TLRPC.TL_messageEntityCustomEmoji) r4
-            long r0 = r4.document_id
-            goto L32
-        L31:
-            r0 = r5
-        L32:
-            int r4 = (r0 > r5 ? 1 : (r0 == r5 ? 0 : -1))
-            if (r4 == 0) goto L40
-            b29 r3 = new b29
-            r3.<init>()
-            r3.g = r0
-            r3.h = r0
-            goto L60
-        L40:
-            java.util.ArrayList<org.telegram.tgnet.TLRPC$MessageEntity> r4 = r8.entities
-            if (r4 == 0) goto L4a
-            boolean r4 = r4.isEmpty()
-            if (r4 == 0) goto L5f
-        L4a:
-            ho6 r3 = defpackage.ho6.d0(r3)
-            java.util.HashMap r3 = r3.r
-            java.lang.String r4 = r8.text
-            java.lang.Object r3 = r3.get(r4)
-            org.telegram.tgnet.TLRPC$TL_availableReaction r3 = (org.telegram.tgnet.TLRPC.TL_availableReaction) r3
-            if (r3 == 0) goto L5f
-            b29 r3 = defpackage.b29.c(r3)
-            goto L60
-        L5f:
-            r3 = 0
-        L60:
-            r2.reactionAnimatedEmojiId = r0
-            r2.visibleReaction = r3
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.telegram.messenger.voip.GroupCallMessage.<init>(int, long, long, org.telegram.tgnet.TLRPC$TL_textWithEntities):void");
+    public GroupCallMessage(int i, long j, long j2, TLRPC.TL_textWithEntities tL_textWithEntities) {
+        long j3;
+        TLRPC.TL_availableReaction tL_availableReaction;
+        b29 m2177c;
+        this.currentAccount = i;
+        this.fromId = j;
+        this.randomId = j2;
+        this.message = tL_textWithEntities;
+        ArrayList<TLRPC.MessageEntity> arrayList = tL_textWithEntities.entities;
+        if (arrayList != null && arrayList.size() == 1) {
+            TLRPC.MessageEntity messageEntity = tL_textWithEntities.entities.get(0);
+            if (messageEntity instanceof TLRPC.TL_messageEntityCustomEmoji) {
+                j3 = ((TLRPC.TL_messageEntityCustomEmoji) messageEntity).document_id;
+                if (j3 == 0) {
+                    m2177c = new b29();
+                    m2177c.f4318g = j3;
+                    m2177c.f4319h = j3;
+                } else {
+                    ArrayList<TLRPC.MessageEntity> arrayList2 = tL_textWithEntities.entities;
+                    m2177c = ((arrayList2 == null || arrayList2.isEmpty()) && (tL_availableReaction = (TLRPC.TL_availableReaction) ho6.m10857d0(i).f27776r.get(tL_textWithEntities.text)) != null) ? b29.m2177c(tL_availableReaction) : null;
+                }
+                this.reactionAnimatedEmojiId = j3;
+                this.visibleReaction = m2177c;
+            }
+        }
+        j3 = 0;
+        if (j3 == 0) {
+        }
+        this.reactionAnimatedEmojiId = j3;
+        this.visibleReaction = m2177c;
     }
 
     public boolean isOut() {
-        return lod.a(this.flags, 1);
+        return lod.m15046a(this.flags, 1);
     }
 
     public boolean isSendConfirmed() {
-        return lod.a(this.flags, 8);
+        return lod.m15046a(this.flags, 8);
     }
 
     public boolean isSendDelayed() {
-        return lod.a(this.flags, 2);
+        return lod.m15046a(this.flags, 2);
     }
 
     public boolean isSendError() {
-        return lod.a(this.flags, 4);
+        return lod.m15046a(this.flags, 4);
     }
 
     public void notifyStateUpdate() {
@@ -115,19 +87,19 @@ public class GroupCallMessage {
     }
 
     public void setIsOut(boolean z) {
-        this.flags = lod.b(this.flags, 1, z);
+        this.flags = lod.m15047b(this.flags, 1, z);
     }
 
     public void setIsSendConfirmed(boolean z) {
-        this.flags = lod.b(this.flags, 8, z);
+        this.flags = lod.m15047b(this.flags, 8, z);
     }
 
     public void setIsSendDelayed(boolean z) {
-        this.flags = lod.b(this.flags, 2, z);
+        this.flags = lod.m15047b(this.flags, 2, z);
     }
 
     public void setIsSendError(boolean z) {
-        this.flags = lod.b(this.flags, 4, z);
+        this.flags = lod.m15047b(this.flags, 4, z);
     }
 
     public void subscribeToStateUpdates(Runnable runnable) {

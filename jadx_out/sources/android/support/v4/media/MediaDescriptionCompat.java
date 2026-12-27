@@ -6,108 +6,115 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.d01;
-import defpackage.io6;
-import defpackage.jo6;
+import p000.d01;
+import p000.io6;
+import p000.jo6;
+import p000.ot6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public final class MediaDescriptionCompat implements Parcelable {
     public static final Parcelable.Creator<MediaDescriptionCompat> CREATOR = new d01((byte) 27);
-    public final String a;
-    public final CharSequence b;
-    public final CharSequence c;
-    public final CharSequence d;
-    public final Bitmap e;
-    public final Uri f;
-    public final Bundle h;
-    public final Uri n;
-    public MediaDescription r;
+
+    /* renamed from: a */
+    public final String f2453a;
+
+    /* renamed from: b */
+    public final CharSequence f2454b;
+
+    /* renamed from: c */
+    public final CharSequence f2455c;
+
+    /* renamed from: d */
+    public final CharSequence f2456d;
+
+    /* renamed from: e */
+    public final Bitmap f2457e;
+
+    /* renamed from: f */
+    public final Uri f2458f;
+
+    /* renamed from: h */
+    public final Bundle f2459h;
+
+    /* renamed from: n */
+    public final Uri f2460n;
+
+    /* renamed from: r */
+    public MediaDescription f2461r;
 
     public MediaDescriptionCompat(String str, CharSequence charSequence, CharSequence charSequence2, CharSequence charSequence3, Bitmap bitmap, Uri uri, Bundle bundle, Uri uri2) {
-        this.a = str;
-        this.b = charSequence;
-        this.c = charSequence2;
-        this.d = charSequence3;
-        this.e = bitmap;
-        this.f = uri;
-        this.h = bundle;
-        this.n = uri2;
+        this.f2453a = str;
+        this.f2454b = charSequence;
+        this.f2455c = charSequence2;
+        this.f2456d = charSequence3;
+        this.f2457e = bitmap;
+        this.f2458f = uri;
+        this.f2459h = bundle;
+        this.f2460n = uri2;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:16:0x004f  */
+    /* renamed from: a */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public static android.support.v4.media.MediaDescriptionCompat a(java.lang.Object r13) {
-        /*
-            r0 = 0
-            if (r13 == 0) goto L5b
-            android.media.MediaDescription r13 = (android.media.MediaDescription) r13
-            java.lang.String r2 = defpackage.io6.g(r13)
-            java.lang.CharSequence r3 = defpackage.io6.i(r13)
-            java.lang.CharSequence r4 = defpackage.io6.h(r13)
-            java.lang.CharSequence r5 = defpackage.io6.c(r13)
-            android.graphics.Bitmap r6 = defpackage.io6.e(r13)
-            android.net.Uri r7 = defpackage.io6.f(r13)
-            android.os.Bundle r1 = defpackage.io6.d(r13)
-            if (r1 == 0) goto L27
-            android.os.Bundle r1 = defpackage.ot6.C0(r1)
-        L27:
-            java.lang.String r8 = "android.support.v4.media.description.MEDIA_URI"
-            if (r1 == 0) goto L32
-            android.os.Parcelable r9 = r1.getParcelable(r8)
-            android.net.Uri r9 = (android.net.Uri) r9
-            goto L33
-        L32:
-            r9 = r0
-        L33:
-            if (r9 == 0) goto L4c
-            java.lang.String r10 = "android.support.v4.media.description.NULL_BUNDLE_FLAG"
-            boolean r11 = r1.containsKey(r10)
-            if (r11 == 0) goto L46
-            int r11 = r1.size()
-            r12 = 2
-            if (r11 != r12) goto L46
-            r8 = r0
-            goto L4d
-        L46:
-            r1.remove(r8)
-            r1.remove(r10)
-        L4c:
-            r8 = r1
-        L4d:
-            if (r9 != 0) goto L53
-            android.net.Uri r9 = defpackage.jo6.a(r13)
-        L53:
-            android.support.v4.media.MediaDescriptionCompat r1 = new android.support.v4.media.MediaDescriptionCompat
-            r1.<init>(r2, r3, r4, r5, r6, r7, r8, r9)
-            r1.r = r13
-            return r1
-        L5b:
-            return r0
-        */
-        throw new UnsupportedOperationException("Method not decompiled: android.support.v4.media.MediaDescriptionCompat.a(java.lang.Object):android.support.v4.media.MediaDescriptionCompat");
+    public static MediaDescriptionCompat m1293a(Object obj) {
+        Bundle bundle;
+        if (obj == null) {
+            return null;
+        }
+        MediaDescription mediaDescription = (MediaDescription) obj;
+        String m11945g = io6.m11945g(mediaDescription);
+        CharSequence m11947i = io6.m11947i(mediaDescription);
+        CharSequence m11946h = io6.m11946h(mediaDescription);
+        CharSequence m11941c = io6.m11941c(mediaDescription);
+        Bitmap m11943e = io6.m11943e(mediaDescription);
+        Uri m11944f = io6.m11944f(mediaDescription);
+        Bundle m11942d = io6.m11942d(mediaDescription);
+        if (m11942d != null) {
+            m11942d = ot6.m21168C0(m11942d);
+        }
+        Uri uri = m11942d != null ? (Uri) m11942d.getParcelable("android.support.v4.media.description.MEDIA_URI") : null;
+        if (uri != null) {
+            if (m11942d.containsKey("android.support.v4.media.description.NULL_BUNDLE_FLAG") && m11942d.size() == 2) {
+                bundle = null;
+                if (uri == null) {
+                    uri = jo6.m13457a(mediaDescription);
+                }
+                MediaDescriptionCompat mediaDescriptionCompat = new MediaDescriptionCompat(m11945g, m11947i, m11946h, m11941c, m11943e, m11944f, bundle, uri);
+                mediaDescriptionCompat.f2461r = mediaDescription;
+                return mediaDescriptionCompat;
+            }
+            m11942d.remove("android.support.v4.media.description.MEDIA_URI");
+            m11942d.remove("android.support.v4.media.description.NULL_BUNDLE_FLAG");
+        }
+        bundle = m11942d;
+        if (uri == null) {
+        }
+        MediaDescriptionCompat mediaDescriptionCompat2 = new MediaDescriptionCompat(m11945g, m11947i, m11946h, m11941c, m11943e, m11944f, bundle, uri);
+        mediaDescriptionCompat2.f2461r = mediaDescription;
+        return mediaDescriptionCompat2;
     }
 
-    public final MediaDescription b() {
-        MediaDescription mediaDescription = this.r;
+    /* renamed from: b */
+    public final MediaDescription m1294b() {
+        MediaDescription mediaDescription = this.f2461r;
         if (mediaDescription != null) {
             return mediaDescription;
         }
-        MediaDescription.Builder b = io6.b();
-        io6.n(b, this.a);
-        io6.p(b, this.b);
-        io6.o(b, this.c);
-        io6.j(b, this.d);
-        io6.l(b, this.e);
-        io6.m(b, this.f);
-        io6.k(b, this.h);
-        jo6.b(b, this.n);
-        MediaDescription a = io6.a(b);
-        this.r = a;
-        return a;
+        MediaDescription.Builder m11940b = io6.m11940b();
+        io6.m11952n(m11940b, this.f2453a);
+        io6.m11954p(m11940b, this.f2454b);
+        io6.m11953o(m11940b, this.f2455c);
+        io6.m11948j(m11940b, this.f2456d);
+        io6.m11950l(m11940b, this.f2457e);
+        io6.m11951m(m11940b, this.f2458f);
+        io6.m11949k(m11940b, this.f2459h);
+        jo6.m13458b(m11940b, this.f2460n);
+        MediaDescription m11939a = io6.m11939a(m11940b);
+        this.f2461r = m11939a;
+        return m11939a;
     }
 
     @Override // android.os.Parcelable
@@ -116,11 +123,11 @@ public final class MediaDescriptionCompat implements Parcelable {
     }
 
     public final String toString() {
-        return ((Object) this.b) + ", " + ((Object) this.c) + ", " + ((Object) this.d);
+        return ((Object) this.f2454b) + ", " + ((Object) this.f2455c) + ", " + ((Object) this.f2456d);
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        b().writeToParcel(parcel, i);
+        m1294b().writeToParcel(parcel, i);
     }
 }

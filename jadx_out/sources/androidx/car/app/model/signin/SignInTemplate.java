@@ -3,12 +3,12 @@ package androidx.car.app.model.signin;
 import androidx.car.app.model.Action;
 import androidx.car.app.model.ActionStrip;
 import androidx.car.app.model.CarText;
-import defpackage.dha;
-import defpackage.eha;
-import defpackage.sgb;
-import j$.util.Objects;
 import java.util.Collections;
 import java.util.List;
+import p000.dha;
+import p000.eha;
+import p000.sgb;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */

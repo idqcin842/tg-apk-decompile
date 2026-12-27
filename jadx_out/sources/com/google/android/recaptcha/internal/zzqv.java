@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.wdb;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -52,7 +52,7 @@ public abstract class zzqv extends zzqe {
         if (zza() == 0) {
             return;
         }
-        wdb.b("Did not write as much data as expected.");
+        wdb.m29485b("Did not write as much data as expected.");
     }
 
     public final void zzD(String str, zzve zzveVar) {

@@ -4,13 +4,13 @@ import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
-import defpackage.c63;
-import defpackage.cj2;
-import defpackage.dj2;
-import defpackage.fn4;
-import defpackage.gy3;
 import java.util.ArrayList;
 import java.util.List;
+import p000.c63;
+import p000.cj2;
+import p000.dj2;
+import p000.fn4;
+import p000.gy3;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -54,8 +54,8 @@ public final class zzgo extends SQLiteOpenHelper {
         if (list.isEmpty()) {
             return 0;
         }
-        return getWritableDatabase().delete("ce", "id IN ".concat(cj2.f(list, ", ", "(", ")", new fn4() { // from class: com.google.android.recaptcha.internal.zzgm
-            @Override // defpackage.fn4
+        return getWritableDatabase().delete("ce", "id IN ".concat(cj2.m4168f(list, ", ", "(", ")", new fn4() { // from class: com.google.android.recaptcha.internal.zzgm
+            @Override // p000.fn4
             public final Object invoke(Object obj) {
                 zzgn zzgnVar = zzgo.zza;
                 return String.valueOf(((zzgp) obj).zza());
@@ -91,7 +91,7 @@ public final class zzgo extends SQLiteOpenHelper {
                     string.getClass();
                     arrayList.add(new zzgp(string, j, i));
                 } catch (Exception unused) {
-                    arrayList = gy3.a;
+                    arrayList = gy3.f25318a;
                 }
             } finally {
                 query.close();
@@ -101,6 +101,6 @@ public final class zzgo extends SQLiteOpenHelper {
     }
 
     public final boolean zzf(zzgp zzgpVar) {
-        return zza(dj2.a(zzgpVar)) == 1;
+        return zza(dj2.m5720a(zzgpVar)) == 1;
     }
 }

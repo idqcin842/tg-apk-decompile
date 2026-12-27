@@ -26,6 +26,6 @@ class BuiltinAudioDecoderFactoryFactoryJni implements BuiltinAudioDecoderFactory
 
     @Override // org.webrtc.BuiltinAudioDecoderFactoryFactory.Natives
     public long createBuiltinAudioDecoderFactory() {
-        return GEN_JNI.org_webrtc_BuiltinAudioDecoderFactoryFactory_createBuiltinAudioDecoderFactory();
+        return GEN_JNI.m17911xee0ec63a();
     }
 }

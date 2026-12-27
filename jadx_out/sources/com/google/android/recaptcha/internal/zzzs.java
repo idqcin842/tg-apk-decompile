@@ -6,16 +6,11 @@ public final class zzzs extends zzsh implements zztt {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public /* synthetic */ zzzs(com.google.android.recaptcha.internal.zzzv r1) {
-        /*
-            r0 = this;
-            com.google.android.recaptcha.internal.zzzt r1 = com.google.android.recaptcha.internal.zzzt.zzN()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzzs.<init>(com.google.android.recaptcha.internal.zzzv):void");
+    public /* synthetic */ zzzs(zzzv zzzvVar) {
+        super(r1);
+        zzzt zzztVar;
+        zzztVar = zzzt.zzb;
     }
 
     private zzzs() {

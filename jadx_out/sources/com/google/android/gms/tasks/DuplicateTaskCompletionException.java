@@ -7,7 +7,8 @@ public final class DuplicateTaskCompletionException extends IllegalStateExceptio
         super(str, th);
     }
 
-    public static IllegalStateException of(Task<?> task) {
+    /* renamed from: of */
+    public static IllegalStateException m4427of(Task<?> task) {
         if (!task.isComplete()) {
             return new IllegalStateException("DuplicateTaskCompletionException can only be created from completed Task.");
         }

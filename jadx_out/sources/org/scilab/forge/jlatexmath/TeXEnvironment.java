@@ -18,7 +18,9 @@ public class TeXEnvironment {
     private int style;
     private String textStyle;
     private float textwidth;
-    private TeXFont tf;
+
+    /* renamed from: tf */
+    private TeXFont f49812tf;
 
     private TeXEnvironment(int i, float f, TeXFont teXFont, Color color, Color color2, String str, boolean z, int i2) {
         this.lastFontId = -1;
@@ -26,7 +28,7 @@ public class TeXEnvironment {
         this.isColored = false;
         this.style = i;
         this.scaleFactor = f;
-        this.tf = teXFont;
+        this.f49812tf = teXFont;
         this.textStyle = str;
         this.smallCap = z;
         this.depth = i2;
@@ -78,7 +80,7 @@ public class TeXEnvironment {
 
     public int getLastFontId() {
         int i = this.lastFontId;
-        return i == -1 ? this.tf.getMuFontId() : i;
+        return i == -1 ? this.f49812tf.getMuFontId() : i;
     }
 
     public float getScaleFactor() {
@@ -86,7 +88,7 @@ public class TeXEnvironment {
     }
 
     public float getSize() {
-        return this.tf.getSize();
+        return this.f49812tf.getSize();
     }
 
     public boolean getSmallCap() {
@@ -94,7 +96,7 @@ public class TeXEnvironment {
     }
 
     public float getSpace() {
-        return this.tf.getScaleFactor() * this.tf.getSpace(this.style);
+        return this.f49812tf.getScaleFactor() * this.f49812tf.getSpace(this.style);
     }
 
     public int getStyle() {
@@ -102,7 +104,7 @@ public class TeXEnvironment {
     }
 
     public TeXFont getTeXFont() {
-        return this.tf;
+        return this.f49812tf;
     }
 
     public String getTextStyle() {
@@ -192,7 +194,7 @@ public class TeXEnvironment {
         this.scaleFactor = 1.0f;
         this.isColored = false;
         this.style = i;
-        this.tf = teXFont;
+        this.f49812tf = teXFont;
         this.background = color;
         this.color = color2;
         setInterline(1, 1.0f);
@@ -201,7 +203,7 @@ public class TeXEnvironment {
     public TeXEnvironment copy() {
         int i = this.depth;
         if (i <= 64) {
-            return new TeXEnvironment(this.style, this.scaleFactor, this.tf, this.background, this.color, this.textStyle, this.smallCap, i + 1);
+            return new TeXEnvironment(this.style, this.scaleFactor, this.f49812tf, this.background, this.color, this.textStyle, this.smallCap, i + 1);
         }
         throw new DepthLimitExceededException();
     }

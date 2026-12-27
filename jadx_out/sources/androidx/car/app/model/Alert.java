@@ -1,17 +1,17 @@
 package androidx.car.app.model;
 
-import defpackage.sc;
-import defpackage.uc;
-import j$.util.Objects;
 import java.util.ArrayList;
 import java.util.List;
+import p000.AbstractC1535sc;
+import p000.InterfaceC1609uc;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public final class Alert {
     private static final int MAX_ACTION_COUNT = 2;
     private final List<Action> mActions;
-    private final uc mCallbackDelegate;
+    private final InterfaceC1609uc mCallbackDelegate;
     private final long mDuration;
     private final CarIcon mIcon;
     private final int mId;
@@ -39,7 +39,7 @@ public final class Alert {
         return this.mActions;
     }
 
-    public uc getCallbackDelegate() {
+    public InterfaceC1609uc getCallbackDelegate() {
         return this.mCallbackDelegate;
     }
 
@@ -71,7 +71,7 @@ public final class Alert {
         return "[id: " + this.mId + ", title: " + this.mTitle + ", icon: " + this.mIcon + "]";
     }
 
-    public Alert(sc scVar) {
+    public Alert(AbstractC1535sc abstractC1535sc) {
         throw null;
     }
 }

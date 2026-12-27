@@ -1,7 +1,7 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.xf4;
 import java.util.Map;
+import p000.xf4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -64,7 +64,7 @@ final class zzuk implements Map.Entry, Comparable {
     }
 
     public final String toString() {
-        return xf4.x(String.valueOf(this.zzb), "=", String.valueOf(this.zzc));
+        return xf4.m30593x(String.valueOf(this.zzb), "=", String.valueOf(this.zzc));
     }
 
     public final Comparable zza() {

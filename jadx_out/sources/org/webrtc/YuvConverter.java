@@ -3,11 +3,11 @@ package org.webrtc;
 import android.graphics.Matrix;
 import android.opengl.GLES20;
 import android.opengl.GLException;
-import defpackage.nr5;
 import java.nio.ByteBuffer;
 import org.webrtc.GlGenericDrawer;
 import org.webrtc.ThreadUtils;
 import org.webrtc.VideoFrame;
+import p000.nr5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -68,7 +68,7 @@ public final class YuvConverter {
             e = e2;
             i2 = 0;
             byteBuffer = nativeAllocateByteBuffer;
-            Logging.e(TAG, "convert failed", e);
+            Logging.m20928e(TAG, "convert failed", e);
             int i7 = i3 * height;
             int i8 = i3 / 2;
             int i9 = i7 + i8;
@@ -91,7 +91,7 @@ public final class YuvConverter {
         } catch (RuntimeException e3) {
             e = e3;
             byteBuffer = nativeAllocateByteBuffer;
-            Logging.e(TAG, "convert failed", e);
+            Logging.m20928e(TAG, "convert failed", e);
             int i72 = i3 * height;
             int i82 = i3 / 2;
             int i92 = i72 + i82;
@@ -113,7 +113,7 @@ public final class YuvConverter {
             GLES20.glBindFramebuffer(36160, 0);
         } catch (RuntimeException e4) {
             e = e4;
-            Logging.e(TAG, "convert failed", e);
+            Logging.m20928e(TAG, "convert failed", e);
             int i722 = i3 * height;
             int i822 = i3 / 2;
             int i922 = i722 + i822;
@@ -151,7 +151,7 @@ public final class YuvConverter {
         try {
             return convertInternal(textureBuffer);
         } catch (GLException e) {
-            Logging.w(TAG, "Failed to convert TextureBuffer", e);
+            Logging.m20931w(TAG, "Failed to convert TextureBuffer", e);
             return null;
         }
     }

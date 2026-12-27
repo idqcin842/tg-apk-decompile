@@ -1,9 +1,11 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.hcb;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
+import p000.bse;
+import p000.fv2;
+import p000.hcb;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -23,16 +25,16 @@ final class zzhw extends hcb implements tn4 {
         this.zze = str2;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzhw zzhwVar = new zzhw(this.zzc, this.zzd, this.zze, ju2Var);
         zzhwVar.zzf = obj;
         return zzhwVar;
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzhw) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzhw) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:35:0x0087, code lost:
@@ -50,16 +52,126 @@ final class zzhw extends hcb implements tn4 {
     /* JADX WARN: Type inference failed for: r0v2, types: [java.lang.Object] */
     /* JADX WARN: Type inference failed for: r0v25 */
     /* JADX WARN: Type inference failed for: r0v26 */
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r11) {
-        /*
-            Method dump skipped, instructions count: 232
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzhw.invokeSuspend(java.lang.Object):java.lang.Object");
+    public final Object invokeSuspend(Object obj) {
+        zzhk zzhkVar;
+        zzhk zzhkVar2;
+        zzhk zzhkVar3;
+        zzhf zzhfVar;
+        String str;
+        zzhk zzhkVar4;
+        zzhk zzhkVar5;
+        ?? r0 = this.zzb;
+        fv2 fv2Var = fv2.f19799a;
+        if (r0 == 0) {
+            bse.m3238b(obj);
+            zzhk zzhkVar6 = (zzhk) this.zzf;
+            zzib zzibVar = this.zzc;
+            String str2 = this.zzd;
+            this.zzf = zzhkVar6;
+            this.zza = zzhkVar6;
+            this.zzb = 1;
+            obj = new zzhf(25, new zzhx(zzibVar, str2, null), null);
+            if (obj != fv2Var) {
+                zzhkVar4 = zzhkVar6;
+                zzhkVar5 = zzhkVar6;
+            }
+        }
+        if (r0 != 1) {
+            if (r0 == 2) {
+                zzhk zzhkVar7 = (zzhk) this.zzf;
+                bse.m3238b(obj);
+                r0 = zzhkVar7;
+                return (String) obj;
+            }
+            if (r0 == 3) {
+                zzhk zzhkVar8 = (zzhk) this.zza;
+                zzhkVar = (zzhk) this.zzf;
+                bse.m3238b(obj);
+                zzhkVar2 = zzhkVar8;
+                this.zzf = zzhkVar;
+                this.zza = null;
+                this.zzb = 4;
+                obj = ((zzhf) obj).zza(zzhkVar2, this);
+                if (obj != fv2Var) {
+                    zzhkVar3 = zzhkVar;
+                    zzib zzibVar2 = this.zzc;
+                    String str3 = this.zzd;
+                    String str4 = (String) obj;
+                    this.zzf = str4;
+                    this.zza = zzhkVar3;
+                    this.zzb = 5;
+                    zzhfVar = new zzhf(24, new zzhy(zzibVar2, str3, str4, null), null);
+                    if (zzhfVar != fv2Var) {
+                    }
+                }
+            }
+            if (r0 != 4) {
+                if (r0 != 5) {
+                    String str5 = (String) this.zzf;
+                    bse.m3238b(obj);
+                    return str5;
+                }
+                zzhkVar3 = (zzhk) this.zza;
+                str = (String) this.zzf;
+                bse.m3238b(obj);
+                this.zzf = str;
+                this.zza = null;
+                this.zzb = 6;
+                return zzhj.zzb(zzhkVar3, (zzhf) obj, this) == fv2Var ? str : fv2Var;
+            }
+            zzhkVar3 = (zzhk) this.zzf;
+            bse.m3238b(obj);
+            zzib zzibVar22 = this.zzc;
+            String str32 = this.zzd;
+            String str42 = (String) obj;
+            this.zzf = str42;
+            this.zza = zzhkVar3;
+            this.zzb = 5;
+            zzhfVar = new zzhf(24, new zzhy(zzibVar22, str32, str42, null), null);
+            if (zzhfVar != fv2Var) {
+                str = str42;
+                obj = zzhfVar;
+                this.zzf = str;
+                this.zza = null;
+                this.zzb = 6;
+                if (zzhj.zzb(zzhkVar3, (zzhf) obj, this) == fv2Var) {
+                }
+            }
+        }
+        zzhk zzhkVar9 = (zzhk) this.zza;
+        zzhk zzhkVar10 = (zzhk) this.zzf;
+        try {
+            bse.m3238b(obj);
+            zzhkVar4 = zzhkVar9;
+            zzhkVar5 = zzhkVar10;
+        } catch (Exception unused) {
+            r0 = zzhkVar10;
+            zzib zzibVar3 = this.zzc;
+            zzib.zza(zzibVar3).zzb();
+            String str6 = this.zze;
+            this.zzf = r0;
+            this.zza = r0;
+            this.zzb = 3;
+            obj = new zzhf(23, new zzhu(zzibVar3, str6, null), null);
+            if (obj != fv2Var) {
+                zzhkVar = r0;
+                zzhkVar2 = r0;
+                this.zzf = zzhkVar;
+                this.zza = null;
+                this.zzb = 4;
+                obj = ((zzhf) obj).zza(zzhkVar2, this);
+                if (obj != fv2Var) {
+                }
+            }
+        }
+        this.zzf = zzhkVar5;
+        this.zza = null;
+        this.zzb = 2;
+        obj = ((zzhf) obj).zza(zzhkVar4, this);
+        r0 = zzhkVar5;
     }
 }

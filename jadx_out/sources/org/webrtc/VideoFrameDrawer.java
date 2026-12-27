@@ -2,10 +2,10 @@ package org.webrtc;
 
 import android.graphics.Matrix;
 import android.opengl.GLES20;
-import defpackage.im4;
 import java.nio.ByteBuffer;
 import org.webrtc.RendererCommon;
 import org.webrtc.VideoFrame;
+import p000.im4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -20,8 +20,8 @@ public class VideoFrameDrawer {
     private final Matrix renderMatrix = new Matrix();
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.VideoFrameDrawer$1, reason: invalid class name */
-    static /* synthetic */ class AnonymousClass1 {
+    /* renamed from: org.webrtc.VideoFrameDrawer$1 */
+    static /* synthetic */ class C13861 {
         static final /* synthetic */ int[] $SwitchMap$org$webrtc$VideoFrame$TextureBuffer$Type;
 
         static {
@@ -71,20 +71,20 @@ public class VideoFrameDrawer {
         Matrix matrix2 = new Matrix(textureBuffer.getTransformMatrix());
         matrix2.preConcat(matrix);
         float[] convertMatrixFromAndroidGraphicsMatrix = RendererCommon.convertMatrixFromAndroidGraphicsMatrix(matrix2);
-        int i7 = AnonymousClass1.$SwitchMap$org$webrtc$VideoFrame$TextureBuffer$Type[textureBuffer.getType().ordinal()];
+        int i7 = C13861.$SwitchMap$org$webrtc$VideoFrame$TextureBuffer$Type[textureBuffer.getType().ordinal()];
         if (i7 == 1) {
             glDrawer.drawOes(textureBuffer.getTextureId(), convertMatrixFromAndroidGraphicsMatrix, i, i2, i3, i4, i5, i6);
         } else if (i7 == 2) {
             glDrawer.drawRgb(textureBuffer.getTextureId(), convertMatrixFromAndroidGraphicsMatrix, i, i2, i3, i4, i5, i6);
         } else {
-            im4.l("Unknown texture type.");
+            im4.m11831l("Unknown texture type.");
         }
     }
 
     public void drawFrame(VideoFrame videoFrame, RendererCommon.GlDrawer glDrawer, Matrix matrix, int i, int i2, int i3, int i4) {
         calculateTransformedRenderSize(videoFrame.getRotatedWidth(), videoFrame.getRotatedHeight(), matrix);
         if (this.renderWidth <= 0 || this.renderHeight <= 0) {
-            Logging.w(TAG, "Illegal frame size: " + this.renderWidth + "x" + this.renderHeight);
+            Logging.m20930w(TAG, "Illegal frame size: " + this.renderWidth + "x" + this.renderHeight);
             return;
         }
         boolean z = videoFrame.getBuffer() instanceof VideoFrame.TextureBuffer;

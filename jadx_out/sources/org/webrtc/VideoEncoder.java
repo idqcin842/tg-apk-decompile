@@ -163,37 +163,39 @@ public interface VideoEncoder {
         public static final ScalingSettings OFF = new ScalingSettings();
         public final Integer high;
         public final Integer low;
-        public final boolean on;
+
+        /* renamed from: on */
+        public final boolean f55103on;
 
         public ScalingSettings(int i, int i2) {
-            this.on = true;
+            this.f55103on = true;
             this.low = Integer.valueOf(i);
             this.high = Integer.valueOf(i2);
         }
 
         public String toString() {
-            if (!this.on) {
+            if (!this.f55103on) {
                 return "OFF";
             }
             return "[ " + this.low + ", " + this.high + " ]";
         }
 
         private ScalingSettings() {
-            this.on = false;
+            this.f55103on = false;
             this.low = null;
             this.high = null;
         }
 
         @Deprecated
         public ScalingSettings(boolean z) {
-            this.on = z;
+            this.f55103on = z;
             this.low = null;
             this.high = null;
         }
 
         @Deprecated
         public ScalingSettings(boolean z, int i, int i2) {
-            this.on = z;
+            this.f55103on = z;
             this.low = Integer.valueOf(i);
             this.high = Integer.valueOf(i2);
         }

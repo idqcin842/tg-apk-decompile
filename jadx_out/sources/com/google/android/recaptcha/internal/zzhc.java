@@ -2,17 +2,17 @@ package com.google.android.recaptcha.internal;
 
 import android.net.TrafficStats;
 import android.webkit.URLUtil;
-import defpackage.bme;
-import defpackage.cdb;
-import defpackage.dj2;
-import defpackage.ny5;
-import defpackage.zk7;
 import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.net.URLConnection;
 import java.util.List;
 import javax.net.ssl.HttpsURLConnection;
+import p000.bme;
+import p000.cdb;
+import p000.dj2;
+import p000.ny5;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -21,13 +21,13 @@ public final class zzhc implements zzha {
 
     public zzhc() {
         int i = zzby.zza;
-        this.zza = bme.a(zzhb.zza);
+        this.zza = bme.m3023a(zzhb.zza);
     }
 
     private static final void zzb(byte[] bArr) {
         for (zzwn zzwnVar : zzwq.zzk(bArr).zzl()) {
             String str = "INIT_TOTAL";
-            List b = dj2.b("INIT_TOTAL", "EXECUTE_TOTAL");
+            List m5721b = dj2.m5721b("INIT_TOTAL", "EXECUTE_TOTAL");
             switch (zzwnVar.zzaa()) {
                 case 2:
                     str = "UNKNOWN";
@@ -112,7 +112,7 @@ public final class zzhc implements zzha {
                 case 29:
                     str = "POST_EXECUTE";
                     break;
-                case zk7.R /* 30 */:
+                case zk7.f90616R /* 30 */:
                     str = "SIGNAL_MANAGER_INITIALIZATION";
                     break;
                 case 31:
@@ -179,7 +179,7 @@ public final class zzhc implements zzha {
                     str = "UNRECOGNIZED";
                     break;
             }
-            if (b.contains(str) && zzwnVar.zzY()) {
+            if (m5721b.contains(str) && zzwnVar.zzY()) {
                 zzwnVar.zzN();
                 zzwnVar.zzO();
                 zzwnVar.zzaa();
@@ -201,7 +201,7 @@ public final class zzhc implements zzha {
         try {
             TrafficStats.setThreadStatsTag((int) Thread.currentThread().getId());
             zzb(bArr);
-            String zzc = ((zzcy) ((cdb) this.zza).a()).zzc();
+            String zzc = ((zzcy) ((cdb) this.zza).m3964a()).zzc();
             if (URLUtil.isHttpUrl(zzc)) {
                 URLConnection openConnection = new URL(zzc).openConnection();
                 openConnection.getClass();

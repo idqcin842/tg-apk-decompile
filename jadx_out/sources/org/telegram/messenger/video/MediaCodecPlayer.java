@@ -5,8 +5,8 @@ import android.media.MediaCrypto;
 import android.media.MediaExtractor;
 import android.media.MediaFormat;
 import android.view.Surface;
-import defpackage.ix5;
 import java.nio.ByteBuffer;
+import p000.ix5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -14,10 +14,16 @@ public class MediaCodecPlayer {
     private final MediaCodec codec;
     private boolean done;
     private final MediaExtractor extractor;
-    private final int h;
-    private final int o;
+
+    /* renamed from: h */
+    private final int f50217h;
+
+    /* renamed from: o */
+    private final int f50218o;
     private final Surface outputSurface;
-    private final int w;
+
+    /* renamed from: w */
+    private final int f50219w;
     private boolean first = true;
     private long lastPositionUs = 0;
 
@@ -43,16 +49,16 @@ public class MediaCodecPlayer {
             }
         }
         if (i == -1 || mediaFormat == null) {
-            ix5.k("No video track found in file.");
+            ix5.m12226k("No video track found in file.");
             throw null;
         }
         this.extractor.selectTrack(i);
-        this.w = mediaFormat.getInteger("width");
-        this.h = mediaFormat.getInteger("height");
+        this.f50219w = mediaFormat.getInteger("width");
+        this.f50217h = mediaFormat.getInteger("height");
         if (mediaFormat.containsKey("rotation-degrees")) {
-            this.o = mediaFormat.getInteger("rotation-degrees");
+            this.f50218o = mediaFormat.getInteger("rotation-degrees");
         } else {
-            this.o = 0;
+            this.f50218o = 0;
         }
         MediaCodec createDecoderByType = MediaCodec.createDecoderByType(mediaFormat.getString("mime"));
         this.codec = createDecoderByType;
@@ -101,23 +107,23 @@ public class MediaCodecPlayer {
     }
 
     public int getHeight() {
-        return this.h;
+        return this.f50217h;
     }
 
     public int getOrientation() {
-        return this.o;
+        return this.f50218o;
     }
 
     public int getOrientedHeight() {
-        return (this.o / 90) % 2 == 1 ? this.w : this.h;
+        return (this.f50218o / 90) % 2 == 1 ? this.f50219w : this.f50217h;
     }
 
     public int getOrientedWidth() {
-        return (this.o / 90) % 2 == 1 ? this.h : this.w;
+        return (this.f50218o / 90) % 2 == 1 ? this.f50217h : this.f50219w;
     }
 
     public int getWidth() {
-        return this.w;
+        return this.f50219w;
     }
 
     public void release() {

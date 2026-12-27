@@ -10,12 +10,16 @@ public class RoundRectangle2D {
         public float arcwidth;
         public float height;
         public float width;
-        public float x;
-        public float y;
+
+        /* renamed from: x */
+        public float f64524x;
+
+        /* renamed from: y */
+        public float f64525y;
 
         public Float(float f, float f2, float f3, float f4, float f5, float f6) {
-            this.x = f;
-            this.y = f2;
+            this.f64524x = f;
+            this.f64525y = f2;
             this.width = f3;
             this.height = f4;
             this.arcwidth = f5;
@@ -23,7 +27,7 @@ public class RoundRectangle2D {
         }
 
         public String toString() {
-            return "Float{x=" + this.x + ", y=" + this.y + ", width=" + this.width + ", height=" + this.height + ", arcwidth=" + this.arcwidth + ", archeight=" + this.archeight + '}';
+            return "Float{x=" + this.f64524x + ", y=" + this.f64525y + ", width=" + this.width + ", height=" + this.height + ", arcwidth=" + this.arcwidth + ", archeight=" + this.archeight + '}';
         }
     }
 }

@@ -14,7 +14,7 @@ public abstract class IntegrityTokenRequest {
     }
 
     public static Builder builder() {
-        return new am();
+        return new C0152am();
     }
 
     public abstract Long cloudProjectNumber();

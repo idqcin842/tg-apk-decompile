@@ -6,18 +6,6 @@ import android.graphics.Bitmap;
 import android.os.PersistableBundle;
 import android.text.TextUtils;
 import androidx.core.graphics.drawable.IconCompat;
-import defpackage.dmd;
-import defpackage.dt;
-import defpackage.io4;
-import defpackage.ix5;
-import defpackage.kga;
-import defpackage.mga;
-import defpackage.nga;
-import defpackage.oga;
-import defpackage.qga;
-import defpackage.r48;
-import defpackage.ta9;
-import defpackage.yc7;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -27,165 +15,203 @@ import java.util.List;
 import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
+import p000.C0257dt;
+import p000.dmd;
+import p000.io4;
+import p000.ix5;
+import p000.kga;
+import p000.mga;
+import p000.nga;
+import p000.oga;
+import p000.qga;
+import p000.r48;
+import p000.ta9;
+import p000.yc7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class ShortcutInfoCompatSaverImpl extends mga {
-    public static final Object h = new Object();
-    public static volatile ShortcutInfoCompatSaverImpl i;
-    public final Context a;
-    public final dt b = new dt(0);
-    public final dt c = new dt(0);
-    public final ThreadPoolExecutor d;
-    public final ThreadPoolExecutor e;
-    public final File f;
-    public final File g;
+
+    /* renamed from: h */
+    public static final Object f3051h = new Object();
+
+    /* renamed from: i */
+    public static volatile ShortcutInfoCompatSaverImpl f3052i;
+
+    /* renamed from: a */
+    public final Context f3053a;
+
+    /* renamed from: b */
+    public final C0257dt f3054b = new C0257dt(0);
+
+    /* renamed from: c */
+    public final C0257dt f3055c = new C0257dt(0);
+
+    /* renamed from: d */
+    public final ThreadPoolExecutor f3056d;
+
+    /* renamed from: e */
+    public final ThreadPoolExecutor f3057e;
+
+    /* renamed from: f */
+    public final File f3058f;
+
+    /* renamed from: g */
+    public final File f3059g;
 
     public ShortcutInfoCompatSaverImpl(Context context, ThreadPoolExecutor threadPoolExecutor, ThreadPoolExecutor threadPoolExecutor2) {
-        this.a = context.getApplicationContext();
-        this.d = threadPoolExecutor;
-        this.e = threadPoolExecutor2;
+        this.f3053a = context.getApplicationContext();
+        this.f3056d = threadPoolExecutor;
+        this.f3057e = threadPoolExecutor2;
         File file = new File(context.getFilesDir(), "ShortcutInfoCompatSaver_share_targets");
-        this.g = new File(file, "ShortcutInfoCompatSaver_share_targets_bitmaps");
-        this.f = new File(file, "targets.xml");
+        this.f3059g = new File(file, "ShortcutInfoCompatSaver_share_targets_bitmaps");
+        this.f3058f = new File(file, "targets.xml");
         threadPoolExecutor.submit(new dmd((Object) this, (Object) file, false, (byte) 10));
     }
 
-    public static void f(File file) {
+    /* renamed from: f */
+    public static void m1611f(File file) {
         if ((!file.exists() || file.isDirectory() || file.delete()) && !file.exists()) {
             file.mkdirs();
         }
     }
 
     public static ShortcutInfoCompatSaverImpl getInstance(Context context) {
-        if (i == null) {
-            synchronized (h) {
-                if (i == null) {
+        if (f3052i == null) {
+            synchronized (f3051h) {
+                if (f3052i == null) {
                     TimeUnit timeUnit = TimeUnit.SECONDS;
-                    i = new ShortcutInfoCompatSaverImpl(context, new ThreadPoolExecutor(0, 1, 20L, timeUnit, new LinkedBlockingQueue()), new ThreadPoolExecutor(0, 1, 20L, timeUnit, new LinkedBlockingQueue()));
+                    f3052i = new ShortcutInfoCompatSaverImpl(context, new ThreadPoolExecutor(0, 1, 20L, timeUnit, new LinkedBlockingQueue()), new ThreadPoolExecutor(0, 1, 20L, timeUnit, new LinkedBlockingQueue()));
                 }
             }
         }
-        return i;
+        return f3052i;
     }
 
-    @Override // defpackage.mga
-    public final Object a(List list) {
+    @Override // p000.mga
+    /* renamed from: a */
+    public final Object mo1612a(List list) {
         ArrayList arrayList = new ArrayList(list.size());
         Iterator it = list.iterator();
         while (it.hasNext()) {
             kga kgaVar = (kga) it.next();
             kga kgaVar2 = new kga();
-            kgaVar2.a = kgaVar.a;
-            kgaVar2.b = kgaVar.b;
-            Intent[] intentArr = kgaVar.c;
-            kgaVar2.c = (Intent[]) Arrays.copyOf(intentArr, intentArr.length);
-            kgaVar2.d = kgaVar.d;
-            kgaVar2.e = kgaVar.e;
-            kgaVar2.f = kgaVar.f;
-            kgaVar2.g = kgaVar.g;
-            kgaVar2.h = kgaVar.h;
-            kgaVar2.k = kgaVar.k;
-            kgaVar2.l = kgaVar.l;
-            kgaVar2.m = kgaVar.m;
-            r48[] r48VarArr = kgaVar.i;
+            kgaVar2.f36782a = kgaVar.f36782a;
+            kgaVar2.f36783b = kgaVar.f36783b;
+            Intent[] intentArr = kgaVar.f36784c;
+            kgaVar2.f36784c = (Intent[]) Arrays.copyOf(intentArr, intentArr.length);
+            kgaVar2.f36785d = kgaVar.f36785d;
+            kgaVar2.f36786e = kgaVar.f36786e;
+            kgaVar2.f36787f = kgaVar.f36787f;
+            kgaVar2.f36788g = kgaVar.f36788g;
+            kgaVar2.f36789h = kgaVar.f36789h;
+            kgaVar2.f36792k = kgaVar.f36792k;
+            kgaVar2.f36793l = kgaVar.f36793l;
+            kgaVar2.f36794m = kgaVar.f36794m;
+            r48[] r48VarArr = kgaVar.f36790i;
             if (r48VarArr != null) {
-                kgaVar2.i = (r48[]) Arrays.copyOf(r48VarArr, r48VarArr.length);
+                kgaVar2.f36790i = (r48[]) Arrays.copyOf(r48VarArr, r48VarArr.length);
             }
-            if (kgaVar.j != null) {
-                kgaVar2.j = new HashSet(kgaVar.j);
+            if (kgaVar.f36791j != null) {
+                kgaVar2.f36791j = new HashSet(kgaVar.f36791j);
             }
-            PersistableBundle persistableBundle = kgaVar.n;
+            PersistableBundle persistableBundle = kgaVar.f36795n;
             if (persistableBundle != null) {
-                kgaVar2.n = persistableBundle;
+                kgaVar2.f36795n = persistableBundle;
             }
-            if (TextUtils.isEmpty(kgaVar2.e)) {
-                ix5.k("Shortcut must have a non-empty label");
+            if (TextUtils.isEmpty(kgaVar2.f36786e)) {
+                ix5.m12226k("Shortcut must have a non-empty label");
                 return null;
             }
-            Intent[] intentArr2 = kgaVar2.c;
+            Intent[] intentArr2 = kgaVar2.f36784c;
             if (intentArr2 == null || intentArr2.length == 0) {
-                ix5.k("Shortcut must have an intent");
+                ix5.m12226k("Shortcut must have an intent");
                 return null;
             }
             arrayList.add(kgaVar2);
         }
         ta9 ta9Var = new ta9();
-        this.d.submit(new nga(this, arrayList, ta9Var, (byte) 1));
+        this.f3056d.submit(new nga(this, arrayList, ta9Var, (byte) 1));
         return ta9Var;
     }
 
-    @Override // defpackage.mga
-    public final List b() {
-        return (List) this.d.submit(new yc7(this, (byte) 1)).get();
+    @Override // p000.mga
+    /* renamed from: b */
+    public final List mo1613b() {
+        return (List) this.f3056d.submit(new yc7(this, (byte) 1)).get();
     }
 
-    @Override // defpackage.mga
-    public final Object c() {
+    @Override // p000.mga
+    /* renamed from: c */
+    public final Object mo1614c() {
         ta9 ta9Var = new ta9();
-        this.d.submit(new io4(this, ta9Var, false, (byte) 13));
+        this.f3056d.submit(new io4(this, ta9Var, false, (byte) 13));
         return ta9Var;
     }
 
-    @Override // defpackage.mga
-    public final Object d(List list) {
+    @Override // p000.mga
+    /* renamed from: d */
+    public final Object mo1615d(List list) {
         ArrayList arrayList = new ArrayList(list);
         ta9 ta9Var = new ta9();
-        this.d.submit(new nga(this, arrayList, ta9Var, (byte) 0));
+        this.f3056d.submit(new nga(this, arrayList, ta9Var, (byte) 0));
         return ta9Var;
     }
 
-    public final void e(ArrayList arrayList) {
+    /* renamed from: e */
+    public final void m1616e(ArrayList arrayList) {
         ArrayList arrayList2 = new ArrayList();
         int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
             qga qgaVar = (qga) obj;
-            if (!TextUtils.isEmpty(qgaVar.b)) {
-                arrayList2.add(qgaVar.b);
+            if (!TextUtils.isEmpty(qgaVar.f59737b)) {
+                arrayList2.add(qgaVar.f59737b);
             }
         }
-        for (File file : this.g.listFiles()) {
+        for (File file : this.f3059g.listFiles()) {
             if (!arrayList2.contains(file.getAbsolutePath())) {
                 file.delete();
             }
         }
     }
 
-    public final IconCompat g(String str) {
-        int i2;
-        Context context = this.a;
-        qga qgaVar = (qga) this.d.submit(new oga(this, str)).get();
+    /* renamed from: g */
+    public final IconCompat m1617g(String str) {
+        int i;
+        Context context = this.f3053a;
+        qga qgaVar = (qga) this.f3056d.submit(new oga(this, str)).get();
         if (qgaVar == null) {
             return null;
         }
-        String str2 = qgaVar.a;
+        String str2 = qgaVar.f59736a;
         if (!TextUtils.isEmpty(str2)) {
             try {
-                i2 = context.getResources().getIdentifier(str2, null, null);
+                i = context.getResources().getIdentifier(str2, null, null);
             } catch (Exception unused) {
-                i2 = 0;
+                i = 0;
             }
-            if (i2 != 0) {
-                return IconCompat.d(context, i2);
+            if (i != 0) {
+                return IconCompat.m1429d(context, i);
             }
         }
-        if (TextUtils.isEmpty(qgaVar.b)) {
+        if (TextUtils.isEmpty(qgaVar.f59737b)) {
             return null;
         }
-        Bitmap bitmap = (Bitmap) this.e.submit(new yc7(qgaVar, (byte) 2)).get();
+        Bitmap bitmap = (Bitmap) this.f3057e.submit(new yc7(qgaVar, (byte) 2)).get();
         if (bitmap != null) {
-            return IconCompat.c(bitmap);
+            return IconCompat.m1428c(bitmap);
         }
         return null;
     }
 
-    public final void h(ta9 ta9Var) {
-        dmd dmdVar = new dmd((Object) this, (Object) new ArrayList(this.b.values()), false, (byte) 9);
+    /* renamed from: h */
+    public final void m1618h(ta9 ta9Var) {
+        dmd dmdVar = new dmd((Object) this, (Object) new ArrayList(this.f3054b.values()), false, (byte) 9);
         ta9 ta9Var2 = new ta9();
-        this.e.submit(new io4((Object) ta9Var2, (Object) dmdVar, (byte) 14));
-        ta9Var2.a(new io4((Object) ta9Var2, (Object) ta9Var, (byte) 12), this.d);
+        this.f3057e.submit(new io4((Object) ta9Var2, (Object) dmdVar, (byte) 14));
+        ta9Var2.mo382a(new io4((Object) ta9Var2, (Object) ta9Var, (byte) 12), this.f3056d);
     }
 }

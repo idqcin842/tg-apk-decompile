@@ -9,10 +9,10 @@ public class IntegrityManagerFactory {
     }
 
     public static IntegrityManager create(Context context) {
-        return z.a(context).a();
+        return C0214z.m4486a(context).m4483a();
     }
 
     public static StandardIntegrityManager createStandard(Context context) {
-        return ax.a(context).a();
+        return C0163ax.m4451a(context).mo4450a();
     }
 }

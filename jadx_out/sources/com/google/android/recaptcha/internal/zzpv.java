@@ -2,13 +2,13 @@ package com.google.android.recaptcha.internal;
 
 import com.google.android.recaptcha.internal.zzpv;
 import com.google.android.recaptcha.internal.zzpw;
-import defpackage.ix5;
-import defpackage.rwc;
-import defpackage.xf4;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 import java.util.RandomAccess;
+import p000.ix5;
+import p000.rwc;
+import p000.xf4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -22,12 +22,12 @@ public abstract class zzpv<MessageType extends zzpw<MessageType, BuilderType>, B
             int size = list.size();
             for (Object obj : zza) {
                 if (obj == null) {
-                    String n = xf4.n(zzteVar.size() - size, "Element at index ", " is null.");
+                    String m30583n = xf4.m30583n(zzteVar.size() - size, "Element at index ", " is null.");
                     int size2 = zzteVar.size();
                     while (true) {
                         size2--;
                         if (size2 < size) {
-                            rwc.c(n);
+                            rwc.m23952c(m30583n);
                             return;
                         }
                         zzteVar.remove(size2);
@@ -78,12 +78,12 @@ public abstract class zzpv<MessageType extends zzpw<MessageType, BuilderType>, B
     }
 
     private static void zze(List list, int i) {
-        String n = xf4.n(list.size() - i, "Element at index ", " is null.");
+        String m30583n = xf4.m30583n(list.size() - i, "Element at index ", " is null.");
         int size = list.size();
         while (true) {
             size--;
             if (size < i) {
-                throw new NullPointerException(n);
+                throw new NullPointerException(m30583n);
             }
             list.remove(size);
         }
@@ -99,7 +99,7 @@ public abstract class zzpv<MessageType extends zzpw<MessageType, BuilderType>, B
         if (zzm().getClass().isInstance(zztsVar)) {
             return zzb((zzpw) zztsVar);
         }
-        ix5.k("mergeFrom(MessageLite) can only merge messages of the same type.");
+        ix5.m12226k("mergeFrom(MessageLite) can only merge messages of the same type.");
         return null;
     }
 }

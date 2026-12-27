@@ -1,10 +1,10 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.p0d;
 import java.util.AbstractList;
 import java.util.Collection;
 import java.util.List;
 import java.util.RandomAccess;
+import p000.p0d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -100,7 +100,7 @@ abstract class zzpz extends AbstractList implements zzsu {
         if (this.zza) {
             return;
         }
-        p0d.a();
+        p0d.m21363a();
     }
 
     @Override // com.google.android.recaptcha.internal.zzsu

@@ -10,12 +10,6 @@ import android.os.Process;
 import android.os.SystemClock;
 import android.system.OsConstants;
 import android.util.Log;
-import defpackage.ied;
-import defpackage.ix5;
-import defpackage.o3c;
-import defpackage.vxc;
-import defpackage.w30;
-import defpackage.wdb;
 import java.io.ByteArrayOutputStream;
 import java.io.FileInputStream;
 import java.io.InputStream;
@@ -26,44 +20,65 @@ import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import java.util.zip.ZipFile;
 import org.telegram.tgnet.TLObject;
+import p000.ied;
+import p000.ix5;
+import p000.o3c;
+import p000.vxc;
+import p000.w30;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class WidgetEngineService extends Service {
-    public static volatile String b;
-    public static String c;
-    public static final ThreadPoolExecutor d = new ThreadPoolExecutor(1, 1, 0, TimeUnit.MILLISECONDS, new LinkedBlockingQueue(), new w30((byte) 11));
-    public static volatile boolean e;
-    public static boolean f;
-    public static volatile boolean h;
-    public final n a = new n(this);
+
+    /* renamed from: b */
+    public static volatile String f54872b;
+
+    /* renamed from: c */
+    public static String f54873c;
+
+    /* renamed from: d */
+    public static final ThreadPoolExecutor f54874d = new ThreadPoolExecutor(1, 1, 0, TimeUnit.MILLISECONDS, new LinkedBlockingQueue(), new w30((byte) 11));
+
+    /* renamed from: e */
+    public static volatile boolean f54875e;
+
+    /* renamed from: f */
+    public static boolean f54876f;
+
+    /* renamed from: h */
+    public static volatile boolean f54877h;
+
+    /* renamed from: a */
+    public final BinderC1329n f54878a = new BinderC1329n(this);
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static final class Forked extends WidgetEngineService {
     }
 
-    public static byte[] c(o3c o3cVar, String str) {
+    /* renamed from: c */
+    public static byte[] m20698c(o3c o3cVar, String str) {
         if (str.contains("..") || str.startsWith("/")) {
-            ix5.k("Invalid bundle path");
+            ix5.m12226k("Invalid bundle path");
             return null;
         }
-        InputStream h2 = o3cVar.h("WidgetJS/".concat(str));
+        InputStream m17210h = o3cVar.m17210h("WidgetJS/".concat(str));
         try {
             ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
             byte[] bArr = new byte[TLObject.FLAG_14];
             while (true) {
-                int read = h2.read(bArr);
+                int read = m17210h.read(bArr);
                 if (read == -1) {
                     byte[] byteArray = byteArrayOutputStream.toByteArray();
-                    h2.close();
+                    m17210h.close();
                     return byteArray;
                 }
                 byteArrayOutputStream.write(bArr, 0, read);
             }
         } catch (Throwable th) {
-            if (h2 != null) {
+            if (m17210h != null) {
                 try {
-                    h2.close();
+                    m17210h.close();
                 } catch (Throwable th2) {
                     th.addSuppressed(th2);
                 }
@@ -72,11 +87,12 @@ public class WidgetEngineService extends Service {
         }
     }
 
-    public static boolean d() {
+    /* renamed from: d */
+    public static boolean m20699d() {
         if (Build.VERSION.SDK_INT >= 28 && Process.isIsolated()) {
             return true;
         }
-        String str = b;
+        String str = f54872b;
         if (str == null) {
             try {
                 FileInputStream fileInputStream = new FileInputStream("/proc/self/cmdline");
@@ -95,27 +111,29 @@ public class WidgetEngineService extends Service {
             } catch (Exception unused) {
                 str = "";
             }
-            b = str;
+            f54872b = str;
         }
         return str.contains(":widgets");
     }
 
-    public static String e() {
+    /* renamed from: e */
+    public static String m20700e() {
         return "Widget engine: libtwidget did not load: " + WidgetSandboxNative.loadError();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static native void exitNow(int i);
 
-    public static void f(String str) {
+    /* renamed from: f */
+    public static void m20701f(String str) {
         SystemClock.uptimeMillis();
         if (!WidgetSandboxNative.available()) {
-            wdb.b("libtwidget is missing");
+            wdb.m29485b("libtwidget is missing");
             return;
         }
         ZipFile zipFile = new ZipFile(str);
         try {
-            g(new o3c(zipFile, (byte) 17));
+            m20702g(new o3c(zipFile, (byte) 17));
             zipFile.close();
             String[] strArr = {"WidgetEngineBackend", "WidgetSandboxBackend", "WidgetSandboxIntl", "WidgetPng", "IWidgetEngine$Stub", "IWidgetEngineCallback$Stub$Proxy"};
             for (int i = 0; i < 6; i++) {
@@ -131,22 +149,23 @@ public class WidgetEngineService extends Service {
     /* JADX INFO: Access modifiers changed from: private */
     public static native void fileGate(IBinder iBinder);
 
-    public static synchronized String g(o3c o3cVar) {
+    /* renamed from: g */
+    public static synchronized String m20702g(o3c o3cVar) {
         String[] strArr;
         int i;
         o3c o3cVar2 = o3cVar;
         synchronized (WidgetEngineService.class) {
-            String str = c;
+            String str = f54873c;
             if (str != null) {
                 return str;
             }
             try {
                 try {
-                    InputStream h2 = o3cVar2.h("manifest.txt");
+                    InputStream m17210h = o3cVar2.m17210h("manifest.txt");
                     try {
-                        String a = vxc.a(h2);
-                        h2.close();
-                        String[] split = a.split("\n");
+                        String m28665a = vxc.m28665a(m17210h);
+                        m17210h.close();
+                        String[] split = m28665a.split("\n");
                         int length = split.length;
                         byte[] bArr = null;
                         byte[] bArr2 = null;
@@ -159,9 +178,9 @@ public class WidgetEngineService extends Service {
                                 i = length;
                             } else {
                                 String[] split2 = str2.split(" ", 2);
-                                byte[] c2 = c(o3cVar2, split2[1]);
+                                byte[] m20698c = m20698c(o3cVar2, split2[1]);
                                 StringBuilder sb = new StringBuilder();
-                                byte[] digest = MessageDigest.getInstance("SHA-256").digest(c2);
+                                byte[] digest = MessageDigest.getInstance("SHA-256").digest(m20698c);
                                 int length2 = digest.length;
                                 int i3 = 0;
                                 while (i3 < length2) {
@@ -180,13 +199,13 @@ public class WidgetEngineService extends Service {
                                 if (hashCode != -1818708305) {
                                     if (hashCode != -1529025109) {
                                         if (hashCode == -754904710 && str3.equals("validator-bundle.js")) {
-                                            bArr2 = c2;
+                                            bArr2 = m20698c;
                                         }
                                     } else if (str3.equals("renderer-bundle.js")) {
-                                        bArr3 = c2;
+                                        bArr3 = m20698c;
                                     }
                                 } else if (str3.equals("sandbox-bundle.js")) {
-                                    bArr = c2;
+                                    bArr = m20698c;
                                 }
                             }
                             i2++;
@@ -197,22 +216,22 @@ public class WidgetEngineService extends Service {
                         if (bArr == null || bArr2 == null) {
                             throw new IllegalStateException("Widget bundles are missing");
                         }
-                        byte[] digest2 = MessageDigest.getInstance("SHA-256").digest(a.getBytes(StandardCharsets.UTF_8));
+                        byte[] digest2 = MessageDigest.getInstance("SHA-256").digest(m28665a.getBytes(StandardCharsets.UTF_8));
                         StringBuilder sb2 = new StringBuilder("assets:");
                         for (int i4 = 0; i4 < 12; i4++) {
                             sb2.append(String.format("%02x", Integer.valueOf(digest2[i4] & 255)));
                         }
                         WidgetSandboxNative.registerResources(sb2.toString().getBytes(StandardCharsets.UTF_8), bArr, bArr2, bArr3);
                         String sb3 = sb2.toString();
-                        c = sb3;
+                        f54873c = sb3;
                         return sb3;
                     } finally {
                     }
-                } catch (RuntimeException e2) {
-                    throw e2;
+                } catch (RuntimeException e) {
+                    throw e;
                 }
-            } catch (Exception e3) {
-                throw new IllegalStateException("Widget bundles: " + e3);
+            } catch (Exception e2) {
+                throw new IllegalStateException("Widget bundles: " + e2);
             }
         }
     }
@@ -222,28 +241,28 @@ public class WidgetEngineService extends Service {
     @Override // android.app.Service
     public final IBinder onBind(Intent intent) {
         if (!WidgetSandboxNative.available()) {
-            return this.a;
+            return this.f54878a;
         }
         boolean z = Build.VERSION.SDK_INT < 29 || intent.getBooleanExtra("shared", true);
         AssetManager assets = getAssets();
         synchronized (WidgetEngineService.class) {
-            if (!f) {
-                f = true;
-                h = !z;
+            if (!f54876f) {
+                f54876f = true;
+                f54877h = !z;
                 SystemClock.uptimeMillis();
-                ied.a();
-                d.prestartCoreThread();
+                ied.m11693a();
+                f54874d.prestartCoreThread();
                 try {
-                    g(new o3c(assets, (byte) 18));
-                } catch (RuntimeException e2) {
-                    Log.e("WidgetEngine", "bundles", e2);
+                    m20702g(new o3c(assets, (byte) 18));
+                } catch (RuntimeException e) {
+                    Log.e("WidgetEngine", "bundles", e);
                 }
                 Debug.getNativeHeapAllocatedSize();
                 SystemClock.uptimeMillis();
                 int installSeccomp = installSeccomp(true, false, true, Build.VERSION.SDK_INT);
                 if (installSeccomp != 0) {
                     if (installSeccomp == OsConstants.ENOSYS || installSeccomp == OsConstants.EINVAL) {
-                        e = true;
+                        f54875e = true;
                         Log.e("WidgetEngine", "no seccomp filter in this kernel (errno " + installSeccomp + "): the engine makes no session");
                     } else {
                         Log.e("WidgetEngine", "seccomp filter refused (errno " + installSeccomp + "): the engine does not start");
@@ -252,7 +271,7 @@ public class WidgetEngineService extends Service {
                 }
             }
         }
-        return this.a;
+        return this.f54878a;
     }
 
     @Override // android.app.Service
@@ -260,14 +279,14 @@ public class WidgetEngineService extends Service {
         super.onCreate();
         SystemClock.uptimeMillis();
         if (!WidgetSandboxNative.available()) {
-            Log.e("WidgetEngine", e());
+            Log.e("WidgetEngine", m20700e());
         }
         SystemClock.uptimeMillis();
     }
 
     @Override // android.app.Service
     public final boolean onUnbind(Intent intent) {
-        if (h) {
+        if (f54877h) {
             exitNow(0);
         }
         return false;

@@ -1,11 +1,11 @@
 package com.google.android.recaptcha.internal;
 
 import android.webkit.JavascriptInterface;
-import defpackage.cn2;
-import defpackage.dn2;
-import defpackage.k5c;
 import java.util.Map;
 import java.util.concurrent.TimeUnit;
+import p000.cn2;
+import p000.dn2;
+import p000.k5c;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -60,12 +60,12 @@ public final class zzld {
             zzcg zza = zzcf.zza(zzg.zzi());
             zzly zzlyVar = this.zza;
             zzlyVar.zzz().hashCode();
-            ((dn2) zzlyVar.zzz()).P(zza);
+            ((dn2) zzlyVar.zzz()).m5809P(zza);
             return;
         }
         zzly zzlyVar2 = this.zza;
         zzlyVar2.zzz().hashCode();
-        if (((dn2) zzlyVar2.zzz()).B(k5c.a)) {
+        if (((dn2) zzlyVar2.zzz()).m6896B(k5c.f35904a)) {
             return;
         }
         zzlyVar2.zzz().hashCode();
@@ -90,7 +90,7 @@ public final class zzld {
         map = this.zza.zzd;
         cn2 cn2Var = (cn2) map.remove(zzi.zzk());
         if (cn2Var != null) {
-            ((dn2) cn2Var).B(zzi);
+            ((dn2) cn2Var).m6896B(zzi);
         }
     }
 }

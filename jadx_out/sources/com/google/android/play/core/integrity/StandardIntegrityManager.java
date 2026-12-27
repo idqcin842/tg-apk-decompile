@@ -2,8 +2,8 @@ package com.google.android.play.core.integrity;
 
 import android.app.Activity;
 import com.google.android.gms.tasks.Task;
-import defpackage.d1d;
 import java.util.Set;
+import p000.d1d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -20,14 +20,16 @@ public interface StandardIntegrityManager {
         }
 
         public static Builder builder() {
-            c cVar = new c();
-            cVar.a(0);
-            return cVar;
+            C0188c c0188c = new C0188c();
+            c0188c.m4475a(0);
+            return c0188c;
         }
 
-        public abstract int a();
+        /* renamed from: a */
+        public abstract int mo4428a();
 
-        public abstract long b();
+        /* renamed from: b */
+        public abstract long mo4429b();
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -55,9 +57,9 @@ public interface StandardIntegrityManager {
         }
 
         public static Builder builder() {
-            f fVar = new f();
-            fVar.setVerdictOptOut(d1d.x);
-            return fVar;
+            C0192f c0192f = new C0192f();
+            c0192f.setVerdictOptOut(d1d.f10951x);
+            return c0192f;
         }
 
         public abstract String requestHash();

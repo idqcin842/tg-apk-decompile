@@ -35,7 +35,8 @@ class DataChannelJni implements DataChannel.Natives {
     }
 
     @Override // org.webrtc.DataChannel.Natives
-    public int id(DataChannel dataChannel) {
+    /* renamed from: id */
+    public int mo20887id(DataChannel dataChannel) {
         return GEN_JNI.org_webrtc_DataChannel_id(dataChannel);
     }
 

@@ -1,10 +1,10 @@
 package org.webrtc;
 
 import android.opengl.GLES20;
-import defpackage.bi8;
 import java.nio.Buffer;
 import java.nio.FloatBuffer;
 import org.webrtc.RendererCommon;
+import p000.bi8;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -55,7 +55,7 @@ class GlGenericDrawer implements RendererCommon.GlDrawer {
             sb.append("uniform sampler2D y_tex;\nuniform sampler2D u_tex;\nuniform sampler2D v_tex;\nvec4 sample(vec2 p) {\n  float y = texture2D(y_tex, p).r * 1.16438;\n  float u = texture2D(u_tex, p).r;\n  float v = texture2D(v_tex, p).r;\n  return vec4(y + 1.59603 * v - 0.874202,\n    y - 0.391762 * u - 0.812968 * v + 0.531668,\n    y + 2.01723 * u - 1.08563, 1);\n}\n");
             sb.append(str);
         } else {
-            bi8.y("uniform ", shaderType == shaderType2 ? "samplerExternalOES" : "sampler2D", " tex;\n", sb);
+            bi8.m2836y("uniform ", shaderType == shaderType2 ? "samplerExternalOES" : "sampler2D", " tex;\n", sb);
             sb.append(str.replace("sample(", "texture2D(tex, "));
         }
         return sb.toString();

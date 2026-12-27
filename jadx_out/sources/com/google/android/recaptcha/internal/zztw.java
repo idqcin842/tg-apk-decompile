@@ -1,8 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.wdb;
 import java.util.Iterator;
 import java.util.Map;
+import p000.p0d;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -136,112 +137,74 @@ final class zztw implements zzug {
     @Override // com.google.android.recaptcha.internal.zzug
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final void zzi(java.lang.Object r10, byte[] r11, int r12, int r13, com.google.android.recaptcha.internal.zzqb r14) {
-        /*
-            r9 = this;
-            r0 = r10
-            com.google.android.recaptcha.internal.zzsn r0 = (com.google.android.recaptcha.internal.zzsn) r0
-            com.google.android.recaptcha.internal.zzuw r1 = r0.zzc
-            com.google.android.recaptcha.internal.zzuw r2 = com.google.android.recaptcha.internal.zzuw.zzc()
-            if (r1 != r2) goto L11
-            com.google.android.recaptcha.internal.zzuw r1 = com.google.android.recaptcha.internal.zzuw.zzf()
-            r0.zzc = r1
-        L11:
-            r6 = r1
-            com.google.android.recaptcha.internal.zzsk r10 = (com.google.android.recaptcha.internal.zzsk) r10
-            r10.zzi()
-            r10 = 0
-            r0 = r10
-        L19:
-            if (r12 >= r13) goto L97
-            int r4 = com.google.android.recaptcha.internal.zzqc.zzi(r11, r12, r14)
-            int r2 = r14.zza
-            r12 = 11
-            r1 = 2
-            if (r2 == r12) goto L49
-            r12 = r2 & 7
-            if (r12 != r1) goto L41
-            com.google.android.recaptcha.internal.zzry r12 = r14.zzd
-            com.google.android.recaptcha.internal.zzts r0 = r9.zza
-            int r1 = r2 >>> 3
-            com.google.android.recaptcha.internal.zzsm r0 = r12.zza(r0, r1)
-            if (r0 != 0) goto L3e
-            r3 = r11
-            r5 = r13
-            r7 = r14
-            int r12 = com.google.android.recaptcha.internal.zzqc.zzh(r2, r3, r4, r5, r6, r7)
-            goto L19
-        L3e:
-            int r9 = com.google.android.recaptcha.internal.zzuc.zza
-            throw r10
-        L41:
-            r3 = r11
-            r5 = r13
-            r7 = r14
-            int r12 = com.google.android.recaptcha.internal.zzqc.zzo(r2, r3, r4, r5, r7)
-            goto L19
-        L49:
-            r3 = r11
-            r5 = r13
-            r7 = r14
-            r11 = 0
-            r12 = r10
-        L4e:
-            if (r4 >= r5) goto L89
-            int r13 = com.google.android.recaptcha.internal.zzqc.zzi(r3, r4, r7)
-            int r14 = r7.zza
-            int r2 = r14 >>> 3
-            r4 = r14 & 7
-            if (r2 == r1) goto L6f
-            r8 = 3
-            if (r2 != r8) goto L80
-            if (r0 != 0) goto L6c
-            if (r4 != r1) goto L80
-            int r4 = com.google.android.recaptcha.internal.zzqc.zza(r3, r13, r7)
-            java.lang.Object r12 = r7.zzc
-            com.google.android.recaptcha.internal.zzqm r12 = (com.google.android.recaptcha.internal.zzqm) r12
-            goto L4e
-        L6c:
-            int r9 = com.google.android.recaptcha.internal.zzuc.zza
-            throw r10
-        L6f:
-            if (r4 != 0) goto L80
-            int r4 = com.google.android.recaptcha.internal.zzqc.zzi(r3, r13, r7)
-            int r11 = r7.zza
-            com.google.android.recaptcha.internal.zzry r13 = r7.zzd
-            com.google.android.recaptcha.internal.zzts r14 = r9.zza
-            com.google.android.recaptcha.internal.zzsm r0 = r13.zza(r14, r11)
-            goto L4e
-        L80:
-            r2 = 12
-            if (r14 == r2) goto L8a
-            int r4 = com.google.android.recaptcha.internal.zzqc.zzo(r14, r3, r13, r5, r7)
-            goto L4e
-        L89:
-            r13 = r4
-        L8a:
-            if (r12 == 0) goto L92
-            int r11 = r11 << 3
-            r11 = r11 | r1
-            r6.zzj(r11, r12)
-        L92:
-            r12 = r13
-            r11 = r3
-            r13 = r5
-            r14 = r7
-            goto L19
-        L97:
-            r5 = r13
-            if (r12 != r5) goto L9b
-            return
-        L9b:
-            java.lang.String r9 = "Failed to parse the message."
-            defpackage.p0d.l(r9)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zztw.zzi(java.lang.Object, byte[], int, int, com.google.android.recaptcha.internal.zzqb):void");
+    public final void zzi(Object obj, byte[] bArr, int i, int i2, zzqb zzqbVar) {
+        int i3;
+        zzsn zzsnVar = (zzsn) obj;
+        zzuw zzuwVar = zzsnVar.zzc;
+        if (zzuwVar == zzuw.zzc()) {
+            zzuwVar = zzuw.zzf();
+            zzsnVar.zzc = zzuwVar;
+        }
+        zzuw zzuwVar2 = zzuwVar;
+        ((zzsk) obj).zzi();
+        zzsm zzsmVar = null;
+        while (i < i2) {
+            int zzi = zzqc.zzi(bArr, i, zzqbVar);
+            int i4 = zzqbVar.zza;
+            if (i4 == 11) {
+                byte[] bArr2 = bArr;
+                int i5 = i2;
+                zzqb zzqbVar2 = zzqbVar;
+                int i6 = 0;
+                zzqm zzqmVar = null;
+                while (true) {
+                    if (zzi >= i5) {
+                        i3 = zzi;
+                        break;
+                    }
+                    i3 = zzqc.zzi(bArr2, zzi, zzqbVar2);
+                    int i7 = zzqbVar2.zza;
+                    int i8 = i7 >>> 3;
+                    int i9 = i7 & 7;
+                    if (i8 != 2) {
+                        if (i8 == 3) {
+                            if (zzsmVar != null) {
+                                int i10 = zzuc.zza;
+                                throw null;
+                            }
+                            if (i9 == 2) {
+                                zzi = zzqc.zza(bArr2, i3, zzqbVar2);
+                                zzqmVar = (zzqm) zzqbVar2.zzc;
+                            }
+                        }
+                        if (i7 != 12) {
+                            break;
+                        } else {
+                            zzi = zzqc.zzo(i7, bArr2, i3, i5, zzqbVar2);
+                        }
+                    } else if (i9 == 0) {
+                        zzi = zzqc.zzi(bArr2, i3, zzqbVar2);
+                        i6 = zzqbVar2.zza;
+                        zzsmVar = zzqbVar2.zzd.zza(this.zza, i6);
+                    } else if (i7 != 12) {
+                    }
+                }
+            } else if ((i4 & 7) == 2) {
+                zzsmVar = zzqbVar.zzd.zza(this.zza, i4 >>> 3);
+                if (zzsmVar != null) {
+                    int i11 = zzuc.zza;
+                    throw null;
+                }
+                i = zzqc.zzh(i4, bArr, zzi, i2, zzuwVar2, zzqbVar);
+            } else {
+                i = zzqc.zzo(i4, bArr, zzi, i2, zzqbVar);
+            }
+        }
+        if (i == i2) {
+            return;
+        }
+        p0d.m21374l("Failed to parse the message.");
     }
 
     @Override // com.google.android.recaptcha.internal.zzug
@@ -251,7 +214,7 @@ final class zztw implements zzug {
             Map.Entry entry = (Map.Entry) zzf.next();
             zzsc zzscVar = (zzsc) entry.getKey();
             if (zzscVar.zze() != zzvh.MESSAGE) {
-                wdb.b("Found invalid MessageSet item.");
+                wdb.m29485b("Found invalid MessageSet item.");
                 return;
             }
             zzscVar.zzg();

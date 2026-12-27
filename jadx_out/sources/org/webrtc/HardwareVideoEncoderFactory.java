@@ -25,8 +25,8 @@ public class HardwareVideoEncoderFactory implements VideoEncoderFactory {
     private final EglBase14.Context sharedContext;
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.HardwareVideoEncoderFactory$1, reason: invalid class name */
-    static /* synthetic */ class AnonymousClass1 {
+    /* renamed from: org.webrtc.HardwareVideoEncoderFactory$1 */
+    static /* synthetic */ class C13621 {
         static final /* synthetic */ int[] $SwitchMap$org$webrtc$VideoCodecMimeType;
 
         static {
@@ -59,7 +59,7 @@ public class HardwareVideoEncoderFactory implements VideoEncoderFactory {
         if (context instanceof EglBase14.Context) {
             this.sharedContext = (EglBase14.Context) context;
         } else {
-            Logging.w(TAG, "No shared EglBase.Context.  Encoders will not use texture mode.");
+            Logging.m20930w(TAG, "No shared EglBase.Context.  Encoders will not use texture mode.");
             this.sharedContext = null;
         }
         this.enableIntelVp8Encoder = z;
@@ -98,7 +98,7 @@ public class HardwareVideoEncoderFactory implements VideoEncoderFactory {
         if (Build.VERSION.SDK_INT >= 29) {
             return mediaCodecInfo.isHardwareAccelerated();
         }
-        int i = AnonymousClass1.$SwitchMap$org$webrtc$VideoCodecMimeType[videoCodecMimeType.ordinal()];
+        int i = C13621.$SwitchMap$org$webrtc$VideoCodecMimeType[videoCodecMimeType.ordinal()];
         if (i == 1) {
             return isHardwareSupportedInCurrentSdkVp8(mediaCodecInfo);
         }

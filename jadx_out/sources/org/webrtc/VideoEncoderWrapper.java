@@ -26,7 +26,7 @@ class VideoEncoderWrapper {
     }
 
     public static boolean getScalingSettingsOn(VideoEncoder.ScalingSettings scalingSettings) {
-        return scalingSettings.on;
+        return scalingSettings.f55103on;
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -43,7 +43,7 @@ class VideoEncoderWrapper {
         }
 
         public void invalidate() {
-            this.lifecycleLock.dispose(new g((byte) 1));
+            this.lifecycleLock.dispose(new C1396g((byte) 1));
         }
 
         @Override // org.webrtc.VideoEncoder.Callback

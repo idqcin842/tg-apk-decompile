@@ -1,7 +1,5 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.p0d;
-import j$.util.DesugarCollections;
 import java.util.AbstractMap;
 import java.util.Collections;
 import java.util.Iterator;
@@ -9,6 +7,8 @@ import java.util.Map;
 import java.util.Set;
 import java.util.SortedMap;
 import java.util.TreeMap;
+import p000.p0d;
+import p003j$.util.DesugarCollections;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -86,7 +86,7 @@ class zzuo extends AbstractMap {
     /* JADX INFO: Access modifiers changed from: private */
     public final void zzo() {
         if (this.zzd) {
-            p0d.a();
+            p0d.m21363a();
         }
     }
 

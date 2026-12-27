@@ -3,7 +3,13 @@ package com.google.android.recaptcha;
 import android.app.Application;
 import com.google.android.gms.tasks.Task;
 import com.google.android.recaptcha.internal.zzdz;
-import defpackage.ju2;
+import com.google.android.recaptcha.internal.zzeq;
+import org.telegram.tgnet.TLObject;
+import p000.bse;
+import p000.fv2;
+import p000.hb9;
+import p000.ju2;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -18,11 +24,11 @@ public final class Recaptcha {
     }
 
     /* renamed from: getClient-BWLJW6A$default, reason: not valid java name */
-    public static /* synthetic */ Object m4getClientBWLJW6A$default(Recaptcha recaptcha, Application application, String str, long j, ju2 ju2Var, int i, Object obj) {
+    public static /* synthetic */ Object m32727getClientBWLJW6A$default(Recaptcha recaptcha, Application application, String str, long j, ju2 ju2Var, int i, Object obj) {
         if ((i & 4) != 0) {
             j = 10000;
         }
-        return recaptcha.m5getClientBWLJW6A(application, str, j, ju2Var);
+        return recaptcha.m32728getClientBWLJW6A(application, str, j, ju2Var);
     }
 
     public static final Task<RecaptchaTasksClient> getTasksClient(Application application, String str) {
@@ -38,55 +44,45 @@ public final class Recaptcha {
     /* renamed from: getClient-BWLJW6A, reason: not valid java name */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m5getClientBWLJW6A(android.app.Application r5, java.lang.String r6, long r7, defpackage.ju2 r9) {
-        /*
-            r4 = this;
-            boolean r0 = r9 instanceof com.google.android.recaptcha.Recaptcha$getClient$1
-            if (r0 == 0) goto L13
-            r0 = r9
-            com.google.android.recaptcha.Recaptcha$getClient$1 r0 = (com.google.android.recaptcha.Recaptcha$getClient$1) r0
-            int r1 = r0.zzc
-            r2 = -2147483648(0xffffffff80000000, float:-0.0)
-            r3 = r1 & r2
-            if (r3 == 0) goto L13
-            int r1 = r1 - r2
-            r0.zzc = r1
-            goto L18
-        L13:
-            com.google.android.recaptcha.Recaptcha$getClient$1 r0 = new com.google.android.recaptcha.Recaptcha$getClient$1
-            r0.<init>(r4, r9)
-        L18:
-            java.lang.Object r4 = r0.zza
-            int r9 = r0.zzc
-            r1 = 1
-            if (r9 == 0) goto L2c
-            if (r9 != r1) goto L25
-            defpackage.bse.b(r4)     // Catch: java.lang.Throwable -> L3d
-            goto L3a
-        L25:
-            java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            defpackage.wdb.b(r4)
-            r4 = 0
-            return r4
-        L2c:
-            defpackage.bse.b(r4)
-            r0.zzc = r1     // Catch: java.lang.Throwable -> L3d
-            java.lang.Object r4 = com.google.android.recaptcha.internal.zzdz.zzb(r5, r6, r7, r0)     // Catch: java.lang.Throwable -> L3d
-            fv2 r5 = defpackage.fv2.a
-            if (r4 != r5) goto L3a
-            return r5
-        L3a:
-            com.google.android.recaptcha.internal.zzeq r4 = (com.google.android.recaptcha.internal.zzeq) r4     // Catch: java.lang.Throwable -> L3d
-            return r4
-        L3d:
-            r4 = move-exception
-            hb9 r5 = new hb9
-            r5.<init>(r4)
-            return r5
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.Recaptcha.m5getClientBWLJW6A(android.app.Application, java.lang.String, long, ju2):java.lang.Object");
+    public final Object m32728getClientBWLJW6A(Application application, String str, long j, ju2 ju2Var) {
+        Recaptcha$getClient$1 recaptcha$getClient$1;
+        int i;
+        try {
+            if (ju2Var instanceof Recaptcha$getClient$1) {
+                recaptcha$getClient$1 = (Recaptcha$getClient$1) ju2Var;
+                int i2 = recaptcha$getClient$1.zzc;
+                if ((i2 & TLObject.FLAG_31) != 0) {
+                    recaptcha$getClient$1.zzc = i2 - TLObject.FLAG_31;
+                    Object obj = recaptcha$getClient$1.zza;
+                    i = recaptcha$getClient$1.zzc;
+                    if (i != 0) {
+                        bse.m3238b(obj);
+                        recaptcha$getClient$1.zzc = 1;
+                        obj = zzdz.zzb(application, str, j, recaptcha$getClient$1);
+                        fv2 fv2Var = fv2.f19799a;
+                        if (obj == fv2Var) {
+                            return fv2Var;
+                        }
+                    } else {
+                        if (i != 1) {
+                            wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                            return null;
+                        }
+                        bse.m3238b(obj);
+                    }
+                    return (zzeq) obj;
+                }
+            }
+            if (i != 0) {
+            }
+            return (zzeq) obj;
+        } catch (Throwable th) {
+            return new hb9(th);
+        }
+        recaptcha$getClient$1 = new Recaptcha$getClient$1(this, ju2Var);
+        Object obj2 = recaptcha$getClient$1.zza;
+        i = recaptcha$getClient$1.zzc;
     }
 
     public static final Task<RecaptchaTasksClient> getTasksClient(Application application, String str, long j) {

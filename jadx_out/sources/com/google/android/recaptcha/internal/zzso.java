@@ -1,13 +1,13 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.pw;
-import defpackage.sw8;
-import defpackage.t53;
 import java.util.AbstractList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.RandomAccess;
 import org.telegram.tgnet.ConnectionsManager;
+import p000.AbstractC1442pw;
+import p000.sw8;
+import p000.t53;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -36,12 +36,12 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
     }
 
     private final String zzk(int i) {
-        return pw.j(i, this.zzd, "Index:", ", Size:");
+        return AbstractC1442pw.m22207j(i, this.zzd, "Index:", ", Size:");
     }
 
     private final void zzl(int i) {
         if (i < 0 || i >= this.zzd) {
-            t53.i(zzk(i));
+            t53.m25530i(zzk(i));
         }
     }
 
@@ -51,7 +51,7 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
         int intValue = ((Integer) obj).intValue();
         zza();
         if (i < 0 || i > (i2 = this.zzd)) {
-            t53.i(zzk(i));
+            t53.m25530i(zzk(i));
             return;
         }
         int i3 = i + 1;
@@ -173,7 +173,7 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
     public final void removeRange(int i, int i2) {
         zza();
         if (i2 < i) {
-            t53.i("toIndex < fromIndex");
+            t53.m25530i("toIndex < fromIndex");
             return;
         }
         int[] iArr = this.zzc;
@@ -209,7 +209,7 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
         if (i >= this.zzd) {
             return new zzso(i == 0 ? zza : Arrays.copyOf(this.zzc, i), this.zzd, true);
         }
-        sw8.e();
+        sw8.m24981e();
         return null;
     }
 

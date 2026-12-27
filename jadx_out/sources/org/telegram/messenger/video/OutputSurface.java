@@ -9,16 +9,16 @@ import android.opengl.GLES20;
 import android.os.Handler;
 import android.os.HandlerThread;
 import android.view.Surface;
-import defpackage.ck6;
-import defpackage.f84;
-import defpackage.im4;
-import defpackage.mk6;
-import defpackage.n4b;
-import defpackage.pw;
-import defpackage.qac;
 import java.util.ArrayList;
 import javax.microedition.khronos.egl.EGL10;
 import org.telegram.messenger.video.MediaCodecVideoConvertor;
+import p000.AbstractC1442pw;
+import p000.ck6;
+import p000.f84;
+import p000.im4;
+import p000.mk6;
+import p000.n4b;
+import p000.qac;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -52,7 +52,7 @@ public class OutputSurface implements SurfaceTexture.OnFrameAvailableListener {
         if (EGL14.eglGetError() == 12288) {
             return;
         }
-        im4.l(pw.k("EGL error encountered (see log) at: ", str));
+        im4.m11831l(AbstractC1442pw.m22208k("EGL error encountered (see log) at: ", str));
     }
 
     public void awaitNewImage() {
@@ -120,7 +120,7 @@ public class OutputSurface implements SurfaceTexture.OnFrameAvailableListener {
         try {
             return GLES20.glGetString(7939).contains("GL_EXT_YUV_target");
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return false;
         }
     }

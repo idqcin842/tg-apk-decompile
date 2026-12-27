@@ -54,7 +54,7 @@ public class Camera2Enumerator implements CameraEnumerator {
         try {
             return this.cameraManager.getCameraCharacteristics(str);
         } catch (CameraAccessException | RuntimeException e) {
-            Logging.e(TAG, "Camera access exception", e);
+            Logging.m20928e(TAG, "Camera access exception", e);
             return null;
         }
     }
@@ -70,7 +70,7 @@ public class Camera2Enumerator implements CameraEnumerator {
             if (map.containsKey(str)) {
                 return map.get(str);
             }
-            Logging.d(TAG, "Get supported formats for camera index " + str + ".");
+            Logging.m20926d(TAG, "Get supported formats for camera index " + str + ".");
             long elapsedRealtime = SystemClock.elapsedRealtime();
             try {
                 CameraCharacteristics cameraCharacteristics = cameraManager.getCameraCharacteristics(str);
@@ -92,13 +92,13 @@ public class Camera2Enumerator implements CameraEnumerator {
                     }
                     int round = j == 0 ? i : ((int) Math.round(NANO_SECONDS_PER_SECOND / j)) * 1000;
                     arrayList.add(new CameraEnumerationAndroid.CaptureFormat(size.width, size.height, 0, round));
-                    Logging.d(TAG, "Format: " + size.width + "x" + size.height + "@" + round);
+                    Logging.m20926d(TAG, "Format: " + size.width + "x" + size.height + "@" + round);
                 }
                 cachedSupportedFormats.put(str, arrayList);
-                Logging.d(TAG, "Get supported formats for camera index " + str + " done. Time spent: " + (SystemClock.elapsedRealtime() - elapsedRealtime) + " ms.");
+                Logging.m20926d(TAG, "Get supported formats for camera index " + str + " done. Time spent: " + (SystemClock.elapsedRealtime() - elapsedRealtime) + " ms.");
                 return arrayList;
             } catch (Exception e) {
-                Logging.e(TAG, "getCameraCharacteristics()", e);
+                Logging.m20928e(TAG, "getCameraCharacteristics()", e);
                 return new ArrayList();
             }
         }
@@ -120,7 +120,7 @@ public class Camera2Enumerator implements CameraEnumerator {
             }
             return true;
         } catch (CameraAccessException | RuntimeException e) {
-            Logging.e(TAG, "Failed to check if camera2 is supported", e);
+            Logging.m20928e(TAG, "Failed to check if camera2 is supported", e);
             return false;
         }
     }
@@ -135,7 +135,7 @@ public class Camera2Enumerator implements CameraEnumerator {
         try {
             return this.cameraManager.getCameraIdList();
         } catch (CameraAccessException e) {
-            Logging.e(TAG, "Camera access exception", e);
+            Logging.m20928e(TAG, "Camera access exception", e);
             return new String[0];
         }
     }

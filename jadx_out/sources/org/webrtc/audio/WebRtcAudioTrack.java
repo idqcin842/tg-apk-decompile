@@ -7,13 +7,13 @@ import android.media.AudioManager;
 import android.media.AudioTrack;
 import android.os.Build;
 import android.os.Process;
-import defpackage.nw6;
-import defpackage.op2;
-import defpackage.ug9;
 import java.nio.ByteBuffer;
 import org.webrtc.Logging;
 import org.webrtc.ThreadUtils;
 import org.webrtc.audio.JavaAudioDeviceModule;
+import p000.nw6;
+import p000.op2;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -56,7 +56,7 @@ class WebRtcAudioTrack {
         @Override // java.lang.Thread, java.lang.Runnable
         public void run() {
             Process.setThreadPriority(-19);
-            Logging.d(WebRtcAudioTrack.TAG, "AudioTrackThread" + WebRtcAudioUtils.getThreadInfo());
+            Logging.m20926d(WebRtcAudioTrack.TAG, "AudioTrackThread" + WebRtcAudioUtils.getThreadInfo());
             WebRtcAudioTrack.assertTrue(WebRtcAudioTrack.this.audioTrack.getPlayState() == 3);
             WebRtcAudioTrack.this.doAudioTrackStateCallback(0);
             int capacity = WebRtcAudioTrack.this.byteBuffer.capacity();
@@ -70,10 +70,10 @@ class WebRtcAudioTrack {
                 }
                 int write = WebRtcAudioTrack.this.audioTrack.write(WebRtcAudioTrack.this.byteBuffer, capacity, 0);
                 if (write != capacity) {
-                    Logging.e(WebRtcAudioTrack.TAG, "AudioTrack.write played invalid number of bytes: " + write);
+                    Logging.m20927e(WebRtcAudioTrack.TAG, "AudioTrack.write played invalid number of bytes: " + write);
                     if (write < 0) {
                         this.keepAlive = false;
-                        WebRtcAudioTrack.this.reportWebRtcAudioTrackError(ug9.j(write, "AudioTrack.write failed: "));
+                        WebRtcAudioTrack.this.reportWebRtcAudioTrackError(ug9.m26550j(write, "AudioTrack.write failed: "));
                     }
                 }
                 if (WebRtcAudioTrack.this.useLowLatency) {
@@ -84,7 +84,7 @@ class WebRtcAudioTrack {
         }
 
         public void stopThread() {
-            Logging.d(WebRtcAudioTrack.TAG, "stopThread");
+            Logging.m20926d(WebRtcAudioTrack.TAG, "stopThread");
             this.keepAlive = false;
         }
     }
@@ -107,7 +107,7 @@ class WebRtcAudioTrack {
         this.stateCallback = audioTrackStateCallback;
         this.volumeLogger = z2 ? new VolumeLogger(audioManager) : null;
         this.useLowLatency = z;
-        Logging.d(TAG, "ctor" + WebRtcAudioUtils.getThreadInfo());
+        Logging.m20926d(TAG, "ctor" + WebRtcAudioUtils.getThreadInfo());
     }
 
     private int GetPlayoutUnderrunCount() {
@@ -130,7 +130,7 @@ class WebRtcAudioTrack {
         if (z) {
             return;
         }
-        nw6.f("Expected condition to be true");
+        nw6.m17088f("Expected condition to be true");
     }
 
     private int channelCountToConfiguration(int i) {
@@ -138,20 +138,20 @@ class WebRtcAudioTrack {
     }
 
     private static AudioTrack createAudioTrackBeforeOreo(int i, int i2, int i3, AudioAttributes audioAttributes) {
-        Logging.d(TAG, "createAudioTrackBeforeOreo");
+        Logging.m20926d(TAG, "createAudioTrackBeforeOreo");
         logNativeOutputSampleRate(i);
         return new AudioTrack(getAudioAttributes(audioAttributes), new AudioFormat.Builder().setEncoding(2).setSampleRate(i).setChannelMask(i2).build(), i3, 1, 0);
     }
 
     private static AudioTrack createAudioTrackOnOreoOrHigher(int i, int i2, int i3, AudioAttributes audioAttributes) {
-        Logging.d(TAG, "createAudioTrackOnOreoOrHigher");
+        Logging.m20926d(TAG, "createAudioTrackOnOreoOrHigher");
         logNativeOutputSampleRate(i);
         return new AudioTrack.Builder().setAudioAttributes(getAudioAttributes(audioAttributes)).setAudioFormat(new AudioFormat.Builder().setEncoding(2).setSampleRate(i).setChannelMask(i2).build()).setBufferSizeInBytes(i3).setPerformanceMode(1).setTransferMode(1).setSessionId(0).build();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void doAudioTrackStateCallback(int i) {
-        Logging.d(TAG, "doAudioTrackStateCallback: " + i);
+        Logging.m20926d(TAG, "doAudioTrackStateCallback: " + i);
         JavaAudioDeviceModule.AudioTrackStateCallback audioTrackStateCallback = this.stateCallback;
         if (audioTrackStateCallback != null) {
             if (i == 0) {
@@ -159,7 +159,7 @@ class WebRtcAudioTrack {
             } else if (i == 1) {
                 audioTrackStateCallback.onWebRtcAudioTrackStop();
             } else {
-                Logging.e(TAG, "Invalid audio state");
+                Logging.m20927e(TAG, "Invalid audio state");
             }
         }
     }
@@ -191,13 +191,13 @@ class WebRtcAudioTrack {
 
     private int getStreamMaxVolume() {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "getStreamMaxVolume");
+        Logging.m20926d(TAG, "getStreamMaxVolume");
         return this.audioManager.getStreamMaxVolume(0);
     }
 
     private int getStreamVolume() {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "getStreamVolume");
+        Logging.m20926d(TAG, "getStreamVolume");
         return this.audioManager.getStreamVolume(0);
     }
 
@@ -205,18 +205,18 @@ class WebRtcAudioTrack {
         AudioTrack createAudioTrackBeforeOreo;
         try {
             this.threadChecker.checkIsOnValidThread();
-            StringBuilder n = op2.n("initPlayout(sampleRate=", i, ", channels=", i2, ", bufferSizeFactor=");
-            n.append(d);
-            n.append(")");
-            Logging.d(TAG, n.toString());
+            StringBuilder m17881n = op2.m17881n("initPlayout(sampleRate=", i, ", channels=", i2, ", bufferSizeFactor=");
+            m17881n.append(d);
+            m17881n.append(")");
+            Logging.m20926d(TAG, m17881n.toString());
             try {
                 this.byteBuffer = ByteBuffer.allocateDirect((i2 << 1) * (i / 100));
-                Logging.d(TAG, "byteBuffer.capacity: " + this.byteBuffer.capacity());
+                Logging.m20926d(TAG, "byteBuffer.capacity: " + this.byteBuffer.capacity());
                 this.emptyBytes = new byte[this.byteBuffer.capacity()];
                 WebRtcAudioTrackJni.get().cacheDirectBufferAddress(this.nativeAudioTrack, this.byteBuffer);
                 int channelCountToConfiguration = channelCountToConfiguration(i2);
                 int minBufferSize = (int) (AudioTrack.getMinBufferSize(i, channelCountToConfiguration, 2) * d);
-                Logging.d(TAG, "minBufferSizeInBytes: " + minBufferSize);
+                Logging.m20926d(TAG, "minBufferSizeInBytes: " + minBufferSize);
                 if (minBufferSize < this.byteBuffer.capacity()) {
                     reportWebRtcAudioTrackInitError("AudioTrack.getMinBufferSize returns an invalid value.");
                     return -1;
@@ -266,16 +266,16 @@ class WebRtcAudioTrack {
 
     private void logBufferCapacityInFrames() {
         if (Build.VERSION.SDK_INT >= 24) {
-            Logging.d(TAG, "AudioTrack: buffer capacity in frames: " + this.audioTrack.getBufferCapacityInFrames());
+            Logging.m20926d(TAG, "AudioTrack: buffer capacity in frames: " + this.audioTrack.getBufferCapacityInFrames());
         }
     }
 
     private void logBufferSizeInFrames() {
-        Logging.d(TAG, "AudioTrack: buffer size in frames: " + this.audioTrack.getBufferSizeInFrames());
+        Logging.m20926d(TAG, "AudioTrack: buffer size in frames: " + this.audioTrack.getBufferSizeInFrames());
     }
 
     private void logMainParameters() {
-        Logging.d(TAG, "AudioTrack: session ID: " + this.audioTrack.getAudioSessionId() + ", channels: " + this.audioTrack.getChannelCount() + ", sample rate: " + this.audioTrack.getSampleRate() + ", max gain: " + AudioTrack.getMaxVolume());
+        Logging.m20926d(TAG, "AudioTrack: session ID: " + this.audioTrack.getAudioSessionId() + ", channels: " + this.audioTrack.getChannelCount() + ", sample rate: " + this.audioTrack.getSampleRate() + ", max gain: " + AudioTrack.getMaxVolume());
     }
 
     private void logMainParametersExtended() {
@@ -285,20 +285,20 @@ class WebRtcAudioTrack {
 
     private static void logNativeOutputSampleRate(int i) {
         int nativeOutputSampleRate = AudioTrack.getNativeOutputSampleRate(0);
-        Logging.d(TAG, "nativeOutputSampleRate: " + nativeOutputSampleRate);
+        Logging.m20926d(TAG, "nativeOutputSampleRate: " + nativeOutputSampleRate);
         if (i != nativeOutputSampleRate) {
-            Logging.w(TAG, "Unable to use fast mode since requested sample rate is not native");
+            Logging.m20930w(TAG, "Unable to use fast mode since requested sample rate is not native");
         }
     }
 
     private void logUnderrunCount() {
         if (Build.VERSION.SDK_INT >= 24) {
-            Logging.d(TAG, "underrun count: " + this.audioTrack.getUnderrunCount());
+            Logging.m20926d(TAG, "underrun count: " + this.audioTrack.getUnderrunCount());
         }
     }
 
     private void releaseAudioResources() {
-        Logging.d(TAG, "releaseAudioResources");
+        Logging.m20926d(TAG, "releaseAudioResources");
         AudioTrack audioTrack = this.audioTrack;
         if (audioTrack != null) {
             audioTrack.release();
@@ -308,7 +308,7 @@ class WebRtcAudioTrack {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void reportWebRtcAudioTrackError(String str) {
-        Logging.e(TAG, "Run-time playback error: " + str);
+        Logging.m20927e(TAG, "Run-time playback error: " + str);
         WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         JavaAudioDeviceModule.AudioTrackErrorCallback audioTrackErrorCallback = this.errorCallback;
         if (audioTrackErrorCallback != null) {
@@ -317,7 +317,7 @@ class WebRtcAudioTrack {
     }
 
     private void reportWebRtcAudioTrackInitError(String str) {
-        Logging.e(TAG, "Init playout error: " + str);
+        Logging.m20927e(TAG, "Init playout error: " + str);
         WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         JavaAudioDeviceModule.AudioTrackErrorCallback audioTrackErrorCallback = this.errorCallback;
         if (audioTrackErrorCallback != null) {
@@ -326,7 +326,7 @@ class WebRtcAudioTrack {
     }
 
     private void reportWebRtcAudioTrackStartError(JavaAudioDeviceModule.AudioTrackStartErrorCode audioTrackStartErrorCode, String str) {
-        Logging.e(TAG, "Start playout error: " + audioTrackStartErrorCode + ". " + str);
+        Logging.m20927e(TAG, "Start playout error: " + audioTrackStartErrorCode + ". " + str);
         WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         JavaAudioDeviceModule.AudioTrackErrorCallback audioTrackErrorCallback = this.errorCallback;
         if (audioTrackErrorCallback != null) {
@@ -336,9 +336,9 @@ class WebRtcAudioTrack {
 
     private boolean setStreamVolume(int i) {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "setStreamVolume(" + i + ")");
+        Logging.m20926d(TAG, "setStreamVolume(" + i + ")");
         if (this.audioManager.isVolumeFixed()) {
-            Logging.e(TAG, "The device implements a fixed volume policy.");
+            Logging.m20927e(TAG, "The device implements a fixed volume policy.");
             return false;
         }
         this.audioManager.setStreamVolume(0, i, 0);
@@ -351,7 +351,7 @@ class WebRtcAudioTrack {
         if (volumeLogger != null) {
             volumeLogger.start();
         }
-        Logging.d(TAG, "startPlayout");
+        Logging.m20926d(TAG, "startPlayout");
         assertTrue(this.audioTrack != null);
         assertTrue(this.audioThread == null);
         try {
@@ -378,26 +378,26 @@ class WebRtcAudioTrack {
         if (volumeLogger != null) {
             volumeLogger.stop();
         }
-        Logging.d(TAG, "stopPlayout");
+        Logging.m20926d(TAG, "stopPlayout");
         assertTrue(this.audioThread != null);
         logUnderrunCount();
         this.audioThread.stopThread();
-        Logging.d(TAG, "Stopping the AudioTrackThread...");
+        Logging.m20926d(TAG, "Stopping the AudioTrackThread...");
         this.audioThread.interrupt();
         if (!ThreadUtils.joinUninterruptibly(this.audioThread, AUDIO_TRACK_THREAD_JOIN_TIMEOUT_MS)) {
-            Logging.e(TAG, "Join of AudioTrackThread timed out.");
+            Logging.m20927e(TAG, "Join of AudioTrackThread timed out.");
             WebRtcAudioUtils.logAudioState(TAG, this.context, this.audioManager);
         }
-        Logging.d(TAG, "AudioTrackThread has now been stopped.");
+        Logging.m20926d(TAG, "AudioTrackThread has now been stopped.");
         this.audioThread = null;
         if (this.audioTrack != null) {
-            Logging.d(TAG, "Calling AudioTrack.stop...");
+            Logging.m20926d(TAG, "Calling AudioTrack.stop...");
             try {
                 this.audioTrack.stop();
-                Logging.d(TAG, "AudioTrack.stop is done.");
+                Logging.m20926d(TAG, "AudioTrack.stop is done.");
                 doAudioTrackStateCallback(1);
             } catch (IllegalStateException e) {
-                Logging.e(TAG, "AudioTrack.stop failed: " + e.getMessage());
+                Logging.m20927e(TAG, "AudioTrack.stop failed: " + e.getMessage());
             }
         }
         releaseAudioResources();
@@ -409,7 +409,7 @@ class WebRtcAudioTrack {
     }
 
     public void setSpeakerMute(boolean z) {
-        Logging.w(TAG, "setSpeakerMute(" + z + ")");
+        Logging.m20930w(TAG, "setSpeakerMute(" + z + ")");
         this.speakerMute = z;
     }
 

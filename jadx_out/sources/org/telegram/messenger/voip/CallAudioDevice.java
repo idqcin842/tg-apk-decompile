@@ -3,15 +3,16 @@ package org.telegram.messenger.voip;
 import android.content.SharedPreferences;
 import android.media.AudioAttributes;
 import android.text.TextUtils;
-import defpackage.bi8;
-import defpackage.cy0;
-import defpackage.d97;
-import defpackage.f84;
-import defpackage.gba;
-import defpackage.uj0;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.webrtc.ContextUtils;
 import org.webrtc.JniCommon;
 import org.webrtc.audio.JavaAudioDeviceModule;
+import p000.bi8;
+import p000.cy0;
+import p000.d97;
+import p000.f84;
+import p000.gba;
+import p000.uj0;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -40,41 +41,41 @@ public final class CallAudioDevice {
             return 0L;
         }
         try {
-            boolean z = gba.U;
+            boolean z = gba.f21963U;
             boolean z2 = false;
-            JavaAudioDeviceModule.Builder useHardwareAcousticEchoCanceler = JavaAudioDeviceModule.builder(org.telegram.messenger.a.b).setUseHardwareAcousticEchoCanceler(!z && JavaAudioDeviceModule.isBuiltInAcousticEchoCancelerSupported());
+            JavaAudioDeviceModule.Builder useHardwareAcousticEchoCanceler = JavaAudioDeviceModule.builder(AbstractApplicationC1159a.f50188b).setUseHardwareAcousticEchoCanceler(!z && JavaAudioDeviceModule.isBuiltInAcousticEchoCancelerSupported());
             if (!z && JavaAudioDeviceModule.isBuiltInNoiseSuppressorSupported()) {
                 z2 = true;
             }
             JavaAudioDeviceModule createAudioDeviceModule = useHardwareAcousticEchoCanceler.setUseHardwareNoiseSuppressor(z2).setAudioAttributes(new AudioAttributes.Builder().setUsage(playoutUsage).setContentType(1).build()).setSamplesReadyCallback(new uj0((byte) 15)).setAudioRecordErrorCallback(new JavaAudioDeviceModule.AudioRecordErrorCallback() { // from class: org.telegram.messenger.voip.CallAudioDevice.2
                 @Override // org.webrtc.audio.JavaAudioDeviceModule.AudioRecordErrorCallback
                 public void onWebRtcAudioRecordError(String str) {
-                    f84.d("CallAudioDevice record: " + str);
+                    f84.m7249d("CallAudioDevice record: " + str);
                 }
 
                 @Override // org.webrtc.audio.JavaAudioDeviceModule.AudioRecordErrorCallback
                 public void onWebRtcAudioRecordInitError(String str) {
-                    f84.d("CallAudioDevice record init: " + str);
+                    f84.m7249d("CallAudioDevice record init: " + str);
                 }
 
                 @Override // org.webrtc.audio.JavaAudioDeviceModule.AudioRecordErrorCallback
                 public void onWebRtcAudioRecordStartError(JavaAudioDeviceModule.AudioRecordStartErrorCode audioRecordStartErrorCode, String str) {
-                    f84.d("CallAudioDevice record start: " + audioRecordStartErrorCode + " " + str);
+                    f84.m7249d("CallAudioDevice record start: " + audioRecordStartErrorCode + " " + str);
                 }
             }).setAudioTrackErrorCallback(new JavaAudioDeviceModule.AudioTrackErrorCallback() { // from class: org.telegram.messenger.voip.CallAudioDevice.1
                 @Override // org.webrtc.audio.JavaAudioDeviceModule.AudioTrackErrorCallback
                 public void onWebRtcAudioTrackError(String str) {
-                    f84.d("CallAudioDevice track: " + str);
+                    f84.m7249d("CallAudioDevice track: " + str);
                 }
 
                 @Override // org.webrtc.audio.JavaAudioDeviceModule.AudioTrackErrorCallback
                 public void onWebRtcAudioTrackInitError(String str) {
-                    f84.d("CallAudioDevice track init: " + str);
+                    f84.m7249d("CallAudioDevice track init: " + str);
                 }
 
                 @Override // org.webrtc.audio.JavaAudioDeviceModule.AudioTrackErrorCallback
                 public void onWebRtcAudioTrackStartError(JavaAudioDeviceModule.AudioTrackStartErrorCode audioTrackStartErrorCode, String str) {
-                    f84.d("CallAudioDevice track start: " + audioTrackStartErrorCode + " " + str);
+                    f84.m7249d("CallAudioDevice track start: " + audioTrackStartErrorCode + " " + str);
                 }
             }).createAudioDeviceModule();
             createAudioDeviceModule.setSpeakerMute(speakerMuted);
@@ -88,13 +89,13 @@ public final class CallAudioDevice {
             javaModule = createAudioDeviceModule;
             return j2;
         } catch (Throwable th) {
-            f84.g(th);
+            f84.m7252g(th);
             return 0L;
         }
     }
 
     public static String getDebugOverride() {
-        return d97.e1().getString(DEBUG_OVERRIDE_KEY, "");
+        return d97.m5112e1().getString(DEBUG_OVERRIDE_KEY, "");
     }
 
     public static int getMediaMode() {
@@ -107,10 +108,10 @@ public final class CallAudioDevice {
         if (!NAME_OPENSLES.equals(modeName) && (!NAME_AUTO.equals(modeName) || !hasLowLatencyAudio())) {
             i2 = 1;
         }
-        if (cy0.a) {
-            StringBuilder n = bi8.n("CallAudioDevice: ", modeName, " -> ");
-            n.append(modeToString(i2));
-            f84.b(n.toString());
+        if (cy0.f10488a) {
+            StringBuilder m2825n = bi8.m2825n("CallAudioDevice: ", modeName, " -> ");
+            m2825n.append(modeToString(i2));
+            f84.m7247b(m2825n.toString());
         }
         return prepare(i2);
     }
@@ -120,12 +121,12 @@ public final class CallAudioDevice {
         if (!TextUtils.isEmpty(debugOverride)) {
             return debugOverride;
         }
-        String str = d97.s1(i).n4.J.f;
+        String str = d97.m5125s1(i).f11979n4.f60547J.f76570f;
         return TextUtils.isEmpty(str) ? NAME_JAVA : str;
     }
 
     private static boolean hasLowLatencyAudio() {
-        return org.telegram.messenger.a.b.getPackageManager().hasSystemFeature("android.hardware.audio.low_latency");
+        return AbstractApplicationC1159a.f50188b.getPackageManager().hasSystemFeature("android.hardware.audio.low_latency");
     }
 
     public static boolean isSpeakerMuted() {
@@ -145,12 +146,12 @@ public final class CallAudioDevice {
     }
 
     private static int prepare(int i) {
-        ContextUtils.initialize(org.telegram.messenger.a.b);
+        ContextUtils.initialize(AbstractApplicationC1159a.f50188b);
         return i;
     }
 
     public static void setDebugOverride(String str) {
-        SharedPreferences.Editor edit = d97.e1().edit();
+        SharedPreferences.Editor edit = d97.m5112e1().edit();
         if (TextUtils.isEmpty(str)) {
             edit.remove(DEBUG_OVERRIDE_KEY);
         } else {

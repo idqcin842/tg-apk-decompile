@@ -4,12 +4,12 @@ import android.content.Context;
 import android.media.AudioDeviceInfo;
 import android.media.AudioManager;
 import android.os.Build;
-import defpackage.pw;
-import defpackage.ug9;
-import defpackage.xf4;
-import defpackage.zk7;
 import java.util.Arrays;
 import org.webrtc.Logging;
+import p000.AbstractC1442pw;
+import p000.ug9;
+import p000.xf4;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -37,7 +37,7 @@ public final class WebRtcAudioUtils {
             case 9:
                 return "MP3";
             default:
-                return ug9.j(i, "Invalid encoding: ");
+                return ug9.m26550j(i, "Invalid encoding: ");
         }
     }
 
@@ -133,10 +133,10 @@ public final class WebRtcAudioUtils {
                 return "TYPE_BLE_SPEAKER";
             case 28:
             default:
-                return xf4.n(i, "TYPE_UNKNOWN(", ")");
+                return xf4.m30583n(i, "TYPE_UNKNOWN(", ")");
             case 29:
                 return "TYPE_HDMI_EARC";
-            case zk7.R /* 30 */:
+            case zk7.f90616R /* 30 */:
                 return "TYPE_BLE_BROADCAST";
             case 31:
                 return "TYPE_DOCK_ANALOG";
@@ -155,7 +155,7 @@ public final class WebRtcAudioUtils {
     private static void logAudioDeviceInfo(String str, AudioManager audioManager) {
         AudioDeviceInfo[] devices = audioManager.getDevices(3);
         if (devices.length != 0) {
-            Logging.d(str, "Audio Devices: ");
+            Logging.m20926d(str, "Audio Devices: ");
             for (AudioDeviceInfo audioDeviceInfo : devices) {
                 StringBuilder sb = new StringBuilder("  ");
                 sb.append(deviceTypeToString(audioDeviceInfo.getType()));
@@ -177,7 +177,7 @@ public final class WebRtcAudioUtils {
                 }
                 sb.append("id=");
                 sb.append(audioDeviceInfo.getId());
-                Logging.d(str, sb.toString());
+                Logging.m20926d(str, sb.toString());
             }
         }
     }
@@ -190,25 +190,25 @@ public final class WebRtcAudioUtils {
     }
 
     private static void logAudioStateBasic(String str, Context context, AudioManager audioManager) {
-        Logging.d(str, "Audio State: audio mode: " + modeToString(audioManager.getMode()) + ", has mic: " + hasMicrophone(context) + ", mic muted: " + audioManager.isMicrophoneMute() + ", music active: " + audioManager.isMusicActive() + ", speakerphone: " + audioManager.isSpeakerphoneOn() + ", BT SCO: " + audioManager.isBluetoothScoOn());
+        Logging.m20926d(str, "Audio State: audio mode: " + modeToString(audioManager.getMode()) + ", has mic: " + hasMicrophone(context) + ", mic muted: " + audioManager.isMicrophoneMute() + ", music active: " + audioManager.isMusicActive() + ", speakerphone: " + audioManager.isSpeakerphoneOn() + ", BT SCO: " + audioManager.isBluetoothScoOn());
     }
 
     private static void logAudioStateVolume(String str, AudioManager audioManager) {
         int[] iArr = {0, 3, 2, 4, 5, 1};
-        Logging.d(str, "Audio State: ");
+        Logging.m20926d(str, "Audio State: ");
         boolean isVolumeFixed = audioManager.isVolumeFixed();
-        Logging.d(str, "  fixed volume=" + isVolumeFixed);
+        Logging.m20926d(str, "  fixed volume=" + isVolumeFixed);
         if (isVolumeFixed) {
             return;
         }
         for (int i = 0; i < 6; i++) {
             int i2 = iArr[i];
-            Logging.d(str, pw.m(new StringBuilder("  "), streamTypeToString(i2), ": ") + "volume=" + audioManager.getStreamVolume(i2) + ", max=" + audioManager.getStreamMaxVolume(i2) + ", muted=" + audioManager.isStreamMute(i2));
+            Logging.m20926d(str, AbstractC1442pw.m22210m(new StringBuilder("  "), streamTypeToString(i2), ": ") + "volume=" + audioManager.getStreamVolume(i2) + ", max=" + audioManager.getStreamMaxVolume(i2) + ", muted=" + audioManager.isStreamMute(i2));
         }
     }
 
     private static void logDeviceInfo(String str) {
-        Logging.d(str, "Android SDK: " + Build.VERSION.SDK_INT + ", Release: " + Build.VERSION.RELEASE + ", Brand: " + Build.BRAND + ", Device: " + Build.DEVICE + ", Id: " + Build.ID + ", Hardware: " + Build.HARDWARE + ", Manufacturer: " + Build.MANUFACTURER + ", Model: " + Build.MODEL + ", Product: " + Build.PRODUCT);
+        Logging.m20926d(str, "Android SDK: " + Build.VERSION.SDK_INT + ", Release: " + Build.VERSION.RELEASE + ", Brand: " + Build.BRAND + ", Device: " + Build.DEVICE + ", Id: " + Build.ID + ", Hardware: " + Build.HARDWARE + ", Manufacturer: " + Build.MANUFACTURER + ", Model: " + Build.MODEL + ", Product: " + Build.PRODUCT);
     }
 
     public static String modeToString(int i) {

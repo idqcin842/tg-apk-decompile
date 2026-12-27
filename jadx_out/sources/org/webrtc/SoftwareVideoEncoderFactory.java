@@ -35,7 +35,7 @@ public class SoftwareVideoEncoderFactory implements VideoEncoderFactory {
                 }
             };
         }
-        Logging.w(TAG, "Trying to create encoder for unsupported format. " + videoCodecInfo);
+        Logging.m20930w(TAG, "Trying to create encoder for unsupported format. " + videoCodecInfo);
         return null;
     }
 

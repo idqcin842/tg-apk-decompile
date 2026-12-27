@@ -1,9 +1,9 @@
 package org.telegram.SQLite;
 
-import defpackage.cy0;
-import defpackage.f84;
-import defpackage.pw;
-import org.telegram.messenger.a;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import p000.AbstractC1442pw;
+import p000.cy0;
+import p000.f84;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -13,12 +13,12 @@ public class SQLiteDatabase {
     private final long sqliteHandle;
 
     public SQLiteDatabase(String str) {
-        this.sqliteHandle = opendb(str, a.g().getPath());
+        this.sqliteHandle = opendb(str, AbstractApplicationC1159a.m18179g().getPath());
     }
 
     public void beginTransaction() {
         if (this.inTransaction) {
-            boolean z = cy0.a;
+            boolean z = cy0.f10488a;
             commitTransaction();
         }
         this.inTransaction = true;
@@ -39,8 +39,8 @@ public class SQLiteDatabase {
                 commitTransaction();
                 closedb(this.sqliteHandle);
             } catch (SQLiteException e) {
-                if (cy0.a) {
-                    f84.e(e.getMessage(), e);
+                if (cy0.f10488a) {
+                    f84.m7250e(e.getMessage(), e);
                 }
             }
             this.isOpen = false;
@@ -78,7 +78,7 @@ public class SQLiteDatabase {
 
     public void explainQuery(String str, Object... objArr) {
         checkOpened();
-        SQLiteCursor query = new SQLitePreparedStatement(this, pw.k("EXPLAIN QUERY PLAN ", str)).query(objArr);
+        SQLiteCursor query = new SQLitePreparedStatement(this, AbstractC1442pw.m22208k("EXPLAIN QUERY PLAN ", str)).query(objArr);
         while (query.next()) {
             int columnCount = query.getColumnCount();
             StringBuilder sb = new StringBuilder();
@@ -86,7 +86,7 @@ public class SQLiteDatabase {
                 sb.append(query.stringValue(i));
                 sb.append(", ");
             }
-            f84.b("EXPLAIN QUERY PLAN ".concat(sb.toString()));
+            f84.m7247b("EXPLAIN QUERY PLAN ".concat(sb.toString()));
         }
         query.dispose();
     }

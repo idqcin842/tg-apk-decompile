@@ -5,26 +5,26 @@ import android.net.Uri;
 import android.text.TextUtils;
 import android.util.Log;
 import android.util.LongSparseArray;
-import defpackage.a74;
-import defpackage.d09;
-import defpackage.d33;
-import defpackage.dt2;
-import defpackage.e33;
-import defpackage.f73;
-import defpackage.i94;
-import defpackage.m8c;
-import defpackage.mx4;
-import defpackage.r23;
-import defpackage.xub;
-import defpackage.y23;
-import defpackage.yqe;
-import defpackage.yx;
-import defpackage.yyb;
-import j$.util.Objects;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
+import p000.C1778yx;
+import p000.a74;
+import p000.d09;
+import p000.d33;
+import p000.dt2;
+import p000.e33;
+import p000.f73;
+import p000.i94;
+import p000.m8c;
+import p000.mx4;
+import p000.r23;
+import p000.xub;
+import p000.y23;
+import p000.yqe;
+import p000.yyb;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -64,9 +64,9 @@ public final class ExtendedDefaultDataSource implements y23 {
 
     private y23 getAssetDataSource() {
         if (this.assetDataSource == null) {
-            yx yxVar = new yx(this.context);
-            this.assetDataSource = yxVar;
-            addListenersToDataSource(yxVar);
+            C1778yx c1778yx = new C1778yx(this.context);
+            this.assetDataSource = c1778yx;
+            addListenersToDataSource(c1778yx);
         }
         return this.assetDataSource;
     }
@@ -128,7 +128,7 @@ public final class ExtendedDefaultDataSource implements y23 {
         } catch (ClassNotFoundException unused) {
             Log.w(TAG, "Attempting to play RTMP stream without depending on the RTMP extension");
         } catch (Exception e) {
-            xub.k("Error instantiating RTMP extension", e);
+            xub.m31022k("Error instantiating RTMP extension", e);
             return null;
         }
         y23 y23Var3 = this.rtmpDataSource;
@@ -155,7 +155,7 @@ public final class ExtendedDefaultDataSource implements y23 {
         }
     }
 
-    @Override // defpackage.y23
+    @Override // p000.y23
     public void addTransferListener(yyb yybVar) {
         this.baseDataSource.addTransferListener(yybVar);
         this.transferListeners.add(yybVar);
@@ -167,7 +167,7 @@ public final class ExtendedDefaultDataSource implements y23 {
         maybeAddListenerToDataSource(this.rawResourceDataSource, yybVar);
     }
 
-    @Override // defpackage.y23
+    @Override // p000.y23
     public void close() {
         y23 y23Var = this.dataSource;
         if (y23Var != null) {
@@ -179,13 +179,13 @@ public final class ExtendedDefaultDataSource implements y23 {
         }
     }
 
-    @Override // defpackage.y23
+    @Override // p000.y23
     public Map<String, List<String>> getResponseHeaders() {
         y23 y23Var = this.dataSource;
         return y23Var == null ? Collections.EMPTY_MAP : y23Var.getResponseHeaders();
     }
 
-    @Override // defpackage.y23
+    @Override // p000.y23
     public Uri getUri() {
         y23 y23Var = this.dataSource;
         if (y23Var == null) {
@@ -194,19 +194,19 @@ public final class ExtendedDefaultDataSource implements y23 {
         return y23Var.getUri();
     }
 
-    @Override // defpackage.y23
+    @Override // p000.y23
     public long open(e33 e33Var) {
         y23 fileDataSource;
-        yqe.p(this.dataSource == null);
-        Uri uri = e33Var.a;
+        yqe.m31874p(this.dataSource == null);
+        Uri uri = e33Var.f14330a;
         if ("mtproto".equals(uri.getScheme())) {
-            uri = this.mtprotoUris.get(Long.parseLong(e33Var.a.toString().substring(8)));
-            d33 a = e33Var.a();
-            a.a = uri;
-            e33Var = a.a();
+            uri = this.mtprotoUris.get(Long.parseLong(e33Var.f14330a.toString().substring(8)));
+            d33 m6115a = e33Var.m6115a();
+            m6115a.f11046a = uri;
+            e33Var = m6115a.m4899a();
         }
         String scheme = uri.getScheme();
-        String str = m8c.a;
+        String str = m8c.f41573a;
         String scheme2 = uri.getScheme();
         if (TextUtils.isEmpty(scheme2) || Objects.equals(scheme2, "file")) {
             String path = uri.getPath();
@@ -245,7 +245,7 @@ public final class ExtendedDefaultDataSource implements y23 {
         return fileDataSource.open(e33Var);
     }
 
-    @Override // defpackage.q23
+    @Override // p000.q23
     public int read(byte[] bArr, int i, int i2) {
         y23 y23Var = this.dataSource;
         y23Var.getClass();

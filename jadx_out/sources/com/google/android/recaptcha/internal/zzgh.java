@@ -3,12 +3,12 @@ package com.google.android.recaptcha.internal;
 import android.app.Application;
 import android.content.pm.PackageManager;
 import android.os.Build;
-import defpackage.bme;
-import defpackage.cdb;
-import defpackage.ny5;
 import java.util.Locale;
 import java.util.MissingResourceException;
 import java.util.Set;
+import p000.bme;
+import p000.cdb;
+import p000.ny5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -18,11 +18,11 @@ public final class zzgh {
 
     public zzgh() {
         int i = zzby.zza;
-        this.zzb = bme.a(zzgg.zza);
+        this.zzb = bme.m3023a(zzgg.zza);
     }
 
     private final Application zzb() {
-        return (Application) ((cdb) this.zzb).a();
+        return (Application) ((cdb) this.zzb).m3964a();
     }
 
     private static final String zzc() {

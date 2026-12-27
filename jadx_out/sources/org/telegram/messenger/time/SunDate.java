@@ -1,8 +1,8 @@
 package org.telegram.messenger.time;
 
-import defpackage.zk7;
 import java.util.Calendar;
 import java.util.TimeZone;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -47,7 +47,7 @@ public class SunDate {
     }
 
     private static long days_since_2000_Jan_0(int i, int i2, int i3) {
-        return ((((i * 367) - (((((i2 + 9) / 12) + i) * 7) / 4)) + ((i2 * zk7.x4) / 9)) + i3) - 730530;
+        return ((((i * 367) - (((((i2 + 9) / 12) + i) * 7) / 4)) + ((i2 * zk7.f90831x4) / 9)) + i3) - 730530;
     }
 
     private static double rev180(double d) {

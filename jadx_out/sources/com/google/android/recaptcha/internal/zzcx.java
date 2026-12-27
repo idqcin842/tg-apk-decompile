@@ -1,8 +1,13 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.fn4;
-import defpackage.fve;
-import defpackage.ju2;
+import org.telegram.tgnet.TLObject;
+import p000.bse;
+import p000.fn4;
+import p000.fv2;
+import p000.fve;
+import p000.ju2;
+import p000.s59;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -13,12 +18,12 @@ public final class zzcx {
     }
 
     public static final Object zzc(long j, int i, long j2, long j3, double d, fn4 fn4Var, ju2 ju2Var) {
-        return fve.a(j, new zzcw(20, 100L, 1000L, 2.0d, fn4Var, null), ju2Var);
+        return fve.m8021a(j, new zzcw(20, 100L, 1000L, 2.0d, fn4Var, null), ju2Var);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:34:0x00bb, code lost:
     
-        if (defpackage.ube.a(r3, r1) != r7) goto L18;
+        if (p000.ube.m26462a(r3, r1) != r7) goto L18;
      */
     /* JADX WARN: Removed duplicated region for block: B:20:0x00c2  */
     /* JADX WARN: Removed duplicated region for block: B:24:0x0080 A[EXC_TOP_SPLITTER, SYNTHETIC] */
@@ -28,19 +33,156 @@ public final class zzcx {
     /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:34:0x00bb -> B:17:0x0049). Please report as a decompilation issue!!! */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object zza(int r18, long r19, long r21, double r23, defpackage.fn4 r25, defpackage.ju2 r26) {
-        /*
-            Method dump skipped, instructions count: 210
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzcx.zza(int, long, long, double, fn4, ju2):java.lang.Object");
+    public final Object zza(int i, long j, long j2, double d, fn4 fn4Var, ju2 ju2Var) {
+        zzcu zzcuVar;
+        int i2;
+        s59 s59Var;
+        zzcu zzcuVar2;
+        int i3;
+        int i4;
+        long j3;
+        double d2;
+        fn4 fn4Var2;
+        fn4 fn4Var3;
+        s59 s59Var2;
+        long j4;
+        double d3;
+        int i5;
+        int i6;
+        long j5;
+        if (ju2Var instanceof zzcu) {
+            zzcuVar = (zzcu) ju2Var;
+            int i7 = zzcuVar.zzh;
+            if ((i7 & TLObject.FLAG_31) != 0) {
+                zzcuVar.zzh = i7 - TLObject.FLAG_31;
+                Object obj = zzcuVar.zzf;
+                i2 = zzcuVar.zzh;
+                s59 s59Var3 = null;
+                fv2 fv2Var = fv2.f19799a;
+                if (i2 != 0) {
+                    bse.m3238b(obj);
+                    s59 s59Var4 = new s59();
+                    s59Var4.f65451a = j;
+                    s59Var = s59Var4;
+                    zzcuVar2 = zzcuVar;
+                    i3 = i - 1;
+                    i4 = 0;
+                    j3 = j2;
+                    d2 = d;
+                    fn4Var2 = fn4Var;
+                    if (i4 >= i3) {
+                    }
+                    return fv2Var;
+                }
+                if (i2 != 1) {
+                    if (i2 != 2) {
+                        if (i2 == 3) {
+                            bse.m3238b(obj);
+                            return obj;
+                        }
+                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    i6 = zzcuVar.zze;
+                    i5 = zzcuVar.zzd;
+                    d3 = zzcuVar.zzb;
+                    j4 = zzcuVar.zza;
+                    s59Var2 = zzcuVar.zzi;
+                    fn4Var3 = (fn4) zzcuVar.zzc;
+                    bse.m3238b(obj);
+                    long j6 = j4;
+                    zzcuVar2 = zzcuVar;
+                    j3 = j6;
+                    int i8 = i6;
+                    i3 = i5;
+                    d2 = d3;
+                    s59Var = s59Var2;
+                    fn4Var2 = fn4Var3;
+                    i4 = i8 + 1;
+                    s59Var3 = null;
+                    if (i4 >= i3) {
+                        try {
+                        } catch (Exception unused) {
+                            fn4Var3 = fn4Var2;
+                            i6 = i4;
+                            s59Var2 = s59Var;
+                            d3 = d2;
+                            i5 = i3;
+                            zzcuVar = zzcuVar2;
+                            j4 = j3;
+                            j5 = (long) (s59Var2.f65451a * d3);
+                            if (j5 > j4) {
+                            }
+                            s59Var2.f65451a = j5;
+                            zzcuVar.zzc = fn4Var3;
+                            zzcuVar.zzi = s59Var2;
+                            zzcuVar.zza = j4;
+                            zzcuVar.zzb = d3;
+                            zzcuVar.zzd = i5;
+                            zzcuVar.zze = i6;
+                            zzcuVar.zzh = 2;
+                        }
+                        zzcuVar2.zzc = fn4Var2;
+                        zzcuVar2.zzi = s59Var;
+                        zzcuVar2.zza = j3;
+                        zzcuVar2.zzb = d2;
+                        zzcuVar2.zzd = i3;
+                        zzcuVar2.zze = i4;
+                        zzcuVar2.zzh = 1;
+                        Object invoke = fn4Var2.invoke(zzcuVar2);
+                        if (invoke != fv2Var) {
+                            return invoke;
+                        }
+                    } else {
+                        s59 s59Var5 = s59Var3;
+                        zzcuVar2.zzc = s59Var5;
+                        zzcuVar2.zzi = s59Var5;
+                        zzcuVar2.zzh = 3;
+                        Object invoke2 = fn4Var2.invoke(zzcuVar2);
+                        if (invoke2 != fv2Var) {
+                            return invoke2;
+                        }
+                    }
+                    return fv2Var;
+                }
+                i6 = zzcuVar.zze;
+                i5 = zzcuVar.zzd;
+                d3 = zzcuVar.zzb;
+                j4 = zzcuVar.zza;
+                s59Var2 = zzcuVar.zzi;
+                fn4Var3 = (fn4) zzcuVar.zzc;
+                try {
+                    bse.m3238b(obj);
+                    return obj;
+                } catch (Exception unused2) {
+                    j5 = (long) (s59Var2.f65451a * d3);
+                    if (j5 > j4) {
+                        j5 = j4;
+                    }
+                    s59Var2.f65451a = j5;
+                    zzcuVar.zzc = fn4Var3;
+                    zzcuVar.zzi = s59Var2;
+                    zzcuVar.zza = j4;
+                    zzcuVar.zzb = d3;
+                    zzcuVar.zzd = i5;
+                    zzcuVar.zze = i6;
+                    zzcuVar.zzh = 2;
+                }
+            }
+        }
+        zzcuVar = new zzcu(this, ju2Var);
+        Object obj2 = zzcuVar.zzf;
+        i2 = zzcuVar.zzh;
+        s59 s59Var32 = null;
+        fv2 fv2Var2 = fv2.f19799a;
+        if (i2 != 0) {
+        }
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:27:0x00a9, code lost:
     
-        if (defpackage.ube.a(r6, r1) == r5) goto L34;
+        if (p000.ube.m26462a(r6, r1) == r5) goto L34;
      */
     /* JADX WARN: Removed duplicated region for block: B:15:0x007d A[RETURN] */
     /* JADX WARN: Removed duplicated region for block: B:17:0x00ab A[RETURN] */
@@ -51,121 +193,116 @@ public final class zzcx {
     /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:27:0x00a9 -> B:11:0x003b). Please report as a decompilation issue!!! */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object zzb(defpackage.fn4 r17, long r18, long r20, double r22, defpackage.fn4 r24, defpackage.ju2 r25) {
-        /*
-            r16 = this;
-            r0 = r25
-            boolean r1 = r0 instanceof com.google.android.recaptcha.internal.zzcv
-            if (r1 == 0) goto L15
-            r1 = r0
-            com.google.android.recaptcha.internal.zzcv r1 = (com.google.android.recaptcha.internal.zzcv) r1
-            int r2 = r1.zzh
-            r3 = -2147483648(0xffffffff80000000, float:-0.0)
-            r4 = r2 & r3
-            if (r4 == 0) goto L15
-            int r2 = r2 - r3
-            r1.zzh = r2
-            goto L1c
-        L15:
-            com.google.android.recaptcha.internal.zzcv r1 = new com.google.android.recaptcha.internal.zzcv
-            r2 = r16
-            r1.<init>(r2, r0)
-        L1c:
-            java.lang.Object r0 = r1.zzf
-            int r2 = r1.zzh
-            r3 = 2
-            r4 = 1
-            fv2 r5 = defpackage.fv2.a
-            if (r2 == 0) goto L5d
-            if (r2 == r4) goto L49
-            if (r2 != r3) goto L42
-            long r6 = r1.zzd
-            double r8 = r1.zze
-            long r10 = r1.zzc
-            java.lang.Object r2 = r1.zzb
-            fn4 r2 = (defpackage.fn4) r2
-            java.lang.Object r12 = r1.zza
-            fn4 r12 = (defpackage.fn4) r12
-            defpackage.bse.b(r0)
-        L3b:
-            r14 = r12
-            r12 = r1
-            r1 = r14
-            r14 = r10
-            r10 = r8
-            r8 = r14
-            goto L6b
-        L42:
-            java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
-            defpackage.wdb.b(r0)
-            r0 = 0
-            return r0
-        L49:
-            long r6 = r1.zzd
-            double r8 = r1.zze
-            long r10 = r1.zzc
-            java.lang.Object r2 = r1.zzb
-            fn4 r2 = (defpackage.fn4) r2
-            java.lang.Object r12 = r1.zza
-            fn4 r12 = (defpackage.fn4) r12
-            defpackage.bse.b(r0)     // Catch: java.lang.Exception -> L5b
-            return r0
-        L5b:
-            r0 = move-exception
-            goto L85
-        L5d:
-            defpackage.bse.b(r0)
-            r6 = r18
-            r8 = r20
-            r10 = r22
-            r2 = r24
-            r12 = r1
-            r1 = r17
-        L6b:
-            r12.zza = r1     // Catch: java.lang.Exception -> L7e
-            r12.zzb = r2     // Catch: java.lang.Exception -> L7e
-            r12.zzc = r8     // Catch: java.lang.Exception -> L7e
-            r12.zze = r10     // Catch: java.lang.Exception -> L7e
-            r12.zzd = r6     // Catch: java.lang.Exception -> L7e
-            r12.zzh = r4     // Catch: java.lang.Exception -> L7e
-            java.lang.Object r0 = r2.invoke(r12)     // Catch: java.lang.Exception -> L7e
-            if (r0 == r5) goto Lab
-            return r0
-        L7e:
-            r0 = move-exception
-            r14 = r12
-            r12 = r1
-            r1 = r14
-            r14 = r10
-            r10 = r8
-            r8 = r14
-        L85:
-            java.lang.Object r13 = r12.invoke(r0)
-            java.lang.Boolean r13 = (java.lang.Boolean) r13
-            boolean r13 = r13.booleanValue()
-            if (r13 == 0) goto Lac
-            double r6 = (double) r6
-            double r6 = r6 * r8
-            long r6 = (long) r6
-            int r0 = (r6 > r10 ? 1 : (r6 == r10 ? 0 : -1))
-            if (r0 <= 0) goto L99
-            r6 = r10
-        L99:
-            r1.zza = r12
-            r1.zzb = r2
-            r1.zzc = r10
-            r1.zze = r8
-            r1.zzd = r6
-            r1.zzh = r3
-            java.lang.Object r0 = defpackage.ube.a(r6, r1)
-            if (r0 != r5) goto L3b
-        Lab:
-            return r5
-        Lac:
-            throw r0
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzcx.zzb(fn4, long, long, double, fn4, ju2):java.lang.Object");
+    public final Object zzb(fn4 fn4Var, long j, long j2, double d, fn4 fn4Var2, ju2 ju2Var) {
+        zzcv zzcvVar;
+        int i;
+        long j3;
+        long j4;
+        double d2;
+        fn4 fn4Var3;
+        zzcv zzcvVar2;
+        fn4 fn4Var4;
+        fn4 fn4Var5;
+        long j5;
+        double d3;
+        Exception e;
+        if (ju2Var instanceof zzcv) {
+            zzcvVar = (zzcv) ju2Var;
+            int i2 = zzcvVar.zzh;
+            if ((i2 & TLObject.FLAG_31) != 0) {
+                zzcvVar.zzh = i2 - TLObject.FLAG_31;
+                Object obj = zzcvVar.zzf;
+                i = zzcvVar.zzh;
+                fv2 fv2Var = fv2.f19799a;
+                if (i != 0) {
+                    bse.m3238b(obj);
+                    j3 = j;
+                    j4 = j2;
+                    d2 = d;
+                    fn4Var3 = fn4Var2;
+                    zzcvVar2 = zzcvVar;
+                    fn4Var4 = fn4Var;
+                    zzcvVar2.zza = fn4Var4;
+                    zzcvVar2.zzb = fn4Var3;
+                    zzcvVar2.zzc = j4;
+                    zzcvVar2.zze = d2;
+                    zzcvVar2.zzd = j3;
+                    zzcvVar2.zzh = 1;
+                    Object invoke = fn4Var3.invoke(zzcvVar2);
+                    if (invoke == fv2Var) {
+                    }
+                } else {
+                    if (i != 1) {
+                        if (i != 2) {
+                            wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                            return null;
+                        }
+                        j3 = zzcvVar.zzd;
+                        d3 = zzcvVar.zze;
+                        j5 = zzcvVar.zzc;
+                        fn4Var3 = (fn4) zzcvVar.zzb;
+                        fn4Var5 = (fn4) zzcvVar.zza;
+                        bse.m3238b(obj);
+                        fn4 fn4Var6 = fn4Var5;
+                        zzcvVar2 = zzcvVar;
+                        fn4Var4 = fn4Var6;
+                        long j6 = j5;
+                        d2 = d3;
+                        j4 = j6;
+                        try {
+                        } catch (Exception e2) {
+                            e = e2;
+                            zzcv zzcvVar3 = zzcvVar2;
+                            fn4Var5 = fn4Var4;
+                            zzcvVar = zzcvVar3;
+                            double d4 = d2;
+                            j5 = j4;
+                            d3 = d4;
+                            if (((Boolean) fn4Var5.invoke(e)).booleanValue()) {
+                                throw e;
+                            }
+                            j3 = (long) (j3 * d3);
+                            if (j3 > j5) {
+                                j3 = j5;
+                            }
+                            zzcvVar.zza = fn4Var5;
+                            zzcvVar.zzb = fn4Var3;
+                            zzcvVar.zzc = j5;
+                            zzcvVar.zze = d3;
+                            zzcvVar.zzd = j3;
+                            zzcvVar.zzh = 2;
+                        }
+                        zzcvVar2.zza = fn4Var4;
+                        zzcvVar2.zzb = fn4Var3;
+                        zzcvVar2.zzc = j4;
+                        zzcvVar2.zze = d2;
+                        zzcvVar2.zzd = j3;
+                        zzcvVar2.zzh = 1;
+                        Object invoke2 = fn4Var3.invoke(zzcvVar2);
+                        return invoke2 == fv2Var ? invoke2 : fv2Var;
+                    }
+                    j3 = zzcvVar.zzd;
+                    d3 = zzcvVar.zze;
+                    j5 = zzcvVar.zzc;
+                    fn4Var3 = (fn4) zzcvVar.zzb;
+                    fn4Var5 = (fn4) zzcvVar.zza;
+                    try {
+                        bse.m3238b(obj);
+                        return obj;
+                    } catch (Exception e3) {
+                        e = e3;
+                        if (((Boolean) fn4Var5.invoke(e)).booleanValue()) {
+                        }
+                    }
+                }
+            }
+        }
+        zzcvVar = new zzcv(this, ju2Var);
+        Object obj2 = zzcvVar.zzf;
+        i = zzcvVar.zzh;
+        fv2 fv2Var2 = fv2.f19799a;
+        if (i != 0) {
+        }
     }
 }

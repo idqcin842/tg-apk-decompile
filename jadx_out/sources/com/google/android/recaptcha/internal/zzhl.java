@@ -1,6 +1,5 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.wpd;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -9,6 +8,7 @@ import java.net.HttpURLConnection;
 import java.net.SocketTimeoutException;
 import java.net.UnknownServiceException;
 import org.telegram.tgnet.TLObject;
+import p000.wpd;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -61,7 +61,7 @@ public final class zzhl {
             InputStream zzf = zzf();
             zzf.getClass();
             ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream(Math.max(TLObject.FLAG_13, zzf.available()));
-            wpd.a(zzf, byteArrayOutputStream);
+            wpd.m29712a(zzf, byteArrayOutputStream);
             byte[] byteArray = byteArrayOutputStream.toByteArray();
             byteArray.getClass();
             if (byteArray.length == 0) {

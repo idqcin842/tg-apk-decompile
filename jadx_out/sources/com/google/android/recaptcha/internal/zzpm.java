@@ -1,7 +1,7 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ug9;
-import defpackage.zk7;
+import p000.ug9;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -9,28 +9,13 @@ final class zzpm extends zzpo {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public zzpm(java.lang.String r2, java.lang.String r3, java.lang.Character r4) {
-        /*
-            r1 = this;
-            com.google.android.recaptcha.internal.zzpk r0 = new com.google.android.recaptcha.internal.zzpk
-            char[] r3 = r3.toCharArray()
-            r0.<init>(r2, r3)
-            r1.<init>(r0, r4)
-            char[] r1 = com.google.android.recaptcha.internal.zzpk.zze(r0)
-            int r1 = r1.length
-            r2 = 64
-            if (r1 != r2) goto L17
-            r1 = 1
-            goto L18
-        L17:
-            r1 = 0
-        L18:
-            com.google.android.recaptcha.internal.zzmd.zza(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzpm.<init>(java.lang.String, java.lang.String, java.lang.Character):void");
+    public zzpm(String str, String str2, Character ch) {
+        super(r0, ch);
+        char[] cArr;
+        zzpk zzpkVar = new zzpk(str, str2.toCharArray());
+        cArr = zzpkVar.zzf;
+        zzmd.zza(cArr.length == 64);
     }
 
     @Override // com.google.android.recaptcha.internal.zzpo, com.google.android.recaptcha.internal.zzpp
@@ -39,7 +24,7 @@ final class zzpm extends zzpo {
         int length = zze.length();
         zzpk zzpkVar = this.zza;
         if (!zzpkVar.zzc(length)) {
-            throw new zzpn(ug9.j(zze.length(), "Invalid input length "));
+            throw new zzpn(ug9.m26550j(zze.length(), "Invalid input length "));
         }
         int i = 0;
         int i2 = 0;
@@ -52,11 +37,11 @@ final class zzpm extends zzpo {
                 int i5 = i + 3;
                 int zzb2 = zzb | (zzpkVar.zzb(zze.charAt(i4)) << 6);
                 int i6 = i2 + 2;
-                bArr[i3] = (byte) ((zzb2 >>> 8) & zk7.d4);
+                bArr[i3] = (byte) ((zzb2 >>> 8) & zk7.f90703d4);
                 if (i5 < zze.length()) {
                     i += 4;
                     i2 += 3;
-                    bArr[i6] = (byte) ((zzb2 | zzpkVar.zzb(zze.charAt(i5))) & zk7.d4);
+                    bArr[i6] = (byte) ((zzb2 | zzpkVar.zzb(zze.charAt(i5))) & zk7.f90703d4);
                 } else {
                     i2 = i6;
                     i = i5;

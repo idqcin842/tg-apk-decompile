@@ -2,9 +2,9 @@ package org.webrtc;
 
 import android.graphics.SurfaceTexture;
 import android.view.Surface;
-import defpackage.ix5;
-import defpackage.xf4;
 import java.util.ArrayList;
+import p000.ix5;
+import p000.xf4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -71,7 +71,7 @@ public interface EglBase {
 
         public ConfigBuilder setOpenGlesVersion(int i) {
             if (i < 1 || i > 3) {
-                ix5.k(xf4.n(i, "OpenGL ES version ", " not supported"));
+                ix5.m12226k(xf4.m30583n(i, "OpenGL ES version ", " not supported"));
                 return null;
             }
             this.openGlesVersion = i;
@@ -96,7 +96,7 @@ public interface EglBase {
     }
 
     static {
-        int i = c.a;
+        int i = AbstractC1392c.f55112a;
         CONFIG_PLAIN = new ConfigBuilder().createConfigAttributes();
         CONFIG_RGBA = new ConfigBuilder().setHasAlphaChannel(true).createConfigAttributes();
         CONFIG_PIXEL_BUFFER = new ConfigBuilder().setSupportsPixelBuffer(true).createConfigAttributes();

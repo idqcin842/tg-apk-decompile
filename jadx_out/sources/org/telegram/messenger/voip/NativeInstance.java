@@ -1,22 +1,23 @@
 package org.telegram.messenger.voip;
 
 import android.graphics.Point;
-import defpackage.cv6;
-import defpackage.cy0;
-import defpackage.f84;
-import defpackage.gba;
-import defpackage.nl;
-import defpackage.nw6;
-import defpackage.vu3;
-import defpackage.x25;
-import defpackage.zl6;
 import java.util.HashMap;
 import java.util.concurrent.CountDownLatch;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.voip.Instance;
 import org.telegram.messenger.voip.OpusDred;
 import org.telegram.messenger.voip.VoIPService;
 import org.webrtc.ContextUtils;
 import org.webrtc.VideoSink;
+import p000.AbstractC1097nl;
+import p000.cv6;
+import p000.cy0;
+import p000.f84;
+import p000.gba;
+import p000.nw6;
+import p000.vu3;
+import p000.x25;
+import p000.zl6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -106,30 +107,30 @@ public class NativeInstance {
 
     public static NativeInstance make(String str, Instance.Config config, String str2, Instance.Endpoint[] endpointArr, Instance.Proxy proxy, int i, Instance.EncryptionKey encryptionKey, VideoSink videoSink, long j, AudioLevelsCallback audioLevelsCallback, int i2, String str3) {
         String str4;
-        if (cy0.a) {
+        if (cy0.f10488a) {
             StringBuilder sb = new StringBuilder("create new tgvoip instance, version ");
             str4 = str;
             sb.append(str4);
-            f84.b(sb.toString());
+            f84.m7247b(sb.toString());
         } else {
             str4 = str;
         }
         NativeInstance nativeInstance = new NativeInstance();
         nativeInstance.persistentStateFilePath = str2;
         nativeInstance.audioLevelsCallback = audioLevelsCallback;
-        Point point = nl.q;
+        Point point = AbstractC1097nl.f46119q;
         nativeInstance.nativePtr = makeNativeInstance(str4, nativeInstance, config, str2, endpointArr, proxy, i, encryptionKey, videoSink, j, Math.min(point.x, point.y) / Math.max(point.x, point.y), i2, str3);
         return nativeInstance;
     }
 
     public static NativeInstance makeGroup(String str, long j, boolean z, boolean z2, PayloadCallback payloadCallback, AudioLevelsCallback audioLevelsCallback, VideoSourcesCallback videoSourcesCallback, boolean z3, int i, boolean z4, OpusDred.GroupSettings groupSettings) {
-        ContextUtils.initialize(org.telegram.messenger.a.b);
+        ContextUtils.initialize(AbstractApplicationC1159a.f50188b);
         NativeInstance nativeInstance = new NativeInstance();
         nativeInstance.payloadCallback = payloadCallback;
         nativeInstance.audioLevelsCallback = audioLevelsCallback;
         nativeInstance.unknownParticipantsCallback = videoSourcesCallback;
         nativeInstance.isGroup = true;
-        nativeInstance.nativePtr = makeGroupNativeInstance(nativeInstance, str, gba.U, j, z, z2, z3, i, z4, groupSettings.weightsPath, groupSettings.fixedPacketLossPercent, groupSettings.receiveEnabled);
+        nativeInstance.nativePtr = makeGroupNativeInstance(nativeInstance, str, gba.f21963U, j, z, z2, z3, i, z4, groupSettings.weightsPath, groupSettings.fixedPacketLossPercent, groupSettings.receiveEnabled);
         return nativeInstance;
     }
 
@@ -167,7 +168,7 @@ public class NativeInstance {
         if (this.isGroup && iArr != null && iArr.length == 0) {
             return;
         }
-        nl.e3(new cv6(this, iArr, fArr, zArr, (byte) 10));
+        AbstractC1097nl.m16739e3(new cv6(this, iArr, fArr, zArr, (byte) 10));
     }
 
     private void onBroadcastStateChanged(boolean z, boolean z2) {
@@ -179,15 +180,15 @@ public class NativeInstance {
 
     private void onEmitJoinPayload(String str, int i) {
         try {
-            nl.e3(new x25((Object) this, i, (Object) str, (byte) 17));
+            AbstractC1097nl.m16739e3(new x25((Object) this, i, (Object) str, (byte) 17));
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
         }
     }
 
     private void onNetworkStateUpdated(boolean z, boolean z2) {
         if (this.onStateUpdatedListener != null) {
-            nl.e3(new vu3(this, z, z2, (byte) 1));
+            AbstractC1097nl.m16739e3(new vu3(this, z, z2, (byte) 1));
         }
     }
 
@@ -195,7 +196,7 @@ public class NativeInstance {
         if (this.unknownParticipantsCallback == null) {
             return;
         }
-        nl.e3(new zl6((Object) this, j, (Object) iArr, (byte) 21));
+        AbstractC1097nl.m16739e3(new zl6((Object) this, j, (Object) iArr, (byte) 21));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -408,7 +409,7 @@ public class NativeInstance {
         try {
             this.stopBarrier.await();
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
         }
         return this.finalState;
     }

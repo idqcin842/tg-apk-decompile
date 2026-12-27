@@ -1,13 +1,13 @@
 package org.webrtc;
 
-import defpackage.gc1;
-import defpackage.ix5;
-import defpackage.nr5;
-import defpackage.r65;
-import defpackage.rwc;
-import defpackage.ug9;
 import java.nio.ByteBuffer;
 import org.webrtc.VideoFrame;
+import p000.gc1;
+import p000.ix5;
+import p000.nr5;
+import p000.r65;
+import p000.rwc;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -58,11 +58,11 @@ public class JavaI420Buffer implements VideoFrame.I420Buffer {
     }
 
     private static void checkCapacity(ByteBuffer byteBuffer, int i, int i2, int i3) {
-        int j = gc1.j(i2, 1, i3, i);
-        if (byteBuffer.capacity() >= j) {
+        int m8869j = gc1.m8869j(i2, 1, i3, i);
+        if (byteBuffer.capacity() >= m8869j) {
             return;
         }
-        rwc.b(byteBuffer.capacity(), ug9.l(j, "Buffer must be at least ", " bytes, but was "));
+        rwc.m23951b(byteBuffer.capacity(), ug9.m26552l(m8869j, "Buffer must be at least ", " bytes, but was "));
     }
 
     public static VideoFrame.Buffer cropAndScaleI420(VideoFrame.I420Buffer i420Buffer, int i, int i2, int i3, int i4, int i5, int i6) {
@@ -85,11 +85,11 @@ public class JavaI420Buffer implements VideoFrame.I420Buffer {
 
     public static JavaI420Buffer wrap(int i, int i2, ByteBuffer byteBuffer, int i3, ByteBuffer byteBuffer2, int i4, ByteBuffer byteBuffer3, int i5, Runnable runnable) {
         if (byteBuffer == null || byteBuffer2 == null || byteBuffer3 == null) {
-            ix5.k("Data buffers cannot be null.");
+            ix5.m12226k("Data buffers cannot be null.");
             return null;
         }
         if (!byteBuffer.isDirect() || !byteBuffer2.isDirect() || !byteBuffer3.isDirect()) {
-            ix5.k("Data buffers must be direct byte buffers.");
+            ix5.m12226k("Data buffers must be direct byte buffers.");
             return null;
         }
         ByteBuffer slice = byteBuffer.slice();

@@ -1,0 +1,28 @@
+package p000;
+
+import android.os.Parcel;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public class hn2 extends RuntimeException {
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public hn2(String str, Parcel parcel) {
+        super(r2.toString());
+        int dataPosition = parcel.dataPosition();
+        int dataSize = parcel.dataSize();
+        int length = str.length();
+        StringBuilder sb = new StringBuilder(length + 13 + String.valueOf(dataPosition).length() + 6 + String.valueOf(dataSize).length());
+        sb.append(str);
+        sb.append(" Parcel: pos=");
+        sb.append(dataPosition);
+        sb.append(" size=");
+        sb.append(dataSize);
+    }
+
+    public hn2() {
+        super("Message was missing required fields.  (Lite runtime could not determine which fields were missing).");
+    }
+}

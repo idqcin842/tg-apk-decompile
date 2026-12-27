@@ -1,7 +1,7 @@
 package androidx.car.app.model;
 
 import androidx.core.graphics.drawable.IconCompat;
-import j$.util.Objects;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -36,19 +36,19 @@ public final class CarIcon {
     }
 
     private boolean iconCompatEquals(IconCompat iconCompat) {
-        int i;
+        int m1434i;
         IconCompat iconCompat2 = this.mIcon;
         if (iconCompat2 == null) {
             return iconCompat == null;
         }
-        if (iconCompat == null || (i = iconCompat2.i()) != iconCompat.i()) {
+        if (iconCompat == null || (m1434i = iconCompat2.m1434i()) != iconCompat.m1434i()) {
             return false;
         }
-        if (i == 2) {
-            return Objects.equals(this.mIcon.h(), iconCompat.h()) && this.mIcon.g() == iconCompat.g();
+        if (m1434i == 2) {
+            return Objects.equals(this.mIcon.m1433h(), iconCompat.m1433h()) && this.mIcon.m1432g() == iconCompat.m1432g();
         }
-        if (i == 4) {
-            return Objects.equals(this.mIcon.j(), iconCompat.j());
+        if (m1434i == 4) {
+            return Objects.equals(this.mIcon.m1435j(), iconCompat.m1435j());
         }
         return true;
     }
@@ -58,11 +58,11 @@ public final class CarIcon {
         if (iconCompat == null) {
             return null;
         }
-        int i = iconCompat.i();
-        if (i != 2) {
-            return i == 4 ? this.mIcon.j() : Integer.valueOf(i);
+        int m1434i = iconCompat.m1434i();
+        if (m1434i != 2) {
+            return m1434i == 4 ? this.mIcon.m1435j() : Integer.valueOf(m1434i);
         }
-        return this.mIcon.h() + this.mIcon.g();
+        return this.mIcon.m1433h() + this.mIcon.m1432g();
     }
 
     private static String typeToString(int i) {

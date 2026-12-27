@@ -1,10 +1,13 @@
 package com.google.android.recaptcha.internal;
 
 import com.google.android.recaptcha.RecaptchaAction;
-import defpackage.hcb;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
+import p000.bse;
+import p000.co5;
+import p000.fv2;
+import p000.hcb;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -27,16 +30,16 @@ final class zzgc extends hcb implements tn4 {
         this.zzg = recaptchaAction;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzgc zzgcVar = new zzgc(this.zzd, this.zze, this.zzf, this.zzg, ju2Var);
         zzgcVar.zzh = obj;
         return zzgcVar;
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzgc) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzgc) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:25:0x0101, code lost:
@@ -49,16 +52,167 @@ final class zzgc extends hcb implements tn4 {
      */
     /* JADX WARN: Removed duplicated region for block: B:36:0x00ca  */
     /* JADX WARN: Removed duplicated region for block: B:39:0x00e0  */
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r18) {
-        /*
-            Method dump skipped, instructions count: 317
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzgc.invokeSuspend(java.lang.Object):java.lang.Object");
+    public final Object invokeSuspend(Object obj) {
+        zzhk zzhkVar;
+        zzdv zzdvVar;
+        zzds zzdsVar;
+        zzfp zzfpVar;
+        Object zzl;
+        double d;
+        zzhk zzhkVar2;
+        Object zza;
+        double d2;
+        zzfp zzfpVar2;
+        zzxn zzxnVar;
+        zzfp zzfpVar3;
+        Object zzm;
+        zzhk zzhkVar3;
+        Object zza2;
+        zzyg zzygVar;
+        zzfp zzfpVar4;
+        Object zzo;
+        zzyg zzygVar2;
+        int i = this.zzc;
+        fv2 fv2Var = fv2.f19799a;
+        try {
+            if (i == 0) {
+                bse.m3238b(obj);
+                zzhkVar = (zzhk) this.zzh;
+                zzge zzgeVar = this.zzd;
+                zzdvVar = zzgeVar.zzb;
+                zzdsVar = zzdv.zzb;
+                if (!co5.m4355a(zzdvVar, zzdsVar)) {
+                    throw new zzcg(zzce.zzb, zzcd.zzas, null, null, 12, null);
+                }
+                double d3 = this.zze;
+                zzfpVar = zzgeVar.zza;
+                String str = this.zzf;
+                double d4 = 0.45d * d3;
+                this.zzh = zzhkVar;
+                this.zza = zzhkVar;
+                double d5 = d3 * 0.55d;
+                this.zzb = d5;
+                this.zzc = 1;
+                zzl = zzfpVar.zzl(str, (long) d4, this);
+                if (zzl != fv2Var) {
+                    d = d5;
+                    zzhkVar2 = zzhkVar;
+                }
+                return fv2Var;
+            }
+            if (i == 1) {
+                d = this.zzb;
+                zzhkVar = (zzhk) this.zza;
+                zzhk zzhkVar4 = (zzhk) this.zzh;
+                bse.m3238b(obj);
+                zzhkVar2 = zzhkVar4;
+                zzl = obj;
+            } else {
+                if (i == 2) {
+                    d2 = this.zzb;
+                    zzhk zzhkVar5 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    zzhkVar2 = zzhkVar5;
+                    zza = obj;
+                    zzxx zzxxVar = (zzxx) zza;
+                    zzge zzgeVar2 = this.zzd;
+                    zzfpVar2 = zzgeVar2.zza;
+                    RecaptchaAction recaptchaAction = this.zzg;
+                    zzxnVar = zzgeVar2.zzc;
+                    if (zzxnVar == null) {
+                        zzxnVar = null;
+                    }
+                    zzye zzk = zzfpVar2.zzk(recaptchaAction, zzxxVar, zzxnVar);
+                    zzfpVar3 = zzgeVar2.zza;
+                    this.zzh = zzhkVar2;
+                    this.zza = zzhkVar2;
+                    this.zzc = 3;
+                    zzm = zzfpVar3.zzm(zzk, (long) d2, this);
+                    if (zzm != fv2Var) {
+                        zzhkVar3 = zzhkVar2;
+                        this.zzh = zzhkVar3;
+                        this.zza = null;
+                        this.zzc = 4;
+                        zza2 = ((zzhf) zzm).zza(zzhkVar2, this);
+                    }
+                    return fv2Var;
+                }
+                if (i == 3) {
+                    zzhk zzhkVar6 = (zzhk) this.zza;
+                    zzhkVar3 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    zzhkVar2 = zzhkVar6;
+                    zzm = obj;
+                    this.zzh = zzhkVar3;
+                    this.zza = null;
+                    this.zzc = 4;
+                    zza2 = ((zzhf) zzm).zza(zzhkVar2, this);
+                } else {
+                    if (i != 4) {
+                        if (i != 5) {
+                            zzygVar2 = (zzyg) this.zzh;
+                            bse.m3238b(obj);
+                            return zzygVar2.zzj();
+                        }
+                        zzhk zzhkVar7 = (zzhk) this.zza;
+                        zzyg zzygVar3 = (zzyg) this.zzh;
+                        bse.m3238b(obj);
+                        zzhkVar3 = zzhkVar7;
+                        zzygVar = zzygVar3;
+                        zzo = obj;
+                        this.zzh = zzygVar;
+                        this.zza = null;
+                        this.zzc = 6;
+                        if (zzhj.zzb(zzhkVar3, (zzhf) zzo, this) != fv2Var) {
+                            zzygVar2 = zzygVar;
+                            return zzygVar2.zzj();
+                        }
+                        return fv2Var;
+                    }
+                    zzhk zzhkVar8 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    zzhkVar3 = zzhkVar8;
+                    zza2 = obj;
+                    zzygVar = (zzyg) zza2;
+                    zzfpVar4 = this.zzd.zza;
+                    this.zzh = zzygVar;
+                    this.zza = zzhkVar3;
+                    this.zzc = 5;
+                    zzo = zzfpVar4.zzo(zzygVar, this);
+                }
+            }
+            this.zzh = zzhkVar2;
+            this.zza = null;
+            this.zzb = d;
+            this.zzc = 2;
+            zza = ((zzhf) zzl).zza(zzhkVar, this);
+            if (zza != fv2Var) {
+                d2 = d;
+                zzxx zzxxVar2 = (zzxx) zza;
+                zzge zzgeVar22 = this.zzd;
+                zzfpVar2 = zzgeVar22.zza;
+                RecaptchaAction recaptchaAction2 = this.zzg;
+                zzxnVar = zzgeVar22.zzc;
+                if (zzxnVar == null) {
+                }
+                zzye zzk2 = zzfpVar2.zzk(recaptchaAction2, zzxxVar2, zzxnVar);
+                zzfpVar3 = zzgeVar22.zza;
+                this.zzh = zzhkVar2;
+                this.zza = zzhkVar2;
+                this.zzc = 3;
+                zzm = zzfpVar3.zzm(zzk2, (long) d2, this);
+                if (zzm != fv2Var) {
+                }
+            }
+            return fv2Var;
+        } catch (zzcg e) {
+            throw e;
+        } catch (Exception e2) {
+            throw new zzcg(zzce.zzb, zzcd.zzaC, e2.getMessage(), null, 8, null);
+        }
     }
 }

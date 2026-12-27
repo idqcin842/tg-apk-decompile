@@ -1,12 +1,14 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.so9;
-import defpackage.zk7;
 import java.lang.reflect.Field;
 import java.nio.Buffer;
+import java.nio.ByteOrder;
 import java.security.AccessController;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import libcore.io.Memory;
+import p000.so9;
+import p000.zk7;
 import sun.misc.Unsafe;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -25,11 +27,123 @@ final class zzvc {
     /* JADX WARN: Removed duplicated region for block: B:24:0x0129  */
     /* JADX WARN: Removed duplicated region for block: B:28:0x0068  */
     static {
-        /*
-            Method dump skipped, instructions count: 301
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzvc.<clinit>():void");
+        boolean z;
+        zzvb zzvbVar;
+        boolean z2;
+        Field zzB;
+        zzvb zzvbVar2;
+        Unsafe zzg2 = zzg();
+        zzc = zzg2;
+        int i = zzqa.zza;
+        zzd = Memory.class;
+        Class<?> cls = Long.TYPE;
+        boolean zzv = zzv(cls);
+        zze = zzv;
+        Class<?> cls2 = Integer.TYPE;
+        boolean zzv2 = zzv(cls2);
+        zzvb zzvbVar3 = null;
+        if (zzg2 != null) {
+            if (zzv) {
+                zzvbVar3 = new zzva(zzg2);
+            } else if (zzv2) {
+                zzvbVar3 = new zzuz(zzg2);
+            }
+        }
+        zzf = zzvbVar3;
+        if (zzvbVar3 != null) {
+            try {
+                Class<?> cls3 = zzvbVar3.zza.getClass();
+                cls3.getMethod("objectFieldOffset", Field.class);
+                cls3.getMethod("getLong", Object.class, cls);
+            } catch (Throwable th) {
+                zzh(th);
+            }
+            if (zzB() != null) {
+                z = true;
+                zzg = z;
+                zzvbVar = zzf;
+                if (zzvbVar != null) {
+                    try {
+                        Class<?> cls4 = zzvbVar.zza.getClass();
+                        cls4.getMethod("objectFieldOffset", Field.class);
+                        cls4.getMethod("arrayBaseOffset", Class.class);
+                        cls4.getMethod("arrayIndexScale", Class.class);
+                        cls4.getMethod("getInt", Object.class, cls);
+                        cls4.getMethod("putInt", Object.class, cls, cls2);
+                        cls4.getMethod("getLong", Object.class, cls);
+                        cls4.getMethod("putLong", Object.class, cls, cls);
+                        cls4.getMethod("getObject", Object.class, cls);
+                        cls4.getMethod("putObject", Object.class, cls, Object.class);
+                        z2 = true;
+                    } catch (Throwable th2) {
+                        zzh(th2);
+                    }
+                    zzh = z2;
+                    zza = zzz(byte[].class);
+                    zzz(boolean[].class);
+                    zzA(boolean[].class);
+                    zzz(int[].class);
+                    zzA(int[].class);
+                    zzz(long[].class);
+                    zzA(long[].class);
+                    zzz(float[].class);
+                    zzA(float[].class);
+                    zzz(double[].class);
+                    zzA(double[].class);
+                    zzz(Object[].class);
+                    zzA(Object[].class);
+                    zzB = zzB();
+                    if (zzB != null && (zzvbVar2 = zzf) != null) {
+                        zzvbVar2.zza.objectFieldOffset(zzB);
+                    }
+                    zzb = ByteOrder.nativeOrder() == ByteOrder.BIG_ENDIAN;
+                }
+                z2 = false;
+                zzh = z2;
+                zza = zzz(byte[].class);
+                zzz(boolean[].class);
+                zzA(boolean[].class);
+                zzz(int[].class);
+                zzA(int[].class);
+                zzz(long[].class);
+                zzA(long[].class);
+                zzz(float[].class);
+                zzA(float[].class);
+                zzz(double[].class);
+                zzA(double[].class);
+                zzz(Object[].class);
+                zzA(Object[].class);
+                zzB = zzB();
+                if (zzB != null) {
+                    zzvbVar2.zza.objectFieldOffset(zzB);
+                }
+                zzb = ByteOrder.nativeOrder() == ByteOrder.BIG_ENDIAN;
+            }
+        }
+        z = false;
+        zzg = z;
+        zzvbVar = zzf;
+        if (zzvbVar != null) {
+        }
+        z2 = false;
+        zzh = z2;
+        zza = zzz(byte[].class);
+        zzz(boolean[].class);
+        zzA(boolean[].class);
+        zzz(int[].class);
+        zzA(int[].class);
+        zzz(long[].class);
+        zzA(long[].class);
+        zzz(float[].class);
+        zzA(float[].class);
+        zzz(double[].class);
+        zzA(double[].class);
+        zzz(Object[].class);
+        zzA(Object[].class);
+        zzB = zzB();
+        if (zzB != null) {
+        }
+        zzb = ByteOrder.nativeOrder() == ByteOrder.BIG_ENDIAN;
     }
 
     private zzvc() {
@@ -69,7 +183,7 @@ final class zzvc {
         long j2 = (-4) & j;
         int i = unsafe.getInt(obj, j2);
         int i2 = ((~((int) j)) & 3) << 3;
-        unsafe.putInt(obj, j2, (i & (~(zk7.d4 << i2))) | ((b & 255) << i2));
+        unsafe.putInt(obj, j2, (i & (~(zk7.f90703d4 << i2))) | ((b & 255) << i2));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -77,7 +191,7 @@ final class zzvc {
         Unsafe unsafe = zzf.zza;
         long j2 = (-4) & j;
         int i = (((int) j) & 3) << 3;
-        unsafe.putInt(obj, j2, (unsafe.getInt(obj, j2) & (~(zk7.d4 << i))) | ((b & 255) << i));
+        unsafe.putInt(obj, j2, (unsafe.getInt(obj, j2) & (~(zk7.f90703d4 << i))) | ((b & 255) << i));
     }
 
     public static double zza(Object obj, long j) {
@@ -100,7 +214,7 @@ final class zzvc {
         try {
             return zzc.allocateInstance(cls);
         } catch (InstantiationException e) {
-            so9.m(e);
+            so9.m24858m(e);
             return null;
         }
     }
@@ -150,11 +264,11 @@ final class zzvc {
     }
 
     public static /* bridge */ /* synthetic */ boolean zzt(Object obj, long j) {
-        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) (((~j) & 3) << 3))) & zk7.d4)) != 0;
+        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) (((~j) & 3) << 3))) & zk7.f90703d4)) != 0;
     }
 
     public static /* bridge */ /* synthetic */ boolean zzu(Object obj, long j) {
-        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) ((j & 3) << 3))) & zk7.d4)) != 0;
+        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) ((j & 3) << 3))) & zk7.f90703d4)) != 0;
     }
 
     /* JADX WARN: Multi-variable type inference failed */

@@ -5,11 +5,11 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.Trace;
 import android.view.Choreographer;
-import defpackage.i79;
-import defpackage.um4;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
+import p000.i79;
+import p000.um4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -40,7 +40,7 @@ public final class RenderSynchronizer {
         Handler handler = new Handler(Looper.getMainLooper());
         this.mainThreadHandler = handler;
         handler.post(new i79(this, (byte) 1));
-        Logging.d(TAG, "Created");
+        Logging.m20926d(TAG, "Created");
     }
 
     private void closeRenderWindow() {
@@ -66,7 +66,7 @@ public final class RenderSynchronizer {
     public void onDisplayRefreshCycleBegin(long j) {
         synchronized (this.lock) {
             if (this.listeners.isEmpty()) {
-                Logging.d(TAG, "No listeners, unsubscribing to frame callbacks");
+                Logging.m20926d(TAG, "No listeners, unsubscribing to frame callbacks");
                 this.isListening = false;
                 return;
             }
@@ -102,7 +102,7 @@ public final class RenderSynchronizer {
         this.listeners.add(listener);
         synchronized (this.lock) {
             if (!this.isListening) {
-                Logging.d(TAG, "First listener, subscribing to frame callbacks");
+                Logging.m20926d(TAG, "First listener, subscribing to frame callbacks");
                 this.isListening = true;
                 this.mainThreadHandler.post(new i79(this, (byte) 0));
             }

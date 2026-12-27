@@ -73,12 +73,14 @@ public class RtpParameters {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class HeaderExtension {
         private final boolean encrypted;
-        private final int id;
+
+        /* renamed from: id */
+        private final int f55098id;
         private final String uri;
 
         public HeaderExtension(String str, int i, boolean z) {
             this.uri = str;
-            this.id = i;
+            this.f55098id = i;
             this.encrypted = z;
         }
 
@@ -87,7 +89,7 @@ public class RtpParameters {
         }
 
         public int getId() {
-            return this.id;
+            return this.f55098id;
         }
 
         public String getUri() {

@@ -1,7 +1,7 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.nw6;
 import java.io.IOException;
+import p000.nw6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -52,7 +52,7 @@ public abstract class zzpp {
             zzb(sb, bArr, 0, i2);
             return sb.toString();
         } catch (IOException e) {
-            nw6.f(e);
+            nw6.m17088f(e);
             return null;
         }
     }

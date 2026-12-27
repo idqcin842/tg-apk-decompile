@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bme;
-import defpackage.cdb;
-import defpackage.ju2;
-import defpackage.ny5;
+import p000.bme;
+import p000.cdb;
+import p000.ju2;
+import p000.ny5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -13,12 +13,12 @@ public final class zzad implements zzar {
 
     public zzad() {
         int i = zzby.zza;
-        this.zza = bme.a(zzac.zza);
+        this.zza = bme.m3023a(zzac.zza);
         this.zzb = true;
     }
 
     public static final /* synthetic */ zzci zzb(zzad zzadVar) {
-        return (zzci) ((cdb) zzadVar.zza).a();
+        return (zzci) ((cdb) zzadVar.zza).m3964a();
     }
 
     @Override // com.google.android.recaptcha.internal.zzar

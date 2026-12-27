@@ -8,12 +8,14 @@ import ru.noties.jlatexmath.awt.geom.AffineTransform;
 /* loaded from: classes.dex */
 public class CharBox extends Box {
     private final char[] arr = new char[1];
-    private final CharFont cf;
+
+    /* renamed from: cf */
+    private final CharFont f49764cf;
     private float italic;
     private final float size;
 
     public CharBox(Char r2) {
-        this.cf = r2.getCharFont();
+        this.f49764cf = r2.getCharFont();
         this.size = r2.getMetrics().getSize();
         this.width = r2.getWidth();
         this.height = r2.getHeight();
@@ -31,7 +33,7 @@ public class CharBox extends Box {
         drawDebug(graphics2D, f, f2);
         AffineTransform transform = graphics2D.getTransform();
         graphics2D.translate(f, f2);
-        Font font = FontInfo.getFont(this.cf.fontId);
+        Font font = FontInfo.getFont(this.f49764cf.fontId);
         if (Math.abs(this.size - TeXFormula.FONT_SCALE_FACTOR) > 1.0E-7f) {
             float f3 = this.size;
             float f4 = TeXFormula.FONT_SCALE_FACTOR;
@@ -41,17 +43,17 @@ public class CharBox extends Box {
             graphics2D.setFont(font);
         }
         char[] cArr = this.arr;
-        cArr[0] = this.cf.c;
+        cArr[0] = this.f49764cf.f49765c;
         graphics2D.drawChars(cArr, 0, 1, 0, 0);
         graphics2D.setTransform(transform);
     }
 
     @Override // org.scilab.forge.jlatexmath.Box
     public int getLastFontId() {
-        return this.cf.fontId;
+        return this.f49764cf.fontId;
     }
 
     public String toString() {
-        return super.toString() + "=" + this.cf.c;
+        return super.toString() + "=" + this.f49764cf.f49765c;
     }
 }

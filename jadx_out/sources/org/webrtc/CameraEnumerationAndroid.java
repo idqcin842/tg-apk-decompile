@@ -1,19 +1,19 @@
 package org.webrtc;
 
 import android.graphics.ImageFormat;
-import defpackage.gc1;
-import defpackage.xub;
-import defpackage.zk7;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
+import p000.gc1;
+import p000.xub;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
 public class CameraEnumerationAndroid {
-    static final ArrayList<Size> COMMON_RESOLUTIONS = new ArrayList<>(Arrays.asList(new Size(zk7.o2, zk7.D1), new Size(zk7.O3, zk7.o2), new Size(zk7.q5, zk7.O3), new Size(400, zk7.O3), new Size(480, zk7.q5), new Size(640, 360), new Size(640, 480), new Size(768, 480), new Size(854, 480), new Size(800, 600), new Size(960, 540), new Size(960, 640), new Size(1024, 576), new Size(1024, 600), new Size(1280, 720), new Size(1280, 1024), new Size(1920, 1080), new Size(1920, 1440), new Size(2560, 1440), new Size(3840, 2160)));
+    static final ArrayList<Size> COMMON_RESOLUTIONS = new ArrayList<>(Arrays.asList(new Size(zk7.f90767o2, zk7.f90520D1), new Size(zk7.f90599O3, zk7.f90767o2), new Size(zk7.f90783q5, zk7.f90599O3), new Size(400, zk7.f90599O3), new Size(480, zk7.f90783q5), new Size(640, 360), new Size(640, 480), new Size(768, 480), new Size(854, 480), new Size(800, 600), new Size(960, 540), new Size(960, 640), new Size(1024, 576), new Size(1024, 600), new Size(1280, 720), new Size(1280, 1024), new Size(1920, 1080), new Size(1920, 1440), new Size(2560, 1440), new Size(3840, 2160)));
     private static final String TAG = "CameraEnumerationAndroid";
 
     public static CaptureFormat.FramerateRange getClosestSupportedFramerateRange(List<CaptureFormat.FramerateRange> list, final int i) {
@@ -31,7 +31,7 @@ public class CameraEnumerationAndroid {
             }
 
             private int progressivePenalty(int i2, int i3, int i4, int i5) {
-                return i2 < i3 ? i2 * i4 : gc1.j(i2, i3, i5, i4 * i3);
+                return i2 < i3 ? i2 * i4 : gc1.m8869j(i2, i3, i5, i4 * i3);
             }
 
             @Override // org.webrtc.CameraEnumerationAndroid.ClosestComparator
@@ -120,7 +120,7 @@ public class CameraEnumerationAndroid {
             if (i3 == 17) {
                 return (ImageFormat.getBitsPerPixel(i3) * (i * i2)) / 8;
             }
-            xub.i("Don't know how to calculate the frame size of non-NV21 image formats.");
+            xub.m31021i("Don't know how to calculate the frame size of non-NV21 image formats.");
             return 0;
         }
 
@@ -133,7 +133,7 @@ public class CameraEnumerationAndroid {
         }
 
         public int hashCode() {
-            return this.framerate.hashCode() + (((this.width * 65497) + this.height) * zk7.Z3) + 1;
+            return this.framerate.hashCode() + (((this.width * 65497) + this.height) * zk7.f90676Z3) + 1;
         }
 
         public String toString() {

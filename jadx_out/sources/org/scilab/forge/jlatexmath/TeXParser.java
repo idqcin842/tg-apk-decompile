@@ -1,11 +1,11 @@
 package org.scilab.forge.jlatexmath;
 
-import defpackage.uj0;
-import defpackage.xf4;
 import java.lang.Character;
 import java.util.HashSet;
 import java.util.Set;
 import org.scilab.forge.jlatexmath.TeXFormula;
+import p000.uj0;
+import p000.xf4;
 import ru.noties.jlatexmath.awt.Color;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -170,14 +170,357 @@ public class TeXParser {
     /* JADX WARN: Removed duplicated region for block: B:21:0x0590  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
     private void firstpass() {
-        /*
-            Method dump skipped, instructions count: 1522
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.TeXParser.firstpass():void");
+        int i;
+        char charAt;
+        NewCommandMacro.reset();
+        lastpassExpansions = 0;
+        if (this.len != 0) {
+            firstpassExpansionWork = 0L;
+            int i2 = 0;
+            while (this.pos < this.len) {
+                if (this.parseString.length() > 65536) {
+                    uj0.m26745i("Formula too large after macro expansion");
+                    return;
+                }
+                char charAt2 = this.parseString.charAt(this.pos);
+                if (charAt2 == '%') {
+                    int i3 = this.pos;
+                    this.pos = i3 + 1;
+                    do {
+                        int i4 = this.pos;
+                        if (i4 < this.len) {
+                            StringBuffer stringBuffer = this.parseString;
+                            this.pos = i4 + 1;
+                            charAt = stringBuffer.charAt(i4);
+                            if (charAt != '\r') {
+                            }
+                        }
+                        i = this.pos;
+                        if (i < this.len) {
+                            i--;
+                            this.pos = i;
+                        }
+                        this.parseString.replace(i3, i, "");
+                        this.len = this.parseString.length();
+                        this.pos = i3;
+                    } while (charAt != '\n');
+                    i = this.pos;
+                    if (i < this.len) {
+                    }
+                    this.parseString.replace(i3, i, "");
+                    this.len = this.parseString.length();
+                    this.pos = i3;
+                } else if (charAt2 == '\\') {
+                    int i5 = this.pos;
+                    String command = getCommand();
+                    if ("newcommand".equals(command) || "renewcommand".equals(command)) {
+                        try {
+                            MacroInfo.Commands.get(command).invoke(this, getOptsArgs(2, 2));
+                        } catch (ParseException e) {
+                            if (!this.isPartial) {
+                                throw e;
+                            }
+                        }
+                        this.parseString.delete(i5, this.pos);
+                        this.len = this.parseString.length();
+                        this.pos = i5;
+                    } else if (NewCommandMacro.isMacro(command)) {
+                        i2++;
+                        if (i2 > 10000) {
+                            uj0.m26745i("Macro expansion limit exceeded");
+                            return;
+                        }
+                        long j = firstpassExpansionWork + this.len;
+                        firstpassExpansionWork = j;
+                        if (j > MAX_FIRSTPASS_WORK) {
+                            uj0.m26745i("Formula expands too much");
+                            return;
+                        }
+                        MacroInfo macroInfo = MacroInfo.Commands.get(command);
+                        String[] optsArgs = getOptsArgs(macroInfo.nbArgs, macroInfo.hasOptions ? 1 : 0);
+                        optsArgs[0] = command;
+                        try {
+                            this.parseString.replace(i5, this.pos, (String) macroInfo.invoke(this, optsArgs));
+                        } catch (ParseException e2) {
+                            if (!this.isPartial) {
+                                throw e2;
+                            }
+                            i5 += command.length() + 1;
+                        }
+                        this.len = this.parseString.length();
+                        this.pos = i5;
+                    } else if ("begin".equals(command)) {
+                        String[] optsArgs2 = getOptsArgs(1, 0);
+                        MacroInfo macroInfo2 = MacroInfo.Commands.get(optsArgs2[1] + "@env");
+                        if (macroInfo2 != null) {
+                            i2++;
+                            if (i2 > 10000) {
+                                uj0.m26745i("Macro expansion limit exceeded");
+                                return;
+                            }
+                            long j2 = firstpassExpansionWork + this.len;
+                            firstpassExpansionWork = j2;
+                            if (j2 > MAX_FIRSTPASS_WORK) {
+                                uj0.m26745i("Formula expands too much");
+                                return;
+                            }
+                            try {
+                                String[] optsArgs3 = getOptsArgs(macroInfo2.nbArgs - 1, 0);
+                                String group = getGroup("\\begin{" + optsArgs2[1] + "}", "\\end{" + optsArgs2[1] + "}");
+                                String str = "{\\makeatletter \\" + optsArgs2[1] + "@env";
+                                for (int i6 = 1; i6 <= macroInfo2.nbArgs - 1; i6++) {
+                                    str = str + "{" + optsArgs3[i6] + "}";
+                                }
+                                this.parseString.replace(i5, this.pos, str + "{" + group + "}\\makeatother}");
+                                this.len = this.parseString.length();
+                                this.pos = i5;
+                            } catch (ParseException e3) {
+                                if (!this.isPartial) {
+                                    throw e3;
+                                }
+                            }
+                        } else if (!this.isPartial) {
+                            throw new ParseException("Unknown environment: " + optsArgs2[1] + " at position " + getLine() + ":" + getCol());
+                        }
+                    } else if ("makeatletter".equals(command)) {
+                        this.atIsLetter++;
+                    } else if ("makeatother".equals(command)) {
+                        this.atIsLetter--;
+                    } else if (unparsedContents.contains(command)) {
+                        getOptsArgs(1, 0);
+                    }
+                } else if (charAt2 == 176) {
+                    StringBuffer stringBuffer2 = this.parseString;
+                    int i7 = this.pos;
+                    stringBuffer2.replace(i7, i7 + 1, "^{\\circ}");
+                    this.len = this.parseString.length();
+                    this.pos++;
+                } else if (charAt2 == 185) {
+                    StringBuffer stringBuffer3 = this.parseString;
+                    int i8 = this.pos;
+                    stringBuffer3.replace(i8, i8 + 1, "\\jlatexmathcumsup{1}");
+                    this.len = this.parseString.length();
+                    this.pos++;
+                } else if (charAt2 == 8304) {
+                    StringBuffer stringBuffer4 = this.parseString;
+                    int i9 = this.pos;
+                    stringBuffer4.replace(i9, i9 + 1, "\\jlatexmathcumsup{0}");
+                    this.len = this.parseString.length();
+                    this.pos++;
+                } else if (charAt2 == 178) {
+                    StringBuffer stringBuffer5 = this.parseString;
+                    int i10 = this.pos;
+                    stringBuffer5.replace(i10, i10 + 1, "\\jlatexmathcumsup{2}");
+                    this.len = this.parseString.length();
+                    this.pos++;
+                } else if (charAt2 != 179) {
+                    switch (charAt2) {
+                        case 8308:
+                            StringBuffer stringBuffer6 = this.parseString;
+                            int i11 = this.pos;
+                            stringBuffer6.replace(i11, i11 + 1, "\\jlatexmathcumsup{4}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8309:
+                            StringBuffer stringBuffer7 = this.parseString;
+                            int i12 = this.pos;
+                            stringBuffer7.replace(i12, i12 + 1, "\\jlatexmathcumsup{5}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8310:
+                            StringBuffer stringBuffer8 = this.parseString;
+                            int i13 = this.pos;
+                            stringBuffer8.replace(i13, i13 + 1, "\\jlatexmathcumsup{6}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8311:
+                            StringBuffer stringBuffer9 = this.parseString;
+                            int i14 = this.pos;
+                            stringBuffer9.replace(i14, i14 + 1, "\\jlatexmathcumsup{7}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8312:
+                            StringBuffer stringBuffer10 = this.parseString;
+                            int i15 = this.pos;
+                            stringBuffer10.replace(i15, i15 + 1, "\\jlatexmathcumsup{8}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8313:
+                            StringBuffer stringBuffer11 = this.parseString;
+                            int i16 = this.pos;
+                            stringBuffer11.replace(i16, i16 + 1, "\\jlatexmathcumsup{9}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8314:
+                            StringBuffer stringBuffer12 = this.parseString;
+                            int i17 = this.pos;
+                            stringBuffer12.replace(i17, i17 + 1, "\\jlatexmathcumsup{+}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8315:
+                            StringBuffer stringBuffer13 = this.parseString;
+                            int i18 = this.pos;
+                            stringBuffer13.replace(i18, i18 + 1, "\\jlatexmathcumsup{-}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8316:
+                            StringBuffer stringBuffer14 = this.parseString;
+                            int i19 = this.pos;
+                            stringBuffer14.replace(i19, i19 + 1, "\\jlatexmathcumsup{=}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8317:
+                            StringBuffer stringBuffer15 = this.parseString;
+                            int i20 = this.pos;
+                            stringBuffer15.replace(i20, i20 + 1, "\\jlatexmathcumsup{(}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8318:
+                            StringBuffer stringBuffer16 = this.parseString;
+                            int i21 = this.pos;
+                            stringBuffer16.replace(i21, i21 + 1, "\\jlatexmathcumsup{)}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8319:
+                            StringBuffer stringBuffer17 = this.parseString;
+                            int i22 = this.pos;
+                            stringBuffer17.replace(i22, i22 + 1, "\\jlatexmathcumsup{n}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8320:
+                            StringBuffer stringBuffer18 = this.parseString;
+                            int i23 = this.pos;
+                            stringBuffer18.replace(i23, i23 + 1, "\\jlatexmathcumsub{0}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8321:
+                            StringBuffer stringBuffer19 = this.parseString;
+                            int i24 = this.pos;
+                            stringBuffer19.replace(i24, i24 + 1, "\\jlatexmathcumsub{1}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8322:
+                            StringBuffer stringBuffer20 = this.parseString;
+                            int i25 = this.pos;
+                            stringBuffer20.replace(i25, i25 + 1, "\\jlatexmathcumsub{2}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8323:
+                            StringBuffer stringBuffer21 = this.parseString;
+                            int i26 = this.pos;
+                            stringBuffer21.replace(i26, i26 + 1, "\\jlatexmathcumsub{3}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8324:
+                            StringBuffer stringBuffer22 = this.parseString;
+                            int i27 = this.pos;
+                            stringBuffer22.replace(i27, i27 + 1, "\\jlatexmathcumsub{4}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8325:
+                            StringBuffer stringBuffer23 = this.parseString;
+                            int i28 = this.pos;
+                            stringBuffer23.replace(i28, i28 + 1, "\\jlatexmathcumsub{5}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8326:
+                            StringBuffer stringBuffer24 = this.parseString;
+                            int i29 = this.pos;
+                            stringBuffer24.replace(i29, i29 + 1, "\\jlatexmathcumsub{6}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8327:
+                            StringBuffer stringBuffer25 = this.parseString;
+                            int i30 = this.pos;
+                            stringBuffer25.replace(i30, i30 + 1, "\\jlatexmathcumsub{7}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8328:
+                            StringBuffer stringBuffer26 = this.parseString;
+                            int i31 = this.pos;
+                            stringBuffer26.replace(i31, i31 + 1, "\\jlatexmathcumsub{8}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8329:
+                            StringBuffer stringBuffer27 = this.parseString;
+                            int i32 = this.pos;
+                            stringBuffer27.replace(i32, i32 + 1, "\\jlatexmathcumsub{9}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8330:
+                            StringBuffer stringBuffer28 = this.parseString;
+                            int i33 = this.pos;
+                            stringBuffer28.replace(i33, i33 + 1, "\\jlatexmathcumsub{+}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8331:
+                            StringBuffer stringBuffer29 = this.parseString;
+                            int i34 = this.pos;
+                            stringBuffer29.replace(i34, i34 + 1, "\\jlatexmathcumsub{-}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8332:
+                            StringBuffer stringBuffer30 = this.parseString;
+                            int i35 = this.pos;
+                            stringBuffer30.replace(i35, i35 + 1, "\\jlatexmathcumsub{=}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8333:
+                            StringBuffer stringBuffer31 = this.parseString;
+                            int i36 = this.pos;
+                            stringBuffer31.replace(i36, i36 + 1, "\\jlatexmathcumsub{(}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        case 8334:
+                            StringBuffer stringBuffer32 = this.parseString;
+                            int i37 = this.pos;
+                            stringBuffer32.replace(i37, i37 + 1, "\\jlatexmathcumsub{)}");
+                            this.len = this.parseString.length();
+                            this.pos++;
+                            break;
+                        default:
+                            this.pos++;
+                            break;
+                    }
+                } else {
+                    StringBuffer stringBuffer33 = this.parseString;
+                    int i38 = this.pos;
+                    stringBuffer33.replace(i38, i38 + 1, "\\jlatexmathcumsup{3}");
+                    this.len = this.parseString.length();
+                    this.pos++;
+                }
+            }
+            this.pos = 0;
+            this.len = this.parseString.length();
+        }
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:21:0x0034, code lost:
@@ -186,69 +529,29 @@ public class TeXParser {
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    private java.lang.String getCommand() {
-        /*
-            r4 = this;
-            int r0 = r4.pos
-            int r0 = r0 + 1
-            r4.pos = r0
-            r1 = 0
-        L7:
-            int r2 = r4.pos
-            int r3 = r4.len
-            if (r2 >= r3) goto L32
-            java.lang.StringBuffer r1 = r4.parseString
-            char r1 = r1.charAt(r2)
-            r2 = 97
-            if (r1 < r2) goto L1b
-            r2 = 122(0x7a, float:1.71E-43)
-            if (r1 <= r2) goto L2b
-        L1b:
-            r2 = 65
-            if (r1 < r2) goto L23
-            r2 = 90
-            if (r1 <= r2) goto L2b
-        L23:
-            int r2 = r4.atIsLetter
-            if (r2 == 0) goto L32
-            r2 = 64
-            if (r1 != r2) goto L32
-        L2b:
-            int r2 = r4.pos
-            int r2 = r2 + 1
-            r4.pos = r2
-            goto L7
-        L32:
-            if (r1 != 0) goto L37
-            java.lang.String r4 = ""
-            return r4
-        L37:
-            int r1 = r4.pos
-            if (r1 != r0) goto L3f
-            int r1 = r1 + 1
-            r4.pos = r1
-        L3f:
-            java.lang.StringBuffer r2 = r4.parseString
-            java.lang.String r0 = r2.substring(r0, r1)
-            java.lang.String r1 = "cr"
-            boolean r1 = r1.equals(r0)
-            if (r1 == 0) goto L63
-            int r1 = r4.pos
-            int r2 = r4.len
-            if (r1 >= r2) goto L63
-            java.lang.StringBuffer r2 = r4.parseString
-            char r1 = r2.charAt(r1)
-            r2 = 32
-            if (r1 != r2) goto L63
-            int r1 = r4.pos
-            int r1 = r1 + 1
-            r4.pos = r1
-        L63:
-            return r0
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.TeXParser.getCommand():java.lang.String");
+    private String getCommand() {
+        int i;
+        int i2 = this.pos + 1;
+        this.pos = i2;
+        char c = 0;
+        while (true) {
+            int i3 = this.pos;
+            if (i3 >= this.len || (((c = this.parseString.charAt(i3)) < 'a' || c > 'z') && ((c < 'A' || c > 'Z') && (this.atIsLetter == 0 || c != '@')))) {
+                break;
+            }
+            this.pos++;
+        }
+        int i4 = this.pos;
+        if (i4 == i2) {
+            i4++;
+            this.pos = i4;
+        }
+        String substring = this.parseString.substring(i2, i4);
+        if ("cr".equals(substring) && (i = this.pos) < this.len && this.parseString.charAt(i) == ' ') {
+            this.pos++;
+        }
+        return substring;
     }
 
     private String getCommandWithArgs(String str) {
@@ -289,108 +592,59 @@ public class TeXParser {
     /* JADX WARN: Removed duplicated region for block: B:28:0x0058  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    private org.scilab.forge.jlatexmath.Atom getScripts(char r9) {
-        /*
-            r8 = this;
-            int r0 = r8.pos
-            r1 = 1
-            int r0 = r0 + r1
-            r8.pos = r0
-            org.scilab.forge.jlatexmath.Atom r0 = r8.getArgument()
-            int r2 = r8.pos
-            int r3 = r8.len
-            r4 = 0
-            if (r2 >= r3) goto L18
-            java.lang.StringBuffer r3 = r8.parseString
-            char r2 = r3.charAt(r2)
-            goto L19
-        L18:
-            r2 = r4
-        L19:
-            r3 = 94
-            r5 = 0
-            if (r9 != r3) goto L20
-            if (r2 == r3) goto L45
-        L20:
-            r6 = 95
-            if (r9 != r6) goto L30
-            if (r2 != r3) goto L30
-            int r9 = r8.pos
-            int r9 = r9 + r1
-            r8.pos = r9
-            org.scilab.forge.jlatexmath.Atom r9 = r8.getArgument()
-            goto L49
-        L30:
-            if (r9 != r3) goto L41
-            if (r2 != r6) goto L41
-            int r9 = r8.pos
-            int r9 = r9 + r1
-            r8.pos = r9
-            org.scilab.forge.jlatexmath.Atom r9 = r8.getArgument()
-            r7 = r0
-            r0 = r9
-            r9 = r7
-            goto L49
-        L41:
-            if (r9 != r3) goto L48
-            if (r2 == r6) goto L48
-        L45:
-            r9 = r0
-            r0 = r5
-            goto L49
-        L48:
-            r9 = r5
-        L49:
-            org.scilab.forge.jlatexmath.TeXFormula r8 = r8.formula
-            org.scilab.forge.jlatexmath.Atom r2 = r8.root
-            boolean r3 = r2 instanceof org.scilab.forge.jlatexmath.RowAtom
-            if (r3 == 0) goto L58
-            org.scilab.forge.jlatexmath.RowAtom r2 = (org.scilab.forge.jlatexmath.RowAtom) r2
-            org.scilab.forge.jlatexmath.Atom r2 = r2.getLastAtom()
-            goto L6b
-        L58:
-            if (r2 != 0) goto L69
-            org.scilab.forge.jlatexmath.PhantomAtom r2 = new org.scilab.forge.jlatexmath.PhantomAtom
-            org.scilab.forge.jlatexmath.CharAtom r8 = new org.scilab.forge.jlatexmath.CharAtom
-            r3 = 77
-            java.lang.String r6 = "mathnormal"
-            r8.<init>(r3, r6)
-            r2.<init>(r8, r4, r1, r1)
-            goto L6b
-        L69:
-            r8.root = r5
-        L6b:
-            int r8 = r2.getRightType()
-            if (r8 != r1) goto L77
-            org.scilab.forge.jlatexmath.BigOperatorAtom r8 = new org.scilab.forge.jlatexmath.BigOperatorAtom
-            r8.<init>(r2, r0, r9)
-            return r8
-        L77:
-            boolean r8 = r2 instanceof org.scilab.forge.jlatexmath.OverUnderDelimiter
-            if (r8 == 0) goto L9a
-            r8 = r2
-            org.scilab.forge.jlatexmath.OverUnderDelimiter r8 = (org.scilab.forge.jlatexmath.OverUnderDelimiter) r8
-            boolean r1 = r8.isOver()
-            if (r1 == 0) goto L8f
-            if (r9 == 0) goto L9a
-            r8.addScript(r9)
-            org.scilab.forge.jlatexmath.ScriptsAtom r8 = new org.scilab.forge.jlatexmath.ScriptsAtom
-            r8.<init>(r2, r0, r5)
-            return r8
-        L8f:
-            if (r0 == 0) goto L9a
-            r8.addScript(r0)
-            org.scilab.forge.jlatexmath.ScriptsAtom r8 = new org.scilab.forge.jlatexmath.ScriptsAtom
-            r8.<init>(r2, r5, r9)
-            return r8
-        L9a:
-            org.scilab.forge.jlatexmath.ScriptsAtom r8 = new org.scilab.forge.jlatexmath.ScriptsAtom
-            r8.<init>(r2, r0, r9)
-            return r8
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.TeXParser.getScripts(char):org.scilab.forge.jlatexmath.Atom");
+    private Atom getScripts(char c) {
+        Atom atom;
+        Atom atom2;
+        this.pos++;
+        Atom argument = getArgument();
+        int i = this.pos;
+        char charAt = i < this.len ? this.parseString.charAt(i) : (char) 0;
+        if (c != '^' || charAt != '^') {
+            if (c == '_' && charAt == '^') {
+                this.pos++;
+                atom = getArgument();
+            } else if (c == '^' && charAt == '_') {
+                this.pos++;
+                argument = getArgument();
+                atom = argument;
+            } else if (c != '^' || charAt == '_') {
+                atom = null;
+            }
+            TeXFormula teXFormula = this.formula;
+            atom2 = teXFormula.root;
+            if (!(atom2 instanceof RowAtom)) {
+                atom2 = ((RowAtom) atom2).getLastAtom();
+            } else if (atom2 == null) {
+                atom2 = new PhantomAtom(new CharAtom('M', "mathnormal"), false, true, true);
+            } else {
+                teXFormula.root = null;
+            }
+            if (atom2.getRightType() != 1) {
+                return new BigOperatorAtom(atom2, argument, atom);
+            }
+            if (atom2 instanceof OverUnderDelimiter) {
+                OverUnderDelimiter overUnderDelimiter = (OverUnderDelimiter) atom2;
+                if (overUnderDelimiter.isOver()) {
+                    if (atom != null) {
+                        overUnderDelimiter.addScript(atom);
+                        return new ScriptsAtom(atom2, argument, null);
+                    }
+                } else if (argument != null) {
+                    overUnderDelimiter.addScript(argument);
+                    return new ScriptsAtom(atom2, null, atom);
+                }
+            }
+            return new ScriptsAtom(atom2, argument, atom);
+        }
+        atom = argument;
+        argument = null;
+        TeXFormula teXFormula2 = this.formula;
+        atom2 = teXFormula2.root;
+        if (!(atom2 instanceof RowAtom)) {
+        }
+        if (atom2.getRightType() != 1) {
+        }
     }
 
     private void insert(int i, int i2, String str) {
@@ -413,7 +667,7 @@ public class TeXParser {
             insert(this.spos, this.pos, (String) macroInfo.invoke(this, optsArgs));
             return null;
         }
-        uj0.i("Macro expansion limit exceeded");
+        uj0.m26745i("Macro expansion limit exceeded");
         return null;
     }
 
@@ -433,7 +687,7 @@ public class TeXParser {
                 if (this.isPartial) {
                     return new ColorAtom(new RomanAtom(new TeXFormula("\\backslash ".concat(command)).root), (Color) null, Color.RED);
                 }
-                uj0.i(xf4.x("Unknown symbol or command or predefined TeXFormula: '", command, "'"));
+                uj0.m26745i(xf4.m30593x("Unknown symbol or command or predefined TeXFormula: '", command, "'"));
                 return null;
             }
         } catch (FormulaNotFoundException unused2) {
@@ -467,7 +721,7 @@ public class TeXParser {
         if (this.arrayMode) {
             ((ArrayOfAtoms) this.formula).addRow();
         } else {
-            uj0.i("You can add a row only in array mode !");
+            uj0.m26745i("You can add a row only in array mode !");
         }
     }
 
@@ -532,7 +786,7 @@ public class TeXParser {
         TeXFormula.FontInfos externalFont = (!unicodeBlock.equals(of) || TeXFormula.isRegisteredBlock(unicodeBlock)) ? TeXFormula.getExternalFont(of) : null;
         if (externalFont == null) {
             if (this.isPartial) {
-                return new ColorAtom(new RomanAtom(new TeXFormula(xf4.n(convertToRomanNumber, "\\text{(Unknown char ", ")}")).root), (Color) null, Color.RED);
+                return new ColorAtom(new RomanAtom(new TeXFormula(xf4.m30583n(convertToRomanNumber, "\\text{(Unknown char ", ")}")).root), (Color) null, Color.RED);
             }
             throw new ParseException("Unknown character : '" + Character.toString(convertToRomanNumber) + "' (or " + ((int) convertToRomanNumber) + ")");
         }
@@ -642,14 +896,108 @@ public class TeXParser {
     /* JADX WARN: Removed duplicated region for block: B:51:0x0082  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public java.lang.String getGroup(java.lang.String r18, java.lang.String r19) {
-        /*
-            Method dump skipped, instructions count: 245
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.TeXParser.getGroup(java.lang.String, java.lang.String):java.lang.String");
+    public String getGroup(String str, String str2) {
+        int i;
+        int length = str.length();
+        int length2 = str2.length();
+        boolean isValidCharacterInCommand = isValidCharacterInCommand(str.charAt(length - 1));
+        boolean isValidCharacterInCommand2 = isValidCharacterInCommand(str2.charAt(length2 - 1));
+        StringBuffer stringBuffer = new StringBuffer();
+        int i2 = 1;
+        int i3 = 0;
+        char c = 0;
+        int i4 = 0;
+        int i5 = 0;
+        while (true) {
+            int i6 = this.pos;
+            if (i6 >= this.len || i2 == 0) {
+                break;
+            }
+            char charAt = this.parseString.charAt(i6);
+            if (c != '\\' && charAt == ' ') {
+                while (true) {
+                    int i7 = this.pos;
+                    if (i7 >= this.len) {
+                        break;
+                    }
+                    StringBuffer stringBuffer2 = this.parseString;
+                    this.pos = i7 + 1;
+                    if (stringBuffer2.charAt(i7) != ' ') {
+                        break;
+                    }
+                    stringBuffer.append(' ');
+                }
+                StringBuffer stringBuffer3 = this.parseString;
+                int i8 = this.pos - 1;
+                this.pos = i8;
+                charAt = stringBuffer3.charAt(i8);
+                if (isValidCharacterInCommand(c) && isValidCharacterInCommand(charAt)) {
+                    c = charAt;
+                    i4 = 0;
+                    i5 = 0;
+                    i4 = c != str.charAt(i4) ? i4 + 1 : 0;
+                    if (c != str2.charAt(i5)) {
+                        if (i5 == 0) {
+                            i3 = this.pos;
+                        }
+                        i5++;
+                    } else {
+                        i5 = 0;
+                    }
+                    i = this.pos;
+                    if (i + 1 >= this.len) {
+                        char charAt2 = this.parseString.charAt(i + 1);
+                        if (i4 == length) {
+                            if (!isValidCharacterInCommand || !isValidCharacterInCommand(charAt2)) {
+                                i2++;
+                            }
+                            i4 = 0;
+                        }
+                        if (i5 != length2) {
+                            stringBuffer.append(c);
+                            this.pos++;
+                        } else {
+                            if (isValidCharacterInCommand2) {
+                            }
+                            i2--;
+                        }
+                    } else {
+                        if (i4 == length) {
+                            i2++;
+                            i4 = 0;
+                        }
+                        if (i5 != length2) {
+                            stringBuffer.append(c);
+                            this.pos++;
+                        }
+                        i2--;
+                    }
+                    i5 = 0;
+                    stringBuffer.append(c);
+                    this.pos++;
+                }
+            }
+            c = charAt;
+            if (c != str.charAt(i4)) {
+            }
+            if (c != str2.charAt(i5)) {
+            }
+            i = this.pos;
+            if (i + 1 >= this.len) {
+            }
+            i5 = 0;
+            stringBuffer.append(c);
+            this.pos++;
+        }
+        if (i2 == 0) {
+            return stringBuffer.substring(0, (stringBuffer.length() - this.pos) + i3);
+        }
+        if (this.isPartial) {
+            return stringBuffer.toString();
+        }
+        uj0.m26745i(xf4.m30586q("The token ", str, " must be closed by ", str2));
+        return null;
     }
 
     public boolean getIsPartial() {
@@ -794,7 +1142,7 @@ public class TeXParser {
             }
         }
         if (i3 >= 2) {
-            uj0.i("Illegal end,  missing '}' !");
+            uj0.m26745i("Illegal end,  missing '}' !");
             return null;
         }
         StringBuffer stringBuffer = this.parseString;
@@ -882,7 +1230,7 @@ public class TeXParser {
         long j2 = j + i3 + 1;
         parseState2.work = j2;
         if (j2 > MAX_PARSE_WORK) {
-            uj0.i("Formula is too complex to parse");
+            uj0.m26745i("Formula is too complex to parse");
             return;
         }
         parseState2.depth = i2 + 1;

@@ -2,10 +2,10 @@ package ru.noties.jlatexmath;
 
 import android.content.Context;
 import android.graphics.Typeface;
-import defpackage.rwc;
-import defpackage.xub;
 import java.io.IOException;
 import java.io.InputStream;
+import p000.rwc;
+import p000.xub;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -21,7 +21,7 @@ public abstract class JLatexMathAndroid {
         if (context != null) {
             return context;
         }
-        rwc.c("Please call `#init(Context)` method to initialize jLatexMath");
+        rwc.m23952c("Please call `#init(Context)` method to initialize jLatexMath");
         return null;
     }
 
@@ -29,7 +29,7 @@ public abstract class JLatexMathAndroid {
         try {
             return context().getAssets().open(BASE + str);
         } catch (IOException e) {
-            xub.m(e);
+            xub.m31024m(e);
             return null;
         }
     }

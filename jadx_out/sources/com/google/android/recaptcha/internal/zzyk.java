@@ -6,16 +6,11 @@ public final class zzyk extends zzsh implements zztt {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public /* synthetic */ zzyk(com.google.android.recaptcha.internal.zzyp r1) {
-        /*
-            r0 = this;
-            com.google.android.recaptcha.internal.zzym r1 = com.google.android.recaptcha.internal.zzym.zzg()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzyk.<init>(com.google.android.recaptcha.internal.zzyp):void");
+    public /* synthetic */ zzyk(zzyp zzypVar) {
+        super(r1);
+        zzym zzymVar;
+        zzymVar = zzym.zzb;
     }
 
     public final zzyk zze(String str) {

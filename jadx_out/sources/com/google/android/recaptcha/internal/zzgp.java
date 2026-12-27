@@ -1,6 +1,6 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.co5;
+import p000.co5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -20,7 +20,7 @@ public final class zzgp {
             return false;
         }
         zzgp zzgpVar = (zzgp) obj;
-        return co5.a(zzgpVar.zza, this.zza) && zzgpVar.zzb == this.zzb && zzgpVar.zzc == this.zzc;
+        return co5.m4355a(zzgpVar.zza, this.zza) && zzgpVar.zzb == this.zzb && zzgpVar.zzc == this.zzc;
     }
 
     public final int zza() {

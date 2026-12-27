@@ -1,9 +1,9 @@
 package androidx.car.app.model;
 
-import defpackage.g9;
-import j$.util.Objects;
 import java.util.Collections;
 import java.util.List;
+import p000.AbstractC0348g9;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -49,7 +49,7 @@ public final class ActionStrip {
         return "[action count: " + this.mActions.size() + "]";
     }
 
-    public ActionStrip(g9 g9Var) {
+    public ActionStrip(AbstractC0348g9 abstractC0348g9) {
         throw null;
     }
 }

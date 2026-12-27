@@ -40,14 +40,128 @@ public class BigOperatorAtom extends Atom {
     @Override // org.scilab.forge.jlatexmath.Atom
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public org.scilab.forge.jlatexmath.Box createBox(org.scilab.forge.jlatexmath.TeXEnvironment r18) {
-        /*
-            Method dump skipped, instructions count: 408
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.BigOperatorAtom.createBox(org.scilab.forge.jlatexmath.TeXEnvironment):org.scilab.forge.jlatexmath.Box");
+    public Box createBox(TeXEnvironment teXEnvironment) {
+        Atom atom;
+        RowAtom rowAtom;
+        boolean z;
+        int i;
+        Box horizontalBox;
+        float f;
+        Box changeWidth;
+        float f2;
+        TeXFont teXFont = teXEnvironment.getTeXFont();
+        int style = teXEnvironment.getStyle();
+        Atom atom2 = this.base;
+        if (atom2 instanceof TypedAtom) {
+            atom = ((TypedAtom) atom2).getBase();
+            if (atom instanceof RowAtom) {
+                rowAtom = (RowAtom) atom;
+                if (rowAtom.lookAtLastAtom && this.base.type_limits != 2) {
+                    atom = rowAtom.getLastAtom();
+                    this.base = atom;
+                    z = this.limitsSet;
+                    if ((!z && !this.limits) || ((!z && style >= 2) || (i = atom.type_limits) == 1 || (i == 0 && style >= 2))) {
+                        if (rowAtom == null) {
+                            return new ScriptsAtom(this.base, this.under, this.over).createBox(teXEnvironment);
+                        }
+                        rowAtom.add(new ScriptsAtom(this.base, this.under, this.over));
+                        Box createBox = rowAtom.createBox(teXEnvironment);
+                        rowAtom.getLastAtom();
+                        rowAtom.add(this.base);
+                        this.base = atom2;
+                        return createBox;
+                    }
+                    if ((atom instanceof SymbolAtom) || atom.type != 1) {
+                        horizontalBox = new HorizontalBox(atom != null ? new StrutBox(0.0f, 0.0f, 0.0f, 0.0f) : atom.createBox(teXEnvironment));
+                        f = 0.0f;
+                    } else {
+                        Char r5 = teXFont.getChar(((SymbolAtom) atom).getName(), style);
+                        horizontalBox = this.base.createBox(teXEnvironment);
+                        f = r5.getItalic();
+                    }
+                    Atom atom3 = this.over;
+                    Box createBox2 = atom3 == null ? atom3.createBox(teXEnvironment.supStyle()) : null;
+                    Atom atom4 = this.under;
+                    Box createBox3 = atom4 != null ? atom4.createBox(teXEnvironment.subStyle()) : null;
+                    float max = Math.max(Math.max(createBox2 != null ? 0.0f : createBox2.getWidth(), horizontalBox.getWidth()), createBox3 != null ? 0.0f : createBox3.getWidth());
+                    changeWidth = changeWidth(createBox2, max);
+                    Box changeWidth2 = changeWidth(horizontalBox, max);
+                    Box changeWidth3 = changeWidth(createBox3, max);
+                    VerticalBox verticalBox = new VerticalBox();
+                    float bigOpSpacing5 = teXFont.getBigOpSpacing5(style);
+                    if (this.over == null) {
+                        verticalBox.add(new StrutBox(0.0f, bigOpSpacing5, 0.0f, 0.0f));
+                        changeWidth.setShift(f / 2.0f);
+                        verticalBox.add(changeWidth);
+                        f2 = Math.max(teXFont.getBigOpSpacing1(style), teXFont.getBigOpSpacing3(style) - changeWidth.getDepth());
+                        verticalBox.add(new StrutBox(0.0f, f2, 0.0f, 0.0f));
+                        verticalBox.getHeight();
+                        verticalBox.getDepth();
+                    } else {
+                        f2 = 0.0f;
+                    }
+                    verticalBox.add(changeWidth2);
+                    if (this.under != null) {
+                        verticalBox.add(new StrutBox(0.0f, Math.max(teXFont.getBigOpSpacing2(style), teXFont.getBigOpSpacing4(style) - changeWidth3.getHeight()), 0.0f, 0.0f));
+                        changeWidth3.setShift((-f) / 2.0f);
+                        verticalBox.add(changeWidth3);
+                        verticalBox.add(new StrutBox(0.0f, bigOpSpacing5, 0.0f, 0.0f));
+                    }
+                    float height = changeWidth2.getHeight();
+                    float depth = verticalBox.getDepth() + verticalBox.getHeight();
+                    if (changeWidth != null) {
+                        height += changeWidth.getDepth() + changeWidth.getHeight() + bigOpSpacing5 + f2;
+                    }
+                    verticalBox.setHeight(height);
+                    verticalBox.setDepth(depth - height);
+                    if (rowAtom != null) {
+                        return verticalBox;
+                    }
+                    HorizontalBox horizontalBox2 = new HorizontalBox(rowAtom.createBox(teXEnvironment));
+                    rowAtom.add(this.base);
+                    horizontalBox2.add(verticalBox);
+                    this.base = atom2;
+                    return horizontalBox2;
+                }
+            }
+            this.base = atom;
+        } else {
+            atom = atom2;
+        }
+        rowAtom = null;
+        z = this.limitsSet;
+        if (!z) {
+        }
+        if (atom instanceof SymbolAtom) {
+        }
+        horizontalBox = new HorizontalBox(atom != null ? new StrutBox(0.0f, 0.0f, 0.0f, 0.0f) : atom.createBox(teXEnvironment));
+        f = 0.0f;
+        Atom atom32 = this.over;
+        if (atom32 == null) {
+        }
+        Atom atom42 = this.under;
+        if (atom42 != null) {
+        }
+        float max2 = Math.max(Math.max(createBox2 != null ? 0.0f : createBox2.getWidth(), horizontalBox.getWidth()), createBox3 != null ? 0.0f : createBox3.getWidth());
+        changeWidth = changeWidth(createBox2, max2);
+        Box changeWidth22 = changeWidth(horizontalBox, max2);
+        Box changeWidth32 = changeWidth(createBox3, max2);
+        VerticalBox verticalBox2 = new VerticalBox();
+        float bigOpSpacing52 = teXFont.getBigOpSpacing5(style);
+        if (this.over == null) {
+        }
+        verticalBox2.add(changeWidth22);
+        if (this.under != null) {
+        }
+        float height2 = changeWidth22.getHeight();
+        float depth2 = verticalBox2.getDepth() + verticalBox2.getHeight();
+        if (changeWidth != null) {
+        }
+        verticalBox2.setHeight(height2);
+        verticalBox2.setDepth(depth2 - height2);
+        if (rowAtom != null) {
+        }
     }
 
     public BigOperatorAtom(Atom atom, Atom atom2, Atom atom3, boolean z) {

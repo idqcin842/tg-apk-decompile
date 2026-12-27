@@ -6,16 +6,11 @@ public final class zzvr extends zzsh implements zztt {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public /* synthetic */ zzvr(com.google.android.recaptcha.internal.zzvt r1) {
-        /*
-            r0 = this;
-            com.google.android.recaptcha.internal.zzvu r1 = com.google.android.recaptcha.internal.zzvu.zzg()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzvr.<init>(com.google.android.recaptcha.internal.zzvt):void");
+    public /* synthetic */ zzvr(zzvt zzvtVar) {
+        super(r1);
+        zzvu zzvuVar;
+        zzvuVar = zzvu.zzb;
     }
 
     public final zzvr zze(Iterable iterable) {

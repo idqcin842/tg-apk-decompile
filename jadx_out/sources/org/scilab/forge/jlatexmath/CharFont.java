@@ -4,11 +4,13 @@ package org.scilab.forge.jlatexmath;
 /* loaded from: classes.dex */
 public class CharFont {
     public int boldFontId;
-    public char c;
+
+    /* renamed from: c */
+    public char f49765c;
     public int fontId;
 
     public CharFont(char c, int i, int i2) {
-        this.c = c;
+        this.f49765c = c;
         this.fontId = i;
         this.boldFontId = i2;
     }

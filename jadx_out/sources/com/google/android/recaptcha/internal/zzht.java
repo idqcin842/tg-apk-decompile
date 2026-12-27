@@ -1,10 +1,10 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bme;
-import defpackage.cdb;
-import defpackage.dud;
-import defpackage.ju2;
-import defpackage.ny5;
+import p000.bme;
+import p000.cdb;
+import p000.dud;
+import p000.ju2;
+import p000.ny5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -14,19 +14,19 @@ public final class zzht {
 
     public zzht() {
         int i = zzby.zza;
-        this.zza = bme.a(zzhr.zza);
-        this.zzb = bme.a(zzhs.zza);
+        this.zza = bme.m3023a(zzhr.zza);
+        this.zzb = bme.m3023a(zzhs.zza);
     }
 
     public static final /* synthetic */ zzhn zza(zzht zzhtVar) {
-        return (zzhn) ((cdb) zzhtVar.zzb).a();
+        return (zzhn) ((cdb) zzhtVar.zzb).m3964a();
     }
 
     public static final /* synthetic */ zzig zzb(zzht zzhtVar) {
-        return (zzig) ((cdb) zzhtVar.zza).a();
+        return (zzig) ((cdb) zzhtVar.zza).m3964a();
     }
 
     public final Object zzc(String str, zzzd zzzdVar, ju2 ju2Var) {
-        return dud.b(new zzhq(this, str, zzzdVar, null), ju2Var);
+        return dud.m5951b(new zzhq(this, str, zzzdVar, null), ju2Var);
     }
 }

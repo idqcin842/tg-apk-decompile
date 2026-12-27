@@ -4,10 +4,14 @@ package org.scilab.forge.jlatexmath;
 /* loaded from: classes.dex */
 public class ResizeAtom extends Atom {
     private Atom base;
-    private float h;
+
+    /* renamed from: h */
+    private float f49791h;
     private int hunit;
     private boolean keepaspectratio;
-    private float w;
+
+    /* renamed from: w */
+    private float f49792w;
     private int wunit;
 
     public ResizeAtom(Atom atom, String str, String str2, boolean z) {
@@ -20,13 +24,13 @@ public class ResizeAtom extends Atom {
             this.wunit = -1;
         } else {
             this.wunit = (int) length[0];
-            this.w = length[1];
+            this.f49792w = length[1];
         }
         if (length2.length != 2) {
             this.hunit = -1;
         } else {
             this.hunit = (int) length2[0];
-            this.h = length2[1];
+            this.f49791h = length2[1];
         }
     }
 
@@ -41,8 +45,8 @@ public class ResizeAtom extends Atom {
             return createBox;
         }
         if (i != -1 && this.hunit != -1) {
-            double factor2 = (SpaceAtom.getFactor(i, teXEnvironment) * this.w) / createBox.width;
-            double factor3 = (SpaceAtom.getFactor(this.hunit, teXEnvironment) * this.h) / createBox.height;
+            double factor2 = (SpaceAtom.getFactor(i, teXEnvironment) * this.f49792w) / createBox.width;
+            double factor3 = (SpaceAtom.getFactor(this.hunit, teXEnvironment) * this.f49791h) / createBox.height;
             if (!this.keepaspectratio) {
                 d = factor3;
                 d2 = factor2;
@@ -50,9 +54,9 @@ public class ResizeAtom extends Atom {
             }
             factor = Math.min(factor2, factor3);
         } else if (i == -1 || this.hunit != -1) {
-            factor = (SpaceAtom.getFactor(this.hunit, teXEnvironment) * this.h) / createBox.height;
+            factor = (SpaceAtom.getFactor(this.hunit, teXEnvironment) * this.f49791h) / createBox.height;
         } else {
-            factor = (SpaceAtom.getFactor(i, teXEnvironment) * this.w) / createBox.width;
+            factor = (SpaceAtom.getFactor(i, teXEnvironment) * this.f49792w) / createBox.width;
         }
         d2 = factor;
         d = d2;

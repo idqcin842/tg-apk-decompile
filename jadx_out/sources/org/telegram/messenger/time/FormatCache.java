@@ -1,8 +1,5 @@
 package org.telegram.messenger.time;
 
-import defpackage.ix5;
-import defpackage.rwc;
-import j$.util.concurrent.ConcurrentHashMap;
 import java.text.DateFormat;
 import java.text.Format;
 import java.text.SimpleDateFormat;
@@ -10,6 +7,9 @@ import java.util.Arrays;
 import java.util.Locale;
 import java.util.TimeZone;
 import java.util.concurrent.ConcurrentMap;
+import p000.ix5;
+import p000.rwc;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -66,7 +66,7 @@ abstract class FormatCache<F extends Format> {
             String putIfAbsent = concurrentMap.putIfAbsent(multipartKey, pattern);
             return putIfAbsent != null ? putIfAbsent : pattern;
         } catch (ClassCastException unused) {
-            ix5.n(locale, "No date time pattern for locale: ");
+            ix5.m12229n(locale, "No date time pattern for locale: ");
             return null;
         }
     }
@@ -79,7 +79,7 @@ abstract class FormatCache<F extends Format> {
 
     public F getInstance(String str, TimeZone timeZone, Locale locale) {
         if (str == null) {
-            rwc.c("pattern must not be null");
+            rwc.m23952c("pattern must not be null");
             return null;
         }
         if (timeZone == null) {

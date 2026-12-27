@@ -4,12 +4,13 @@ import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnItemVisibilityChangedListener;
 import androidx.car.app.model.OnItemVisibilityChangedDelegateImpl;
-import defpackage.cq5;
-import defpackage.d79;
-import defpackage.pp7;
-import defpackage.qp7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.cq5;
+import p000.d79;
+import p000.pp7;
+import p000.qp7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -31,9 +32,10 @@ public class OnItemVisibilityChangedDelegateImpl implements qp7 {
 
         @Override // androidx.car.app.model.IOnItemVisibilityChangedListener
         public void onItemVisibilityChanged(final int i, final int i2, IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onItemVisibilityChanged", new d79() { // from class: androidx.car.app.model.e
-                @Override // defpackage.d79
-                public final Object a() {
+            AbstractC0060e.m1417c(iOnDoneCallback, "onItemVisibilityChanged", new d79() { // from class: androidx.car.app.model.e
+                @Override // p000.d79
+                /* renamed from: a */
+                public final Object mo1388a() {
                     Object lambda$onItemVisibilityChanged$0;
                     lambda$onItemVisibilityChanged$0 = OnItemVisibilityChangedDelegateImpl.OnItemVisibilityChangedListenerStub.this.lambda$onItemVisibilityChanged$0(i, i2);
                     return lambda$onItemVisibilityChanged$0;
@@ -54,9 +56,9 @@ public class OnItemVisibilityChangedDelegateImpl implements qp7 {
         try {
             IOnItemVisibilityChangedListener iOnItemVisibilityChangedListener = this.mStub;
             Objects.requireNonNull(iOnItemVisibilityChangedListener);
-            iOnItemVisibilityChangedListener.onItemVisibilityChanged(i, i2, androidx.car.app.utils.e.a());
+            iOnItemVisibilityChangedListener.onItemVisibilityChanged(i, i2, AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

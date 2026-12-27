@@ -6,10 +6,6 @@ import android.graphics.SurfaceTexture;
 import android.opengl.GLES20;
 import android.opengl.GLException;
 import android.view.Surface;
-import defpackage.dd3;
-import defpackage.gw2;
-import defpackage.mc3;
-import defpackage.ws6;
 import java.nio.ByteBuffer;
 import java.text.DecimalFormat;
 import java.util.ArrayList;
@@ -22,6 +18,10 @@ import org.webrtc.EglRenderer;
 import org.webrtc.EglThread;
 import org.webrtc.GlUtil;
 import org.webrtc.RendererCommon;
+import p000.dd3;
+import p000.gw2;
+import p000.mc3;
+import p000.ws6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -44,7 +44,9 @@ public class EglRenderer implements VideoSink {
     private int framesDropped;
     private int framesReceived;
     private int framesRendered;
-    private UUID id;
+
+    /* renamed from: id */
+    private UUID f55094id;
     private float layoutAspectRatio;
     private final Object layoutLock;
     private final Runnable logStatisticsRunnable;
@@ -93,7 +95,7 @@ public class EglRenderer implements VideoSink {
     }
 
     public EglRenderer(String str, VideoFrameDrawer videoFrameDrawer) {
-        this.id = EMPTY_UUID;
+        this.f55094id = EMPTY_UUID;
         this.threadLock = new Object();
         this.eglExceptionCallback = new Runnable() { // from class: org.webrtc.EglRenderer.1
             @Override // java.lang.Runnable
@@ -129,7 +131,7 @@ public class EglRenderer implements VideoSink {
     }
 
     private String averageTimeAsString(long j, int i) {
-        return i <= 0 ? "NA" : ws6.p(new StringBuilder(), (j / i) / 1000, " us");
+        return i <= 0 ? "NA" : ws6.m29758p(new StringBuilder(), (j / i) / 1000, " us");
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -245,11 +247,11 @@ public class EglRenderer implements VideoSink {
     }
 
     private void logD(String str) {
-        Logging.d(TAG, this.name + str);
+        Logging.m20926d(TAG, this.name + str);
     }
 
     private void logE(String str, Throwable th) {
-        Logging.e(TAG, this.name + str, th);
+        Logging.m20928e(TAG, this.name + str, th);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -267,7 +269,7 @@ public class EglRenderer implements VideoSink {
     }
 
     private void logW(String str) {
-        Logging.w(TAG, this.name + str);
+        Logging.m20930w(TAG, this.name + str);
     }
 
     private void notifyCallbacks(VideoFrame videoFrame, boolean z) {
@@ -432,12 +434,12 @@ public class EglRenderer implements VideoSink {
                     EglRenderer.this.lambda$swapBuffersOnRenderThread$6(videoFrame, j, z);
                 }
             };
-            boolean equals = this.id.equals(EMPTY_UUID);
+            boolean equals = this.f55094id.equals(EMPTY_UUID);
             EglThread eglThread = this.eglThread;
             if (equals) {
                 eglThread.scheduleRenderUpdate(renderUpdate);
             } else {
-                eglThread.scheduleRenderUpdate(this.id, renderUpdate);
+                eglThread.scheduleRenderUpdate(this.f55094id, renderUpdate);
             }
         }
     }
@@ -705,7 +707,7 @@ public class EglRenderer implements VideoSink {
 
     public void init(EglThread eglThread, RendererCommon.GlDrawer glDrawer, boolean z, boolean z2) {
         if (z2) {
-            this.id = UUID.randomUUID();
+            this.f55094id = UUID.randomUUID();
         }
         init(eglThread, glDrawer, z);
     }

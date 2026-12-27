@@ -3,11 +3,12 @@ package androidx.car.app.model;
 import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.ITabCallback;
-import defpackage.deb;
-import defpackage.geb;
-import defpackage.pp7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.deb;
+import p000.geb;
+import p000.pp7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -29,7 +30,7 @@ public class TabCallbackDelegateImpl implements deb {
 
         @Override // androidx.car.app.model.ITabCallback
         public void onTabSelected(String str, IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onTabSelected", new c(this, str, (byte) 2));
+            AbstractC0060e.m1417c(iOnDoneCallback, "onTabSelected", new C0049c(this, str, (byte) 2));
         }
     }
 
@@ -45,9 +46,9 @@ public class TabCallbackDelegateImpl implements deb {
         try {
             ITabCallback iTabCallback = this.mStubCallback;
             Objects.requireNonNull(iTabCallback);
-            iTabCallback.onTabSelected(str, androidx.car.app.utils.e.a());
+            iTabCallback.onTabSelected(str, AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

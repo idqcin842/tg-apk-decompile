@@ -1,9 +1,9 @@
 package org.webrtc;
 
 import android.graphics.Matrix;
-import defpackage.ix5;
-import defpackage.zk7;
 import java.nio.ByteBuffer;
+import p000.ix5;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -83,11 +83,11 @@ public class VideoFrame implements RefCounted {
 
     public VideoFrame(Buffer buffer, int i, long j) {
         if (buffer == null) {
-            ix5.k("buffer not allowed to be null");
+            ix5.m12226k("buffer not allowed to be null");
             throw null;
         }
         if (i % 90 != 0) {
-            ix5.k("rotation must be a multiple of 90");
+            ix5.m12226k("rotation must be a multiple of 90");
             throw null;
         }
         this.buffer = buffer;
@@ -100,13 +100,13 @@ public class VideoFrame implements RefCounted {
     }
 
     public int getRotatedHeight() {
-        int i = this.rotation % zk7.I2;
+        int i = this.rotation % zk7.f90556I2;
         Buffer buffer = this.buffer;
         return i == 0 ? buffer.getHeight() : buffer.getWidth();
     }
 
     public int getRotatedWidth() {
-        int i = this.rotation % zk7.I2;
+        int i = this.rotation % zk7.f90556I2;
         Buffer buffer = this.buffer;
         return i == 0 ? buffer.getWidth() : buffer.getHeight();
     }

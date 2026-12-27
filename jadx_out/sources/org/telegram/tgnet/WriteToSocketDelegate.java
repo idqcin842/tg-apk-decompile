@@ -4,5 +4,5 @@ package org.telegram.tgnet;
 /* loaded from: classes.dex */
 public interface WriteToSocketDelegate {
     /* renamed from: run */
-    void mo17run();
+    void mo32737run();
 }

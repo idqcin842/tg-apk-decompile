@@ -9,7 +9,9 @@ import ru.noties.jlatexmath.awt.geom.Line2D;
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class FcscoreBox extends Box {
-    private int N;
+
+    /* renamed from: N */
+    private int f49770N;
     private float space;
     private boolean strike;
     private float thickness;
@@ -20,7 +22,7 @@ public class FcscoreBox extends Box {
         } else if (i > 4096) {
             i = 4096;
         }
-        this.N = i;
+        this.f49770N = i;
         this.width = (2.0f * f3) + ((f2 + f3) * i);
         this.height = f;
         this.depth = 0.0f;
@@ -50,7 +52,7 @@ public class FcscoreBox extends Box {
         float f5 = this.space;
         float f6 = (float) (((f5 / 2.0f) * scaleX) + ((f + f5) * scaleX));
         int round = (int) Math.round((f5 + this.thickness) * scaleX);
-        while (i < this.N) {
+        while (i < this.f49770N) {
             float f7 = f3;
             double d = (f4 * scaleX) + f6;
             double d2 = scaleX;

@@ -1,9 +1,9 @@
 package org.webrtc;
 
-import defpackage.h23;
-import defpackage.l62;
-import defpackage.py2;
 import java.nio.ByteBuffer;
+import p000.h23;
+import p000.l62;
+import p000.py2;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -29,10 +29,12 @@ public class DataChannel {
         public int maxRetransmitTimeMs = -1;
         public int maxRetransmits = -1;
         public String protocol = "";
-        public int id = -1;
+
+        /* renamed from: id */
+        public int f55093id = -1;
 
         public int getId() {
-            return this.id;
+            return this.f55093id;
         }
 
         public int getMaxRetransmitTimeMs() {
@@ -62,7 +64,8 @@ public class DataChannel {
 
         void close(DataChannel dataChannel);
 
-        int id(DataChannel dataChannel);
+        /* renamed from: id */
+        int mo20887id(DataChannel dataChannel);
 
         String label(DataChannel dataChannel);
 
@@ -112,7 +115,7 @@ public class DataChannel {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ Integer lambda$id$3() {
-        return Integer.valueOf(DataChannelJni.get().id(this));
+        return Integer.valueOf(DataChannelJni.get().mo20887id(this));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -168,7 +171,8 @@ public class DataChannel {
         return this.lifecycleLock.getNativePointer();
     }
 
-    public int id() {
+    /* renamed from: id */
+    public int m20886id() {
         return ((Integer) this.lifecycleLock.call(new h23(this, (byte) 4))).intValue();
     }
 

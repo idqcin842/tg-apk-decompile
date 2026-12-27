@@ -43,18 +43,9 @@ public class ScaleBox extends Box {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public ScaleBox(org.scilab.forge.jlatexmath.Box r7, float r8) {
-        /*
-            r6 = this;
-            double r2 = (double) r8
-            r4 = r2
-            r0 = r6
-            r1 = r7
-            r0.<init>(r1, r2, r4)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.ScaleBox.<init>(org.scilab.forge.jlatexmath.Box, float):void");
+    public ScaleBox(Box box, float f) {
+        this(box, r2, r2);
+        double d = f;
     }
 }

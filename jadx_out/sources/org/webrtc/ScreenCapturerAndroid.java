@@ -7,8 +7,8 @@ import android.media.projection.MediaProjection;
 import android.media.projection.MediaProjectionManager;
 import android.os.Build;
 import android.view.Surface;
-import defpackage.im4;
-import defpackage.rq9;
+import p000.im4;
+import p000.rq9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -34,7 +34,7 @@ public class ScreenCapturerAndroid implements VideoCapturer, VideoSink {
 
     private void checkNotDisposed() {
         if (this.isDisposed) {
-            im4.l("capturer is disposed.");
+            im4.m11831l("capturer is disposed.");
         }
     }
 

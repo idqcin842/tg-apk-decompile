@@ -3,8 +3,8 @@ package org.webrtc;
 import android.graphics.Matrix;
 import android.graphics.Point;
 import android.view.View;
-import defpackage.sw8;
 import org.telegram.tgnet.ConnectionsManager;
+import p000.sw8;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -12,8 +12,8 @@ public class RendererCommon {
     private static final float BALANCED_VISIBLE_FRACTION = 0.5625f;
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.RendererCommon$1, reason: invalid class name */
-    static /* synthetic */ class AnonymousClass1 {
+    /* renamed from: org.webrtc.RendererCommon$1 */
+    static /* synthetic */ class C13721 {
         static final /* synthetic */ int[] $SwitchMap$org$webrtc$RendererCommon$ScalingType;
 
         static {
@@ -83,7 +83,7 @@ public class RendererCommon {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static float convertScalingTypeToVisibleFraction(ScalingType scalingType) {
-        int i = AnonymousClass1.$SwitchMap$org$webrtc$RendererCommon$ScalingType[scalingType.ordinal()];
+        int i = C13721.$SwitchMap$org$webrtc$RendererCommon$ScalingType[scalingType.ordinal()];
         if (i == 1) {
             return 1.0f;
         }
@@ -93,7 +93,7 @@ public class RendererCommon {
         if (i == 3) {
             return BALANCED_VISIBLE_FRACTION;
         }
-        sw8.e();
+        sw8.m24981e();
         return 0.0f;
     }
 

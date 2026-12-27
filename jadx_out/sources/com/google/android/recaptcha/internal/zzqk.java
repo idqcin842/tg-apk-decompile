@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ix5;
-import defpackage.p0d;
-import defpackage.pw;
 import java.nio.charset.Charset;
+import p000.AbstractC1442pw;
+import p000.ix5;
+import p000.p0d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -38,11 +38,11 @@ class zzqk extends zzqj {
         }
         int zzd = zzd();
         if (zzd > zzqkVar.zzd()) {
-            p0d.b(zzd, zzd());
+            p0d.m21364b(zzd, zzd());
             return false;
         }
         if (zzd > zzqkVar.zzd()) {
-            ix5.k(pw.j(zzd, zzqkVar.zzd(), "Ran off end of other: 0, ", ", "));
+            ix5.m12226k(AbstractC1442pw.m22207j(zzd, zzqkVar.zzd(), "Ran off end of other: 0, ", ", "));
             return false;
         }
         byte[] bArr = this.zza;

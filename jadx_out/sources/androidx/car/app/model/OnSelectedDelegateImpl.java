@@ -3,11 +3,12 @@ package androidx.car.app.model;
 import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnSelectedListener;
-import defpackage.dq5;
-import defpackage.pp7;
-import defpackage.up7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.dq5;
+import p000.pp7;
+import p000.up7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -29,7 +30,7 @@ public class OnSelectedDelegateImpl implements up7 {
 
         @Override // androidx.car.app.model.IOnSelectedListener
         public void onSelected(int i, IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onSelectedListener", new b(this, i, (byte) 1));
+            AbstractC0060e.m1417c(iOnDoneCallback, "onSelectedListener", new C0048b(this, i, (byte) 1));
         }
     }
 
@@ -45,9 +46,9 @@ public class OnSelectedDelegateImpl implements up7 {
         try {
             IOnSelectedListener iOnSelectedListener = this.mStub;
             Objects.requireNonNull(iOnSelectedListener);
-            iOnSelectedListener.onSelected(i, androidx.car.app.utils.e.a());
+            iOnSelectedListener.onSelected(i, AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

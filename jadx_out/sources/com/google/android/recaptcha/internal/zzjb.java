@@ -1,7 +1,7 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.zk7;
 import java.util.HashMap;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -18,7 +18,7 @@ public final class zzjb {
         this.zza = zzjaVar;
         HashMap hashMap = new HashMap();
         this.zzb = hashMap;
-        zzjaVar.zzd(zk7.B2, hashMap);
+        zzjaVar.zzd(zk7.f90507B2, hashMap);
     }
 
     public final zzja zza() {
@@ -28,7 +28,7 @@ public final class zzjb {
     public final void zzb() {
         zzja zzjaVar = this.zza;
         zzjaVar.zzc();
-        zzjaVar.zzd(zk7.B2, this.zzb);
+        zzjaVar.zzd(zk7.f90507B2, this.zzb);
     }
 
     public final zzdo zzc() {

@@ -1,10 +1,10 @@
 package org.scilab.forge.jlatexmath;
 
-import defpackage.uj0;
 import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
+import p000.uj0;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -86,7 +86,7 @@ public class MatrixAtom extends Atom {
         while (i < length) {
             i2++;
             if (i2 > 100000 || length > 10000) {
-                uj0.i("Column specification is too complex");
+                uj0.m26745i("Column specification is too complex");
                 return;
             }
             char charAt = stringBuffer.charAt(i);
@@ -440,14 +440,115 @@ public class MatrixAtom extends Atom {
     /* JADX WARN: Removed duplicated region for block: B:75:0x00d5  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public org.scilab.forge.jlatexmath.Box[] getColumnSep(org.scilab.forge.jlatexmath.TeXEnvironment r10, float r11) {
-        /*
-            Method dump skipped, instructions count: 330
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.MatrixAtom.getColumnSep(org.scilab.forge.jlatexmath.TeXEnvironment, float):org.scilab.forge.jlatexmath.Box[]");
+    public Box[] getColumnSep(TeXEnvironment teXEnvironment, float f) {
+        int i = this.matrix.col;
+        Box[] boxArr = new Box[i + 1];
+        float textwidth = teXEnvironment.getTextwidth();
+        int i2 = this.type;
+        if (i2 == 6 || i2 == 7) {
+            textwidth = Float.POSITIVE_INFINITY;
+        }
+        int i3 = 2;
+        int i4 = 1;
+        switch (i2) {
+            case 0:
+                if (this.position[0] == 5) {
+                    boxArr[1] = new StrutBox(0.0f, 0.0f, 0.0f, 0.0f);
+                } else {
+                    i3 = 1;
+                }
+                if (this.spaceAround) {
+                    boxArr[0] = semihsep.createBox(teXEnvironment);
+                } else {
+                    boxArr[0] = new StrutBox(0.0f, 0.0f, 0.0f, 0.0f);
+                }
+                boxArr[i] = boxArr[0];
+                Box createBox = hsep.createBox(teXEnvironment);
+                while (i3 < i) {
+                    if (this.position[i3] == 5) {
+                        StrutBox strutBox = new StrutBox(0.0f, 0.0f, 0.0f, 0.0f);
+                        boxArr[i3] = strutBox;
+                        i3++;
+                        boxArr[i3] = strutBox;
+                    } else {
+                        boxArr[i3] = createBox;
+                    }
+                    i3++;
+                }
+                break;
+            case 1:
+            case 5:
+                Box box = nullBox;
+                boxArr[0] = box;
+                boxArr[i] = box;
+                Box createBox2 = hsep.createBox(teXEnvironment);
+                while (i4 < i) {
+                    boxArr[i4] = createBox2;
+                    i4++;
+                }
+                break;
+            case 2:
+            case 6:
+                Box createBox3 = align.createBox(teXEnvironment);
+                Box strutBox2 = textwidth != Float.POSITIVE_INFINITY ? new StrutBox(Math.max(((textwidth - f) - (createBox3.getWidth() * (i / 2))) / ((float) Math.floor((i + 3) / 2)), 0.0f), 0.0f, 0.0f, 0.0f) : hsep.createBox(teXEnvironment);
+                boxArr[i] = strutBox2;
+                for (int i5 = 0; i5 < i; i5++) {
+                    if (i5 % 2 == 0) {
+                        boxArr[i5] = strutBox2;
+                    } else {
+                        boxArr[i5] = createBox3;
+                    }
+                }
+                if (textwidth == Float.POSITIVE_INFINITY) {
+                    Box box2 = nullBox;
+                    boxArr[0] = box2;
+                    boxArr[i] = box2;
+                    break;
+                }
+                break;
+            case 3:
+            case 7:
+                float max = textwidth != Float.POSITIVE_INFINITY ? Math.max((textwidth - f) / 2.0f, 0.0f) : 0.0f;
+                Box createBox4 = align.createBox(teXEnvironment);
+                Box box3 = nullBox;
+                StrutBox strutBox3 = new StrutBox(max, 0.0f, 0.0f, 0.0f);
+                boxArr[0] = strutBox3;
+                boxArr[i] = strutBox3;
+                while (i4 < i) {
+                    if (i4 % 2 == 0) {
+                        boxArr[i4] = box3;
+                    } else {
+                        boxArr[i4] = createBox4;
+                    }
+                    i4++;
+                }
+                if (textwidth == Float.POSITIVE_INFINITY) {
+                }
+                break;
+            case 4:
+                Box createBox5 = align.createBox(teXEnvironment);
+                Box strutBox4 = textwidth != Float.POSITIVE_INFINITY ? new StrutBox(Math.max(((textwidth - f) - (createBox5.getWidth() * (i / 2))) / ((float) Math.floor((i - 1) / 2)), 0.0f), 0.0f, 0.0f, 0.0f) : hsep.createBox(teXEnvironment);
+                Box box4 = nullBox;
+                boxArr[0] = box4;
+                boxArr[i] = box4;
+                while (i4 < i) {
+                    if (i4 % 2 == 0) {
+                        boxArr[i4] = strutBox4;
+                    } else {
+                        boxArr[i4] = createBox5;
+                    }
+                    i4++;
+                }
+                if (textwidth == Float.POSITIVE_INFINITY) {
+                }
+                break;
+            default:
+                if (textwidth == Float.POSITIVE_INFINITY) {
+                }
+                break;
+        }
+        return boxArr;
     }
 
     public MatrixAtom(boolean z, ArrayOfAtoms arrayOfAtoms, String str) {

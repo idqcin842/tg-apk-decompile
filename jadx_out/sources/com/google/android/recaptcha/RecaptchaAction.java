@@ -1,8 +1,8 @@
 package com.google.android.recaptcha;
 
-import defpackage.c63;
-import defpackage.co5;
-import defpackage.pw;
+import p000.AbstractC1442pw;
+import p000.c63;
+import p000.co5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -39,7 +39,7 @@ public final class RecaptchaAction {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof RecaptchaAction) && co5.a(this.action, ((RecaptchaAction) obj).action);
+        return (obj instanceof RecaptchaAction) && co5.m4355a(this.action, ((RecaptchaAction) obj).action);
     }
 
     public final String getAction() {
@@ -51,7 +51,7 @@ public final class RecaptchaAction {
     }
 
     public String toString() {
-        return pw.m(new StringBuilder("RecaptchaAction(action="), this.action, ")");
+        return AbstractC1442pw.m22210m(new StringBuilder("RecaptchaAction(action="), this.action, ")");
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */

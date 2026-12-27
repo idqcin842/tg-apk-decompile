@@ -5,10 +5,10 @@ import android.media.MediaCrypto;
 import android.media.MediaExtractor;
 import android.media.MediaFormat;
 import android.view.Surface;
-import defpackage.f84;
-import defpackage.im4;
-import defpackage.ws6;
 import java.nio.ByteBuffer;
+import p000.f84;
+import p000.im4;
+import p000.ws6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -53,7 +53,7 @@ public class AudioDecoder {
         try {
             this.endTimeUs = this.extractor.getTrackFormat(this.trackIndex).getLong("durationUs");
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             this.endTimeUs = -1L;
         }
     }
@@ -81,7 +81,7 @@ public class AudioDecoder {
         if (i3 >= 0) {
             this.extractor.selectTrack(i3);
         } else {
-            im4.l("No audio track found in source");
+            im4.m11831l("No audio track found in source");
         }
     }
 
@@ -158,11 +158,11 @@ public class AudioDecoder {
         try {
             return getOutputMediaFormat().getInteger("channel-count");
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             try {
                 return this.getInputMediaFormat().getInteger("channel-count");
             } catch (Exception e2) {
-                f84.g(e2);
+                f84.m7252g(e2);
                 return -1;
             }
         }
@@ -172,11 +172,11 @@ public class AudioDecoder {
         try {
             return getOutputMediaFormat().getLong("durationUs");
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             try {
                 return getInputMediaFormat().getLong("durationUs");
             } catch (Exception e2) {
-                f84.g(e2);
+                f84.m7252g(e2);
                 return -1L;
             }
         }
@@ -190,7 +190,7 @@ public class AudioDecoder {
         try {
             return this.extractor.getTrackFormat(this.trackIndex);
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return null;
         }
     }
@@ -199,7 +199,7 @@ public class AudioDecoder {
         try {
             return getOutputMediaFormat() != null ? getOutputMediaFormat() : getInputMediaFormat();
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return null;
         }
     }
@@ -208,7 +208,7 @@ public class AudioDecoder {
         try {
             return this.decoder.getOutputFormat();
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return null;
         }
     }
@@ -217,11 +217,11 @@ public class AudioDecoder {
         try {
             return getOutputMediaFormat().getInteger("sample-rate");
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             try {
                 return this.getInputMediaFormat().getInteger("sample-rate");
             } catch (Exception e2) {
-                f84.g(e2);
+                f84.m7252g(e2);
                 return -1;
             }
         }
@@ -285,7 +285,7 @@ public class AudioDecoder {
         StringBuilder sb = new StringBuilder("StartTimeUs(");
         sb.append(this.startTimeUs);
         sb.append(") must be less than or equal to EndTimeUs(");
-        im4.l(ws6.p(sb, this.endTimeUs, ")"));
+        im4.m11831l(ws6.m29758p(sb, this.endTimeUs, ")"));
     }
 
     public void stop() {

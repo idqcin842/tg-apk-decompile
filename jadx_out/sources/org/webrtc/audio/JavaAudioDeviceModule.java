@@ -160,18 +160,18 @@ public class JavaAudioDeviceModule implements AudioDeviceModule {
 
     @Override // org.webrtc.audio.AudioDeviceModule
     public void setMicrophoneMute(boolean z) {
-        Logging.d(TAG, "setMicrophoneMute: " + z);
+        Logging.m20926d(TAG, "setMicrophoneMute: " + z);
         this.audioInput.setMicrophoneMute(z);
     }
 
     @Override // org.webrtc.audio.AudioDeviceModule
     public boolean setNoiseSuppressorEnabled(boolean z) {
-        Logging.d(TAG, "setNoiseSuppressorEnabled: " + z);
+        Logging.m20926d(TAG, "setNoiseSuppressorEnabled: " + z);
         return this.audioInput.setNoiseSuppressorEnabled(z);
     }
 
     public void setPreferredInputDevice(AudioDeviceInfo audioDeviceInfo) {
-        Logging.d(TAG, "setPreferredInputDevice: " + audioDeviceInfo.getId());
+        Logging.m20926d(TAG, "setPreferredInputDevice: " + audioDeviceInfo.getId());
         this.audioInput.setPreferredDevice(audioDeviceInfo);
     }
 
@@ -182,7 +182,7 @@ public class JavaAudioDeviceModule implements AudioDeviceModule {
 
     @Override // org.webrtc.audio.AudioDeviceModule
     public void setSpeakerMute(boolean z) {
-        Logging.d(TAG, "setSpeakerMute: " + z);
+        Logging.m20926d(TAG, "setSpeakerMute: " + z);
         this.audioOutput.setSpeakerMute(z);
     }
 
@@ -227,25 +227,25 @@ public class JavaAudioDeviceModule implements AudioDeviceModule {
         }
 
         public JavaAudioDeviceModule createAudioDeviceModule() {
-            Logging.d(JavaAudioDeviceModule.TAG, "createAudioDeviceModule");
+            Logging.m20926d(JavaAudioDeviceModule.TAG, "createAudioDeviceModule");
             if (this.useHardwareNoiseSuppressor) {
-                Logging.d(JavaAudioDeviceModule.TAG, "HW NS will be used.");
+                Logging.m20926d(JavaAudioDeviceModule.TAG, "HW NS will be used.");
             } else {
                 if (JavaAudioDeviceModule.isBuiltInNoiseSuppressorSupported()) {
-                    Logging.d(JavaAudioDeviceModule.TAG, "Overriding default behavior; now using WebRTC NS!");
+                    Logging.m20926d(JavaAudioDeviceModule.TAG, "Overriding default behavior; now using WebRTC NS!");
                 }
-                Logging.d(JavaAudioDeviceModule.TAG, "HW NS will not be used.");
+                Logging.m20926d(JavaAudioDeviceModule.TAG, "HW NS will not be used.");
             }
             if (this.useHardwareAcousticEchoCanceler) {
-                Logging.d(JavaAudioDeviceModule.TAG, "HW AEC will be used.");
+                Logging.m20926d(JavaAudioDeviceModule.TAG, "HW AEC will be used.");
             } else {
                 if (JavaAudioDeviceModule.isBuiltInAcousticEchoCancelerSupported()) {
-                    Logging.d(JavaAudioDeviceModule.TAG, "Overriding default behavior; now using WebRTC AEC!");
+                    Logging.m20926d(JavaAudioDeviceModule.TAG, "Overriding default behavior; now using WebRTC AEC!");
                 }
-                Logging.d(JavaAudioDeviceModule.TAG, "HW AEC will not be used.");
+                Logging.m20926d(JavaAudioDeviceModule.TAG, "HW AEC will not be used.");
             }
             if (this.useLowLatency && Build.VERSION.SDK_INT >= 26) {
-                Logging.d(JavaAudioDeviceModule.TAG, "Low latency mode will be used.");
+                Logging.m20926d(JavaAudioDeviceModule.TAG, "Low latency mode will be used.");
             }
             ScheduledExecutorService scheduledExecutorService = this.scheduler;
             if (scheduledExecutorService == null) {
@@ -295,19 +295,19 @@ public class JavaAudioDeviceModule implements AudioDeviceModule {
         }
 
         public Builder setInputSampleRate(int i) {
-            Logging.d(JavaAudioDeviceModule.TAG, "Input sample rate overridden to: " + i);
+            Logging.m20926d(JavaAudioDeviceModule.TAG, "Input sample rate overridden to: " + i);
             this.inputSampleRate = i;
             return this;
         }
 
         public Builder setOutputSampleRate(int i) {
-            Logging.d(JavaAudioDeviceModule.TAG, "Output sample rate overridden to: " + i);
+            Logging.m20926d(JavaAudioDeviceModule.TAG, "Output sample rate overridden to: " + i);
             this.outputSampleRate = i;
             return this;
         }
 
         public Builder setSampleRate(int i) {
-            Logging.d(JavaAudioDeviceModule.TAG, "Input/Output sample rate overridden to: " + i);
+            Logging.m20926d(JavaAudioDeviceModule.TAG, "Input/Output sample rate overridden to: " + i);
             this.inputSampleRate = i;
             this.outputSampleRate = i;
             return this;
@@ -325,7 +325,7 @@ public class JavaAudioDeviceModule implements AudioDeviceModule {
 
         public Builder setUseHardwareAcousticEchoCanceler(boolean z) {
             if (z && !JavaAudioDeviceModule.isBuiltInAcousticEchoCancelerSupported()) {
-                Logging.e(JavaAudioDeviceModule.TAG, "HW AEC not supported");
+                Logging.m20927e(JavaAudioDeviceModule.TAG, "HW AEC not supported");
                 z = false;
             }
             this.useHardwareAcousticEchoCanceler = z;
@@ -334,7 +334,7 @@ public class JavaAudioDeviceModule implements AudioDeviceModule {
 
         public Builder setUseHardwareNoiseSuppressor(boolean z) {
             if (z && !JavaAudioDeviceModule.isBuiltInNoiseSuppressorSupported()) {
-                Logging.e(JavaAudioDeviceModule.TAG, "HW NS not supported");
+                Logging.m20927e(JavaAudioDeviceModule.TAG, "HW NS not supported");
                 z = false;
             }
             this.useHardwareNoiseSuppressor = z;

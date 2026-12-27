@@ -1,9 +1,5 @@
 package org.telegram.messenger.time;
 
-import defpackage.ix5;
-import defpackage.sw8;
-import defpackage.zk7;
-import j$.util.concurrent.ConcurrentHashMap;
 import java.io.ObjectInputStream;
 import java.io.Serializable;
 import java.text.DateFormatSymbols;
@@ -17,6 +13,10 @@ import java.util.Locale;
 import java.util.TimeZone;
 import java.util.concurrent.ConcurrentMap;
 import org.telegram.tgnet.TLObject;
+import p000.ix5;
+import p000.sw8;
+import p000.zk7;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -364,64 +364,64 @@ public class FastDatePrinter implements DatePrinter, Serializable {
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.S0 /* 83 */:
+                    case zk7.f90624S0 /* 83 */:
                         i3 = 1;
                         timeZoneNameRule = selectNumberRule(14, length2);
                         selectNumberRule = timeZoneNameRule;
                         i2 = i3;
                         i = 0;
                         break;
-                    case zk7.W0 /* 87 */:
+                    case zk7.f90652W0 /* 87 */:
                         i3 = 1;
                         timeZoneNameRule = selectNumberRule(4, length2);
                         selectNumberRule = timeZoneNameRule;
                         i2 = i3;
                         i = 0;
                         break;
-                    case zk7.Z0 /* 90 */:
+                    case zk7.f90673Z0 /* 90 */:
                         i3 = 1;
                         timeZoneNameRule = length2 == 1 ? TimeZoneNumberRule.INSTANCE_NO_COLON : TimeZoneNumberRule.INSTANCE_COLON;
                         selectNumberRule = timeZoneNameRule;
                         i2 = i3;
                         i = 0;
                         break;
-                    case zk7.g1 /* 97 */:
+                    case zk7.f90718g1 /* 97 */:
                         textField = new TextField(9, amPmStrings);
                         selectNumberRule = textField;
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.j1 /* 100 */:
+                    case zk7.f90736j1 /* 100 */:
                         textField = selectNumberRule(5, length2);
                         selectNumberRule = textField;
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.n1 /* 104 */:
+                    case zk7.f90760n1 /* 104 */:
                         textField = new TwelveHourField(selectNumberRule(10, length2));
                         selectNumberRule = textField;
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.q1 /* 107 */:
+                    case zk7.f90779q1 /* 107 */:
                         textField = new TwentyFourHourField(selectNumberRule(11, length2));
                         selectNumberRule = textField;
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.s1 /* 109 */:
+                    case zk7.f90793s1 /* 109 */:
                         textField = selectNumberRule(12, length2);
                         selectNumberRule = textField;
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.y1 /* 115 */:
+                    case zk7.f90835y1 /* 115 */:
                         textField = selectNumberRule(13, length2);
                         selectNumberRule = textField;
                         i2 = 1;
                         i = 0;
                         break;
-                    case zk7.C1 /* 119 */:
+                    case zk7.f90513C1 /* 119 */:
                         textField = selectNumberRule(3, length2);
                         selectNumberRule = textField;
                         i2 = 1;
@@ -429,30 +429,30 @@ public class FastDatePrinter implements DatePrinter, Serializable {
                         break;
                     default:
                         switch (charAt) {
-                            case zk7.D0 /* 68 */:
+                            case zk7.f90519D0 /* 68 */:
                                 textField = selectNumberRule(6, length2);
                                 selectNumberRule = textField;
                                 i2 = 1;
                                 i = 0;
                                 break;
-                            case zk7.E0 /* 69 */:
+                            case zk7.f90526E0 /* 69 */:
                                 selectNumberRule = new TextField(7, length2 < 4 ? shortWeekdays : weekdays);
                                 i2 = 1;
                                 i = 0;
                                 break;
-                            case zk7.F0 /* 70 */:
+                            case zk7.f90533F0 /* 70 */:
                                 textField = selectNumberRule(8, length2);
                                 selectNumberRule = textField;
                                 i2 = 1;
                                 i = 0;
                                 break;
-                            case zk7.G0 /* 71 */:
+                            case zk7.f90540G0 /* 71 */:
                                 rule = new TextField(0, eras);
                                 i = 0;
                                 selectNumberRule = rule;
                                 i2 = 1;
                                 break;
-                            case zk7.H0 /* 72 */:
+                            case zk7.f90547H0 /* 72 */:
                                 textField = selectNumberRule(11, length2);
                                 selectNumberRule = textField;
                                 i2 = 1;
@@ -460,10 +460,10 @@ public class FastDatePrinter implements DatePrinter, Serializable {
                                 break;
                             default:
                                 switch (charAt) {
-                                    case zk7.K0 /* 75 */:
+                                    case zk7.f90568K0 /* 75 */:
                                         textField = selectNumberRule(10, length2);
                                         break;
-                                    case zk7.L0 /* 76 */:
+                                    case zk7.f90575L0 /* 76 */:
                                         if (length2 < 4) {
                                             if (length2 != 3) {
                                                 if (length2 != 2) {
@@ -481,7 +481,7 @@ public class FastDatePrinter implements DatePrinter, Serializable {
                                             textField = new TextField(2, months);
                                             break;
                                         }
-                                    case zk7.M0 /* 77 */:
+                                    case zk7.f90582M0 /* 77 */:
                                         if (length2 < 4) {
                                             if (length2 != 3) {
                                                 if (length2 != 2) {
@@ -500,7 +500,7 @@ public class FastDatePrinter implements DatePrinter, Serializable {
                                             break;
                                         }
                                     default:
-                                        ix5.k("Illegal pattern component: ".concat(parseToken));
+                                        ix5.m12226k("Illegal pattern component: ".concat(parseToken));
                                         return null;
                                 }
                                 selectNumberRule = textField;
@@ -778,7 +778,7 @@ public class FastDatePrinter implements DatePrinter, Serializable {
 
         public PaddedNumberField(int i, int i2) {
             if (i2 < 3) {
-                sw8.e();
+                sw8.m24981e();
                 throw null;
             }
             this.mField = i;

@@ -1,8 +1,8 @@
 package androidx.car.app.model;
 
-import defpackage.pn3;
-import defpackage.ws6;
-import j$.time.Duration;
+import p000.pn3;
+import p000.ws6;
+import p003j$.time.Duration;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -34,11 +34,11 @@ public final class DurationSpan extends CarSpan {
     }
 
     public String toString() {
-        return ws6.p(new StringBuilder("[seconds: "), this.mDurationSeconds, "]");
+        return ws6.m29758p(new StringBuilder("[seconds: "), this.mDurationSeconds, "]");
     }
 
     public static DurationSpan create(Duration duration) {
-        return pn3.a(duration);
+        return pn3.m21916a(duration);
     }
 
     public DurationSpan(long j) {

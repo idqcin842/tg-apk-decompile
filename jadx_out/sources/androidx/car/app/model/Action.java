@@ -1,9 +1,9 @@
 package androidx.car.app.model;
 
-import defpackage.ix5;
-import defpackage.lp7;
-import defpackage.o5;
-import j$.util.Objects;
+import p000.AbstractC1118o5;
+import p000.ix5;
+import p000.lp7;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -31,7 +31,7 @@ public final class Action {
 
     private Action(int i) {
         if (i == 1) {
-            ix5.k("Standard action constructor used with non standard type");
+            ix5.m12226k("Standard action constructor used with non standard type");
             throw null;
         }
         this.mTitle = null;
@@ -121,7 +121,7 @@ public final class Action {
         return "[type: " + typeToString(this.mType) + ", icon: " + this.mIcon + ", bkg: " + this.mBackgroundColor + ", isEnabled: " + this.mIsEnabled + "]";
     }
 
-    public Action(o5 o5Var) {
+    public Action(AbstractC1118o5 abstractC1118o5) {
         throw null;
     }
 

@@ -8,9 +8,9 @@ import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Trace;
-import defpackage.hn2;
-import defpackage.nve;
-import defpackage.ot6;
+import p000.hn2;
+import p000.nve;
+import p000.ot6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -39,12 +39,12 @@ public class InitializationProvider extends ContentProvider {
         if (context.getApplicationContext() == null) {
             return true;
         }
-        ot6 S = ot6.S(context);
-        Context context2 = (Context) S.d;
+        ot6 m21169S = ot6.m21169S(context);
+        Context context2 = (Context) m21169S.f55250d;
         try {
             try {
-                nve.a("Startup");
-                S.p(context2.getPackageManager().getProviderInfo(new ComponentName(context2.getPackageName(), InitializationProvider.class.getName()), 128).metaData);
+                nve.m17084a("Startup");
+                m21169S.m21211p(context2.getPackageManager().getProviderInfo(new ComponentName(context2.getPackageName(), InitializationProvider.class.getName()), 128).metaData);
                 return true;
             } catch (PackageManager.NameNotFoundException e) {
                 throw new hn2(e);

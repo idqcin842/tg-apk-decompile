@@ -4,8 +4,12 @@ package org.scilab.forge.jlatexmath;
 /* loaded from: classes.dex */
 public class GraphicsAtom extends Atom {
     private Atom base;
-    private int h;
-    private int w;
+
+    /* renamed from: h */
+    private int f49774h;
+
+    /* renamed from: w */
+    private int f49775w;
     private boolean first = true;
     private int interp = -1;
 

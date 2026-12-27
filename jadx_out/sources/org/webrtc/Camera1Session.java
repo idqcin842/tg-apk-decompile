@@ -4,15 +4,15 @@ import android.content.Context;
 import android.hardware.Camera;
 import android.os.Handler;
 import android.os.SystemClock;
-import defpackage.pw;
-import defpackage.ug9;
-import defpackage.wdb;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 import org.webrtc.CameraEnumerationAndroid;
 import org.webrtc.CameraSession;
+import p000.AbstractC1442pw;
+import p000.ug9;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -36,9 +36,9 @@ class Camera1Session implements CameraSession {
     private static final Histogram camera1ResolutionHistogram = Histogram.createEnumeration("WebRTC.Android.Camera1.Resolution", CameraEnumerationAndroid.COMMON_RESOLUTIONS.size());
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.Camera1Session$2, reason: invalid class name */
-    class AnonymousClass2 implements Camera.PreviewCallback {
-        public AnonymousClass2() {
+    /* renamed from: org.webrtc.Camera1Session$2 */
+    class C13442 implements Camera.PreviewCallback {
+        public C13442() {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -50,18 +50,18 @@ class Camera1Session implements CameraSession {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ void lambda$onPreviewFrame$1(byte[] bArr) {
-            Camera1Session.this.cameraThreadHandler.post(new b(this, bArr, (byte) 1));
+            Camera1Session.this.cameraThreadHandler.post(new RunnableC1391b(this, bArr, (byte) 1));
         }
 
         @Override // android.hardware.Camera.PreviewCallback
         public void onPreviewFrame(byte[] bArr, Camera camera) {
             Camera1Session.this.checkIsOnCameraThread();
             if (camera != Camera1Session.this.camera) {
-                Logging.e(Camera1Session.TAG, "Callback from a different camera. This should never happen.");
+                Logging.m20927e(Camera1Session.TAG, "Callback from a different camera. This should never happen.");
                 return;
             }
             if (Camera1Session.this.state != SessionState.RUNNING) {
-                Logging.d(Camera1Session.TAG, "Bytebuffer frame captured but camera is no longer running.");
+                Logging.m20926d(Camera1Session.TAG, "Bytebuffer frame captured but camera is no longer running.");
                 return;
             }
             long nanos = TimeUnit.MILLISECONDS.toNanos(SystemClock.elapsedRealtime());
@@ -69,7 +69,7 @@ class Camera1Session implements CameraSession {
                 Camera1Session.camera1StartTimeMsHistogram.addSample((int) ((System.nanoTime() - Camera1Session.this.constructionTimeNs) / 1000000));
                 Camera1Session.this.firstFrameReported = true;
             }
-            VideoFrame videoFrame = new VideoFrame(new NV21Buffer(bArr, Camera1Session.this.captureFormat.width, Camera1Session.this.captureFormat.height, new b(this, bArr, (byte) 0)), Camera1Session.this.getFrameOrientation(), nanos);
+            VideoFrame videoFrame = new VideoFrame(new NV21Buffer(bArr, Camera1Session.this.captureFormat.width, Camera1Session.this.captureFormat.height, new RunnableC1391b(this, bArr, (byte) 0)), Camera1Session.this.getFrameOrientation(), nanos);
             Camera1Session.this.events.onFrameCaptured(Camera1Session.this, videoFrame);
             videoFrame.release();
         }
@@ -82,7 +82,7 @@ class Camera1Session implements CameraSession {
     }
 
     private Camera1Session(CameraSession.Events events, boolean z, Context context, SurfaceTextureHelper surfaceTextureHelper, int i, Camera camera, Camera.CameraInfo cameraInfo, CameraEnumerationAndroid.CaptureFormat captureFormat, long j) {
-        Logging.d(TAG, "Create new camera1 session on camera " + i);
+        Logging.m20926d(TAG, "Create new camera1 session on camera " + i);
         this.cameraThreadHandler = new Handler();
         this.events = events;
         this.captureToTexture = z;
@@ -102,12 +102,12 @@ class Camera1Session implements CameraSession {
         if (Thread.currentThread() == this.cameraThreadHandler.getLooper().getThread()) {
             return;
         }
-        wdb.b("Wrong thread");
+        wdb.m29485b("Wrong thread");
     }
 
     public static void create(CameraSession.CreateSessionCallback createSessionCallback, CameraSession.Events events, boolean z, Context context, SurfaceTextureHelper surfaceTextureHelper, String str, int i, int i2, int i3) {
         long nanoTime = System.nanoTime();
-        Logging.d(TAG, "Open camera " + str);
+        Logging.m20926d(TAG, "Open camera " + str);
         events.onCameraOpening();
         try {
             int cameraIndex = Camera1Enumerator.getCameraIndex(str);
@@ -156,7 +156,7 @@ class Camera1Session implements CameraSession {
 
     private static CameraEnumerationAndroid.CaptureFormat findClosestCaptureFormat(Camera.Parameters parameters, int i, int i2, int i3) {
         List<CameraEnumerationAndroid.CaptureFormat.FramerateRange> convertFramerates = Camera1Enumerator.convertFramerates(parameters.getSupportedPreviewFpsRange());
-        Logging.d(TAG, "Available fps ranges: " + convertFramerates);
+        Logging.m20926d(TAG, "Available fps ranges: " + convertFramerates);
         CameraEnumerationAndroid.CaptureFormat.FramerateRange closestSupportedFramerateRange = CameraEnumerationAndroid.getClosestSupportedFramerateRange(convertFramerates, i3);
         Size closestSupportedSize = CameraEnumerationAndroid.getClosestSupportedSize(Camera1Enumerator.convertSizes(parameters.getSupportedPreviewSizes()), i, i2);
         CameraEnumerationAndroid.reportCameraResolution(camera1ResolutionHistogram, closestSupportedSize);
@@ -169,53 +169,53 @@ class Camera1Session implements CameraSession {
 
     /* JADX INFO: Access modifiers changed from: private */
     public int getFrameOrientation() {
-        int c = pw.c(this.applicationContext);
+        int m22200c = AbstractC1442pw.m22200c(this.applicationContext);
         Camera.CameraInfo cameraInfo = this.info;
         if (cameraInfo.facing == 0) {
-            c = 360 - c;
+            m22200c = 360 - m22200c;
         }
-        return (cameraInfo.orientation + c) % 360;
+        return (cameraInfo.orientation + m22200c) % 360;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$listenForTextureFrames$0(VideoFrame videoFrame) {
         checkIsOnCameraThread();
         if (this.state != SessionState.RUNNING) {
-            Logging.d(TAG, "Texture frame captured but camera is no longer running.");
+            Logging.m20926d(TAG, "Texture frame captured but camera is no longer running.");
             return;
         }
         if (!this.firstFrameReported) {
             camera1StartTimeMsHistogram.addSample((int) ((System.nanoTime() - this.constructionTimeNs) / 1000000));
             this.firstFrameReported = true;
         }
-        VideoFrame videoFrame2 = new VideoFrame(pw.b((TextureBufferImpl) videoFrame.getBuffer(), this.info.facing == 1, 0), getFrameOrientation(), videoFrame.getTimestampNs());
+        VideoFrame videoFrame2 = new VideoFrame(AbstractC1442pw.m22199b((TextureBufferImpl) videoFrame.getBuffer(), this.info.facing == 1, 0), getFrameOrientation(), videoFrame.getTimestampNs());
         this.events.onFrameCaptured(this, videoFrame2);
         videoFrame2.release();
     }
 
     private void listenForBytebufferFrames() {
-        this.camera.setPreviewCallbackWithBuffer(new AnonymousClass2());
+        this.camera.setPreviewCallbackWithBuffer(new C13442());
     }
 
     private void listenForTextureFrames() {
-        this.surfaceTextureHelper.startListening(new a(this, (byte) 0));
+        this.surfaceTextureHelper.startListening(new C1388a(this, (byte) 0));
     }
 
     private void startCapturing() {
-        Logging.d(TAG, "Start capturing");
+        Logging.m20926d(TAG, "Start capturing");
         checkIsOnCameraThread();
         this.state = SessionState.RUNNING;
         this.camera.setErrorCallback(new Camera.ErrorCallback() { // from class: org.webrtc.Camera1Session.1
             @Override // android.hardware.Camera.ErrorCallback
             public void onError(int i, Camera camera) {
-                String j = i == 100 ? "Camera server died!" : ug9.j(i, "Camera error: ");
-                Logging.e(Camera1Session.TAG, j);
+                String m26550j = i == 100 ? "Camera server died!" : ug9.m26550j(i, "Camera error: ");
+                Logging.m20927e(Camera1Session.TAG, m26550j);
                 Camera1Session.this.stopInternal();
                 Camera1Session camera1Session = Camera1Session.this;
                 if (i == 2) {
                     camera1Session.events.onCameraDisconnected(Camera1Session.this);
                 } else {
-                    camera1Session.events.onCameraError(Camera1Session.this, j);
+                    camera1Session.events.onCameraError(Camera1Session.this, m26550j);
                 }
             }
         });
@@ -234,12 +234,12 @@ class Camera1Session implements CameraSession {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void stopInternal() {
-        Logging.d(TAG, "Stop internal");
+        Logging.m20926d(TAG, "Stop internal");
         checkIsOnCameraThread();
         SessionState sessionState = this.state;
         SessionState sessionState2 = SessionState.STOPPED;
         if (sessionState == sessionState2) {
-            Logging.d(TAG, "Camera is already stopped");
+            Logging.m20926d(TAG, "Camera is already stopped");
             return;
         }
         this.state = sessionState2;
@@ -247,7 +247,7 @@ class Camera1Session implements CameraSession {
         this.camera.stopPreview();
         this.camera.release();
         this.events.onCameraClosed(this);
-        Logging.d(TAG, "Stop done");
+        Logging.m20926d(TAG, "Stop done");
     }
 
     private static void updateCameraParameters(Camera camera, Camera.Parameters parameters, CameraEnumerationAndroid.CaptureFormat captureFormat, Size size, boolean z) {
@@ -270,7 +270,7 @@ class Camera1Session implements CameraSession {
 
     @Override // org.webrtc.CameraSession
     public void stop() {
-        Logging.d(TAG, "Stop camera1 session on camera " + this.cameraId);
+        Logging.m20926d(TAG, "Stop camera1 session on camera " + this.cameraId);
         checkIsOnCameraThread();
         if (this.state != SessionState.STOPPED) {
             long nanoTime = System.nanoTime();

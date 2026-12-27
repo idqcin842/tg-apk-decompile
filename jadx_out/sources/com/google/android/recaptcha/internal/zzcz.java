@@ -4,11 +4,11 @@ import android.content.Context;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.Build;
-import defpackage.co5;
-import defpackage.kw4;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
+import p000.co5;
+import p000.kw4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -16,7 +16,7 @@ public final class zzcz implements zzda {
     private final kw4 zza;
 
     public zzcz() {
-        this.zza = kw4.b;
+        this.zza = kw4.f37895b;
     }
 
     @Override // com.google.android.recaptcha.internal.zzda
@@ -49,7 +49,7 @@ public final class zzcz implements zzda {
             }
             Iterator<T> it = installedPackages.iterator();
             while (it.hasNext()) {
-                if (co5.a(((PackageInfo) it.next()).packageName, "com.android.vending")) {
+                if (co5.m4355a(((PackageInfo) it.next()).packageName, "com.android.vending")) {
                     return true;
                 }
             }
@@ -61,8 +61,8 @@ public final class zzcz implements zzda {
 
     @Override // com.google.android.recaptcha.internal.zzda
     public final int zzd(Context context) {
-        int b = this.zza.b(context);
-        return (b == 1 || b == 3 || b == 9) ? 4 : 3;
+        int mo13590b = this.zza.mo13590b(context);
+        return (mo13590b == 1 || mo13590b == 3 || mo13590b == 9) ? 4 : 3;
     }
 
     public zzcz(kw4 kw4Var) {

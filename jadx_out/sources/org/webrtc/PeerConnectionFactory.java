@@ -2,18 +2,6 @@ package org.webrtc;
 
 import android.content.Context;
 import android.os.Process;
-import defpackage.b64;
-import defpackage.bu;
-import defpackage.ct7;
-import defpackage.g28;
-import defpackage.h28;
-import defpackage.im4;
-import defpackage.ix5;
-import defpackage.pt6;
-import defpackage.ri0;
-import defpackage.rt6;
-import defpackage.rwc;
-import defpackage.wdb;
 import java.util.List;
 import org.webrtc.Environment;
 import org.webrtc.Logging;
@@ -25,6 +13,18 @@ import org.webrtc.PeerConnectionFactory;
 import org.webrtc.VideoSource;
 import org.webrtc.audio.AudioDeviceModule;
 import org.webrtc.audio.JavaAudioDeviceModule;
+import p000.C0107bu;
+import p000.b64;
+import p000.ct7;
+import p000.g28;
+import p000.h28;
+import p000.im4;
+import p000.ix5;
+import p000.pt6;
+import p000.ri0;
+import p000.rt6;
+import p000.rwc;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -136,7 +136,7 @@ public class PeerConnectionFactory {
         if (j != 0) {
             this.lifecycleLock = new NativeLifecycleLock(TAG, j);
         } else {
-            im4.l("Failed to initialize PeerConnectionFactory!");
+            im4.m11831l("Failed to initialize PeerConnectionFactory!");
             throw null;
         }
     }
@@ -148,7 +148,7 @@ public class PeerConnectionFactory {
     /* JADX INFO: Access modifiers changed from: private */
     public static void checkInitializeHasBeenCalled() {
         if (!NativeLibrary.isLoaded() || ContextUtils.getApplicationContext() == null) {
-            wdb.b("PeerConnectionFactory.initialize was not called before creating a PeerConnectionFactory.");
+            wdb.m29485b("PeerConnectionFactory.initialize was not called before creating a PeerConnectionFactory.");
         }
     }
 
@@ -165,7 +165,7 @@ public class PeerConnectionFactory {
             Logging.injectLoggable(loggable, initializationOptions.loggableSeverity);
             PeerConnectionFactoryJni.get().injectLoggable(new JNILogging(initializationOptions.loggable), initializationOptions.loggableSeverity.ordinal());
         } else {
-            Logging.d(TAG, "PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.");
+            Logging.m20926d(TAG, "PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.");
             Logging.deleteInjectedLoggable();
             PeerConnectionFactoryJni.get().deleteLoggable();
         }
@@ -262,19 +262,19 @@ public class PeerConnectionFactory {
     private void onNetworkThreadReady() {
         this.networkThread = ThreadInfo.getCurrent();
         staticNetworkThread = this.networkThread;
-        Logging.d(TAG, "onNetworkThreadReady");
+        Logging.m20926d(TAG, "onNetworkThreadReady");
     }
 
     private void onSignalingThreadReady() {
         this.signalingThread = ThreadInfo.getCurrent();
         staticSignalingThread = this.signalingThread;
-        Logging.d(TAG, "onSignalingThreadReady");
+        Logging.m20926d(TAG, "onSignalingThreadReady");
     }
 
     private void onWorkerThreadReady() {
         this.workerThread = ThreadInfo.getCurrent();
         staticWorkerThread = this.workerThread;
-        Logging.d(TAG, "onWorkerThreadReady");
+        Logging.m20926d(TAG, "onWorkerThreadReady");
     }
 
     private static void printStackTrace(ThreadInfo threadInfo, boolean z) {
@@ -282,14 +282,14 @@ public class PeerConnectionFactory {
             String name = threadInfo.thread.getName();
             StackTraceElement[] stackTrace = threadInfo.thread.getStackTrace();
             if (stackTrace.length > 0) {
-                Logging.w(TAG, name + " stacktrace:");
+                Logging.m20930w(TAG, name + " stacktrace:");
                 for (StackTraceElement stackTraceElement : stackTrace) {
-                    Logging.w(TAG, stackTraceElement.toString());
+                    Logging.m20930w(TAG, stackTraceElement.toString());
                 }
             }
             if (z) {
-                Logging.w(TAG, "*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***");
-                Logging.w(TAG, "pid: " + Process.myPid() + ", tid: " + threadInfo.tid + ", name: " + name + "  >>> WebRTC <<<");
+                Logging.m20930w(TAG, "*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***");
+                Logging.m20930w(TAG, "pid: " + Process.myPid() + ", tid: " + threadInfo.tid + ", name: " + name + "  >>> WebRTC <<<");
                 PeerConnectionFactoryJni.get().printStackTrace(threadInfo.tid);
             }
         }
@@ -335,7 +335,7 @@ public class PeerConnectionFactory {
     }
 
     public PeerConnection createPeerConnectionInternal(PeerConnection.RTCConfiguration rTCConfiguration, MediaConstraints mediaConstraints, PeerConnection.Observer observer, SSLCertificateVerifier sSLCertificateVerifier) {
-        return (PeerConnection) this.lifecycleLock.call((NativeLifecycleLock.NativePointerCallable) new bu((Object) observer, (Object) rTCConfiguration, (Object) mediaConstraints, (Object) sSLCertificateVerifier, (byte) 18));
+        return (PeerConnection) this.lifecycleLock.call((NativeLifecycleLock.NativePointerCallable) new C0107bu((Object) observer, (Object) rTCConfiguration, (Object) mediaConstraints, (Object) sSLCertificateVerifier, (byte) 18));
     }
 
     public VideoSource createVideoSource(final boolean z, final boolean z2) {
@@ -577,7 +577,7 @@ public class PeerConnectionFactory {
                 this.audioDecoderFactoryFactory = audioDecoderFactoryFactory;
                 return this;
             }
-            ix5.k("PeerConnectionFactory.Builder does not accept a null AudioDecoderFactoryFactory.");
+            ix5.m12226k("PeerConnectionFactory.Builder does not accept a null AudioDecoderFactoryFactory.");
             return null;
         }
 
@@ -591,7 +591,7 @@ public class PeerConnectionFactory {
                 this.audioEncoderFactoryFactory = audioEncoderFactoryFactory;
                 return this;
             }
-            ix5.k("PeerConnectionFactory.Builder does not accept a null AudioEncoderFactoryFactory.");
+            ix5.m12226k("PeerConnectionFactory.Builder does not accept a null AudioEncoderFactoryFactory.");
             return null;
         }
 
@@ -605,7 +605,7 @@ public class PeerConnectionFactory {
                 this.audioProcessingFactory = audioProcessingFactory;
                 return this;
             }
-            rwc.c("PeerConnectionFactory builder does not accept a null AudioProcessingFactory.");
+            rwc.m23952c("PeerConnectionFactory builder does not accept a null AudioProcessingFactory.");
             return null;
         }
 

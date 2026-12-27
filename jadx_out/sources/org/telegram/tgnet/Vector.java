@@ -1,14 +1,14 @@
 package org.telegram.tgnet;
 
-import defpackage.j9c;
-import defpackage.k9c;
-import defpackage.v8c;
-import defpackage.w8c;
-import defpackage.xk7;
-import defpackage.xub;
-import j$.util.Objects;
 import java.util.ArrayList;
 import org.telegram.tgnet.TLObject;
+import p000.j9c;
+import p000.k9c;
+import p000.v8c;
+import p000.w8c;
+import p000.xk7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -237,7 +237,7 @@ public class Vector<T extends TLObject> extends TLObject {
         outputSerializedData.writeInt32(constructor);
         outputSerializedData.writeInt32(arrayList.size());
         for (int i = 0; i < arrayList.size(); i++) {
-            v8cVar.a(arrayList.get(i));
+            v8cVar.mo82a(arrayList.get(i));
         }
     }
 
@@ -254,7 +254,7 @@ public class Vector<T extends TLObject> extends TLObject {
         }
         xk7 xk7Var = (ArrayList<T>) new ArrayList(readInt322);
         for (int i = 0; i < readInt322; i++) {
-            xk7Var.add(w8cVar.a(Boolean.valueOf(z)));
+            xk7Var.add(w8cVar.mo4206a(Boolean.valueOf(z)));
         }
         return xk7Var;
     }

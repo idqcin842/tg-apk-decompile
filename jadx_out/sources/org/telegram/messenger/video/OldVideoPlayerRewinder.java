@@ -1,8 +1,9 @@
 package org.telegram.messenger.video;
 
-import defpackage.kb8;
-import defpackage.nl;
-import defpackage.obc;
+import p000.AbstractC1097nl;
+import p000.af7;
+import p000.kb8;
+import p000.obc;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -69,7 +70,7 @@ public class OldVideoPlayerRewinder {
             }
             OldVideoPlayerRewinder oldVideoPlayerRewinder10 = OldVideoPlayerRewinder.this;
             if (oldVideoPlayerRewinder10.rewindCount > 0) {
-                nl.f3(oldVideoPlayerRewinder10.backSeek, 16L);
+                AbstractC1097nl.m16744f3(oldVideoPlayerRewinder10.backSeek, 16L);
             }
         }
     };
@@ -82,7 +83,7 @@ public class OldVideoPlayerRewinder {
         if (obcVar == null) {
             return 0L;
         }
-        return obcVar.S();
+        return obcVar.m17394S();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -94,7 +95,7 @@ public class OldVideoPlayerRewinder {
         if (obcVar == null) {
             return 0L;
         }
-        return obcVar.U();
+        return obcVar.m17396U();
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:39:0x0046, code lost:
@@ -106,100 +107,81 @@ public class OldVideoPlayerRewinder {
     /* JADX WARN: Removed duplicated region for block: B:33:? A[RETURN, SYNTHETIC] */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
     private void incrementRewindCount() {
-        /*
-            r4 = this;
-            obc r0 = r4.videoPlayer
-            if (r0 != 0) goto L8
-            kb8 r0 = r4.webView
-            if (r0 == 0) goto L86
-        L8:
-            int r0 = r4.rewindCount
-            r1 = 1
-            int r0 = r0 + r1
-            r4.rewindCount = r0
-            r2 = 0
-            if (r0 != r1) goto L20
-            boolean r0 = r4.rewindForward
-            if (r0 == 0) goto L1e
-            boolean r0 = r4.isPlaying()
-            if (r0 == 0) goto L1e
-            r4.rewindByBackSeek = r2
-            goto L20
-        L1e:
-            r4.rewindByBackSeek = r1
-        L20:
-            boolean r0 = r4.rewindForward
-            r3 = 2
-            if (r0 == 0) goto L42
-            boolean r0 = r4.rewindByBackSeek
-            if (r0 != 0) goto L42
-            int r0 = r4.rewindCount
-            if (r0 != r1) goto L34
-            r0 = 1082130432(0x40800000, float:4.0)
-            r4.setPlaybackSpeed(r0)
-        L32:
-            r2 = r1
-            goto L48
-        L34:
-            if (r0 != r3) goto L3c
-            r0 = 1088421888(0x40e00000, float:7.0)
-            r4.setPlaybackSpeed(r0)
-            goto L32
-        L3c:
-            r0 = 1095761920(0x41500000, float:13.0)
-            r4.setPlaybackSpeed(r0)
-            goto L48
-        L42:
-            int r0 = r4.rewindCount
-            if (r0 == r1) goto L32
-            if (r0 == r3) goto L32
-        L48:
-            int r0 = r4.rewindCount
-            if (r0 != r1) goto L65
-            long r0 = r4.getCurrentPosition()
-            r4.rewindBackSeekPlayerPosition = r0
-            long r0 = java.lang.System.currentTimeMillis()
-            r4.rewindLastTime = r0
-            r4.rewindLastUpdatePlayerTime = r0
-            long r0 = r4.getCurrentPosition()
-            r4.startRewindFrom = r0
-            boolean r0 = r4.rewindForward
-            r4.onRewindStart(r0)
-        L65:
-            java.lang.Runnable r0 = r4.backSeek
-            defpackage.nl.r(r0)
-            java.lang.Runnable r0 = r4.backSeek
-            defpackage.nl.e3(r0)
-            if (r2 == 0) goto L86
-            java.lang.Runnable r0 = r4.updateRewindRunnable
-            if (r0 == 0) goto L78
-            defpackage.nl.r(r0)
-        L78:
-            af7 r0 = new af7
-            r1 = 17
-            r0.<init>(r4, r1)
-            r4.updateRewindRunnable = r0
-            r1 = 2000(0x7d0, double:9.88E-321)
-            defpackage.nl.f3(r0, r1)
-        L86:
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.telegram.messenger.video.OldVideoPlayerRewinder.incrementRewindCount():void");
+        if (this.videoPlayer == null && this.webView == null) {
+            return;
+        }
+        int i = this.rewindCount + 1;
+        this.rewindCount = i;
+        boolean z = false;
+        if (i == 1) {
+            if (this.rewindForward && isPlaying()) {
+                this.rewindByBackSeek = false;
+            } else {
+                this.rewindByBackSeek = true;
+            }
+        }
+        if (!this.rewindForward || this.rewindByBackSeek) {
+            int i2 = this.rewindCount;
+            if (i2 != 1) {
+            }
+            z = true;
+            if (this.rewindCount == 1) {
+                this.rewindBackSeekPlayerPosition = getCurrentPosition();
+                long currentTimeMillis = System.currentTimeMillis();
+                this.rewindLastTime = currentTimeMillis;
+                this.rewindLastUpdatePlayerTime = currentTimeMillis;
+                this.startRewindFrom = getCurrentPosition();
+                onRewindStart(this.rewindForward);
+            }
+            AbstractC1097nl.m16800r(this.backSeek);
+            AbstractC1097nl.m16739e3(this.backSeek);
+            if (z) {
+                Runnable runnable = this.updateRewindRunnable;
+                if (runnable != null) {
+                    AbstractC1097nl.m16800r(runnable);
+                }
+                af7 af7Var = new af7(this, (byte) 17);
+                this.updateRewindRunnable = af7Var;
+                AbstractC1097nl.m16744f3(af7Var, 2000L);
+                return;
+            }
+            return;
+        }
+        int i3 = this.rewindCount;
+        if (i3 == 1) {
+            setPlaybackSpeed(4.0f);
+        } else if (i3 == 2) {
+            setPlaybackSpeed(7.0f);
+        } else {
+            setPlaybackSpeed(13.0f);
+            if (this.rewindCount == 1) {
+            }
+            AbstractC1097nl.m16800r(this.backSeek);
+            AbstractC1097nl.m16739e3(this.backSeek);
+            if (z) {
+            }
+        }
+        z = true;
+        if (this.rewindCount == 1) {
+        }
+        AbstractC1097nl.m16800r(this.backSeek);
+        AbstractC1097nl.m16739e3(this.backSeek);
+        if (z) {
+        }
     }
 
     private boolean isPlaying() {
         kb8 kb8Var = this.webView;
         if (kb8Var != null) {
-            return kb8Var.H;
+            return kb8Var.f36436H;
         }
         obc obcVar = this.videoPlayer;
         if (obcVar == null) {
             return false;
         }
-        return obcVar.c0();
+        return obcVar.m17401c0();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -212,14 +194,14 @@ public class OldVideoPlayerRewinder {
     public void seekTo(long j) {
         kb8 kb8Var = this.webView;
         if (kb8Var != null) {
-            kb8Var.i(j);
+            kb8Var.m13866i(j);
             return;
         }
         obc obcVar = this.videoPlayer;
         if (obcVar == null) {
             return;
         }
-        obcVar.o0(j);
+        obcVar.mo17411o0(j);
     }
 
     private void setPlaybackSpeed(float f) {
@@ -232,7 +214,7 @@ public class OldVideoPlayerRewinder {
         if (obcVar == null) {
             return;
         }
-        obcVar.u0(f);
+        obcVar.mo17417u0(f);
     }
 
     public void cancelRewind() {
@@ -247,10 +229,10 @@ public class OldVideoPlayerRewinder {
                 setPlaybackSpeed(this.playSpeed);
             }
         }
-        nl.r(this.backSeek);
+        AbstractC1097nl.m16800r(this.backSeek);
         Runnable runnable = this.updateRewindRunnable;
         if (runnable != null) {
-            nl.r(runnable);
+            AbstractC1097nl.m16800r(runnable);
             this.updateRewindRunnable = null;
         }
         onRewindCanceled();

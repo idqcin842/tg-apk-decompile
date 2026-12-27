@@ -1,10 +1,10 @@
 package org.webrtc;
 
 import android.opengl.GLES20;
-import defpackage.ix5;
-import defpackage.pw;
-import defpackage.ug9;
-import defpackage.wdb;
+import p000.AbstractC1442pw;
+import p000.ix5;
+import p000.ug9;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -25,7 +25,7 @@ public class GlTextureFrameBuffer {
                 this.height = 0;
                 return;
             default:
-                ix5.k(ug9.j(i, "Invalid pixel format: "));
+                ix5.m12226k(ug9.m26550j(i, "Invalid pixel format: "));
                 throw null;
         }
     }
@@ -57,7 +57,7 @@ public class GlTextureFrameBuffer {
 
     public void setSize(int i, int i2) {
         if (i <= 0 || i2 <= 0) {
-            ix5.k(pw.j(i, i2, "Invalid size: ", "x"));
+            ix5.m12226k(AbstractC1442pw.m22207j(i, i2, "Invalid size: ", "x"));
             return;
         }
         if (i == this.width && i2 == this.height) {
@@ -85,7 +85,7 @@ public class GlTextureFrameBuffer {
         if (glCheckFramebufferStatus == 36053) {
             GLES20.glBindFramebuffer(36160, 0);
         } else {
-            wdb.b(ug9.j(glCheckFramebufferStatus, "Framebuffer not complete, status: "));
+            wdb.m29485b(ug9.m26550j(glCheckFramebufferStatus, "Framebuffer not complete, status: "));
         }
     }
 }

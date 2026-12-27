@@ -1,10 +1,10 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.cj2;
-import defpackage.ft;
-import defpackage.hh1;
-import defpackage.p0d;
 import java.util.Collection;
+import p000.AbstractC0331ft;
+import p000.cj2;
+import p000.hh1;
+import p000.p0d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -16,10 +16,10 @@ public final class zzjl implements zzjt {
 
     @Override // com.google.android.recaptcha.internal.zzjt
     public final void zza(int i, zziz zzizVar, zzzt... zzztVarArr) {
-        String f;
+        String m4168f;
         String str;
         if (zzztVarArr.length != 1) {
-            p0d.d(4, 3, null);
+            p0d.m21366d(4, 3, null);
             return;
         }
         int i2 = 0;
@@ -28,7 +28,7 @@ public final class zzjl implements zzjt {
             zza2 = null;
         }
         if (zza2 == null) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return;
         }
         if (zza2 instanceof int[]) {
@@ -47,10 +47,10 @@ public final class zzjl implements zzjt {
                 i2++;
             }
             sb.append((CharSequence) "]");
-            f = sb.toString();
+            m4168f = sb.toString();
         } else {
             if (zza2 instanceof byte[]) {
-                str = new String((byte[]) zza2, hh1.a);
+                str = new String((byte[]) zza2, hh1.f27028a);
             } else if (zza2 instanceof long[]) {
                 long[] jArr = (long[]) zza2;
                 StringBuilder sb2 = new StringBuilder();
@@ -67,7 +67,7 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb2.append((CharSequence) "]");
-                f = sb2.toString();
+                m4168f = sb2.toString();
             } else if (zza2 instanceof short[]) {
                 short[] sArr = (short[]) zza2;
                 StringBuilder sb3 = new StringBuilder();
@@ -84,7 +84,7 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb3.append((CharSequence) "]");
-                f = sb3.toString();
+                m4168f = sb3.toString();
             } else if (zza2 instanceof float[]) {
                 float[] fArr = (float[]) zza2;
                 StringBuilder sb4 = new StringBuilder();
@@ -92,16 +92,16 @@ public final class zzjl implements zzjt {
                 int length4 = fArr.length;
                 int i7 = 0;
                 while (i2 < length4) {
-                    float f2 = fArr[i2];
+                    float f = fArr[i2];
                     i7++;
                     if (i7 > 1) {
                         sb4.append((CharSequence) ",");
                     }
-                    sb4.append((CharSequence) String.valueOf(f2));
+                    sb4.append((CharSequence) String.valueOf(f));
                     i2++;
                 }
                 sb4.append((CharSequence) "]");
-                f = sb4.toString();
+                m4168f = sb4.toString();
             } else if (zza2 instanceof double[]) {
                 double[] dArr = (double[]) zza2;
                 StringBuilder sb5 = new StringBuilder();
@@ -118,20 +118,20 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb5.append((CharSequence) "]");
-                f = sb5.toString();
+                m4168f = sb5.toString();
             } else if (zza2 instanceof char[]) {
                 str = new String((char[]) zza2);
             } else if (zza2 instanceof Object[]) {
-                f = ft.f((Object[]) zza2);
+                m4168f = AbstractC0331ft.m7963f((Object[]) zza2);
             } else {
                 if (!(zza2 instanceof Collection)) {
-                    p0d.d(4, 5, null);
+                    p0d.m21366d(4, 5, null);
                     return;
                 }
-                f = cj2.f((Iterable) zza2, ",", "[", "]", null, 56);
+                m4168f = cj2.m4168f((Iterable) zza2, ",", "[", "]", null, 56);
             }
-            f = str;
+            m4168f = str;
         }
-        zzizVar.zzc().zze(i, f);
+        zzizVar.zzc().zze(i, m4168f);
     }
 }

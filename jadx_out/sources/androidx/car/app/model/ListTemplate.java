@@ -1,18 +1,18 @@
 package androidx.car.app.model;
 
 import androidx.car.app.messaging.model.ConversationItem;
-import defpackage.aq5;
-import defpackage.bq5;
-import defpackage.erd;
-import defpackage.nu2;
-import defpackage.sgb;
-import defpackage.w36;
-import defpackage.wdb;
-import defpackage.x36;
-import j$.util.Objects;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import p000.aq5;
+import p000.bq5;
+import p000.erd;
+import p000.nu2;
+import p000.sgb;
+import p000.w36;
+import p000.wdb;
+import p000.x36;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -28,22 +28,22 @@ public final class ListTemplate implements sgb {
     private final CarText mTitle;
 
     public ListTemplate(w36 w36Var) {
-        this.mIsLoading = w36Var.a;
-        this.mTitle = w36Var.d;
-        this.mHeaderAction = w36Var.e;
-        this.mSingleList = w36Var.b;
-        this.mSectionedLists = erd.a(w36Var.c);
-        this.mActionStrip = w36Var.f;
-        this.mActions = erd.a(w36Var.g);
+        this.mIsLoading = w36Var.f79282a;
+        this.mTitle = w36Var.f79285d;
+        this.mHeaderAction = w36Var.f79286e;
+        this.mSingleList = w36Var.f79283b;
+        this.mSectionedLists = erd.m6886a(w36Var.f79284c);
+        this.mActionStrip = w36Var.f79287f;
+        this.mActions = erd.m6886a(w36Var.f79288g);
     }
 
     public static List<SectionedItemList> getTruncatedCopy(List<SectionedItemList> list) {
         x36 x36Var = new x36();
-        x36Var.a = 100;
+        x36Var.f82432a = 100;
         ArrayList arrayList = new ArrayList();
         for (SectionedItemList sectionedItemList : list) {
             arrayList.add(SectionedItemList.create(truncate(sectionedItemList.getItemList(), x36Var), sectionedItemList.getHeader().toCharSequence()));
-            if (x36Var.a <= 0) {
+            if (x36Var.f82432a <= 0) {
                 break;
             }
         }
@@ -52,39 +52,39 @@ public final class ListTemplate implements sgb {
 
     public static ItemList truncate(ItemList itemList, x36 x36Var) {
         bq5 bq5Var = new bq5(itemList);
-        ArrayList arrayList = bq5Var.a;
+        ArrayList arrayList = bq5Var.f6425a;
         arrayList.clear();
         for (aq5 aq5Var : itemList.getItems()) {
             if (!(aq5Var instanceof ConversationItem)) {
-                if (x36Var.a < 1) {
+                if (x36Var.f82432a < 1) {
                     break;
                 }
                 Objects.requireNonNull(aq5Var);
                 arrayList.add(aq5Var);
-                x36Var.a--;
+                x36Var.f82432a--;
             } else {
                 ConversationItem conversationItem = (ConversationItem) aq5Var;
-                if (x36Var.a < 2) {
+                if (x36Var.f82432a < 2) {
                     break;
                 }
                 nu2 nu2Var = new nu2(conversationItem);
-                int i = x36Var.a - 1;
-                x36Var.a = i;
+                int i = x36Var.f82432a - 1;
+                x36Var.f82432a = i;
                 int min = Math.min(i, 10);
                 int size = conversationItem.getMessages().size();
                 int min2 = Math.min(size, min);
-                nu2Var.f = conversationItem.getMessages().subList(size - min2, size);
+                nu2Var.f46963f = conversationItem.getMessages().subList(size - min2, size);
                 arrayList.add(new ConversationItem(nu2Var));
-                x36Var.a -= min2;
+                x36Var.f82432a -= min2;
             }
         }
-        if (bq5Var.c != null) {
+        if (bq5Var.f6427c != null) {
             int size2 = arrayList.size();
             if (size2 == 0) {
-                wdb.b("A selectable list cannot be empty");
+                wdb.m29485b("A selectable list cannot be empty");
                 return null;
             }
-            int i2 = bq5Var.b;
+            int i2 = bq5Var.f6426b;
             if (i2 >= size2) {
                 throw new IllegalStateException("The selected item index (" + i2 + ") is larger than the size of the list (" + size2 + ")");
             }
@@ -95,11 +95,11 @@ public final class ListTemplate implements sgb {
                 i3++;
                 aq5 aq5Var2 = (aq5) obj;
                 if (ItemList.getOnClickDelegate(aq5Var2) != null) {
-                    wdb.b("Items that belong to selectable lists can't have an onClickListener. Use the OnSelectedListener of the list instead");
+                    wdb.m29485b("Items that belong to selectable lists can't have an onClickListener. Use the OnSelectedListener of the list instead");
                     return null;
                 }
                 if (ItemList.getToggle(aq5Var2) != null) {
-                    wdb.b("Items that belong to selectable lists can't have a toggle");
+                    wdb.m29485b("Items that belong to selectable lists can't have a toggle");
                     return null;
                 }
             }

@@ -44,7 +44,7 @@ public class JniZero {
 
     private static Object[] init(boolean z) {
         sInitialized = true;
-        JniPtrImplBase.sRawPtrReleaser = z ? new b() : null;
+        JniPtrImplBase.sRawPtrReleaser = z ? new C1143b() : null;
         ClassLoader classLoader = sPendingJniClassLoader;
         if (classLoader != null) {
             sPendingJniClassLoader = null;
@@ -65,7 +65,7 @@ public class JniZero {
         if (create == null) {
             return null;
         }
-        return new a(create);
+        return new C1142a(create);
     }
 
     public static void setJniClassLoader(ClassLoader classLoader) {
@@ -77,6 +77,6 @@ public class JniZero {
     }
 
     public static void setSafePointersTrackerFactory(SafePointersTrackerFactory safePointersTrackerFactory) {
-        JniPtrImplBase.sTrackerFactory = safePointersTrackerFactory == null ? null : new a(safePointersTrackerFactory);
+        JniPtrImplBase.sTrackerFactory = safePointersTrackerFactory == null ? null : new C1142a(safePointersTrackerFactory);
     }
 }

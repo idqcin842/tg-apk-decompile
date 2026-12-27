@@ -31,14 +31,169 @@ public class ScriptsAtom extends Atom {
     @Override // org.scilab.forge.jlatexmath.Atom
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public org.scilab.forge.jlatexmath.Box createBox(org.scilab.forge.jlatexmath.TeXEnvironment r23) {
-        /*
-            Method dump skipped, instructions count: 735
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.ScriptsAtom.createBox(org.scilab.forge.jlatexmath.TeXEnvironment):org.scilab.forge.jlatexmath.Box");
+    public Box createBox(TeXEnvironment teXEnvironment) {
+        float height;
+        float depth;
+        float subDrop;
+        float f;
+        HorizontalBox horizontalBox;
+        StrutBox strutBox;
+        float f2;
+        float f3;
+        Atom atom;
+        float f4;
+        int i;
+        int i2 = boxWrapDepth;
+        int i3 = i2 + 1;
+        boxWrapDepth = i3;
+        if (i3 > 64) {
+            boxWrapDepth = i2;
+            throw new DepthLimitExceededException();
+        }
+        try {
+            Atom atom2 = this.base;
+            Box strutBox2 = atom2 == null ? new StrutBox(0.0f, 0.0f, 0.0f, 0.0f) : atom2.createBox(teXEnvironment);
+            StrutBox strutBox3 = new StrutBox(0.0f, 0.0f, 0.0f, 0.0f);
+            if (this.subscript == null && this.superscript == null) {
+                boxWrapDepth--;
+                return strutBox2;
+            }
+            TeXFont teXFont = teXEnvironment.getTeXFont();
+            int style = teXEnvironment.getStyle();
+            Atom atom3 = this.base;
+            int i4 = atom3.type_limits;
+            try {
+                if (i4 == 2 || (i4 == 0 && style == 0)) {
+                    boxWrapDepth--;
+                    return new UnderOverAtom(new UnderOverAtom(atom3, this.subscript, 3, 0.3f, true, false), this.superscript, 3, 3.0f, true, true).createBox(teXEnvironment);
+                }
+                HorizontalBox horizontalBox2 = new HorizontalBox(strutBox2);
+                int lastFontId = strutBox2.getLastFontId();
+                if (lastFontId == -1) {
+                    lastFontId = teXFont.getMuFontId();
+                }
+                TeXEnvironment subStyle = teXEnvironment.subStyle();
+                TeXEnvironment supStyle = teXEnvironment.supStyle();
+                Atom atom4 = this.base;
+                if (!(atom4 instanceof AccentedAtom)) {
+                    if ((atom4 instanceof SymbolAtom) && atom4.type == 1) {
+                        Char r3 = teXFont.getChar(((SymbolAtom) atom4).getName(), style);
+                        if (style < 2 && teXFont.hasNextLarger(r3)) {
+                            r3 = teXFont.getNextLarger(r3, style);
+                        }
+                        CharBox charBox = new CharBox(r3);
+                        charBox.setShift(((-(charBox.getHeight() + charBox.getDepth())) / 2.0f) - teXEnvironment.getTeXFont().getAxisHeight(teXEnvironment.getStyle()));
+                        HorizontalBox horizontalBox3 = new HorizontalBox(charBox);
+                        float italic = r3.getItalic();
+                        ?? createBox = new SpaceAtom(2).createBox(teXEnvironment);
+                        if (italic > 1.0E-7f && this.subscript == null) {
+                            horizontalBox3.add(new StrutBox(italic, 0.0f, 0.0f, 0.0f));
+                        }
+                        float height2 = horizontalBox3.getHeight() - teXFont.getSupDrop(supStyle.getStyle());
+                        f2 = italic;
+                        f3 = horizontalBox3.getDepth() + teXFont.getSubDrop(subStyle.getStyle());
+                        f = height2;
+                        horizontalBox = horizontalBox3;
+                        strutBox = createBox;
+                    } else if (atom4 instanceof CharSymbol) {
+                        CharFont charFont = ((CharSymbol) atom4).getCharFont(teXFont);
+                        float italic2 = (((CharSymbol) this.base).isMarkedAsTextSymbol() && teXFont.hasSpace(charFont.fontId)) ? 0.0f : teXFont.getChar(charFont, style).getItalic();
+                        if (italic2 > 1.0E-7f && this.subscript == null) {
+                            horizontalBox2.add(new StrutBox(italic2, 0.0f, 0.0f, 0.0f));
+                            italic2 = 0.0f;
+                        }
+                        f = 0.0f;
+                        horizontalBox = horizontalBox2;
+                        strutBox = strutBox3;
+                        f2 = italic2;
+                        f3 = 0.0f;
+                    } else {
+                        height = strutBox2.getHeight() - teXFont.getSupDrop(supStyle.getStyle());
+                        depth = strutBox2.getDepth();
+                        subDrop = teXFont.getSubDrop(subStyle.getStyle());
+                    }
+                    atom = this.superscript;
+                    if (atom != null) {
+                        Box createBox2 = this.subscript.createBox(subStyle);
+                        createBox2.setShift(Math.max(Math.max(f3, teXFont.getSub1(style)), createBox2.getHeight() - ((Math.abs(teXFont.getXHeight(style, lastFontId)) * 4.0f) / 5.0f)));
+                        horizontalBox.add(createBox2);
+                        horizontalBox.add(strutBox);
+                        i = boxWrapDepth - 1;
+                    } else {
+                        Box createBox3 = atom.createBox(supStyle);
+                        float width = createBox3.getWidth();
+                        Atom atom5 = this.subscript;
+                        if (atom5 != null) {
+                            f4 = 0.0f;
+                            if (this.align == 1) {
+                                width = Math.max(width, atom5.createBox(subStyle).getWidth());
+                            }
+                        } else {
+                            f4 = 0.0f;
+                        }
+                        HorizontalBox horizontalBox4 = new HorizontalBox(createBox3, width, this.align);
+                        SpaceAtom spaceAtom = SCRIPT_SPACE;
+                        horizontalBox4.add(spaceAtom.createBox(teXEnvironment));
+                        float max = Math.max(Math.max(f, style == 0 ? teXFont.getSup1(style) : teXEnvironment.crampStyle().getStyle() == style ? teXFont.getSup3(style) : teXFont.getSup2(style)), (Math.abs(teXFont.getXHeight(style, lastFontId)) / 4.0f) + createBox3.getDepth());
+                        Atom atom6 = this.subscript;
+                        if (atom6 == null) {
+                            horizontalBox4.setShift(-max);
+                            horizontalBox.add(horizontalBox4);
+                        } else {
+                            Box createBox4 = atom6.createBox(subStyle);
+                            HorizontalBox horizontalBox5 = new HorizontalBox(createBox4, width, this.align);
+                            horizontalBox5.add(spaceAtom.createBox(teXEnvironment));
+                            float max2 = Math.max(f3, teXFont.getSub2(style));
+                            float defaultRuleThickness = teXFont.getDefaultRuleThickness(style);
+                            float depth2 = ((max - createBox3.getDepth()) + max2) - createBox4.getHeight();
+                            float f5 = defaultRuleThickness * 4.0f;
+                            if (depth2 < f5) {
+                                max += f5 - depth2;
+                                float abs = ((Math.abs(teXFont.getXHeight(style, lastFontId)) * 4.0f) / 5.0f) - (max - createBox3.getDepth());
+                                if (abs > f4) {
+                                    max += abs;
+                                    max2 -= abs;
+                                }
+                            }
+                            VerticalBox verticalBox = new VerticalBox();
+                            horizontalBox4.setShift(f2);
+                            verticalBox.add(horizontalBox4);
+                            float f6 = f4;
+                            verticalBox.add(new StrutBox(f6, ((max - createBox3.getDepth()) + max2) - createBox4.getHeight(), f6, f6));
+                            verticalBox.add(horizontalBox5);
+                            verticalBox.setHeight(max + createBox3.getHeight());
+                            verticalBox.setDepth(max2 + createBox4.getDepth());
+                            horizontalBox.add(verticalBox);
+                        }
+                        horizontalBox.add(strutBox);
+                        i = boxWrapDepth - 1;
+                    }
+                    boxWrapDepth = i;
+                    return horizontalBox;
+                }
+                Box createBox5 = ((AccentedAtom) atom4).base.createBox(teXEnvironment.crampStyle());
+                height = createBox5.getHeight() - teXFont.getSupDrop(supStyle.getStyle());
+                depth = createBox5.getDepth();
+                subDrop = teXFont.getSubDrop(subStyle.getStyle());
+                f3 = depth + subDrop;
+                f = height;
+                horizontalBox = horizontalBox2;
+                strutBox = strutBox3;
+                f2 = 0.0f;
+                atom = this.superscript;
+                if (atom != null) {
+                }
+                boxWrapDepth = i;
+                return horizontalBox;
+            } catch (Throwable th) {
+                th = th;
+                boxWrapDepth--;
+                throw th;
+            }
+        } catch (Throwable th2) {
+            th = th2;
+        }
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom

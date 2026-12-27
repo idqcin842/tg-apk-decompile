@@ -11,7 +11,7 @@ class NativeLibrary {
     static class DefaultLoader implements NativeLibraryLoader {
         @Override // org.webrtc.NativeLibraryLoader
         public boolean load(String str) {
-            Logging.d(NativeLibrary.TAG, "Loading library: " + str);
+            Logging.m20926d(NativeLibrary.TAG, "Loading library: " + str);
             System.loadLibrary(str);
             return true;
         }
@@ -20,10 +20,10 @@ class NativeLibrary {
     public static void initialize(NativeLibraryLoader nativeLibraryLoader, String str) {
         synchronized (lock) {
             if (libraryLoaded) {
-                Logging.d(TAG, "Native library has already been loaded.");
+                Logging.m20926d(TAG, "Native library has already been loaded.");
                 return;
             }
-            Logging.d(TAG, "Loading native library: " + str);
+            Logging.m20926d(TAG, "Loading native library: " + str);
             libraryLoaded = nativeLibraryLoader.load(str);
         }
     }

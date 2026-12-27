@@ -8,20 +8,11 @@ public class MonoScaleAtom extends ScaleAtom {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public MonoScaleAtom(org.scilab.forge.jlatexmath.Atom r7, float r8) {
-        /*
-            r6 = this;
-            double r2 = (double) r8
-            r4 = r2
-            r0 = r6
-            r1 = r7
-            r0.<init>(r1, r2, r4)
-            r0.factor = r8
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.scilab.forge.jlatexmath.MonoScaleAtom.<init>(org.scilab.forge.jlatexmath.Atom, float):void");
+    public MonoScaleAtom(Atom atom, float f) {
+        super(atom, r2, r2);
+        double d = f;
+        this.factor = f;
     }
 
     @Override // org.scilab.forge.jlatexmath.ScaleAtom, org.scilab.forge.jlatexmath.Atom

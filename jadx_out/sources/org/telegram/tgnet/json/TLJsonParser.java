@@ -1,12 +1,12 @@
 package org.telegram.tgnet.json;
 
-import defpackage.f84;
-import defpackage.w8c;
-import defpackage.xk7;
 import java.util.ArrayList;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
+import p000.f84;
+import p000.w8c;
+import p000.xk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -24,9 +24,9 @@ public class TLJsonParser {
 
     private static <T extends Deserializable> T parse(TLJsonParser tLJsonParser, w8c w8cVar) {
         try {
-            return (T) w8cVar.a(tLJsonParser);
+            return (T) w8cVar.mo4206a(tLJsonParser);
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return null;
         }
     }
@@ -35,7 +35,7 @@ public class TLJsonParser {
         try {
             return obj instanceof Boolean ? ((Boolean) obj).booleanValue() : obj instanceof String ? Boolean.parseBoolean((String) obj) : z;
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return z;
         }
     }
@@ -44,7 +44,7 @@ public class TLJsonParser {
         try {
             return obj instanceof Number ? ((Number) obj).intValue() : obj instanceof String ? Integer.parseInt((String) obj, 10) : i;
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return i;
         }
     }
@@ -53,7 +53,7 @@ public class TLJsonParser {
         try {
             return obj instanceof Number ? ((Number) obj).intValue() : obj instanceof String ? Long.parseLong((String) obj, 10) : j;
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return j;
         }
     }
@@ -98,7 +98,7 @@ public class TLJsonParser {
                         xk7Var.add(parse);
                     }
                 } catch (JSONException e) {
-                    f84.g(e);
+                    f84.m7252g(e);
                 }
             }
         }

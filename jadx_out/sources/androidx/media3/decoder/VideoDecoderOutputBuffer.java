@@ -1,11 +1,11 @@
 package androidx.media3.decoder;
 
-import defpackage.j53;
-import defpackage.k53;
-import defpackage.uj4;
 import java.nio.ByteBuffer;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLObject;
+import p000.j53;
+import p000.k53;
+import p000.uj4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -153,8 +153,8 @@ public class VideoDecoderOutputBuffer extends k53 {
         return false;
     }
 
-    @Override // defpackage.k53
+    @Override // p000.k53
     public void release() {
-        this.owner.b(this);
+        this.owner.mo1512b(this);
     }
 }

@@ -4,7 +4,7 @@ import android.os.Binder;
 import android.os.IBinder;
 import android.os.IInterface;
 import android.os.Parcel;
-import defpackage.e01;
+import p000.e01;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -96,7 +96,7 @@ public interface INavigationHost extends IInterface {
                     obtain.writeInterfaceToken(INavigationHost.DESCRIPTOR);
                     if (e01Var != null) {
                         obtain.writeInt(1);
-                        obtain.writeBundle(e01Var.a);
+                        obtain.writeBundle(e01Var.f14086a);
                     } else {
                         obtain.writeInt(0);
                     }

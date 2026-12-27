@@ -6,16 +6,11 @@ public final class zzwb extends zzsh implements zztt {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public /* synthetic */ zzwb(com.google.android.recaptcha.internal.zzwc r1) {
-        /*
-            r0 = this;
-            com.google.android.recaptcha.internal.zzwd r1 = com.google.android.recaptcha.internal.zzwd.zzf()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzwb.<init>(com.google.android.recaptcha.internal.zzwc):void");
+    public /* synthetic */ zzwb(zzwc zzwcVar) {
+        super(r1);
+        zzwd zzwdVar;
+        zzwdVar = zzwd.zzb;
     }
 
     private zzwb() {

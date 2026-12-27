@@ -1,15 +1,15 @@
 package androidx.car.app.model;
 
-import defpackage.aq5;
-import defpackage.bq5;
-import defpackage.erd;
-import defpackage.lp7;
-import defpackage.qp7;
-import defpackage.ug9;
-import defpackage.up7;
-import j$.util.Objects;
 import java.util.Collections;
 import java.util.List;
+import p000.aq5;
+import p000.bq5;
+import p000.erd;
+import p000.lp7;
+import p000.qp7;
+import p000.ug9;
+import p000.up7;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -21,11 +21,11 @@ public final class ItemList {
     private final int mSelectedIndex;
 
     public ItemList(bq5 bq5Var) {
-        this.mSelectedIndex = bq5Var.b;
-        this.mItems = erd.a(bq5Var.a);
-        this.mNoItemsMessage = bq5Var.e;
-        this.mOnSelectedDelegate = bq5Var.c;
-        this.mOnItemVisibilityChangedDelegate = bq5Var.d;
+        this.mSelectedIndex = bq5Var.f6426b;
+        this.mItems = erd.m6886a(bq5Var.f6425a);
+        this.mNoItemsMessage = bq5Var.f6429e;
+        this.mOnSelectedDelegate = bq5Var.f6427c;
+        this.mOnItemVisibilityChangedDelegate = bq5Var.f6428d;
     }
 
     public static lp7 getOnClickDelegate(aq5 aq5Var) {
@@ -97,7 +97,7 @@ public final class ItemList {
         List<aq5> list = this.mItems;
         sb.append(list != null ? list.toString() : null);
         sb.append(", selected: ");
-        return ug9.k(sb, this.mSelectedIndex, "]");
+        return ug9.m26551k(sb, this.mSelectedIndex, "]");
     }
 
     private ItemList() {

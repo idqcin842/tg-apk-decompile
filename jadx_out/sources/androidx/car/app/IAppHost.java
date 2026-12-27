@@ -7,8 +7,8 @@ import android.os.IInterface;
 import android.os.Parcel;
 import android.text.TextUtils;
 import androidx.car.app.ISurfaceCallback;
-import defpackage.e01;
-import defpackage.hje;
+import p000.e01;
+import p000.hje;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -128,10 +128,10 @@ public interface IAppHost extends IInterface {
                 Parcel obtain2 = Parcel.obtain();
                 try {
                     obtain.writeInterfaceToken(IAppHost.DESCRIPTOR);
-                    hje.b(obtain, e01Var, 0);
+                    hje.m10675b(obtain, e01Var, 0);
                     this.mRemote.transact(8, obtain, obtain2, 0);
                     obtain2.readException();
-                    return (e01) hje.a(obtain2, e01.CREATOR);
+                    return (e01) hje.m10674a(obtain2, e01.CREATOR);
                 } finally {
                     obtain2.recycle();
                     obtain.recycle();
@@ -144,7 +144,7 @@ public interface IAppHost extends IInterface {
                 Parcel obtain2 = Parcel.obtain();
                 try {
                     obtain.writeInterfaceToken(IAppHost.DESCRIPTOR);
-                    hje.b(obtain, location, 0);
+                    hje.m10675b(obtain, location, 0);
                     this.mRemote.transact(5, obtain, obtain2, 0);
                     obtain2.readException();
                 } finally {
@@ -174,7 +174,7 @@ public interface IAppHost extends IInterface {
                 Parcel obtain2 = Parcel.obtain();
                 try {
                     obtain.writeInterfaceToken(IAppHost.DESCRIPTOR);
-                    hje.b(obtain, e01Var, 0);
+                    hje.m10675b(obtain, e01Var, 0);
                     this.mRemote.transact(6, obtain, obtain2, 0);
                     obtain2.readException();
                 } finally {
@@ -233,7 +233,7 @@ public interface IAppHost extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 case 3:
-                    showToast((CharSequence) hje.a(parcel, TextUtils.CHAR_SEQUENCE_CREATOR), parcel.readInt());
+                    showToast((CharSequence) hje.m10674a(parcel, TextUtils.CHAR_SEQUENCE_CREATOR), parcel.readInt());
                     parcel2.writeNoException();
                     return true;
                 case 4:
@@ -241,11 +241,11 @@ public interface IAppHost extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 case 5:
-                    sendLocation((Location) hje.a(parcel, Location.CREATOR));
+                    sendLocation((Location) hje.m10674a(parcel, Location.CREATOR));
                     parcel2.writeNoException();
                     return true;
                 case 6:
-                    showAlert((e01) hje.a(parcel, e01.CREATOR));
+                    showAlert((e01) hje.m10674a(parcel, e01.CREATOR));
                     parcel2.writeNoException();
                     return true;
                 case 7:
@@ -253,9 +253,9 @@ public interface IAppHost extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 case 8:
-                    e01 openMicrophone = openMicrophone((e01) hje.a(parcel, e01.CREATOR));
+                    e01 openMicrophone = openMicrophone((e01) hje.m10674a(parcel, e01.CREATOR));
                     parcel2.writeNoException();
-                    hje.b(parcel2, openMicrophone, 1);
+                    hje.m10675b(parcel2, openMicrophone, 1);
                     return true;
                 default:
                     return super.onTransact(i, parcel, parcel2, i2);

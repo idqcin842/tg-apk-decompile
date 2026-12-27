@@ -1,7 +1,7 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.p0d;
 import java.lang.reflect.Proxy;
+import p000.p0d;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -15,7 +15,7 @@ public final class zzjp implements zzjt {
     public final void zza(int i, zziz zzizVar, zzzt... zzztVarArr) {
         int length = zzztVarArr.length;
         if (length != 4 && length != 5) {
-            p0d.d(4, 3, null);
+            p0d.m21366d(4, 3, null);
             return;
         }
         Object zza2 = zzizVar.zzc().zza(zzztVarArr[0]);
@@ -24,7 +24,7 @@ public final class zzjp implements zzjt {
         }
         Integer num = (Integer) zza2;
         if (num == null) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return;
         }
         int intValue = num.intValue();
@@ -34,7 +34,7 @@ public final class zzjp implements zzjt {
         }
         Integer num2 = (Integer) zza3;
         if (num2 == null) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return;
         }
         int intValue2 = num2.intValue();
@@ -44,7 +44,7 @@ public final class zzjp implements zzjt {
         }
         String str = (String) zza4;
         if (str == null) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return;
         }
         String zza5 = zzizVar.zzh().zza(str);
@@ -54,7 +54,7 @@ public final class zzjp implements zzjt {
         }
         String str2 = (String) zza6;
         if (str2 == null) {
-            p0d.d(4, 5, null);
+            p0d.m21366d(4, 5, null);
             return;
         }
         String zza7 = zzizVar.zzh().zza(str2);
@@ -65,7 +65,7 @@ public final class zzjp implements zzjt {
             zzizVar.zzc().zze(intValue, Proxy.newProxyInstance(zza9.getClassLoader(), new Class[]{zza9}, new zziw(zzivVar, zza7, zza8)));
             zzizVar.zzc().zze(i, zzivVar);
         } catch (Exception e) {
-            p0d.d(6, 20, e);
+            p0d.m21366d(6, 20, e);
         }
     }
 }

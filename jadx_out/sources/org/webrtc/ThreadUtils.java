@@ -3,11 +3,11 @@ package org.webrtc;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
-import defpackage.wdb;
-import defpackage.xub;
 import java.util.concurrent.Callable;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
+import p000.wdb;
+import p000.xub;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -16,7 +16,9 @@ public class ThreadUtils {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     /* renamed from: org.webrtc.ThreadUtils$1CaughtException, reason: invalid class name */
     class C1CaughtException {
-        Exception e;
+
+        /* renamed from: e */
+        Exception f55101e;
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -41,7 +43,7 @@ public class ThreadUtils {
             if (Thread.currentThread() == this.thread) {
                 return;
             }
-            wdb.b("Wrong thread");
+            wdb.m29485b("Wrong thread");
         }
 
         public void detachThread() {
@@ -77,7 +79,7 @@ public class ThreadUtils {
         if (Thread.currentThread() == Looper.getMainLooper().getThread()) {
             return;
         }
-        wdb.b("Not on main thread!");
+        wdb.m29485b("Not on main thread!");
     }
 
     public static StackTraceElement[] concatStackTraces(StackTraceElement[] stackTraceElementArr, StackTraceElement[] stackTraceElementArr2) {
@@ -107,7 +109,7 @@ public class ThreadUtils {
             try {
                 return callable.call();
             } catch (Exception e) {
-                xub.m(e);
+                xub.m31024m(e);
                 return null;
             }
         }
@@ -121,18 +123,18 @@ public class ThreadUtils {
                 try {
                     C1Result.this.value = callable.call();
                 } catch (Exception e2) {
-                    c1CaughtException.e = e2;
+                    c1CaughtException.f55101e = e2;
                 }
                 countDownLatch.countDown();
             }
         });
         awaitUninterruptibly(countDownLatch);
-        Exception exc = c1CaughtException.e;
+        Exception exc = c1CaughtException.f55101e;
         if (exc == null) {
             return c1Result.value;
         }
         RuntimeException runtimeException = new RuntimeException(exc);
-        runtimeException.setStackTrace(concatStackTraces(c1CaughtException.e.getStackTrace(), runtimeException.getStackTrace()));
+        runtimeException.setStackTrace(concatStackTraces(c1CaughtException.f55101e.getStackTrace(), runtimeException.getStackTrace()));
         throw runtimeException;
     }
 

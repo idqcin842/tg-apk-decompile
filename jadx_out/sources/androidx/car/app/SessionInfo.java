@@ -1,12 +1,12 @@
 package androidx.car.app;
 
 import androidx.car.app.navigation.model.NavigationTemplate;
-import defpackage.nl5;
-import defpackage.sgb;
-import defpackage.u69;
-import defpackage.yia;
-import j$.util.Objects;
 import java.util.Set;
+import p000.nl5;
+import p000.sgb;
+import p000.u69;
+import p000.yia;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -21,9 +21,9 @@ public class SessionInfo {
     private final String mSessionId;
 
     static {
-        int i = nl5.c;
+        int i = nl5.f46173c;
         CLUSTER_SUPPORTED_TEMPLATES_API_6 = new yia(NavigationTemplate.class);
-        CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6 = u69.s;
+        CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6 = u69.f72369s;
         DEFAULT_SESSION_INFO = new SessionInfo(0, "main");
     }
 

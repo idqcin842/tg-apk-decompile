@@ -1,18 +1,18 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.c63;
-import defpackage.dj2;
-import defpackage.ej2;
-import defpackage.hn2;
-import defpackage.hy3;
-import defpackage.ju2;
-import defpackage.tg6;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import p000.c63;
+import p000.dj2;
+import p000.ej2;
+import p000.hn2;
+import p000.hy3;
+import p000.ju2;
+import p000.tg6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -22,7 +22,7 @@ public final class zzaj extends zzg {
     private final Map zzc;
 
     public /* synthetic */ zzaj(List list, int i, c63 c63Var) {
-        this.zza = dj2.b(new zzav(), new zzad(), new zzx(), new zzz(), new zzba(null, null, 3, null));
+        this.zza = dj2.m5721b(new zzav(), new zzad(), new zzx(), new zzz(), new zzba(null, null, 3, null));
         this.zzc = new LinkedHashMap();
     }
 
@@ -32,16 +32,16 @@ public final class zzaj extends zzg {
         List list = (List) this.zzc.remove(str);
         if (list != null) {
             List<zzat> list2 = list;
-            int a = tg6.a(ej2.c(list2));
-            if (a < 16) {
-                a = 16;
+            int m25719a = tg6.m25719a(ej2.m6618c(list2));
+            if (m25719a < 16) {
+                m25719a = 16;
             }
-            map = new LinkedHashMap(a);
+            map = new LinkedHashMap(m25719a);
             for (zzat zzatVar : list2) {
                 map.put(Integer.valueOf(zzatVar.zzb()), zzatVar);
             }
         } else {
-            map = hy3.a;
+            map = hy3.f28365a;
         }
         zzyo zzr = zzr(map, str);
         zzxw zzf = zzxx.zzf();
@@ -102,7 +102,7 @@ public final class zzaj extends zzg {
             }
         }
         Collection values = map.values();
-        ArrayList arrayList2 = new ArrayList(ej2.c(values));
+        ArrayList arrayList2 = new ArrayList(ej2.m6618c(values));
         Iterator it = values.iterator();
         while (it.hasNext()) {
             arrayList2.add(zzq((zzat) it.next()));

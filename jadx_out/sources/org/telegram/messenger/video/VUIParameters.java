@@ -1,12 +1,12 @@
 package org.telegram.messenger.video;
 
-import defpackage.tx;
-import defpackage.ua5;
+import p000.AbstractC1593tx;
+import p000.ua5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class VUIParameters {
-    public tx aspect_ratio;
+    public AbstractC1593tx aspect_ratio;
     public boolean aspect_ratio_info_present_flag;
     public BitstreamRestriction bitstreamRestriction;
     public boolean chroma_loc_info_present_flag;

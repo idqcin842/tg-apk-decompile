@@ -4,12 +4,6 @@ import android.os.Handler;
 import android.os.HandlerThread;
 import android.os.Looper;
 import android.os.Message;
-import defpackage.hq3;
-import defpackage.ix5;
-import defpackage.mc3;
-import defpackage.t53;
-import defpackage.z23;
-import j$.util.Objects;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -22,6 +16,12 @@ import org.webrtc.EglBase10Impl;
 import org.webrtc.EglBase14;
 import org.webrtc.EglBase14Impl;
 import org.webrtc.RenderSynchronizer;
+import p000.hq3;
+import p000.ix5;
+import p000.mc3;
+import p000.t53;
+import p000.z23;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -56,7 +56,7 @@ public class EglThread implements RenderSynchronizer.Listener {
             try {
                 super.dispatchMessage(message);
             } catch (Exception e) {
-                Logging.e("EglThread", "Exception on EglThread", e);
+                Logging.m20928e("EglThread", "Exception on EglThread", e);
                 synchronized (this.callbackLock) {
                     Iterator<Runnable> it = this.exceptionCallbacks.iterator();
                     while (it.hasNext()) {
@@ -116,7 +116,7 @@ public class EglThread implements RenderSynchronizer.Listener {
         if (context instanceof EglBase10.Context) {
             return new EglBase10Impl.EglConnection(((EglBase10.Context) context).getRawContext(), iArr);
         }
-        ix5.k("Unrecognized Context");
+        ix5.m12226k("Unrecognized Context");
         return null;
     }
 
@@ -151,9 +151,9 @@ public class EglThread implements RenderSynchronizer.Listener {
 
     public EglBase createEglBaseWithSharedConnection() {
         EglBase.EglConnection eglConnection = this.eglConnection;
-        int i = c.a;
+        int i = AbstractC1392c.f55112a;
         if (eglConnection == null) {
-            return c.a(null, EglBase.CONFIG_PLAIN);
+            return AbstractC1392c.m21140a(null, EglBase.CONFIG_PLAIN);
         }
         if (eglConnection instanceof EglBase14Impl.EglConnection) {
             return new EglBase14Impl((EglBase14Impl.EglConnection) eglConnection);
@@ -161,7 +161,7 @@ public class EglThread implements RenderSynchronizer.Listener {
         if (eglConnection instanceof EglBase10Impl.EglConnection) {
             return new EglBase10Impl((EglBase10Impl.EglConnection) eglConnection);
         }
-        ix5.k("Unrecognized EglConnection");
+        ix5.m12226k("Unrecognized EglConnection");
         return null;
     }
 

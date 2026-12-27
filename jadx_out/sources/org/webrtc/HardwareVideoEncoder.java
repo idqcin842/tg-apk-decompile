@@ -6,8 +6,7 @@ import android.media.MediaFormat;
 import android.opengl.GLES20;
 import android.os.Bundle;
 import android.view.Surface;
-import defpackage.ix5;
-import defpackage.ug9;
+import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.util.Map;
 import java.util.concurrent.BlockingDeque;
@@ -20,6 +19,8 @@ import org.webrtc.EncodedImage;
 import org.webrtc.ThreadUtils;
 import org.webrtc.VideoEncoder;
 import org.webrtc.VideoFrame;
+import p000.ix5;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -113,13 +114,13 @@ class HardwareVideoEncoder implements VideoEncoder {
         try {
             int dequeueInputBuffer = this.codec.dequeueInputBuffer(0L);
             if (dequeueInputBuffer == -1) {
-                Logging.d(TAG, "Dropped frame, no input buffers available");
+                Logging.m20926d(TAG, "Dropped frame, no input buffers available");
                 return VideoCodecStatus.NO_OUTPUT;
             }
             try {
                 ByteBuffer inputBuffer = this.codec.getInputBuffer(dequeueInputBuffer);
                 if (inputBuffer.capacity() < this.frameSizeBytes) {
-                    Logging.e(TAG, "Input buffer size: " + inputBuffer.capacity() + " is smaller than frame size: " + this.frameSizeBytes);
+                    Logging.m20927e(TAG, "Input buffer size: " + inputBuffer.capacity() + " is smaller than frame size: " + this.frameSizeBytes);
                     return VideoCodecStatus.ERROR;
                 }
                 fillInputBuffer(inputBuffer, videoFrame.getBuffer());
@@ -127,15 +128,15 @@ class HardwareVideoEncoder implements VideoEncoder {
                     this.codec.queueInputBuffer(dequeueInputBuffer, 0, this.frameSizeBytes, j, 0);
                     return VideoCodecStatus.OK;
                 } catch (IllegalStateException e) {
-                    Logging.e(TAG, "queueInputBuffer failed", e);
+                    Logging.m20928e(TAG, "queueInputBuffer failed", e);
                     return VideoCodecStatus.ERROR;
                 }
             } catch (IllegalStateException e2) {
-                Logging.e(TAG, "getInputBuffer with index=" + dequeueInputBuffer + " failed", e2);
+                Logging.m20928e(TAG, "getInputBuffer with index=" + dequeueInputBuffer + " failed", e2);
                 return VideoCodecStatus.ERROR;
             }
         } catch (IllegalStateException e3) {
-            Logging.e(TAG, "dequeueInputBuffer failed", e3);
+            Logging.m20928e(TAG, "dequeueInputBuffer failed", e3);
             return VideoCodecStatus.ERROR;
         }
     }
@@ -149,7 +150,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             this.textureEglBase.swapBuffers(TimeUnit.MICROSECONDS.toNanos(j));
             return VideoCodecStatus.OK;
         } catch (RuntimeException e) {
-            Logging.e(TAG, "encodeTexture failed", e);
+            Logging.m20928e(TAG, "encodeTexture failed", e);
             return VideoCodecStatus.ERROR;
         }
     }
@@ -160,14 +161,78 @@ class HardwareVideoEncoder implements VideoEncoder {
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    private org.webrtc.VideoCodecStatus initEncodeInternal() {
-        /*
-            Method dump skipped, instructions count: 341
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: org.webrtc.HardwareVideoEncoder.initEncodeInternal():org.webrtc.VideoCodecStatus");
+    private VideoCodecStatus initEncodeInternal() {
+        MediaFormat createVideoFormat;
+        this.encodeThreadChecker.checkIsOnValidThread();
+        this.nextPresentationTimestampUs = 0L;
+        this.lastKeyFrameNs = -1L;
+        this.isEncodingStatisticsEnabled = false;
+        try {
+            this.codec = this.mediaCodecWrapperFactory.createByCodecName(this.codecName);
+            int intValue = (this.useSurfaceMode ? this.surfaceColorFormat : this.yuvColorFormat).intValue();
+            try {
+                createVideoFormat = MediaFormat.createVideoFormat(this.codecType.mimeType(), this.width, this.height);
+                createVideoFormat.setInteger("bitrate", this.adjustedBitrate);
+                createVideoFormat.setInteger("bitrate-mode", 2);
+                createVideoFormat.setInteger("color-format", intValue);
+                createVideoFormat.setFloat("frame-rate", (float) this.bitrateAdjuster.getAdjustedFramerateFps());
+                createVideoFormat.setInteger("i-frame-interval", this.keyFrameIntervalSec);
+            } catch (IllegalArgumentException | IllegalStateException e) {
+                Logging.m20928e(TAG, "initEncodeInternal failed", e);
+                release();
+                return VideoCodecStatus.FALLBACK_SOFTWARE;
+            }
+            if (this.codecType == VideoCodecMimeType.H264) {
+                String str = this.params.get("profile-level-id");
+                if (str == null) {
+                    str = "42e01f";
+                }
+                int hashCode = str.hashCode();
+                if (hashCode != 1537948542) {
+                    if (hashCode == 1595523974 && str.equals("640c1f")) {
+                        createVideoFormat.setInteger("profile", 8);
+                        createVideoFormat.setInteger("level", 256);
+                    }
+                    Logging.m20930w(TAG, "Unknown profile level id: ".concat(str));
+                }
+                Logging.m20928e(TAG, "initEncodeInternal failed", e);
+                release();
+                return VideoCodecStatus.FALLBACK_SOFTWARE;
+            }
+            if (this.codecName.equals("c2.google.av1.encoder")) {
+                createVideoFormat.setInteger("vendor.google-av1enc.encoding-preset.int32.value", 1);
+            }
+            if (isEncodingStatisticsSupported()) {
+                createVideoFormat.setInteger("video-encoding-statistics-level", 1);
+                this.isEncodingStatisticsEnabled = true;
+            }
+            Logging.m20926d(TAG, "Format: " + createVideoFormat);
+            this.codec.configure(createVideoFormat, null, null, 1);
+            if (this.useSurfaceMode) {
+                EglBase14.Context context = this.sharedContext;
+                int[] iArr = EglBase.CONFIG_RECORDABLE;
+                int i = AbstractC1392c.f55112a;
+                this.textureEglBase = new EglBase14Impl(context != null ? context.getRawContext() : null, iArr);
+                Surface createInputSurface = this.codec.createInputSurface();
+                this.textureInputSurface = createInputSurface;
+                this.textureEglBase.createSurface(createInputSurface);
+                this.textureEglBase.makeCurrent();
+            }
+            updateInputFormat(this.codec.getInputFormat());
+            this.codec.start();
+            this.running = true;
+            this.outputThreadChecker.detachThread();
+            CountDownLatch countDownLatch = new CountDownLatch(1);
+            this.outputThreadDeliveryStopped = countDownLatch;
+            Thread createOutputThread = createOutputThread(this.codec, countDownLatch);
+            this.outputThread = createOutputThread;
+            createOutputThread.start();
+            return VideoCodecStatus.OK;
+        } catch (IOException | IllegalArgumentException | IllegalStateException e2) {
+            Logging.m20928e(TAG, "Cannot create media encoder " + this.codecName, e2);
+            return VideoCodecStatus.FALLBACK_SOFTWARE;
+        }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -175,7 +240,7 @@ class HardwareVideoEncoder implements VideoEncoder {
         try {
             this.codec.releaseOutputBuffer(i, false);
         } catch (Exception e) {
-            Logging.e(TAG, "releaseOutputBuffer failed", e);
+            Logging.m20928e(TAG, "releaseOutputBuffer failed", e);
         }
         this.outputBuffersBusyCount.decrement();
     }
@@ -183,21 +248,21 @@ class HardwareVideoEncoder implements VideoEncoder {
     /* JADX INFO: Access modifiers changed from: private */
     public void releaseCodecOnOutputThread(MediaCodecWrapper mediaCodecWrapper) {
         this.outputThreadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "Releasing MediaCodec on output thread");
+        Logging.m20926d(TAG, "Releasing MediaCodec on output thread");
         this.outputBuffersBusyCount.waitForZero();
         try {
             mediaCodecWrapper.stop();
         } catch (Exception e) {
-            Logging.e(TAG, "Media encoder stop failed", e);
+            Logging.m20928e(TAG, "Media encoder stop failed", e);
         }
         try {
             mediaCodecWrapper.release();
         } catch (Exception e2) {
-            Logging.e(TAG, "Media encoder release failed", e2);
+            Logging.m20928e(TAG, "Media encoder release failed", e2);
             this.shutdownException = e2;
         }
         this.configBuffer = null;
-        Logging.d(TAG, "Release on output thread done");
+        Logging.m20926d(TAG, "Release on output thread done");
     }
 
     private void requestKeyFrame(long j) {
@@ -208,7 +273,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             this.codec.setParameters(bundle);
             this.lastKeyFrameNs = j;
         } catch (IllegalStateException e) {
-            Logging.e(TAG, "requestKeyFrame failed", e);
+            Logging.m20928e(TAG, "requestKeyFrame failed", e);
         }
     }
 
@@ -239,7 +304,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             this.codec.setParameters(bundle);
             return VideoCodecStatus.OK;
         } catch (IllegalStateException e) {
-            Logging.e(TAG, "updateBitrate failed", e);
+            Logging.m20928e(TAG, "updateBitrate failed", e);
             return VideoCodecStatus.ERROR;
         }
     }
@@ -271,7 +336,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             int i5 = this.sliceHeight;
             this.frameSizeBytes = (i5 * i4) + ((((i5 + 1) / 2) * ((i4 + 1) / 2)) << 1);
         }
-        Logging.d(TAG, "updateInputFormat format: " + mediaFormat + " stride: " + this.stride + " sliceHeight: " + this.sliceHeight + " isSemiPlanar: " + this.isSemiPlanar + " frameSizeBytes: " + this.frameSizeBytes);
+        Logging.m20926d(TAG, "updateInputFormat format: " + mediaFormat + " stride: " + this.stride + " sliceHeight: " + this.sliceHeight + " isSemiPlanar: " + this.isSemiPlanar + " frameSizeBytes: " + this.frameSizeBytes);
     }
 
     @Override // org.webrtc.VideoEncoder
@@ -298,7 +363,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             outputBuffer.position(bufferInfo.offset);
             outputBuffer.limit(bufferInfo.offset + bufferInfo.size);
             if ((bufferInfo.flags & 2) != 0) {
-                Logging.d(TAG, "Config frame generated. Offset: " + bufferInfo.offset + ". Size: " + bufferInfo.size);
+                Logging.m20926d(TAG, "Config frame generated. Offset: " + bufferInfo.offset + ". Size: " + bufferInfo.size);
                 int i = bufferInfo.size;
                 if (i > 0 && ((videoCodecMimeType = this.codecType) == VideoCodecMimeType.H264 || videoCodecMimeType == VideoCodecMimeType.H265)) {
                     ByteBuffer allocateDirect = ByteBuffer.allocateDirect(i);
@@ -314,7 +379,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             }
             boolean z = (bufferInfo.flags & 1) != 0;
             if (z) {
-                Logging.d(TAG, "Sync frame generated");
+                Logging.m20926d(TAG, "Sync frame generated");
             }
             Runnable runnable = null;
             Integer valueOf = (this.isEncodingStatisticsEnabled && (outputFormat = this.codec.getOutputFormat(dequeueOutputBuffer)) != null && outputFormat.containsKey("video-qp-average")) ? Integer.valueOf(outputFormat.getInteger("video-qp-average")) : null;
@@ -328,7 +393,7 @@ class HardwareVideoEncoder implements VideoEncoder {
                     }
                 };
             } else {
-                Logging.d(TAG, "Prepending config buffer of size " + this.configBuffer.capacity() + " to output buffer with offset " + bufferInfo.offset + ", size " + bufferInfo.size);
+                Logging.m20926d(TAG, "Prepending config buffer of size " + this.configBuffer.capacity() + " to output buffer with offset " + bufferInfo.offset + ", size " + bufferInfo.size);
                 slice = ByteBuffer.allocateDirect(bufferInfo.size + this.configBuffer.capacity());
                 this.configBuffer.rewind();
                 slice.put(this.configBuffer);
@@ -345,7 +410,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             this.callback.onEncodedFrame(createEncodedImage, new VideoEncoder.CodecSpecificInfo());
             createEncodedImage.release();
         } catch (IllegalStateException e) {
-            Logging.e(TAG, "deliverOutput failed", e);
+            Logging.m20928e(TAG, "deliverOutput failed", e);
         }
     }
 
@@ -364,7 +429,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             return resetCodec;
         }
         if (this.outputBuilders.size() > 2) {
-            Logging.e(TAG, "Dropped frame, encoder queue full");
+            Logging.m20927e(TAG, "Dropped frame, encoder queue full");
             return VideoCodecStatus.NO_OUTPUT;
         }
         boolean z3 = false;
@@ -439,7 +504,7 @@ class HardwareVideoEncoder implements VideoEncoder {
             this.bitrateAdjuster.setTargets(i2 * 1000, i);
         }
         this.adjustedBitrate = this.bitrateAdjuster.getAdjustedBitrateBps();
-        Logging.d(TAG, "initEncode name: " + this.codecName + " type: " + this.codecType + " width: " + this.width + " height: " + this.height + " framerate_fps: " + settings.maxFramerate + " bitrate_kbps: " + settings.startBitrate + " surface mode: " + this.useSurfaceMode);
+        Logging.m20926d(TAG, "initEncode name: " + this.codecName + " type: " + this.codecType + " width: " + this.width + " height: " + this.height + " framerate_fps: " + settings.maxFramerate + " bitrate_kbps: " + settings.startBitrate + " surface mode: " + this.useSurfaceMode);
         return initEncodeInternal();
     }
 
@@ -465,7 +530,7 @@ class HardwareVideoEncoder implements VideoEncoder {
         if (i == 21 || i == 2141391872 || i == 2141391876) {
             return true;
         }
-        ix5.k(ug9.j(i, "Unsupported colorFormat: "));
+        ix5.m12226k(ug9.m26550j(i, "Unsupported colorFormat: "));
         return false;
     }
 
@@ -478,14 +543,14 @@ class HardwareVideoEncoder implements VideoEncoder {
         } else {
             this.running = false;
             if (!ThreadUtils.awaitUninterruptibly(this.outputThreadDeliveryStopped, 5000L)) {
-                Logging.e(TAG, "Output thread slow to stop delivering frames", new RuntimeException());
+                Logging.m20928e(TAG, "Output thread slow to stop delivering frames", new RuntimeException());
                 ThreadUtils.awaitUninterruptibly(this.outputThreadDeliveryStopped);
             }
             if (!ThreadUtils.joinUninterruptibly(this.outputThread, 5000L)) {
-                Logging.e(TAG, "Media encoder release timeout");
+                Logging.m20927e(TAG, "Media encoder release timeout");
                 videoCodecStatus = VideoCodecStatus.TIMEOUT;
             } else if (this.shutdownException != null) {
-                Logging.e(TAG, "Media encoder release exception", this.shutdownException);
+                Logging.m20928e(TAG, "Media encoder release exception", this.shutdownException);
                 videoCodecStatus = VideoCodecStatus.ERROR;
             } else {
                 videoCodecStatus = VideoCodecStatus.OK;
@@ -561,7 +626,7 @@ class HardwareVideoEncoder implements VideoEncoder {
                     try {
                         this.countLock.wait();
                     } catch (InterruptedException e) {
-                        Logging.e(HardwareVideoEncoder.TAG, "Interrupted while waiting on busy count", e);
+                        Logging.m20928e(HardwareVideoEncoder.TAG, "Interrupted while waiting on busy count", e);
                         z = true;
                     }
                 }

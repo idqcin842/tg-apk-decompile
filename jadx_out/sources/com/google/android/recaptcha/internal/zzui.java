@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bve;
 import java.util.Iterator;
 import java.util.List;
 import java.util.RandomAccess;
+import p000.bve;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -158,7 +158,7 @@ final class zzui {
         }
         int zzA = zzqv.zzA(i2);
         int zza2 = ((zztd) obj).zza();
-        return bve.a(zza2, zza2, zzA);
+        return bve.m3323a(zza2, zza2, zzA);
     }
 
     public static int zzi(List list) {

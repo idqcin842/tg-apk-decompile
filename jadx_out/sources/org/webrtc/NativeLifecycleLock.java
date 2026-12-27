@@ -1,8 +1,8 @@
 package org.webrtc;
 
-import defpackage.pw;
-import defpackage.wdb;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
+import p000.AbstractC1442pw;
+import p000.wdb;
 
 /* JADX INFO: Access modifiers changed from: package-private */
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -46,7 +46,7 @@ public class NativeLifecycleLock {
         if (this.nativePointer != 0) {
             return;
         }
-        wdb.b(pw.m(new StringBuilder(), this.className, " has been disposed."));
+        wdb.m29485b(AbstractC1442pw.m22210m(new StringBuilder(), this.className, " has been disposed."));
     }
 
     public <T> T call(NativePointerCallable<T> nativePointerCallable) {
@@ -65,7 +65,7 @@ public class NativeLifecycleLock {
             if (this.nativePointer != 0) {
                 return nativeCallable.call();
             }
-            Logging.w(this.className, this.className + " has been disposed.");
+            Logging.m20930w(this.className, this.className + " has been disposed.");
             return t;
         } finally {
             this.lock.readLock().unlock();
@@ -125,7 +125,7 @@ public class NativeLifecycleLock {
                 this.lock.readLock().unlock();
                 return true;
             }
-            Logging.w(this.className, this.className + " has been disposed.");
+            Logging.m20930w(this.className, this.className + " has been disposed.");
             this.lock.readLock().unlock();
             return false;
         } catch (Throwable th) {
@@ -159,7 +159,7 @@ public class NativeLifecycleLock {
         try {
             long j = this.nativePointer;
             if (j == 0) {
-                Logging.w(this.className, this.className + " has been disposed.");
+                Logging.m20930w(this.className, this.className + " has been disposed.");
                 return t;
             }
             return nativePointerCallable.call(j);
@@ -173,7 +173,7 @@ public class NativeLifecycleLock {
         try {
             long j = this.nativePointer;
             if (j == 0) {
-                Logging.w(this.className, this.className + " has been disposed.");
+                Logging.m20930w(this.className, this.className + " has been disposed.");
                 this.lock.readLock().unlock();
                 return false;
             }

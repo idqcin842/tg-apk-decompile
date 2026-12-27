@@ -1,14 +1,14 @@
 package com.google.firebase.messaging;
 
 import com.google.firebase.components.ComponentRegistrar;
-import defpackage.gy3;
 import java.util.List;
+import p000.gy3;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public final class FirebaseMessagingKtxRegistrar implements ComponentRegistrar {
     @Override // com.google.firebase.components.ComponentRegistrar
     public final List getComponents() {
-        return gy3.a;
+        return gy3.f25318a;
     }
 }

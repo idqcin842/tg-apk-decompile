@@ -5,28 +5,32 @@ import ru.noties.jlatexmath.awt.Font;
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class Char {
-    private final char c;
+
+    /* renamed from: c */
+    private final char f49761c;
     private final Font font;
     private final int fontCode;
-    private final Metrics m;
+
+    /* renamed from: m */
+    private final Metrics f49762m;
 
     public Char(char c, Font font, int i, Metrics metrics) {
         this.font = font;
         this.fontCode = i;
-        this.c = c;
-        this.m = metrics;
+        this.f49761c = c;
+        this.f49762m = metrics;
     }
 
     public char getChar() {
-        return this.c;
+        return this.f49761c;
     }
 
     public CharFont getCharFont() {
-        return new CharFont(this.c, this.fontCode);
+        return new CharFont(this.f49761c, this.fontCode);
     }
 
     public float getDepth() {
-        return this.m.getDepth();
+        return this.f49762m.getDepth();
     }
 
     public Font getFont() {
@@ -38,18 +42,18 @@ public class Char {
     }
 
     public float getHeight() {
-        return this.m.getHeight();
+        return this.f49762m.getHeight();
     }
 
     public float getItalic() {
-        return this.m.getItalic();
+        return this.f49762m.getItalic();
     }
 
     public Metrics getMetrics() {
-        return this.m;
+        return this.f49762m;
     }
 
     public float getWidth() {
-        return this.m.getWidth();
+        return this.f49762m.getWidth();
     }
 }

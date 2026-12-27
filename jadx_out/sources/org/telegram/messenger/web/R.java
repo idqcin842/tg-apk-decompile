@@ -2850,7 +2850,9 @@ public final class R {
         public static final int off = 0x7f09014c;
         public static final int omnibox_title_section = 0x7f09014d;
         public static final int omnibox_url_section = 0x7f09014e;
-        public static final int on = 0x7f09014f;
+
+        /* renamed from: on */
+        public static final int f91879on = 0x7f09014f;
         public static final int parentPanel = 0x7f090150;
         public static final int parent_tag = 0x7f090151;
         public static final int passcode_btn_0 = 0x7f090152;
@@ -2986,7 +2988,9 @@ public final class R {
         public static final int topPanel = 0x7f0901d4;
         public static final int unchecked = 0x7f0901d5;
         public static final int uniform = 0x7f0901d6;
-        public static final int up = 0x7f0901d7;
+
+        /* renamed from: up */
+        public static final int f91880up = 0x7f0901d7;
         public static final int url = 0x7f0901d8;
         public static final int useLogo = 0x7f0901d9;
         public static final int view_tree_disjoint_parent = 0x7f0901da;

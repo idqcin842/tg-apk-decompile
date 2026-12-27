@@ -1,10 +1,10 @@
 package org.webrtc;
 
-import defpackage.ix5;
-import defpackage.nw6;
-import defpackage.o14;
-import defpackage.t53;
-import defpackage.ug9;
+import p000.ix5;
+import p000.nw6;
+import p000.o14;
+import p000.t53;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -30,7 +30,7 @@ public class MediaStreamTrack {
                     return mediaType;
                 }
             }
-            ix5.k(ug9.j(i, "Unknown native media type: "));
+            ix5.m12226k(ug9.m26550j(i, "Unknown native media type: "));
             return null;
         }
 
@@ -66,7 +66,7 @@ public class MediaStreamTrack {
         if (j != 0) {
             this.lifecycleLock = new NativeLifecycleLock("MediaStreamTrack", j);
         } else {
-            ix5.k("nativeTrack may not be null");
+            ix5.m12226k("nativeTrack may not be null");
             throw null;
         }
     }
@@ -122,7 +122,8 @@ public class MediaStreamTrack {
         return this.lifecycleLock.getNativePointer();
     }
 
-    public String id() {
+    /* renamed from: id */
+    public String m20953id() {
         return (String) this.lifecycleLock.call(new nw6((byte) 3));
     }
 

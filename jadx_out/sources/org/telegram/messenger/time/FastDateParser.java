@@ -1,13 +1,5 @@
 package org.telegram.messenger.time;
 
-import defpackage.bi8;
-import defpackage.ix5;
-import defpackage.op2;
-import defpackage.pw;
-import defpackage.xf4;
-import defpackage.zk7;
-import j$.util.DesugarTimeZone;
-import j$.util.concurrent.ConcurrentHashMap;
 import java.io.ObjectInputStream;
 import java.io.Serializable;
 import java.text.DateFormatSymbols;
@@ -26,6 +18,14 @@ import java.util.TreeMap;
 import java.util.concurrent.ConcurrentMap;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import p000.AbstractC1442pw;
+import p000.bi8;
+import p000.ix5;
+import p000.op2;
+import p000.xf4;
+import p000.zk7;
+import p003j$.util.DesugarTimeZone;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -137,20 +137,22 @@ public class FastDateParser implements DateParser, Serializable {
                 calendar.set(this.field, num.intValue());
                 return;
             }
-            StringBuilder n = pw.n(str, " not in (");
+            StringBuilder m22211n = AbstractC1442pw.m22211n(str, " not in (");
             Iterator<String> it = this.keyValues.keySet().iterator();
             while (it.hasNext()) {
-                n.append(it.next());
-                n.append(' ');
+                m22211n.append(it.next());
+                m22211n.append(' ');
             }
-            n.setCharAt(n.length() - 1, ')');
-            throw new IllegalArgumentException(n.toString());
+            m22211n.setCharAt(m22211n.length() - 1, ')');
+            throw new IllegalArgumentException(m22211n.toString());
         }
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     private static class TimeZoneStrategy extends Strategy {
-        private static final int ID = 0;
+
+        /* renamed from: ID */
+        private static final int f50215ID = 0;
         private static final int LONG_DST = 3;
         private static final int LONG_STD = 1;
         private static final int SHORT_DST = 4;
@@ -180,13 +182,13 @@ public class FastDateParser implements DateParser, Serializable {
                     }
                 }
             }
-            StringBuilder r = xf4.r("(GMT[+\\-]\\d{0,1}\\d{2}|[+\\-]\\d{2}:?\\d{2}|");
+            StringBuilder m30587r = xf4.m30587r("(GMT[+\\-]\\d{0,1}\\d{2}|[+\\-]\\d{2}:?\\d{2}|");
             Iterator<String> it = this.tzNames.keySet().iterator();
             while (it.hasNext()) {
-                FastDateParser.escapeRegex(r, it.next(), false).append('|');
+                FastDateParser.escapeRegex(m30587r, it.next(), false).append('|');
             }
-            r.setCharAt(r.length() - 1, ')');
-            this.validTimeZoneChars = r.toString();
+            m30587r.setCharAt(m30587r.length() - 1, ')');
+            this.validTimeZoneChars = m30587r.toString();
         }
 
         @Override // org.telegram.messenger.time.FastDateParser.Strategy
@@ -205,7 +207,7 @@ public class FastDateParser implements DateParser, Serializable {
             } else {
                 timeZone = this.tzNames.get(str);
                 if (timeZone == null) {
-                    ix5.k(str.concat(" is not a supported timezone name"));
+                    ix5.m12226k(str.concat(" is not a supported timezone name"));
                     return;
                 }
             }
@@ -331,47 +333,47 @@ public class FastDateParser implements DateParser, Serializable {
             switch (charAt) {
                 case '\'':
                     if (str.length() > 2) {
-                        return new CopyQuotedStrategy(op2.m(1, 1, str));
+                        return new CopyQuotedStrategy(op2.m17880m(1, 1, str));
                     }
                     break;
-                case zk7.S0 /* 83 */:
+                case zk7.f90624S0 /* 83 */:
                     return MILLISECOND_STRATEGY;
-                case zk7.W0 /* 87 */:
+                case zk7.f90652W0 /* 87 */:
                     return WEEK_OF_MONTH_STRATEGY;
-                case zk7.Z0 /* 90 */:
+                case zk7.f90673Z0 /* 90 */:
                     break;
-                case zk7.g1 /* 97 */:
+                case zk7.f90718g1 /* 97 */:
                     return getLocaleSpecificStrategy(9, calendar);
-                case zk7.j1 /* 100 */:
+                case zk7.f90736j1 /* 100 */:
                     return DAY_OF_MONTH_STRATEGY;
-                case zk7.n1 /* 104 */:
+                case zk7.f90760n1 /* 104 */:
                     return MODULO_HOUR_STRATEGY;
-                case zk7.q1 /* 107 */:
+                case zk7.f90779q1 /* 107 */:
                     return HOUR_OF_DAY_STRATEGY;
-                case zk7.s1 /* 109 */:
+                case zk7.f90793s1 /* 109 */:
                     return MINUTE_STRATEGY;
-                case zk7.y1 /* 115 */:
+                case zk7.f90835y1 /* 115 */:
                     return SECOND_STRATEGY;
-                case zk7.C1 /* 119 */:
+                case zk7.f90513C1 /* 119 */:
                     return WEEK_OF_YEAR_STRATEGY;
                 default:
                     switch (charAt) {
-                        case zk7.D0 /* 68 */:
+                        case zk7.f90519D0 /* 68 */:
                             return DAY_OF_YEAR_STRATEGY;
-                        case zk7.E0 /* 69 */:
+                        case zk7.f90526E0 /* 69 */:
                             return getLocaleSpecificStrategy(7, calendar);
-                        case zk7.F0 /* 70 */:
+                        case zk7.f90533F0 /* 70 */:
                             return DAY_OF_WEEK_IN_MONTH_STRATEGY;
-                        case zk7.G0 /* 71 */:
+                        case zk7.f90540G0 /* 71 */:
                             return getLocaleSpecificStrategy(0, calendar);
-                        case zk7.H0 /* 72 */:
+                        case zk7.f90547H0 /* 72 */:
                             return MODULO_HOUR_OF_DAY_STRATEGY;
                         default:
                             switch (charAt) {
-                                case zk7.K0 /* 75 */:
+                                case zk7.f90568K0 /* 75 */:
                                     return HOUR_STRATEGY;
-                                case zk7.L0 /* 76 */:
-                                case zk7.M0 /* 77 */:
+                                case zk7.f90575L0 /* 76 */:
+                                case zk7.f90582M0 /* 77 */:
                                     return str.length() >= 3 ? getLocaleSpecificStrategy(2, calendar) : NUMBER_MONTH_STRATEGY;
                             }
                     }
@@ -480,9 +482,9 @@ public class FastDateParser implements DateParser, Serializable {
             return parse;
         }
         if (!this.locale.equals(JAPANESE_IMPERIAL)) {
-            StringBuilder n = bi8.n("Unparseable date: \"", str, "\" does not match ");
-            n.append(this.parsePattern.pattern());
-            throw new ParseException(n.toString(), 0);
+            StringBuilder m2825n = bi8.m2825n("Unparseable date: \"", str, "\" does not match ");
+            m2825n.append(this.parsePattern.pattern());
+            throw new ParseException(m2825n.toString(), 0);
         }
         StringBuilder sb = new StringBuilder("(The ");
         sb.append(this.locale);

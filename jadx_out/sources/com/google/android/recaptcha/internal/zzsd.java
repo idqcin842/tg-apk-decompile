@@ -1,12 +1,12 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.bve;
-import defpackage.im4;
-import defpackage.ix5;
-import defpackage.wdb;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.Map;
+import p000.bve;
+import p000.im4;
+import p000.ix5;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -118,7 +118,7 @@ final class zzsd {
                 i = zzqv.zzB((longValue << 1) ^ (longValue >> 63));
                 return zzA2 + i;
             default:
-                im4.l("There is no way to get here, but the compiler thinks otherwise.");
+                im4.m11831l("There is no way to get here, but the compiler thinks otherwise.");
                 return 0;
         }
     }
@@ -148,7 +148,7 @@ final class zzsd {
         zzscVar.zzg();
         if (zzscVar.zze() != zzvh.MESSAGE) {
             if (z) {
-                wdb.b("Lazy fields must be message-valued");
+                wdb.m29485b("Lazy fields must be message-valued");
                 return;
             } else {
                 this.zza.put(zzscVar, zzl(value));
@@ -182,7 +182,7 @@ final class zzsd {
         if (value instanceof zztc) {
             return true;
         }
-        ix5.k("Wrong object type used with protocol message reflection.");
+        ix5.m12226k("Wrong object type used with protocol message reflection.");
         return false;
     }
 
@@ -203,7 +203,7 @@ final class zzsd {
             zzA2 = zzqv.zzA(zza) + zzqv.zzA(16);
             int zzA3 = zzqv.zzA(24);
             int zza2 = ((zztc) value).zza();
-            zzx = bve.a(zza2, zza2, zzA3);
+            zzx = bve.m3323a(zza2, zza2, zzA3);
         } else {
             int zza3 = ((zzsc) entry.getKey()).zza();
             zzA = zzqv.zzA(8) << 1;
@@ -325,100 +325,62 @@ final class zzsd {
     /* JADX WARN: Removed duplicated region for block: B:9:0x004f  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final void zzi(com.google.android.recaptcha.internal.zzsc r5, java.lang.Object r6) {
-        /*
-            r4 = this;
-            r5.zzg()
-            com.google.android.recaptcha.internal.zzvg r0 = r5.zzd()
-            byte[] r1 = com.google.android.recaptcha.internal.zzsv.zzb
-            r6.getClass()
-            com.google.android.recaptcha.internal.zzvg r1 = com.google.android.recaptcha.internal.zzvg.zza
-            com.google.android.recaptcha.internal.zzvh r1 = com.google.android.recaptcha.internal.zzvh.INT
-            com.google.android.recaptcha.internal.zzvh r0 = r0.zza()
-            int r0 = r0.ordinal()
-            r1 = 1
-            switch(r0) {
-                case 0: goto L47;
-                case 1: goto L44;
-                case 2: goto L41;
-                case 3: goto L3e;
-                case 4: goto L3b;
-                case 5: goto L38;
-                case 6: goto L2f;
-                case 7: goto L26;
-                case 8: goto L1d;
-                default: goto L1c;
-            }
-        L1c:
-            goto L57
-        L1d:
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zzts
-            if (r0 != 0) goto L4b
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zztc
-            if (r0 == 0) goto L57
-            goto L4b
-        L26:
-            boolean r0 = r6 instanceof java.lang.Integer
-            if (r0 != 0) goto L4b
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zzsp
-            if (r0 == 0) goto L57
-            goto L4b
-        L2f:
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zzqm
-            if (r0 != 0) goto L4b
-            boolean r0 = r6 instanceof byte[]
-            if (r0 == 0) goto L57
-            goto L4b
-        L38:
-            boolean r0 = r6 instanceof java.lang.String
-            goto L49
-        L3b:
-            boolean r0 = r6 instanceof java.lang.Boolean
-            goto L49
-        L3e:
-            boolean r0 = r6 instanceof java.lang.Double
-            goto L49
-        L41:
-            boolean r0 = r6 instanceof java.lang.Float
-            goto L49
-        L44:
-            boolean r0 = r6 instanceof java.lang.Long
-            goto L49
-        L47:
-            boolean r0 = r6 instanceof java.lang.Integer
-        L49:
-            if (r0 == 0) goto L57
-        L4b:
-            boolean r0 = r6 instanceof com.google.android.recaptcha.internal.zztc
-            if (r0 == 0) goto L51
-            r4.zzd = r1
-        L51:
-            com.google.android.recaptcha.internal.zzuo r4 = r4.zza
-            r4.put(r5, r6)
-            return
-        L57:
-            java.lang.IllegalArgumentException r4 = new java.lang.IllegalArgumentException
-            int r0 = r5.zza()
-            java.lang.Integer r0 = java.lang.Integer.valueOf(r0)
-            com.google.android.recaptcha.internal.zzvg r5 = r5.zzd()
-            com.google.android.recaptcha.internal.zzvh r5 = r5.zza()
-            java.lang.Class r6 = r6.getClass()
-            java.lang.String r6 = r6.getName()
-            r2 = 3
-            java.lang.Object[] r2 = new java.lang.Object[r2]
-            r3 = 0
-            r2[r3] = r0
-            r2[r1] = r5
-            r5 = 2
-            r2[r5] = r6
-            java.lang.String r5 = "Wrong object type used with protocol message reflection.\nField number: %d, field java type: %s, value type: %s\n"
-            java.lang.String r5 = java.lang.String.format(r5, r2)
-            r4.<init>(r5)
-            throw r4
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzsd.zzi(com.google.android.recaptcha.internal.zzsc, java.lang.Object):void");
+    public final void zzi(zzsc zzscVar, Object obj) {
+        boolean z;
+        zzscVar.zzg();
+        zzscVar.zzd();
+        byte[] bArr = zzsv.zzb;
+        obj.getClass();
+        zzvg zzvgVar = zzvg.zza;
+        zzvh zzvhVar = zzvh.INT;
+        switch (r0.zza()) {
+            case INT:
+                z = obj instanceof Integer;
+                break;
+            case LONG:
+                z = obj instanceof Long;
+                break;
+            case FLOAT:
+                z = obj instanceof Float;
+                break;
+            case DOUBLE:
+                z = obj instanceof Double;
+                break;
+            case BOOLEAN:
+                z = obj instanceof Boolean;
+                break;
+            case STRING:
+                z = obj instanceof String;
+                break;
+            case BYTE_STRING:
+                if (!(obj instanceof zzqm)) {
+                    break;
+                }
+                if (obj instanceof zztc) {
+                    this.zzd = true;
+                }
+                this.zza.put(zzscVar, obj);
+                return;
+            case ENUM:
+                if (!(obj instanceof Integer)) {
+                    break;
+                }
+                if (obj instanceof zztc) {
+                }
+                this.zza.put(zzscVar, obj);
+                return;
+            case MESSAGE:
+                if (!(obj instanceof zzts)) {
+                    break;
+                }
+                if (obj instanceof zztc) {
+                }
+                this.zza.put(zzscVar, obj);
+                return;
+            default:
+                throw new IllegalArgumentException(String.format("Wrong object type used with protocol message reflection.\nField number: %d, field java type: %s, value type: %s\n", Integer.valueOf(zzscVar.zza()), zzscVar.zzd().zza(), obj.getClass().getName()));
+        }
     }
 
     public final boolean zzj() {

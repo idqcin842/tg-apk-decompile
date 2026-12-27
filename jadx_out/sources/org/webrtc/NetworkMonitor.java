@@ -2,10 +2,10 @@ package org.webrtc;
 
 import android.content.Context;
 import android.os.Build;
-import defpackage.nw6;
 import java.util.ArrayList;
 import java.util.List;
 import org.webrtc.NetworkChangeDetector;
+import p000.nw6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -72,7 +72,7 @@ public class NetworkMonitor {
         if (z) {
             return;
         }
-        nw6.f("Expected to be true");
+        nw6.m17088f("Expected to be true");
     }
 
     public static NetworkMonitorAutoDetect createAndSetAutoDetectForTest(Context context, String str) {
@@ -207,7 +207,7 @@ public class NetworkMonitor {
     }
 
     private void startMonitoring(Context context, long j, String str) {
-        Logging.d(TAG, "Start monitoring with native observer " + j + " fieldTrialsString: " + str);
+        Logging.m20926d(TAG, "Start monitoring with native observer " + j + " fieldTrialsString: " + str);
         if (context == null) {
             context = ContextUtils.getApplicationContext();
         }
@@ -220,7 +220,7 @@ public class NetworkMonitor {
     }
 
     private void stopMonitoring(long j) {
-        Logging.d(TAG, "Stop monitoring with native observer " + j);
+        Logging.m20926d(TAG, "Stop monitoring with native observer " + j);
         stopMonitoring();
         synchronized (this.nativeNetworkObservers) {
             this.nativeNetworkObservers.remove(Long.valueOf(j));

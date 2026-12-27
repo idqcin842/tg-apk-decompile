@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
 import android.webkit.WebView;
-import defpackage.ev2;
-import defpackage.gpd;
 import java.util.Arrays;
+import p000.ev2;
+import p000.gpd;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -17,6 +17,6 @@ public final class zzis {
     }
 
     public final void zzb(String str, String... strArr) {
-        gpd.b(this.zzb, new zzir((String[]) Arrays.copyOf(strArr, strArr.length), this, str, null));
+        gpd.m9762b(this.zzb, new zzir((String[]) Arrays.copyOf(strArr, strArr.length), this, str, null));
     }
 }

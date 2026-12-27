@@ -3,11 +3,12 @@ package androidx.car.app.model;
 import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnClickListener;
-import defpackage.lp7;
-import defpackage.mp7;
-import defpackage.pp7;
-import defpackage.xub;
-import j$.util.Objects;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.lp7;
+import p000.mp7;
+import p000.pp7;
+import p000.xub;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -32,7 +33,7 @@ public class OnClickDelegateImpl implements lp7 {
 
         @Override // androidx.car.app.model.IOnClickListener
         public void onClick(IOnDoneCallback iOnDoneCallback) {
-            androidx.car.app.utils.e.c(iOnDoneCallback, "onClick", new a(this, (byte) 1));
+            AbstractC0060e.m1417c(iOnDoneCallback, "onClick", new C0047a(this, (byte) 1));
         }
     }
 
@@ -45,7 +46,7 @@ public class OnClickDelegateImpl implements lp7 {
         return new OnClickDelegateImpl(mp7Var, mp7Var instanceof ParkedOnlyOnClickListener);
     }
 
-    @Override // defpackage.lp7
+    @Override // p000.lp7
     public boolean isParkedOnly() {
         return this.mIsParkedOnly;
     }
@@ -54,9 +55,9 @@ public class OnClickDelegateImpl implements lp7 {
         try {
             IOnClickListener iOnClickListener = this.mListener;
             Objects.requireNonNull(iOnClickListener);
-            iOnClickListener.onClick(androidx.car.app.utils.e.a());
+            iOnClickListener.onClick(AbstractC0060e.m1415a());
         } catch (RemoteException e) {
-            xub.m(e);
+            xub.m31024m(e);
         }
     }
 

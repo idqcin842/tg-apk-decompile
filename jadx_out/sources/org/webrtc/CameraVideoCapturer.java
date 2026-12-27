@@ -1,8 +1,8 @@
 package org.webrtc;
 
 import android.media.MediaRecorder;
-import defpackage.ix5;
-import defpackage.wdb;
+import p000.ix5;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -38,13 +38,13 @@ public interface CameraVideoCapturer extends VideoCapturer {
             Runnable runnable = new Runnable() { // from class: org.webrtc.CameraVideoCapturer.CameraStatistics.1
                 @Override // java.lang.Runnable
                 public void run() {
-                    Logging.d(CameraStatistics.TAG, "Camera fps: " + Math.round((CameraStatistics.this.frameCount * 1000.0f) / 2000.0f) + ".");
+                    Logging.m20926d(CameraStatistics.TAG, "Camera fps: " + Math.round((CameraStatistics.this.frameCount * 1000.0f) / 2000.0f) + ".");
                     int i = CameraStatistics.this.frameCount;
                     CameraStatistics cameraStatistics = CameraStatistics.this;
                     if (i == 0) {
                         cameraStatistics.freezePeriodCount++;
                         if (CameraStatistics.this.freezePeriodCount * CameraStatistics.CAMERA_OBSERVER_PERIOD_MS >= CameraStatistics.CAMERA_FREEZE_REPORT_TIMOUT_MS && CameraStatistics.this.eventsHandler != null) {
-                            Logging.e(CameraStatistics.TAG, "Camera freezed.");
+                            Logging.m20927e(CameraStatistics.TAG, "Camera freezed.");
                             boolean isTextureInUse = CameraStatistics.this.surfaceTextureHelper.isTextureInUse();
                             CameraStatistics cameraStatistics2 = CameraStatistics.this;
                             if (isTextureInUse) {
@@ -64,7 +64,7 @@ public interface CameraVideoCapturer extends VideoCapturer {
             };
             this.cameraObserver = runnable;
             if (surfaceTextureHelper == null) {
-                ix5.k("SurfaceTextureHelper is null");
+                ix5.m12226k("SurfaceTextureHelper is null");
                 throw null;
             }
             this.surfaceTextureHelper = surfaceTextureHelper;
@@ -78,7 +78,7 @@ public interface CameraVideoCapturer extends VideoCapturer {
             if (Thread.currentThread() == this.surfaceTextureHelper.getHandler().getLooper().getThread()) {
                 return;
             }
-            wdb.b("Wrong thread");
+            wdb.m29485b("Wrong thread");
         }
 
         public void addFrame() {

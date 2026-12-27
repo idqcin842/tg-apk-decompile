@@ -3,7 +3,7 @@ package ru.noties.jlatexmath.awt;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.RectF;
-import defpackage.wdb;
+import p000.wdb;
 import ru.noties.jlatexmath.awt.RenderingHints;
 import ru.noties.jlatexmath.awt.font.FontRenderContext;
 import ru.noties.jlatexmath.awt.geom.AffineTransform;
@@ -33,8 +33,8 @@ public class AndroidGraphics2D implements Graphics2D {
     public void draw(RoundRectangle2D.Float r6) {
         this.paint.setStyle(Paint.Style.STROKE);
         RectF rectF = this.rectF;
-        float f = r6.x;
-        float f2 = r6.y;
+        float f = r6.f64524x;
+        float f2 = r6.f64525y;
         rectF.set(f, f2, r6.width + f, r6.height + f2);
         this.canvas.drawRoundRect(this.rectF, r6.arcwidth, r6.archeight, this.paint);
     }
@@ -60,9 +60,9 @@ public class AndroidGraphics2D implements Graphics2D {
     public void fill(Rectangle2D.Float r9) {
         this.paint.setStyle(Paint.Style.FILL);
         Canvas canvas = this.canvas;
-        float f = r9.x;
-        float f2 = r9.y;
-        canvas.drawRect(f, f2, f + r9.w, f2 + r9.h, this.paint);
+        float f = r9.f64522x;
+        float f2 = r9.f64523y;
+        canvas.drawRect(f, f2, f + r9.f64521w, f2 + r9.f64520h, this.paint);
     }
 
     @Override // ru.noties.jlatexmath.awt.Graphics2D
@@ -159,7 +159,7 @@ public class AndroidGraphics2D implements Graphics2D {
         if (this.canvas == affineTransform.getCanvas()) {
             this.transform = affineTransform.restore();
         } else {
-            wdb.b("Supplied transform has different Canvas attached");
+            wdb.m29485b("Supplied transform has different Canvas attached");
         }
     }
 
@@ -176,16 +176,16 @@ public class AndroidGraphics2D implements Graphics2D {
     @Override // ru.noties.jlatexmath.awt.Graphics2D
     public void draw(Line2D.Float r9) {
         this.paint.setStyle(Paint.Style.STROKE);
-        this.canvas.drawLine((float) r9.x1, (float) r9.y1, (float) r9.x2, (float) r9.y2, this.paint);
+        this.canvas.drawLine((float) r9.f64514x1, (float) r9.f64516y1, (float) r9.f64515x2, (float) r9.f64517y2, this.paint);
     }
 
     @Override // ru.noties.jlatexmath.awt.Graphics2D
     public void draw(Rectangle2D.Float r9) {
         this.paint.setStyle(Paint.Style.STROKE);
         Canvas canvas = this.canvas;
-        float f = r9.x;
-        float f2 = r9.y;
-        canvas.drawRect(f, f2, f + r9.w, f2 + r9.h, this.paint);
+        float f = r9.f64522x;
+        float f2 = r9.f64523y;
+        canvas.drawRect(f, f2, f + r9.f64521w, f2 + r9.f64520h, this.paint);
     }
 
     @Override // ru.noties.jlatexmath.awt.Graphics2D

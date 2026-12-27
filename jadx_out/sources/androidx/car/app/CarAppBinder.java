@@ -6,16 +6,17 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 import androidx.car.app.ICarApp;
-import defpackage.d79;
-import defpackage.e01;
-import defpackage.fz5;
-import defpackage.i6a;
-import defpackage.ix5;
-import defpackage.k91;
-import defpackage.l91;
-import defpackage.onb;
-import defpackage.pe5;
-import defpackage.ug9;
+import androidx.car.app.utils.AbstractC0060e;
+import p000.d79;
+import p000.e01;
+import p000.fz5;
+import p000.i6a;
+import p000.ix5;
+import p000.k91;
+import p000.l91;
+import p000.onb;
+import p000.pe5;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -81,7 +82,7 @@ final class CarAppBinder extends ICarApp.Stub {
     }
 
     private void onConfigurationChangedInternal(i6a i6aVar, Configuration configuration) {
-        Handler handler = onb.a;
+        Handler handler = onb.f49604a;
         if (Looper.getMainLooper() != Looper.myLooper()) {
             throw new IllegalStateException("Not running on main thread when it is required to");
         }
@@ -92,7 +93,7 @@ final class CarAppBinder extends ICarApp.Stub {
     }
 
     private void onNewIntentInternal(i6a i6aVar, Intent intent) {
-        Handler handler = onb.a;
+        Handler handler = onb.f49604a;
         if (Looper.getMainLooper() != Looper.myLooper()) {
             throw new IllegalStateException("Not running on main thread when it is required to");
         }
@@ -123,7 +124,7 @@ final class CarAppBinder extends ICarApp.Stub {
 
     @Override // androidx.car.app.ICarApp
     public void getManager(final String str, final IOnDoneCallback iOnDoneCallback) {
-        onb.a(new Runnable() { // from class: androidx.car.app.e
+        onb.m17852a(new Runnable() { // from class: androidx.car.app.e
             @Override // java.lang.Runnable
             public final void run() {
                 CarAppBinder.this.lambda$getManager$7(str, iOnDoneCallback);
@@ -136,9 +137,10 @@ final class CarAppBinder extends ICarApp.Stub {
         if (Log.isLoggable("CarApp", 3)) {
             Log.d("CarApp", "onAppCreate intent: " + intent);
         }
-        androidx.car.app.utils.e.c(iOnDoneCallback, "onAppCreate", new d79() { // from class: androidx.car.app.d
-            @Override // defpackage.d79
-            public final Object a() {
+        AbstractC0060e.m1417c(iOnDoneCallback, "onAppCreate", new d79() { // from class: androidx.car.app.d
+            @Override // p000.d79
+            /* renamed from: a */
+            public final Object mo1388a() {
                 Object lambda$onAppCreate$0;
                 lambda$onAppCreate$0 = CarAppBinder.this.lambda$onAppCreate$0(iCarHost, configuration, intent);
                 return lambda$onAppCreate$0;
@@ -151,27 +153,27 @@ final class CarAppBinder extends ICarApp.Stub {
 
     @Override // androidx.car.app.ICarApp
     public void onAppPause(IOnDoneCallback iOnDoneCallback) {
-        androidx.car.app.utils.e.b(getCurrentLifecycle(), iOnDoneCallback, "onAppPause", new c(this, (byte) 0));
+        AbstractC0060e.m1416b(getCurrentLifecycle(), iOnDoneCallback, "onAppPause", new C0039c(this, (byte) 0));
     }
 
     @Override // androidx.car.app.ICarApp
     public void onAppResume(IOnDoneCallback iOnDoneCallback) {
-        androidx.car.app.utils.e.b(getCurrentLifecycle(), iOnDoneCallback, "onAppResume", new c(this, (byte) 3));
+        AbstractC0060e.m1416b(getCurrentLifecycle(), iOnDoneCallback, "onAppResume", new C0039c(this, (byte) 3));
     }
 
     @Override // androidx.car.app.ICarApp
     public void onAppStart(IOnDoneCallback iOnDoneCallback) {
-        androidx.car.app.utils.e.b(getCurrentLifecycle(), iOnDoneCallback, "onAppStart", new c(this, (byte) 1));
+        AbstractC0060e.m1416b(getCurrentLifecycle(), iOnDoneCallback, "onAppStart", new C0039c(this, (byte) 1));
     }
 
     @Override // androidx.car.app.ICarApp
     public void onAppStop(IOnDoneCallback iOnDoneCallback) {
-        androidx.car.app.utils.e.b(getCurrentLifecycle(), iOnDoneCallback, "onAppStop", new c(this, (byte) 2));
+        AbstractC0060e.m1416b(getCurrentLifecycle(), iOnDoneCallback, "onAppStop", new C0039c(this, (byte) 2));
     }
 
     @Override // androidx.car.app.ICarApp
     public void onConfigurationChanged(Configuration configuration, IOnDoneCallback iOnDoneCallback) {
-        androidx.car.app.utils.e.b(getCurrentLifecycle(), iOnDoneCallback, "onConfigurationChanged", new b(this, configuration, (byte) 0));
+        AbstractC0060e.m1416b(getCurrentLifecycle(), iOnDoneCallback, "onConfigurationChanged", new C0038b(this, configuration, (byte) 0));
     }
 
     @Override // androidx.car.app.ICarApp
@@ -181,13 +183,13 @@ final class CarAppBinder extends ICarApp.Stub {
 
     @Override // androidx.car.app.ICarApp
     public void onNewIntent(Intent intent, IOnDoneCallback iOnDoneCallback) {
-        androidx.car.app.utils.e.b(getCurrentLifecycle(), iOnDoneCallback, "onNewIntent", new b(this, intent, (byte) 1));
+        AbstractC0060e.m1416b(getCurrentLifecycle(), iOnDoneCallback, "onNewIntent", new C0038b(this, intent, (byte) 1));
     }
 
     public void setHandshakeInfo(HandshakeInfo handshakeInfo) {
         int hostCarAppApiLevel = handshakeInfo.getHostCarAppApiLevel();
-        if (hostCarAppApiLevel < 1 || hostCarAppApiLevel > k91.b()) {
-            ix5.k(ug9.j(hostCarAppApiLevel, "Invalid Car App API level received: "));
+        if (hostCarAppApiLevel < 1 || hostCarAppApiLevel > k91.m13817b()) {
+            ix5.m12226k(ug9.m26550j(hostCarAppApiLevel, "Invalid Car App API level received: "));
         } else {
             this.mHandshakeInfo = handshakeInfo;
         }

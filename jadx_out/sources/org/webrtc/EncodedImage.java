@@ -1,9 +1,9 @@
 package org.webrtc;
 
-import defpackage.ix5;
-import defpackage.ug9;
 import java.nio.ByteBuffer;
 import java.util.concurrent.TimeUnit;
+import p000.ix5;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -14,7 +14,9 @@ public class EncodedImage implements RefCounted {
     public final int encodedHeight;
     public final int encodedWidth;
     public final FrameType frameType;
-    public final Integer qp;
+
+    /* renamed from: qp */
+    public final Integer f55095qp;
     private final RefCountDelegate refCountDelegate;
     public final int rotation;
 
@@ -36,7 +38,7 @@ public class EncodedImage implements RefCounted {
                     return frameType;
                 }
             }
-            ix5.k(ug9.j(i, "Unknown native frame type: "));
+            ix5.m12226k(ug9.m26550j(i, "Unknown native frame type: "));
             return null;
         }
 
@@ -53,7 +55,7 @@ public class EncodedImage implements RefCounted {
         this.captureTimeNs = j;
         this.frameType = frameType;
         this.rotation = i3;
-        this.qp = num;
+        this.f55095qp = num;
         this.refCountDelegate = new RefCountDelegate(runnable);
     }
 
@@ -82,7 +84,7 @@ public class EncodedImage implements RefCounted {
     }
 
     private Integer getQp() {
-        return this.qp;
+        return this.f55095qp;
     }
 
     private int getRotation() {
@@ -106,7 +108,9 @@ public class EncodedImage implements RefCounted {
         private int encodedHeight;
         private int encodedWidth;
         private FrameType frameType;
-        private Integer qp;
+
+        /* renamed from: qp */
+        private Integer f55096qp;
         private Runnable releaseCallback;
         private int rotation;
 
@@ -115,7 +119,7 @@ public class EncodedImage implements RefCounted {
         }
 
         public EncodedImage createEncodedImage() {
-            return new EncodedImage(this.buffer, this.releaseCallback, this.encodedWidth, this.encodedHeight, this.captureTimeNs, this.frameType, this.rotation, this.qp, 0);
+            return new EncodedImage(this.buffer, this.releaseCallback, this.encodedWidth, this.encodedHeight, this.captureTimeNs, this.frameType, this.rotation, this.f55096qp, 0);
         }
 
         public Builder setBuffer(ByteBuffer byteBuffer, Runnable runnable) {
@@ -151,7 +155,7 @@ public class EncodedImage implements RefCounted {
         }
 
         public Builder setQp(Integer num) {
-            this.qp = num;
+            this.f55096qp = num;
             return this;
         }
 

@@ -8,9 +8,9 @@ import org.jni_zero.JniTypeToken;
 public interface JniRawPtr<T extends JniTypeToken> extends JniPtr<T> {
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.jni_zero.JniRawPtr$1, reason: invalid class name */
-    class AnonymousClass1 extends JniRawPtrImpl<JniTypeToken> {
-        public AnonymousClass1(long j) {
+    /* renamed from: org.jni_zero.JniRawPtr$1 */
+    class C11411 extends JniRawPtrImpl<JniTypeToken> {
+        public C11411(long j) {
             super(j);
         }
 

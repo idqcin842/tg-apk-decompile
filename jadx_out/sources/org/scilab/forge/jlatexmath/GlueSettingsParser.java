@@ -1,7 +1,5 @@
 package org.scilab.forge.jlatexmath;
 
-import defpackage.t53;
-import defpackage.xf4;
 import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -9,6 +7,8 @@ import java.util.Map;
 import javax.xml.parsers.DocumentBuilderFactory;
 import org.w3c.dom.Element;
 import org.w3c.dom.NodeList;
+import p000.t53;
+import p000.xf4;
 import ru.noties.jlatexmath.JLatexMathAndroid;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
@@ -39,7 +39,7 @@ public class GlueSettingsParser {
         if (obj != null) {
             return;
         }
-        t53.f(RESOURCE_NAME, str, str2, xf4.x("has an unknown value '", str3, "'!"));
+        t53.m25528f(RESOURCE_NAME, str, str2, xf4.m30593x("has an unknown value '", str3, "'!"));
     }
 
     private Glue createGlue(Element element, String str) {
@@ -55,7 +55,7 @@ public class GlueSettingsParser {
             try {
                 fArr[i] = (float) (!str2.equals("") ? Double.parseDouble(str2) : 0.0d);
             } catch (NumberFormatException unused2) {
-                t53.f(RESOURCE_NAME, "GlueType", strArr[i], xf4.x("has an invalid real value '", str2, "'!"));
+                t53.m25528f(RESOURCE_NAME, "GlueType", strArr[i], xf4.m30593x("has an invalid real value '", str2, "'!"));
                 return null;
             }
         }
@@ -67,7 +67,7 @@ public class GlueSettingsParser {
         if (!attribute.equals("")) {
             return attribute;
         }
-        t53.f(RESOURCE_NAME, element.getTagName(), str, null);
+        t53.m25528f(RESOURCE_NAME, element.getTagName(), str, null);
         return null;
     }
 

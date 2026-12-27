@@ -2,11 +2,11 @@ package androidx.car.app.navigation.model;
 
 import androidx.car.app.model.CarIcon;
 import androidx.car.app.model.CarText;
-import defpackage.erd;
-import defpackage.s91;
-import j$.util.Objects;
 import java.util.Collections;
 import java.util.List;
+import p000.erd;
+import p000.s91;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -19,8 +19,8 @@ public final class Step {
 
     public Step(Maneuver maneuver, List<Lane> list, CarIcon carIcon, CarText carText, CarText carText2) {
         this.mManeuver = maneuver;
-        this.mLanes = erd.a(list);
-        s91.b.b(carIcon);
+        this.mLanes = erd.m6886a(list);
+        s91.f65787b.m24316b(carIcon);
         this.mLanesImage = carIcon;
         this.mCue = carText;
         this.mRoad = carText2;

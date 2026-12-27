@@ -4,17 +4,19 @@ package org.scilab.forge.jlatexmath;
 /* loaded from: classes.dex */
 public class VlineAtom extends Atom {
     private float height;
-    private int n;
+
+    /* renamed from: n */
+    private int f49818n;
     private float shift;
 
     public VlineAtom(int i) {
-        this.n = i;
+        this.f49818n = i;
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom
     public Box createBox(TeXEnvironment teXEnvironment) {
         int i;
-        if (this.n == 0) {
+        if (this.f49818n == 0) {
             return new StrutBox(0.0f, 0.0f, 0.0f, 0.0f);
         }
         float defaultRuleThickness = teXEnvironment.getTeXFont().getDefaultRuleThickness(teXEnvironment.getStyle());
@@ -23,7 +25,7 @@ public class VlineAtom extends Atom {
         HorizontalBox horizontalBox = new HorizontalBox();
         int i2 = 0;
         while (true) {
-            i = this.n;
+            i = this.f49818n;
             if (i2 >= i - 1) {
                 break;
             }
@@ -38,8 +40,8 @@ public class VlineAtom extends Atom {
     }
 
     public float getWidth(TeXEnvironment teXEnvironment) {
-        if (this.n != 0) {
-            return teXEnvironment.getTeXFont().getDefaultRuleThickness(teXEnvironment.getStyle()) * ((this.n * 3) - 2);
+        if (this.f49818n != 0) {
+            return teXEnvironment.getTeXFont().getDefaultRuleThickness(teXEnvironment.getStyle()) * ((this.f49818n * 3) - 2);
         }
         return 0.0f;
     }

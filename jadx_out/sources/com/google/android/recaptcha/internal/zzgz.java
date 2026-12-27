@@ -1,17 +1,17 @@
 package com.google.android.recaptcha.internal;
 
 import android.content.Context;
-import defpackage.bme;
-import defpackage.fy3;
-import defpackage.gpd;
-import defpackage.hn2;
-import defpackage.qja;
-import defpackage.x5a;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.RandomAccess;
 import java.util.Timer;
+import p000.bme;
+import p000.fy3;
+import p000.gpd;
+import p000.hn2;
+import p000.qja;
+import p000.x5a;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -66,10 +66,10 @@ public final class zzgz implements zzgs {
                 if (it2.hasNext()) {
                     qja qjaVar = new qja(it2, null);
                     x5a x5aVar = new x5a();
-                    x5aVar.c = qjaVar.create(x5aVar, x5aVar);
+                    x5aVar.f82631c = qjaVar.create(x5aVar, x5aVar);
                     it = x5aVar;
                 } else {
-                    it = fy3.a;
+                    it = fy3.f19992a;
                 }
                 while (it.hasNext()) {
                     arrayList.add((List) it.next());
@@ -120,7 +120,7 @@ public final class zzgz implements zzgs {
             byte[] zzd = ((zzwq) zzi.zzk()).zzd();
             try {
                 int i2 = zzby.zza;
-                if (!((zzha) bme.a(zzgt.zza).a()).zza(zzd) || (zzgoVar = this.zzc) == null) {
+                if (!((zzha) bme.m3023a(zzgt.zza).m3964a()).zza(zzd) || (zzgoVar = this.zzc) == null) {
                     return;
                 }
                 zzgoVar.zza(arrayList);
@@ -141,7 +141,7 @@ public final class zzgz implements zzgs {
     public final void zza(zzzm zzzmVar) {
         try {
             int i = zzby.zza;
-            gpd.b(((zzcr) bme.a(zzgx.zza).a()).zza(), new zzgy(this, zzzmVar, null));
+            gpd.m9762b(((zzcr) bme.m3023a(zzgx.zza).m3964a()).zza(), new zzgy(this, zzzmVar, null));
         } catch (Exception unused) {
         }
         zzh();

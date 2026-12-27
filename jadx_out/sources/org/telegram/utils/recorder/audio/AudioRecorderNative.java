@@ -1,21 +1,26 @@
 package org.telegram.utils.recorder.audio;
 
-import defpackage.wdb;
 import java.io.File;
 import java.nio.ByteBuffer;
 import java.util.concurrent.atomic.AtomicBoolean;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
 final class AudioRecorderNative {
-    public long a;
-    public final AtomicBoolean b = new AtomicBoolean(false);
+
+    /* renamed from: a */
+    public long f54829a;
+
+    /* renamed from: b */
+    public final AtomicBoolean f54830b = new AtomicBoolean(false);
 
     public AudioRecorderNative(long j) {
-        this.a = j;
+        this.f54829a = j;
     }
 
-    public static AudioRecorderNative a(long j, long j2, File file, File file2) {
+    /* renamed from: a */
+    public static AudioRecorderNative m20670a(long j, long j2, File file, File file2) {
         long nCreate = nCreate(file.getAbsolutePath(), 48000, file2 == null ? null : file2.getAbsolutePath(), j, j2);
         if (nCreate == 0) {
             return null;
@@ -23,11 +28,13 @@ final class AudioRecorderNative {
         return new AudioRecorderNative(nCreate);
     }
 
-    public static boolean b(String str, String str2, long j, long j2) {
+    /* renamed from: b */
+    public static boolean m20671b(String str, String str2, long j, long j2) {
         return nCropOpusFile(str, str2, j, j2);
     }
 
-    public static byte[] e(String str) {
+    /* renamed from: e */
+    public static byte[] m20672e(String str) {
         return nGetWaveform(str);
     }
 
@@ -45,27 +52,30 @@ final class AudioRecorderNative {
 
     private static native int nWriteFrame(long j, ByteBuffer byteBuffer, int i);
 
-    public final boolean c() {
-        if (!this.b.compareAndSet(false, true)) {
+    /* renamed from: c */
+    public final boolean m20673c() {
+        if (!this.f54830b.compareAndSet(false, true)) {
             return false;
         }
-        long j = this.a;
-        this.a = 0L;
+        long j = this.f54829a;
+        this.f54829a = 0L;
         return j != 0 && nFinish(j);
     }
 
-    public final long d() {
-        if (!this.b.get()) {
-            return nFlush(this.a);
+    /* renamed from: d */
+    public final long m20674d() {
+        if (!this.f54830b.get()) {
+            return nFlush(this.f54829a);
         }
-        wdb.b("Native audio recorder is already released");
+        wdb.m29485b("Native audio recorder is already released");
         return 0L;
     }
 
-    public final void f() {
-        if (this.b.compareAndSet(false, true)) {
-            long j = this.a;
-            this.a = 0L;
+    /* renamed from: f */
+    public final void m20675f() {
+        if (this.f54830b.compareAndSet(false, true)) {
+            long j = this.f54829a;
+            this.f54829a = 0L;
             if (j != 0) {
                 nDestroy(j);
             }
@@ -74,17 +84,18 @@ final class AudioRecorderNative {
 
     public final void finalize() {
         try {
-            f();
+            m20675f();
         } finally {
             super.finalize();
         }
     }
 
-    public final int g(ByteBuffer byteBuffer, int i) {
-        if (!this.b.get()) {
-            return nWriteFrame(this.a, byteBuffer, i);
+    /* renamed from: g */
+    public final int m20676g(ByteBuffer byteBuffer, int i) {
+        if (!this.f54830b.get()) {
+            return nWriteFrame(this.f54829a, byteBuffer, i);
         }
-        wdb.b("Native audio recorder is already released");
+        wdb.m29485b("Native audio recorder is already released");
         return 0;
     }
 }

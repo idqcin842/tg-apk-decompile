@@ -1,16 +1,24 @@
 package androidx.media;
 
-import defpackage.ug9;
-import defpackage.zk7;
 import java.util.Arrays;
+import p000.ug9;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class AudioAttributesImplBase implements AudioAttributesImpl {
-    public int a = 0;
-    public int b = 0;
-    public int c = 0;
-    public int d = -1;
+
+    /* renamed from: a */
+    public int f2839a = 0;
+
+    /* renamed from: b */
+    public int f2840b = 0;
+
+    /* renamed from: c */
+    public int f2841c = 0;
+
+    /* renamed from: d */
+    public int f2842d = -1;
 
     public final boolean equals(Object obj) {
         int i;
@@ -18,13 +26,13 @@ public class AudioAttributesImplBase implements AudioAttributesImpl {
             return false;
         }
         AudioAttributesImplBase audioAttributesImplBase = (AudioAttributesImplBase) obj;
-        if (this.b == audioAttributesImplBase.b) {
-            int i2 = this.c;
-            int i3 = audioAttributesImplBase.c;
-            int i4 = audioAttributesImplBase.d;
+        if (this.f2840b == audioAttributesImplBase.f2840b) {
+            int i2 = this.f2841c;
+            int i3 = audioAttributesImplBase.f2841c;
+            int i4 = audioAttributesImplBase.f2842d;
             if (i4 == -1) {
-                int i5 = audioAttributesImplBase.a;
-                int i6 = AudioAttributesCompat.b;
+                int i5 = audioAttributesImplBase.f2839a;
+                int i6 = AudioAttributesCompat.f2835b;
                 if ((i3 & 1) != 1) {
                     i = 4;
                     if ((i3 & 4) != 4) {
@@ -72,7 +80,7 @@ public class AudioAttributesImplBase implements AudioAttributesImpl {
             } else if (i == 7) {
                 i3 |= 1;
             }
-            if (i2 == (i3 & zk7.v4) && this.a == audioAttributesImplBase.a && this.d == i4) {
+            if (i2 == (i3 & zk7.f90817v4) && this.f2839a == audioAttributesImplBase.f2839a && this.f2842d == i4) {
                 return true;
             }
         }
@@ -80,20 +88,20 @@ public class AudioAttributesImplBase implements AudioAttributesImpl {
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(this.b), Integer.valueOf(this.c), Integer.valueOf(this.a), Integer.valueOf(this.d)});
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f2840b), Integer.valueOf(this.f2841c), Integer.valueOf(this.f2839a), Integer.valueOf(this.f2842d)});
     }
 
     public final String toString() {
         String str;
         StringBuilder sb = new StringBuilder("AudioAttributesCompat:");
-        if (this.d != -1) {
+        if (this.f2842d != -1) {
             sb.append(" stream=");
-            sb.append(this.d);
+            sb.append(this.f2842d);
             sb.append(" derived");
         }
         sb.append(" usage=");
-        int i = this.a;
-        int i2 = AudioAttributesCompat.b;
+        int i = this.f2839a;
+        int i2 = AudioAttributesCompat.f2835b;
         switch (i) {
             case 0:
                 str = "USAGE_UNKNOWN";
@@ -142,7 +150,7 @@ public class AudioAttributesImplBase implements AudioAttributesImpl {
                 break;
             case 15:
             default:
-                str = ug9.j(i, "unknown usage ");
+                str = ug9.m26550j(i, "unknown usage ");
                 break;
             case 16:
                 str = "USAGE_ASSISTANT";
@@ -150,9 +158,9 @@ public class AudioAttributesImplBase implements AudioAttributesImpl {
         }
         sb.append(str);
         sb.append(" content=");
-        sb.append(this.b);
+        sb.append(this.f2840b);
         sb.append(" flags=0x");
-        sb.append(Integer.toHexString(this.c).toUpperCase());
+        sb.append(Integer.toHexString(this.f2841c).toUpperCase());
         return sb.toString();
     }
 }

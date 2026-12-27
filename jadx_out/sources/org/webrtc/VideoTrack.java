@@ -1,10 +1,10 @@
 package org.webrtc;
 
-import defpackage.ix5;
-import defpackage.o3c;
-import defpackage.xcc;
 import java.util.IdentityHashMap;
 import java.util.Iterator;
+import p000.ix5;
+import p000.o3c;
+import p000.xcc;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -67,7 +67,7 @@ public class VideoTrack extends MediaStreamTrack {
         if (videoSink != null) {
             this.lifecycleLock.run(new xcc(this, videoSink, (byte) 1));
         } else {
-            ix5.k("The VideoSink is not allowed to be null");
+            ix5.m12226k("The VideoSink is not allowed to be null");
         }
     }
 

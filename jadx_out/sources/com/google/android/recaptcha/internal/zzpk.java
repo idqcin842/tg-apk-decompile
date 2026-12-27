@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ug9;
 import java.math.RoundingMode;
 import java.util.Arrays;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -38,7 +38,7 @@ final class zzpk {
             this.zzh = zArr;
             this.zzi = false;
         } catch (ArithmeticException e) {
-            throw new IllegalArgumentException(ug9.j(cArr.length, "Illegal alphabet length "), e);
+            throw new IllegalArgumentException(ug9.m26550j(cArr.length, "Illegal alphabet length "), e);
         }
     }
 
@@ -83,44 +83,20 @@ final class zzpk {
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public zzpk(java.lang.String r10, char[] r11) {
-        /*
-            r9 = this;
-            r0 = 128(0x80, float:1.8E-43)
-            byte[] r1 = new byte[r0]
-            r2 = -1
-            java.util.Arrays.fill(r1, r2)
-            r3 = 0
-            r4 = r3
-        La:
-            int r5 = r11.length
-            if (r4 >= r5) goto L2a
-            char r5 = r11[r4]
-            r6 = 1
-            if (r5 >= r0) goto L14
-            r7 = r6
-            goto L15
-        L14:
-            r7 = r3
-        L15:
-            java.lang.String r8 = "Non-ASCII character: %s"
-            com.google.android.recaptcha.internal.zzmd.zzc(r7, r8, r5)
-            r7 = r1[r5]
-            if (r7 == r2) goto L1f
-            r6 = r3
-        L1f:
-            java.lang.String r7 = "Duplicate character: %s"
-            com.google.android.recaptcha.internal.zzmd.zzc(r6, r7, r5)
-            byte r6 = (byte) r4
-            r1[r5] = r6
-            int r4 = r4 + 1
-            goto La
-        L2a:
-            r9.<init>(r10, r11, r1, r3)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzpk.<init>(java.lang.String, char[]):void");
+    public zzpk(String str, char[] cArr) {
+        this(str, cArr, r1, false);
+        byte[] bArr = new byte[128];
+        Arrays.fill(bArr, (byte) -1);
+        for (int i = 0; i < cArr.length; i++) {
+            char c = cArr[i];
+            boolean z = true;
+            zzmd.zzc(c < 128, "Non-ASCII character: %s", c);
+            if (bArr[c] != -1) {
+                z = false;
+            }
+            zzmd.zzc(z, "Duplicate character: %s", c);
+            bArr[c] = (byte) i;
+        }
     }
 }

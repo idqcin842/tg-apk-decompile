@@ -1,0 +1,107 @@
+package p000;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+/* renamed from: ft */
+/* loaded from: classes.dex */
+public abstract class AbstractC0331ft extends wmd {
+    /* renamed from: a */
+    public static boolean m7958a(Object[] objArr, Object obj) {
+        int i;
+        objArr.getClass();
+        if (obj == null) {
+            int length = objArr.length;
+            i = 0;
+            while (i < length) {
+                if (objArr[i] == null) {
+                    break;
+                }
+                i++;
+            }
+            i = -1;
+        } else {
+            int length2 = objArr.length;
+            for (int i2 = 0; i2 < length2; i2++) {
+                if (obj.equals(objArr[i2])) {
+                    i = i2;
+                    break;
+                }
+            }
+            i = -1;
+        }
+        return i >= 0;
+    }
+
+    /* renamed from: b */
+    public static void m7959b(int i, int i2, int i3, int[] iArr, int[] iArr2) {
+        iArr.getClass();
+        iArr2.getClass();
+        System.arraycopy(iArr, i2, iArr2, i, i3 - i2);
+    }
+
+    /* renamed from: c */
+    public static void m7960c(int i, int i2, int i3, Object[] objArr, Object[] objArr2) {
+        objArr.getClass();
+        objArr2.getClass();
+        System.arraycopy(objArr, i2, objArr2, i, i3 - i2);
+    }
+
+    /* renamed from: d */
+    public static /* synthetic */ void m7961d(int i, int i2, int i3, Object[] objArr, Object[] objArr2) {
+        if ((i3 & 4) != 0) {
+            i = 0;
+        }
+        m7960c(0, i, i2, objArr, objArr2);
+    }
+
+    /* renamed from: e */
+    public static final void m7962e(int i, int i2, Object[] objArr) {
+        objArr.getClass();
+        Arrays.fill(objArr, i, i2, (Object) null);
+    }
+
+    /* renamed from: f */
+    public static String m7963f(Object[] objArr) {
+        objArr.getClass();
+        StringBuilder sb = new StringBuilder();
+        sb.append((CharSequence) "[");
+        int i = 0;
+        for (Object obj : objArr) {
+            i++;
+            if (i > 1) {
+                sb.append((CharSequence) ",");
+            }
+            p9b.m21606a(sb, obj, null);
+        }
+        sb.append((CharSequence) "]");
+        return sb.toString();
+    }
+
+    /* renamed from: g */
+    public static List m7964g(long[] jArr) {
+        jArr.getClass();
+        int length = jArr.length;
+        if (length == 0) {
+            return gy3.f25318a;
+        }
+        int i = 0;
+        if (length == 1) {
+            return dj2.m5720a(Long.valueOf(jArr[0]));
+        }
+        ArrayList arrayList = new ArrayList(jArr.length);
+        int length2 = jArr.length;
+        while (i < length2) {
+            i = bve.m3324b(i, 1, jArr[i], arrayList);
+        }
+        return arrayList;
+    }
+
+    /* renamed from: h */
+    public static List m7965h(Object[] objArr) {
+        objArr.getClass();
+        int length = objArr.length;
+        return length != 0 ? length != 1 ? new ArrayList(new C1736xs(objArr)) : dj2.m5720a(objArr[0]) : gy3.f25318a;
+    }
+}

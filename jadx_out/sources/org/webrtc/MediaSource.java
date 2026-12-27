@@ -1,8 +1,8 @@
 package org.webrtc;
 
-import defpackage.pt6;
-import defpackage.sv6;
-import defpackage.wu6;
+import p000.pt6;
+import p000.sv6;
+import p000.wu6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */

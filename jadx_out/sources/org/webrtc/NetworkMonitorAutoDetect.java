@@ -15,7 +15,6 @@ import android.net.wifi.WifiInfo;
 import android.net.wifi.p2p.WifiP2pGroup;
 import android.net.wifi.p2p.WifiP2pManager;
 import android.os.Build;
-import defpackage.im4;
 import java.net.InetAddress;
 import java.net.NetworkInterface;
 import java.net.SocketException;
@@ -27,6 +26,7 @@ import java.util.List;
 import java.util.Set;
 import org.webrtc.NetworkChangeDetector;
 import org.webrtc.NetworkMonitorAutoDetect;
+import p000.im4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -108,7 +108,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
 
         @Override // android.net.ConnectivityManager.NetworkCallback
         public void onAvailable(Network network) {
-            Logging.d(this.TAG, "Network handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + " becomes available: " + network.toString());
+            Logging.m20926d(this.TAG, "Network handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + " becomes available: " + network.toString());
             synchronized (this.availableNetworks) {
                 this.availableNetworks.add(network);
             }
@@ -117,24 +117,24 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
 
         @Override // android.net.ConnectivityManager.NetworkCallback
         public void onCapabilitiesChanged(Network network, NetworkCapabilities networkCapabilities) {
-            Logging.d(this.TAG, "handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + " capabilities changed: " + networkCapabilities.toString());
+            Logging.m20926d(this.TAG, "handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + " capabilities changed: " + networkCapabilities.toString());
             onNetworkChanged(network);
         }
 
         @Override // android.net.ConnectivityManager.NetworkCallback
         public void onLinkPropertiesChanged(Network network, LinkProperties linkProperties) {
-            Logging.d(this.TAG, "handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + " link properties changed");
+            Logging.m20926d(this.TAG, "handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + " link properties changed");
             onNetworkChanged(network);
         }
 
         @Override // android.net.ConnectivityManager.NetworkCallback
         public void onLosing(Network network, int i) {
-            Logging.d(this.TAG, "Network handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + ", " + network.toString() + " is about to lose in " + i + "ms");
+            Logging.m20926d(this.TAG, "Network handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + ", " + network.toString() + " is about to lose in " + i + "ms");
         }
 
         @Override // android.net.ConnectivityManager.NetworkCallback
         public void onLost(Network network) {
-            Logging.d(this.TAG, "Network handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + ", " + network.toString() + " is disconnected");
+            Logging.m20926d(this.TAG, "Network handle: " + NetworkMonitorAutoDetect.networkToNetId(network) + ", " + network.toString() + " is disconnected");
             synchronized (this.availableNetworks) {
                 this.availableNetworks.remove(network);
             }
@@ -183,7 +183,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
                 this.wifiP2pNetworkInfo = networkInformation;
                 this.observer.onNetworkConnect(networkInformation);
             } catch (SocketException e) {
-                Logging.e(NetworkMonitorAutoDetect.TAG, "Unable to get WifiP2p network interface", e);
+                Logging.m20928e(NetworkMonitorAutoDetect.TAG, "Unable to get WifiP2p network interface", e);
             }
         }
 
@@ -235,7 +235,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
             try {
                 this.connectivityManagerDelegate.requestMobileNetwork(networkCallback);
             } catch (SecurityException unused) {
-                Logging.w(TAG, "Unable to obtain permission to request a cellular network.");
+                Logging.m20930w(TAG, "Unable to obtain permission to request a cellular network.");
                 networkCallback = null;
             }
             this.mobileNetworkCallback = networkCallback;
@@ -248,7 +248,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
                     this.connectivityManagerDelegate.registerNetworkCallback(this.connectivityManagerDelegate.createUnifiedCommunicationsNetworkRequest(), simpleNetworkCallback3);
                     simpleNetworkCallback = simpleNetworkCallback3;
                 } catch (Exception unused2) {
-                    Logging.e(TAG, "Failed to registerNetworkCallback for unifiedCommunications");
+                    Logging.m20927e(TAG, "Failed to registerNetworkCallback for unifiedCommunications");
                 }
             }
         } else {
@@ -266,7 +266,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         }
         this.connectionType = connectionType;
         this.wifiSSID = wifiSSID;
-        Logging.d(TAG, "Network connectivity changed, type is: " + this.connectionType);
+        Logging.m20926d(TAG, "Network connectivity changed, type is: " + this.connectionType);
         this.observer.onConnectionTypeChanged(connectionType);
     }
 
@@ -483,21 +483,21 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
             }
             LinkProperties linkProperties = connectivityManager.getLinkProperties(network);
             if (linkProperties == null) {
-                Logging.w(NetworkMonitorAutoDetect.TAG, "Detected unknown network: " + network.toString());
+                Logging.m20930w(NetworkMonitorAutoDetect.TAG, "Detected unknown network: " + network.toString());
                 return null;
             }
             if (linkProperties.getInterfaceName() == null) {
-                Logging.w(NetworkMonitorAutoDetect.TAG, "Null interface name for network " + network.toString());
+                Logging.m20930w(NetworkMonitorAutoDetect.TAG, "Null interface name for network " + network.toString());
                 return null;
             }
             NetworkState networkState = getNetworkState(network);
             NetworkChangeDetector.ConnectionType connectionType = NetworkMonitorAutoDetect.getConnectionType(networkState);
             if (connectionType == NetworkChangeDetector.ConnectionType.CONNECTION_NONE) {
-                Logging.d(NetworkMonitorAutoDetect.TAG, "Network " + network.toString() + " is disconnected");
+                Logging.m20926d(NetworkMonitorAutoDetect.TAG, "Network " + network.toString() + " is disconnected");
                 return null;
             }
             if (connectionType == NetworkChangeDetector.ConnectionType.CONNECTION_UNKNOWN || connectionType == NetworkChangeDetector.ConnectionType.CONNECTION_UNKNOWN_CELLULAR) {
-                Logging.d(NetworkMonitorAutoDetect.TAG, "Network " + network.toString() + " connection type is " + connectionType + " because it has type " + networkState.getNetworkType() + " and subtype " + networkState.getNetworkSubType());
+                Logging.m20926d(NetworkMonitorAutoDetect.TAG, "Network " + network.toString() + " connection type is " + connectionType + " because it has type " + networkState.getNetworkType() + " and subtype " + networkState.getNetworkSubType());
             }
             return new NetworkChangeDetector.NetworkInformation(linkProperties.getInterfaceName(), connectionType, NetworkMonitorAutoDetect.getUnderlyingConnectionTypeForVpn(networkState), NetworkMonitorAutoDetect.networkToNetId(network), getIPAddresses(linkProperties), getNetworkSlice(this.connectivityManager.getNetworkCapabilities(network)));
         }
@@ -559,7 +559,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
             for (Network network : getAllNetworks()) {
                 if (hasInternetCapability(network) && (networkInfo = this.connectivityManager.getNetworkInfo(network)) != null && networkInfo.getType() == activeNetworkInfo.getType()) {
                     if (j != -1) {
-                        im4.l("Multiple connected networks of same type are not supported.");
+                        im4.m11831l("Multiple connected networks of same type are not supported.");
                         return 0L;
                     }
                     j = NetworkMonitorAutoDetect.networkToNetId(network);
@@ -587,7 +587,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
             }
             NetworkInfo networkInfo = connectivityManager.getNetworkInfo(network);
             if (networkInfo == null) {
-                Logging.w(NetworkMonitorAutoDetect.TAG, "Couldn't retrieve information from network " + network.toString());
+                Logging.m20930w(NetworkMonitorAutoDetect.TAG, "Couldn't retrieve information from network " + network.toString());
                 return new NetworkState(false, -1, -1, -1, -1);
             }
             if (networkInfo.getType() == 17) {
@@ -612,7 +612,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
 
         public void releaseCallback(ConnectivityManager.NetworkCallback networkCallback) {
             if (supportNetworkCallback()) {
-                Logging.d(NetworkMonitorAutoDetect.TAG, "Unregister network callback");
+                Logging.m20926d(NetworkMonitorAutoDetect.TAG, "Unregister network callback");
                 this.connectivityManager.unregisterNetworkCallback(networkCallback);
             }
         }

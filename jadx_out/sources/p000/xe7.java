@@ -1,0 +1,13 @@
+package p000;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes.dex */
+public final class xe7 implements vbb, Serializable {
+    @Override // p000.vbb
+    public final Object get() {
+        return new ArrayList(2);
+    }
+}

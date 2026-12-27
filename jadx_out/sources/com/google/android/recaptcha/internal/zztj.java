@@ -1,6 +1,6 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.xub;
+import p000.xub;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -19,7 +19,7 @@ final class zztj implements zztq {
                 return zztqVar.zzb(cls);
             }
         }
-        xub.i("No factory is available for message type: ".concat(cls.getName()));
+        xub.m31021i("No factory is available for message type: ".concat(cls.getName()));
         return null;
     }
 

@@ -31,7 +31,7 @@ class VideoDecoderWrapper {
         }
 
         public void invalidate() {
-            this.lifecycleLock.dispose(new g((byte) 0));
+            this.lifecycleLock.dispose(new C1396g((byte) 0));
         }
 
         @Override // org.webrtc.VideoDecoder.Callback

@@ -5,16 +5,18 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
-import defpackage.bs2;
-import defpackage.f84;
-import defpackage.nl;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import p000.AbstractC1097nl;
+import p000.bs2;
+import p000.f84;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class SmsReceiver extends BroadcastReceiver {
-    public static final /* synthetic */ int a = 0;
+
+    /* renamed from: a */
+    public static final /* synthetic */ int f50150a = 0;
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
@@ -22,12 +24,12 @@ public class SmsReceiver extends BroadcastReceiver {
         if (intent != null) {
             try {
                 String str = "";
-                SharedPreferences sharedPreferences = a.b.getSharedPreferences("mainconfig", 0);
+                SharedPreferences sharedPreferences = AbstractApplicationC1159a.f50188b.getSharedPreferences("mainconfig", 0);
                 String string = sharedPreferences.getString("sms_hash", null);
                 if ("com.google.android.gms.auth.api.phone.SMS_RETRIEVED".equals(intent.getAction())) {
-                    synchronized (nl.k) {
+                    synchronized (AbstractC1097nl.f46107k) {
                         try {
-                            z = nl.j;
+                            z = AbstractC1097nl.f46105j;
                         } catch (Throwable th) {
                             throw th;
                         }
@@ -48,11 +50,11 @@ public class SmsReceiver extends BroadcastReceiver {
                         if (string != null) {
                             sharedPreferences.edit().putString("sms_hash_code", string + "|" + replace).commit();
                         }
-                        nl.e3(new bs2(replace, (byte) 7));
+                        AbstractC1097nl.m16739e3(new bs2(replace, (byte) 7));
                     }
                 }
             } catch (Throwable th2) {
-                f84.g(th2);
+                f84.m7252g(th2);
             }
         }
     }

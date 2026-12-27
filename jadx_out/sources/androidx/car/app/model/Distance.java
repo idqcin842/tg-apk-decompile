@@ -1,8 +1,8 @@
 package androidx.car.app.model;
 
-import defpackage.ix5;
-import j$.util.Objects;
 import java.util.Locale;
+import p000.ix5;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -26,7 +26,7 @@ public final class Distance {
         if (d >= 0.0d) {
             return new Distance(d, i);
         }
-        ix5.k("displayDistance must be a positive value");
+        ix5.m12226k("displayDistance must be a positive value");
         return null;
     }
 

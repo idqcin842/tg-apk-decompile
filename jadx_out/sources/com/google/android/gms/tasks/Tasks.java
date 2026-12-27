@@ -1,11 +1,6 @@
 package com.google.android.gms.tasks;
 
 import android.os.Looper;
-import defpackage.f6d;
-import defpackage.rwc;
-import defpackage.vqe;
-import defpackage.wdb;
-import j$.util.Objects;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
@@ -17,6 +12,11 @@ import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Executor;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
+import p000.f6d;
+import p000.rwc;
+import p000.vqe;
+import p000.wdb;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -26,16 +26,16 @@ public final class Tasks {
 
     public static <TResult> TResult await(Task<TResult> task, long j, TimeUnit timeUnit) {
         if (Looper.getMainLooper() == Looper.myLooper()) {
-            wdb.b("Must not be called on the main application thread");
+            wdb.m29485b("Must not be called on the main application thread");
             return null;
         }
         Looper myLooper = Looper.myLooper();
         if (myLooper != null && Objects.equals(myLooper.getThread().getName(), "GoogleApiHandler")) {
-            wdb.b("Must not be called on GoogleApiHandler thread.");
+            wdb.m29485b("Must not be called on GoogleApiHandler thread.");
             return null;
         }
-        vqe.i(task, "Task must not be null");
-        vqe.i(timeUnit, "TimeUnit must not be null");
+        vqe.m27775i(task, "Task must not be null");
+        vqe.m27775i(timeUnit, "TimeUnit must not be null");
         if (task.isComplete()) {
             return (TResult) zza(task);
         }
@@ -49,8 +49,8 @@ public final class Tasks {
 
     @Deprecated
     public static <TResult> Task<TResult> call(Executor executor, Callable<TResult> callable) {
-        vqe.i(executor, "Executor must not be null");
-        vqe.i(callable, "Callback must not be null");
+        vqe.m27775i(executor, "Executor must not be null");
+        vqe.m27775i(callable, "Callback must not be null");
         zzw zzwVar = new zzw();
         executor.execute(new zzx(zzwVar, callable));
         return zzwVar;
@@ -81,7 +81,7 @@ public final class Tasks {
         Iterator<? extends Task<?>> it = collection.iterator();
         while (it.hasNext()) {
             if (it.next() == null) {
-                rwc.c("null tasks are not accepted");
+                rwc.m23952c("null tasks are not accepted");
                 return null;
             }
         }
@@ -103,9 +103,9 @@ public final class Tasks {
     }
 
     public static <T> Task<T> withTimeout(Task<T> task, long j, TimeUnit timeUnit) {
-        vqe.i(task, "Task must not be null");
-        vqe.a("Timeout must be positive", j > 0);
-        vqe.i(timeUnit, "TimeUnit must not be null");
+        vqe.m27775i(task, "Task must not be null");
+        vqe.m27767a("Timeout must be positive", j > 0);
+        vqe.m27775i(timeUnit, "TimeUnit must not be null");
         final zzb zzbVar = new zzb();
         final TaskCompletionSource taskCompletionSource = new TaskCompletionSource(zzbVar);
         final f6d f6dVar = new f6d(Looper.getMainLooper());
@@ -205,10 +205,10 @@ public final class Tasks {
         if (Looper.getMainLooper() != Looper.myLooper()) {
             Looper myLooper = Looper.myLooper();
             if (myLooper != null && Objects.equals(myLooper.getThread().getName(), "GoogleApiHandler")) {
-                wdb.b("Must not be called on GoogleApiHandler thread.");
+                wdb.m29485b("Must not be called on GoogleApiHandler thread.");
                 return null;
             }
-            vqe.i(task, "Task must not be null");
+            vqe.m27775i(task, "Task must not be null");
             if (task.isComplete()) {
                 return (TResult) zza(task);
             }
@@ -217,7 +217,7 @@ public final class Tasks {
             zzaaVar.zza();
             return (TResult) zza(task);
         }
-        wdb.b("Must not be called on the main application thread");
+        wdb.m29485b("Must not be called on the main application thread");
         return null;
     }
 }

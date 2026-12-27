@@ -1,9 +1,9 @@
 package com.google.android.gms.tasks;
 
 import android.app.Activity;
-import defpackage.vqe;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.Executor;
+import p000.vqe;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -16,12 +16,12 @@ final class zzw<TResult> extends Task<TResult> {
     private Exception zzf;
 
     private final void zzf() {
-        vqe.j("Task is not yet complete", this.zzc);
+        vqe.m27776j("Task is not yet complete", this.zzc);
     }
 
     private final void zzg() {
         if (this.zzc) {
-            throw DuplicateTaskCompletionException.of(this);
+            throw DuplicateTaskCompletionException.m4427of(this);
         }
     }
 
@@ -176,7 +176,7 @@ final class zzw<TResult> extends Task<TResult> {
     }
 
     public final void zzc(Exception exc) {
-        vqe.i(exc, "Exception must not be null");
+        vqe.m27775i(exc, "Exception must not be null");
         synchronized (this.zza) {
             zzg();
             this.zzc = true;
@@ -186,7 +186,7 @@ final class zzw<TResult> extends Task<TResult> {
     }
 
     public final boolean zzd(Exception exc) {
-        vqe.i(exc, "Exception must not be null");
+        vqe.m27775i(exc, "Exception must not be null");
         synchronized (this.zza) {
             if (this.zzc) {
                 return false;

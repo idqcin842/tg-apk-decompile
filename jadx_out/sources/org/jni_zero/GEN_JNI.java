@@ -11,9 +11,11 @@ public class GEN_JNI {
 
     public static native void org_webrtc_AudioTrack_setVolume(long j, double d);
 
-    public static native long org_webrtc_BuiltinAudioDecoderFactoryFactory_createBuiltinAudioDecoderFactory();
+    /* renamed from: org_webrtc_BuiltinAudioDecoderFactoryFactory_createBuiltinAudioDecoderFactory */
+    public static native long m17911xee0ec63a();
 
-    public static native long org_webrtc_BuiltinAudioEncoderFactoryFactory_createBuiltinAudioEncoderFactory();
+    /* renamed from: org_webrtc_BuiltinAudioEncoderFactoryFactory_createBuiltinAudioEncoderFactory */
+    public static native long m17912x43b3868a();
 
     public static native long org_webrtc_CallSessionFileRotatingLogSink_addSink(Object obj, int i, int i2);
 

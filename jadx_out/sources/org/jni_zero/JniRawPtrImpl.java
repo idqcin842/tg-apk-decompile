@@ -1,8 +1,8 @@
 package org.jni_zero;
 
-import defpackage.wdb;
 import org.jni_zero.JniPtrImplBase;
 import org.jni_zero.JniTypeToken;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -22,7 +22,7 @@ class JniRawPtrImpl<T extends JniTypeToken> extends JniPtrImplBase<T> implements
         if (j != 0) {
             return j;
         }
-        wdb.b("Safe JNI Pointer violation: Attempted to use a JniRawPtr after it has already been released.");
+        wdb.m29485b("Safe JNI Pointer violation: Attempted to use a JniRawPtr after it has already been released.");
         return 0L;
     }
 

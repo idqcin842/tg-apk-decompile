@@ -1,10 +1,10 @@
 package androidx.car.app.model.signin;
 
 import androidx.car.app.model.Action;
-import defpackage.eha;
-import defpackage.ix5;
-import defpackage.lp7;
-import j$.util.Objects;
+import p000.eha;
+import p000.ix5;
+import p000.lp7;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -14,7 +14,7 @@ public final class ProviderSignInMethod implements eha {
     public ProviderSignInMethod(Action action) {
         Objects.requireNonNull(action);
         if (action.getType() != 1) {
-            ix5.k("The action must not be a standard action");
+            ix5.m12226k("The action must not be a standard action");
             throw null;
         }
         lp7 onClickDelegate = action.getOnClickDelegate();
@@ -22,7 +22,7 @@ public final class ProviderSignInMethod implements eha {
         if (onClickDelegate.isParkedOnly()) {
             this.mAction = action;
         } else {
-            ix5.k("The action must use a ParkedOnlyOnClickListener");
+            ix5.m12226k("The action must use a ParkedOnlyOnClickListener");
             throw null;
         }
     }

@@ -1,21 +1,5 @@
 package org.webrtc;
 
-import defpackage.a28;
-import defpackage.b28;
-import defpackage.bu;
-import defpackage.c28;
-import defpackage.ct7;
-import defpackage.d28;
-import defpackage.e28;
-import defpackage.ix5;
-import defpackage.jn3;
-import defpackage.qr2;
-import defpackage.rt6;
-import defpackage.rwc;
-import defpackage.wdb;
-import defpackage.z18;
-import defpackage.zk7;
-import j$.util.DesugarCollections;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
@@ -29,6 +13,22 @@ import org.webrtc.DataChannel;
 import org.webrtc.MediaStreamTrack;
 import org.webrtc.NativeLifecycleLock;
 import org.webrtc.RtpTransceiver;
+import p000.C0107bu;
+import p000.a28;
+import p000.b28;
+import p000.c28;
+import p000.ct7;
+import p000.d28;
+import p000.e28;
+import p000.ix5;
+import p000.jn3;
+import p000.qr2;
+import p000.rt6;
+import p000.rwc;
+import p000.wdb;
+import p000.z18;
+import p000.zk7;
+import p003j$.util.DesugarCollections;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -289,7 +289,7 @@ public class PeerConnection {
         public RtcpMuxPolicy rtcpMuxPolicy = RtcpMuxPolicy.REQUIRE;
         public TcpCandidatePolicy tcpCandidatePolicy = TcpCandidatePolicy.ENABLED;
         public CandidateNetworkPolicy candidateNetworkPolicy = CandidateNetworkPolicy.ALL;
-        public int audioJitterBufferMaxPackets = zk7.c3;
+        public int audioJitterBufferMaxPackets = zk7.f90696c3;
         public boolean audioJitterBufferFastAccelerate = false;
         public int iceConnectionReceivingTimeout = -1;
         public int iceBackupCandidatePairPingInterval = -1;
@@ -579,7 +579,7 @@ public class PeerConnection {
             this.senders.add(addTrack);
             return addTrack;
         }
-        wdb.b("C++ addTrack failed.");
+        wdb.m29485b("C++ addTrack failed.");
         return null;
     }
 
@@ -595,7 +595,7 @@ public class PeerConnection {
             this.transceivers.add(addTransceiverWithTrack);
             return addTransceiverWithTrack;
         }
-        wdb.b("C++ addTransceiver failed.");
+        wdb.m29485b("C++ addTransceiver failed.");
         return null;
     }
 
@@ -611,7 +611,7 @@ public class PeerConnection {
             this.transceivers.add(addTransceiverOfType);
             return addTransceiverOfType;
         }
-        wdb.b("C++ addTransceiver failed.");
+        wdb.m29485b("C++ addTransceiver failed.");
         return null;
     }
 
@@ -859,13 +859,13 @@ public class PeerConnection {
         if (mediaStreamTrack != null && list != null) {
             return (RtpSender) this.lifecycleLock.call(new qr2((Object) this, (Object) mediaStreamTrack, (Object) list, (byte) 27));
         }
-        rwc.c("No MediaStreamTrack specified in addTrack.");
+        rwc.m23952c("No MediaStreamTrack specified in addTrack.");
         return null;
     }
 
     public RtpTransceiver addTransceiver(MediaStreamTrack mediaStreamTrack, RtpTransceiver.RtpTransceiverInit rtpTransceiverInit) {
         if (mediaStreamTrack == null) {
-            rwc.c("No MediaStreamTrack specified for addTransceiver.");
+            rwc.m23952c("No MediaStreamTrack specified for addTransceiver.");
             return null;
         }
         if (rtpTransceiverInit == null) {
@@ -983,7 +983,7 @@ public class PeerConnection {
         if (rtpSender != null) {
             return ((Boolean) callWithNative(new rt6(this, rtpSender, (byte) 15), Boolean.FALSE)).booleanValue();
         }
-        rwc.c("No RtpSender specified for removeTrack.");
+        rwc.m23952c("No RtpSender specified for removeTrack.");
         return false;
     }
 
@@ -1000,7 +1000,7 @@ public class PeerConnection {
     }
 
     public boolean setBitrate(Integer num, Integer num2, Integer num3) {
-        return ((Boolean) callWithNative(new bu((Object) this, (Object) num, (Object) num2, (Object) num3, (byte) 17), Boolean.FALSE)).booleanValue();
+        return ((Boolean) callWithNative(new C0107bu((Object) this, (Object) num, (Object) num2, (Object) num3, (byte) 17), Boolean.FALSE)).booleanValue();
     }
 
     public boolean setConfiguration(RTCConfiguration rTCConfiguration) {
@@ -1042,26 +1042,26 @@ public class PeerConnection {
 
         private IceServer(String str, List<String> list, String str2, String str3, TlsCertPolicy tlsCertPolicy, String str4, List<String> list2, List<String> list3) {
             if (str == null || list == null || list.isEmpty()) {
-                ix5.k("uri == null || urls == null || urls.isEmpty()");
+                ix5.m12226k("uri == null || urls == null || urls.isEmpty()");
                 throw null;
             }
             Iterator<String> it = list.iterator();
             while (it.hasNext()) {
                 if (it.next() == null) {
-                    ix5.n(list, "urls element is null: ");
+                    ix5.m12229n(list, "urls element is null: ");
                     throw null;
                 }
             }
             if (str2 == null) {
-                ix5.k("username == null");
+                ix5.m12226k("username == null");
                 throw null;
             }
             if (str3 == null) {
-                ix5.k("password == null");
+                ix5.m12226k("password == null");
                 throw null;
             }
             if (str4 == null) {
-                ix5.k("hostname == null");
+                ix5.m12226k("hostname == null");
                 throw null;
             }
             this.uri = str;
@@ -1148,7 +1148,7 @@ public class PeerConnection {
                 this.tlsCertPolicy = TlsCertPolicy.TLS_CERT_POLICY_SECURE;
                 this.hostname = "";
                 if (list == null || list.isEmpty()) {
-                    ix5.n(list, "urls == null || urls.isEmpty(): ");
+                    ix5.m12229n(list, "urls == null || urls.isEmpty(): ");
                     throw null;
                 }
                 this.urls = list;
@@ -1257,7 +1257,7 @@ public class PeerConnection {
             }
             return (RtpTransceiver) this.lifecycleLock.call(new qr2((Object) this, (Object) mediaType, (Object) rtpTransceiverInit, (byte) 28));
         }
-        rwc.c("No MediaType specified for addTransceiver.");
+        rwc.m23952c("No MediaType specified for addTransceiver.");
         return null;
     }
 

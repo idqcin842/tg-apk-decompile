@@ -17,14 +17,16 @@ public class TeXIcon implements Icon {
     public static float defaultSize = -1.0f;
     public static float magFactor = 0.0f;
     private Box box;
-    private Color fg;
+
+    /* renamed from: fg */
+    private Color f49813fg;
     private Insets insets;
     public boolean isColored;
     private final float size;
 
     public TeXIcon(Box box, float f, boolean z) {
         this.insets = new Insets(0, 0, 0, 0);
-        this.fg = null;
+        this.f49813fg = null;
         this.isColored = false;
         this.box = box;
         float f2 = defaultSize;
@@ -107,7 +109,7 @@ public class TeXIcon implements Icon {
         graphics2D.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
         float f = this.size;
         graphics2D.scale(f, f);
-        Color color2 = this.fg;
+        Color color2 = this.f49813fg;
         if (color2 != null) {
             graphics2D.setColor(color2);
         } else if (component != null) {
@@ -125,7 +127,7 @@ public class TeXIcon implements Icon {
     }
 
     public void setForeground(Color color) {
-        this.fg = color;
+        this.f49813fg = color;
     }
 
     public void setIconHeight(int i, int i2) {

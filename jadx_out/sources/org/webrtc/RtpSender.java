@@ -1,12 +1,12 @@
 package org.webrtc;
 
-import defpackage.f50;
-import defpackage.lh;
-import defpackage.me9;
-import defpackage.ro9;
-import defpackage.sw8;
 import java.util.List;
 import org.webrtc.NativeLifecycleLock;
+import p000.C1019lh;
+import p000.f50;
+import p000.me9;
+import p000.ro9;
+import p000.sw8;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -132,7 +132,8 @@ public class RtpSender {
         return (List) this.lifecycleLock.call(new sw8((byte) 22));
     }
 
-    public String id() {
+    /* renamed from: id */
+    public String m21049id() {
         return (String) this.lifecycleLock.call(new sw8((byte) 20));
     }
 
@@ -149,7 +150,7 @@ public class RtpSender {
     }
 
     public boolean setTrack(MediaStreamTrack mediaStreamTrack, boolean z) {
-        return ((Boolean) this.lifecycleLock.callOrDefault((NativeLifecycleLock.NativePointerCallable<lh>) new lh((Object) this, (Object) mediaStreamTrack, z, (byte) 12), (lh) Boolean.FALSE)).booleanValue();
+        return ((Boolean) this.lifecycleLock.callOrDefault((NativeLifecycleLock.NativePointerCallable<C1019lh>) new C1019lh((Object) this, (Object) mediaStreamTrack, z, (byte) 12), (C1019lh) Boolean.FALSE)).booleanValue();
     }
 
     public MediaStreamTrack track() {

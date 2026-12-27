@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.ju2;
-import defpackage.ku2;
 import org.telegram.tgnet.TLObject;
+import p000.ju2;
+import p000.ku2;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -18,7 +18,7 @@ final class zzbg extends ku2 {
         this.zzb = zzboVar;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final Object invokeSuspend(Object obj) {
         Object zzm;
         this.zza = obj;

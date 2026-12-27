@@ -12,7 +12,8 @@ public final class zzkw implements zzlb {
     }
 
     @Override // com.google.android.recaptcha.internal.zzlb
-    public final /* synthetic */ Object cs(Object[] objArr) {
+    /* renamed from: cs */
+    public final /* synthetic */ Object mo4487cs(Object[] objArr) {
         return zzla.zza(this, objArr);
     }
 

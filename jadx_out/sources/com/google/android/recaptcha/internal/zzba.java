@@ -2,13 +2,13 @@ package com.google.android.recaptcha.internal;
 
 import android.app.Application;
 import com.google.android.play.core.integrity.StandardIntegrityException;
-import defpackage.bme;
-import defpackage.c63;
-import defpackage.cdb;
-import defpackage.ju2;
-import defpackage.kw4;
-import defpackage.ny5;
 import java.nio.charset.StandardCharsets;
+import p000.bme;
+import p000.c63;
+import p000.cdb;
+import p000.ju2;
+import p000.kw4;
+import p000.ny5;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -25,11 +25,11 @@ public final class zzba implements zzar {
         this.zzc = true;
         this.zzd = "";
         int i = zzby.zza;
-        this.zze = bme.a(zzaz.zza);
+        this.zze = bme.m3023a(zzaz.zza);
     }
 
     public static final /* synthetic */ Application zzb(zzba zzbaVar) {
-        return (Application) ((cdb) zzbaVar.zze).a();
+        return (Application) ((cdb) zzbaVar.zze).m3964a();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -160,6 +160,6 @@ public final class zzba implements zzar {
     }
 
     public zzba(zzbo zzboVar, zzda zzdaVar, int i, c63 c63Var) {
-        this(new zzbo(28800000L), new zzcz(kw4.b));
+        this(new zzbo(28800000L), new zzcz(kw4.f37895b));
     }
 }

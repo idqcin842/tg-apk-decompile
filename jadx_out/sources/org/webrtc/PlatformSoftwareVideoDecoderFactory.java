@@ -10,17 +10,18 @@ public class PlatformSoftwareVideoDecoderFactory extends MediaCodecVideoDecoderF
     private static final Predicate<MediaCodecInfo> defaultAllowedPredicate = new Predicate<MediaCodecInfo>() { // from class: org.webrtc.PlatformSoftwareVideoDecoderFactory.1
         @Override // org.webrtc.Predicate
         public final Predicate<MediaCodecInfo> and(Predicate<? super MediaCodecInfo> predicate) {
-            return new Predicate.AnonymousClass2(predicate);
+            return new Predicate.C13692(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate<MediaCodecInfo> negate() {
-            return new Predicate.AnonymousClass3();
+            return new Predicate.C13703();
         }
 
         @Override // org.webrtc.Predicate
-        public final Predicate<MediaCodecInfo> or(Predicate<? super MediaCodecInfo> predicate) {
-            return new Predicate.AnonymousClass1(predicate);
+        /* renamed from: or */
+        public final Predicate<MediaCodecInfo> mo20921or(Predicate<? super MediaCodecInfo> predicate) {
+            return new Predicate.C13681(predicate);
         }
 
         @Override // org.webrtc.Predicate

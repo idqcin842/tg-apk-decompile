@@ -8,7 +8,8 @@ import java.util.concurrent.CountDownLatch;
 public class CameraSessionWrapper {
     public CameraSession camera1Session;
 
-    public static CameraSessionWrapper of(CameraSession cameraSession) {
+    /* renamed from: of */
+    public static CameraSessionWrapper m18226of(CameraSession cameraSession) {
         CameraSessionWrapper cameraSessionWrapper = new CameraSessionWrapper();
         cameraSessionWrapper.camera1Session = cameraSession;
         return cameraSessionWrapper;

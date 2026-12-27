@@ -1,11 +1,11 @@
 package org.webrtc;
 
-import defpackage.bx0;
-import defpackage.hv9;
-import defpackage.i18;
-import defpackage.pbc;
 import org.webrtc.VideoProcessor;
 import org.webrtc.VideoSource;
+import p000.bx0;
+import p000.hv9;
+import p000.i18;
+import p000.pbc;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -17,9 +17,9 @@ public class VideoSource extends MediaSource {
     private final Object videoProcessorLock;
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: org.webrtc.VideoSource$1, reason: invalid class name */
-    class AnonymousClass1 implements CapturerObserver {
-        public AnonymousClass1() {
+    /* renamed from: org.webrtc.VideoSource$1 */
+    class C13871 implements CapturerObserver {
+        public C13871() {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -65,7 +65,7 @@ public class VideoSource extends MediaSource {
             VideoSource.this.runWithReference(new Runnable() { // from class: org.webrtc.j
                 @Override // java.lang.Runnable
                 public final void run() {
-                    VideoSource.AnonymousClass1.this.lambda$onCapturerStarted$0(z);
+                    VideoSource.C13871.this.lambda$onCapturerStarted$0(z);
                 }
             });
         }
@@ -75,14 +75,14 @@ public class VideoSource extends MediaSource {
             VideoSource.this.runWithReference(new Runnable() { // from class: org.webrtc.k
                 @Override // java.lang.Runnable
                 public final void run() {
-                    VideoSource.AnonymousClass1.this.lambda$onCapturerStopped$1();
+                    VideoSource.C13871.this.lambda$onCapturerStopped$1();
                 }
             });
         }
 
         @Override // org.webrtc.CapturerObserver
         public void onFrameCaptured(VideoFrame videoFrame) {
-            VideoSource.this.runWithReference(new f(this, videoFrame, (byte) 1));
+            VideoSource.this.runWithReference(new RunnableC1395f(this, videoFrame, (byte) 1));
         }
     }
 
@@ -101,7 +101,7 @@ public class VideoSource extends MediaSource {
     public VideoSource(long j) {
         super(j);
         this.videoProcessorLock = new Object();
-        this.capturerObserver = new AnonymousClass1();
+        this.capturerObserver = new C13871();
         this.nativeAndroidVideoTrackSource = new NativeAndroidVideoTrackSource(j);
     }
 

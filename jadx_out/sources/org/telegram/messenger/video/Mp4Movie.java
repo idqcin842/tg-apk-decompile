@@ -2,16 +2,16 @@ package org.telegram.messenger.video;
 
 import android.media.MediaCodec;
 import android.media.MediaFormat;
-import defpackage.mh6;
 import java.io.File;
 import java.util.ArrayList;
+import p000.mh6;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class Mp4Movie {
     private File cacheFile;
     private int height;
-    private mh6 matrix = mh6.j;
+    private mh6 matrix = mh6.f42338j;
     private ArrayList<Track> tracks = new ArrayList<>();
     private int width;
 
@@ -60,15 +60,15 @@ public class Mp4Movie {
 
     public void setRotation(int i) {
         if (i == 0) {
-            this.matrix = mh6.j;
+            this.matrix = mh6.f42338j;
             return;
         }
         if (i == 90) {
-            this.matrix = mh6.k;
+            this.matrix = mh6.f42339k;
         } else if (i == 180) {
-            this.matrix = mh6.l;
+            this.matrix = mh6.f42340l;
         } else if (i == 270) {
-            this.matrix = mh6.m;
+            this.matrix = mh6.f42341m;
         }
     }
 

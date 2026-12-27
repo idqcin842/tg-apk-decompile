@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.rwc;
 import java.nio.ByteBuffer;
 import java.nio.charset.Charset;
+import p000.rwc;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -35,7 +35,7 @@ public final class zzsv {
         if (obj != null) {
             return obj;
         }
-        rwc.c("messageType");
+        rwc.m23952c("messageType");
         return null;
     }
 }

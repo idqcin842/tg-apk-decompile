@@ -3,15 +3,21 @@ package org.scilab.forge.jlatexmath;
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class PhantomAtom extends Atom implements Row {
-    private boolean d;
+
+    /* renamed from: d */
+    private boolean f49784d;
     private RowAtom elements;
-    private boolean h;
-    private boolean w;
+
+    /* renamed from: h */
+    private boolean f49785h;
+
+    /* renamed from: w */
+    private boolean f49786w;
 
     public PhantomAtom(Atom atom) {
-        this.w = true;
-        this.h = true;
-        this.d = true;
+        this.f49786w = true;
+        this.f49785h = true;
+        this.f49784d = true;
         if (atom == null) {
             this.elements = new RowAtom();
         } else {
@@ -22,7 +28,7 @@ public class PhantomAtom extends Atom implements Row {
     @Override // org.scilab.forge.jlatexmath.Atom
     public Box createBox(TeXEnvironment teXEnvironment) {
         Box createBox = this.elements.createBox(teXEnvironment);
-        return new StrutBox(this.w ? createBox.getWidth() : 0.0f, this.h ? createBox.getHeight() : 0.0f, this.d ? createBox.getDepth() : 0.0f, createBox.getShift());
+        return new StrutBox(this.f49786w ? createBox.getWidth() : 0.0f, this.f49785h ? createBox.getHeight() : 0.0f, this.f49784d ? createBox.getDepth() : 0.0f, createBox.getShift());
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom
@@ -42,8 +48,8 @@ public class PhantomAtom extends Atom implements Row {
 
     public PhantomAtom(Atom atom, boolean z, boolean z2, boolean z3) {
         this(atom);
-        this.w = z;
-        this.h = z2;
-        this.d = z3;
+        this.f49786w = z;
+        this.f49785h = z2;
+        this.f49784d = z3;
     }
 }

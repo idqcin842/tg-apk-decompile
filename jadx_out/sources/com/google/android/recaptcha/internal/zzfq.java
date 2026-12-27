@@ -1,10 +1,12 @@
 package com.google.android.recaptcha.internal;
 
 import com.google.android.recaptcha.RecaptchaAction;
-import defpackage.hcb;
-import defpackage.ju2;
-import defpackage.k5c;
-import defpackage.tn4;
+import p000.bse;
+import p000.fv2;
+import p000.hcb;
+import p000.ju2;
+import p000.k5c;
+import p000.tn4;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -27,16 +29,16 @@ final class zzfq extends hcb implements tn4 {
         this.zzg = recaptchaAction;
     }
 
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzfq zzfqVar = new zzfq(this.zzd, this.zze, this.zzf, this.zzg, ju2Var);
         zzfqVar.zzh = obj;
         return zzfqVar;
     }
 
-    @Override // defpackage.tn4
+    @Override // p000.tn4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzfq) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.a);
+        return ((zzfq) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:20:0x011e, code lost:
@@ -49,16 +51,207 @@ final class zzfq extends hcb implements tn4 {
     /* JADX WARN: Removed duplicated region for block: B:38:0x00d2  */
     /* JADX WARN: Removed duplicated region for block: B:43:0x00c0  */
     /* JADX WARN: Removed duplicated region for block: B:48:0x0094  */
-    @Override // defpackage.cd0
+    @Override // p000.cd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r12) {
-        /*
-            Method dump skipped, instructions count: 354
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.recaptcha.internal.zzfq.invokeSuspend(java.lang.Object):java.lang.Object");
+    public final Object invokeSuspend(Object obj) {
+        zzhk zzhkVar;
+        zzhk zzhkVar2;
+        zzhk zzhkVar3;
+        zzfp zzfpVar;
+        double d;
+        zzhk zzhkVar4;
+        zzhk zzhkVar5;
+        zzfp zzfpVar2;
+        zzxn zzxnVar;
+        zzfp zzfpVar3;
+        zzhk zzhkVar6;
+        zzhk zzhkVar7;
+        zzyg zzygVar;
+        zzfp zzfpVar4;
+        Object zzo;
+        zzyg zzygVar2;
+        int i = this.zzc;
+        fv2 fv2Var = fv2.f19799a;
+        try {
+            switch (i) {
+                case 0:
+                    bse.m3238b(obj);
+                    zzhkVar = (zzhk) this.zzh;
+                    zzgb zzgbVar = this.zzd;
+                    long j = this.zze;
+                    this.zzh = zzhkVar;
+                    this.zza = zzhkVar;
+                    this.zzc = 1;
+                    obj = new zzhg(new zzfu(zzgbVar, j, null));
+                    if (obj != fv2Var) {
+                        zzhkVar2 = zzhkVar;
+                        this.zzh = zzhkVar2;
+                        this.zza = null;
+                        this.zzc = 2;
+                        obj = ((zzhg) obj).zza(zzhkVar, this);
+                        if (obj != fv2Var) {
+                            zzhkVar3 = zzhkVar2;
+                            double longValue = ((Number) obj).longValue();
+                            zzfpVar = this.zzd.zza;
+                            String str = this.zzf;
+                            double d2 = 0.45d * longValue;
+                            this.zzh = zzhkVar3;
+                            this.zza = zzhkVar3;
+                            d = longValue * 0.55d;
+                            this.zzb = d;
+                            this.zzc = 3;
+                            obj = zzfpVar.zzl(str, (long) d2, this);
+                            if (obj != fv2Var) {
+                                zzhkVar4 = zzhkVar3;
+                                this.zzh = zzhkVar4;
+                                this.zza = null;
+                                this.zzb = d;
+                                this.zzc = 4;
+                                obj = ((zzhf) obj).zza(zzhkVar3, this);
+                                if (obj != fv2Var) {
+                                    zzhkVar5 = zzhkVar4;
+                                    zzxx zzxxVar = (zzxx) obj;
+                                    zzgb zzgbVar2 = this.zzd;
+                                    zzfpVar2 = zzgbVar2.zza;
+                                    RecaptchaAction recaptchaAction = this.zzg;
+                                    zzxnVar = zzgbVar2.zze;
+                                    if (zzxnVar == null) {
+                                        zzxnVar = null;
+                                    }
+                                    zzye zzk = zzfpVar2.zzk(recaptchaAction, zzxxVar, zzxnVar);
+                                    zzfpVar3 = zzgbVar2.zza;
+                                    this.zzh = zzhkVar5;
+                                    this.zza = zzhkVar5;
+                                    this.zzc = 5;
+                                    obj = zzfpVar3.zzm(zzk, (long) d, this);
+                                    if (obj != fv2Var) {
+                                        zzhkVar6 = zzhkVar5;
+                                        this.zzh = zzhkVar6;
+                                        this.zza = null;
+                                        this.zzc = 6;
+                                        obj = ((zzhf) obj).zza(zzhkVar5, this);
+                                        if (obj != fv2Var) {
+                                            zzhkVar7 = zzhkVar6;
+                                            zzygVar = (zzyg) obj;
+                                            zzfpVar4 = this.zzd.zza;
+                                            this.zzh = zzygVar;
+                                            this.zza = zzhkVar7;
+                                            this.zzc = 7;
+                                            zzo = zzfpVar4.zzo(zzygVar, this);
+                                            break;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    return fv2Var;
+                case 1:
+                    zzhkVar = (zzhk) this.zza;
+                    zzhkVar2 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    this.zzh = zzhkVar2;
+                    this.zza = null;
+                    this.zzc = 2;
+                    obj = ((zzhg) obj).zza(zzhkVar, this);
+                    if (obj != fv2Var) {
+                    }
+                    return fv2Var;
+                case 2:
+                    zzhkVar3 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    double longValue2 = ((Number) obj).longValue();
+                    zzfpVar = this.zzd.zza;
+                    String str2 = this.zzf;
+                    double d22 = 0.45d * longValue2;
+                    this.zzh = zzhkVar3;
+                    this.zza = zzhkVar3;
+                    d = longValue2 * 0.55d;
+                    this.zzb = d;
+                    this.zzc = 3;
+                    obj = zzfpVar.zzl(str2, (long) d22, this);
+                    if (obj != fv2Var) {
+                    }
+                    return fv2Var;
+                case 3:
+                    d = this.zzb;
+                    zzhkVar3 = (zzhk) this.zza;
+                    zzhkVar4 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    this.zzh = zzhkVar4;
+                    this.zza = null;
+                    this.zzb = d;
+                    this.zzc = 4;
+                    obj = ((zzhf) obj).zza(zzhkVar3, this);
+                    if (obj != fv2Var) {
+                    }
+                    return fv2Var;
+                case 4:
+                    d = this.zzb;
+                    zzhkVar5 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    zzxx zzxxVar2 = (zzxx) obj;
+                    zzgb zzgbVar22 = this.zzd;
+                    zzfpVar2 = zzgbVar22.zza;
+                    RecaptchaAction recaptchaAction2 = this.zzg;
+                    zzxnVar = zzgbVar22.zze;
+                    if (zzxnVar == null) {
+                    }
+                    zzye zzk2 = zzfpVar2.zzk(recaptchaAction2, zzxxVar2, zzxnVar);
+                    zzfpVar3 = zzgbVar22.zza;
+                    this.zzh = zzhkVar5;
+                    this.zza = zzhkVar5;
+                    this.zzc = 5;
+                    obj = zzfpVar3.zzm(zzk2, (long) d, this);
+                    if (obj != fv2Var) {
+                    }
+                    return fv2Var;
+                case 5:
+                    zzhkVar5 = (zzhk) this.zza;
+                    zzhkVar6 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    this.zzh = zzhkVar6;
+                    this.zza = null;
+                    this.zzc = 6;
+                    obj = ((zzhf) obj).zza(zzhkVar5, this);
+                    if (obj != fv2Var) {
+                    }
+                    return fv2Var;
+                case 6:
+                    zzhkVar7 = (zzhk) this.zzh;
+                    bse.m3238b(obj);
+                    zzygVar = (zzyg) obj;
+                    zzfpVar4 = this.zzd.zza;
+                    this.zzh = zzygVar;
+                    this.zza = zzhkVar7;
+                    this.zzc = 7;
+                    zzo = zzfpVar4.zzo(zzygVar, this);
+                    break;
+                case 7:
+                    zzhkVar7 = (zzhk) this.zza;
+                    zzyg zzygVar3 = (zzyg) this.zzh;
+                    bse.m3238b(obj);
+                    zzo = obj;
+                    zzygVar = zzygVar3;
+                    this.zzh = zzygVar;
+                    this.zza = null;
+                    this.zzc = 8;
+                    if (zzhj.zzb(zzhkVar7, (zzhf) zzo, this) != fv2Var) {
+                        zzygVar2 = zzygVar;
+                        return zzygVar2.zzj();
+                    }
+                    return fv2Var;
+                default:
+                    zzygVar2 = (zzyg) this.zzh;
+                    bse.m3238b(obj);
+                    return zzygVar2.zzj();
+            }
+        } catch (zzcg e) {
+            throw e;
+        } catch (Exception e2) {
+            throw new zzcg(zzce.zzb, zzcd.zzaB, e2.getMessage(), null, 8, null);
+        }
     }
 }

@@ -29,7 +29,7 @@ public class SoftwareVideoDecoderFactory implements VideoDecoderFactory {
                 }
             };
         }
-        Logging.w(TAG, "Trying to create decoder for unsupported format. " + videoCodecInfo);
+        Logging.m20930w(TAG, "Trying to create decoder for unsupported format. " + videoCodecInfo);
         return null;
     }
 

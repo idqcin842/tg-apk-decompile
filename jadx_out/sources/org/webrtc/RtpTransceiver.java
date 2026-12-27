@@ -1,17 +1,17 @@
 package org.webrtc;
 
-import defpackage.ix5;
-import defpackage.me9;
-import defpackage.ro9;
-import defpackage.so9;
-import defpackage.sw8;
-import defpackage.ug9;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import org.webrtc.MediaStreamTrack;
 import org.webrtc.RtpCapabilities;
 import org.webrtc.RtpParameters;
+import p000.ix5;
+import p000.me9;
+import p000.ro9;
+import p000.so9;
+import p000.sw8;
+import p000.ug9;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -65,7 +65,7 @@ public class RtpTransceiver {
                     return rtpTransceiverDirection;
                 }
             }
-            ix5.k(ug9.j(i, "Uknown native RtpTransceiverDirection type"));
+            ix5.m12226k(ug9.m26550j(i, "Uknown native RtpTransceiverDirection type"));
             return null;
         }
 
@@ -216,16 +216,10 @@ public class RtpTransceiver {
         /* JADX WARN: Illegal instructions before constructor call */
         /*
             Code decompiled incorrectly, please refer to instructions dump.
-            To view partially-correct add '--show-bad-code' argument
         */
-        public RtpTransceiverInit(org.webrtc.RtpTransceiver.RtpTransceiverDirection r2) {
-            /*
-                r1 = this;
-                java.util.List r0 = java.util.Collections.EMPTY_LIST
-                r1.<init>(r2, r0, r0)
-                return
-            */
-            throw new UnsupportedOperationException("Method not decompiled: org.webrtc.RtpTransceiver.RtpTransceiverInit.<init>(org.webrtc.RtpTransceiver$RtpTransceiverDirection):void");
+        public RtpTransceiverInit(RtpTransceiverDirection rtpTransceiverDirection) {
+            this(rtpTransceiverDirection, r0, r0);
+            List list = Collections.EMPTY_LIST;
         }
 
         public RtpTransceiverInit(RtpTransceiverDirection rtpTransceiverDirection, List<String> list) {

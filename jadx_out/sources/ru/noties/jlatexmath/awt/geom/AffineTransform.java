@@ -1,7 +1,7 @@
 package ru.noties.jlatexmath.awt.geom;
 
 import android.graphics.Canvas;
-import defpackage.wdb;
+import p000.wdb;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes3.dex */
@@ -53,7 +53,7 @@ public class AffineTransform implements Cloneable {
         if (affineTransform != null) {
             return affineTransform;
         }
-        wdb.b("Cannot restore root transform instance");
+        wdb.m29485b("Cannot restore root transform instance");
         return null;
     }
 

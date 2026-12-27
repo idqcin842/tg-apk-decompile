@@ -6,38 +6,13 @@ import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 import android.text.TextUtils;
 import android.util.SparseArray;
-import defpackage.a1c;
-import defpackage.ala;
-import defpackage.b84;
-import defpackage.cy0;
-import defpackage.d97;
-import defpackage.e7c;
-import defpackage.epb;
-import defpackage.f84;
-import defpackage.ho6;
-import defpackage.ib3;
-import defpackage.k07;
-import defpackage.l07;
-import defpackage.li9;
-import defpackage.nw6;
-import defpackage.odb;
-import defpackage.pw;
-import defpackage.qb;
-import defpackage.qcb;
-import defpackage.rdb;
-import defpackage.sdb;
-import defpackage.sw8;
-import defpackage.uj5;
-import defpackage.w07;
-import defpackage.ws6;
-import defpackage.xub;
-import defpackage.y6b;
-import j$.util.Objects;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
+import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.ApplicationLoaderImpl;
+import org.telegram.messenger.Utilities;
 import org.telegram.tgnet.InputSerializedData;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
@@ -45,19 +20,47 @@ import org.telegram.tgnet.TL_smsjobs;
 import org.telegram.tgnet.Vector;
 import org.telegram.tgnet.json.TLJsonBuilder;
 import org.telegram.tgnet.json.TLJsonParser;
-import org.telegram.tgnet.tl.TL_account;
-import org.telegram.tgnet.tl.TL_aicompose;
-import org.telegram.tgnet.tl.TL_bots;
-import org.telegram.tgnet.tl.TL_communities;
-import org.telegram.tgnet.tl.TL_iv;
-import org.telegram.tgnet.tl.TL_keyboard;
-import org.telegram.tgnet.tl.TL_payments;
-import org.telegram.tgnet.tl.TL_stars;
-import org.telegram.tgnet.tl.TL_stats;
-import org.telegram.tgnet.tl.TL_stories;
-import org.telegram.tgnet.tl.TL_update;
-import org.telegram.tgnet.tl.TL_wallet;
-import org.telegram.tgnet.tl.legacy.TL_legacy_message;
+import org.telegram.tgnet.p005tl.TL_account;
+import org.telegram.tgnet.p005tl.TL_aicompose;
+import org.telegram.tgnet.p005tl.TL_bots;
+import org.telegram.tgnet.p005tl.TL_communities;
+import org.telegram.tgnet.p005tl.TL_iv;
+import org.telegram.tgnet.p005tl.TL_keyboard;
+import org.telegram.tgnet.p005tl.TL_payments;
+import org.telegram.tgnet.p005tl.TL_stars;
+import org.telegram.tgnet.p005tl.TL_stats;
+import org.telegram.tgnet.p005tl.TL_stories;
+import org.telegram.tgnet.p005tl.TL_update;
+import org.telegram.tgnet.p005tl.TL_wallet;
+import org.telegram.tgnet.p005tl.legacy.TL_legacy_message;
+import p000.AbstractC1442pw;
+import p000.C1458qb;
+import p000.a1c;
+import p000.ala;
+import p000.b84;
+import p000.bf8;
+import p000.cy0;
+import p000.d97;
+import p000.e7c;
+import p000.epb;
+import p000.f84;
+import p000.ho6;
+import p000.ib3;
+import p000.k07;
+import p000.l07;
+import p000.li9;
+import p000.nw6;
+import p000.odb;
+import p000.qcb;
+import p000.rdb;
+import p000.sdb;
+import p000.sw8;
+import p000.uj5;
+import p000.w07;
+import p000.ws6;
+import p000.xub;
+import p000.y6b;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -121,8 +124,12 @@ public class TLRPC {
         public int date;
         public int dc_id;
         public int duration;
-        public long id;
-        public byte[] iv;
+
+        /* renamed from: id */
+        public long f50255id;
+
+        /* renamed from: iv */
+        public byte[] f50256iv;
         public byte[] key;
         public String mime_type;
         public int size;
@@ -196,7 +203,9 @@ public class TLRPC {
         public Document document;
         public int flags;
         public long hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50257id;
         public Photo photo;
         public String short_name;
         public String title;
@@ -302,7 +311,9 @@ public class TLRPC {
         public String description;
         public Document document;
         public int flags;
-        public String id;
+
+        /* renamed from: id */
+        public String f50258id;
         public Photo photo;
         public long query_id;
         public BotInlineMessage send_message;
@@ -639,7 +650,9 @@ public class TLRPC {
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class ChannelParticipantsFilter extends TLObject {
-        public String q;
+
+        /* renamed from: q */
+        public String f50259q;
 
         public static ChannelParticipantsFilter TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             TLObject tL_channelParticipantsKicked;
@@ -710,7 +723,9 @@ public class TLRPC {
         public boolean has_scheduled;
         public boolean has_welcome_messages;
         public boolean hidden_prehistory;
-        public long id;
+
+        /* renamed from: id */
+        public long f50261id;
         public long inviterId;
         public int invitesCount;
         public int kicked_count;
@@ -1196,9 +1211,15 @@ public class TLRPC {
         public int duration;
         public String file_name;
         public String first_name;
-        public int h;
-        public long id;
-        public byte[] iv;
+
+        /* renamed from: h */
+        public int f50262h;
+
+        /* renamed from: id */
+        public long f50263id;
+
+        /* renamed from: iv */
+        public byte[] f50264iv;
         public byte[] key;
         public String last_name;
         public double lat;
@@ -1212,7 +1233,9 @@ public class TLRPC {
         public String url;
         public long user_id;
         public String venue_id;
-        public int w;
+
+        /* renamed from: w */
+        public int f50265w;
 
         public static DecryptedMessageMedia TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             TLObject tL_decryptedMessageMediaVenue;
@@ -1279,7 +1302,9 @@ public class TLRPC {
         public DraftMessage draft;
         public int flags;
         public int folder_id;
-        public long id;
+
+        /* renamed from: id */
+        public long f50266id;
         public boolean isFolder;
         public int last_message_date;
         public PeerNotifySettings notify_settings;
@@ -1336,7 +1361,9 @@ public class TLRPC {
         public int flags;
         public boolean groups;
         public boolean has_my_invites;
-        public int id;
+
+        /* renamed from: id */
+        public int f50267id;
         public boolean non_contacts;
         public boolean title_noanimate;
         public TL_textWithEntities title = new TL_textWithEntities();
@@ -1447,8 +1474,12 @@ public class TLRPC {
         public String file_name_fixed;
         public byte[] file_reference;
         public int flags;
-        public long id;
-        public byte[] iv;
+
+        /* renamed from: id */
+        public long f50268id;
+
+        /* renamed from: iv */
+        public byte[] f50269iv;
         public byte[] key;
         public String localPath;
         public String localThumbPath;
@@ -1499,7 +1530,7 @@ public class TLRPC {
             }
             Document document = (Document) TLObject.TLdeserialize(Document.class, tL_document_layer82, inputSerializedData, i, z);
             if (document != null) {
-                document.file_name_fixed = b84.C(document);
+                document.file_name_fixed = b84.m2443C(document);
             }
             return document;
         }
@@ -1511,7 +1542,9 @@ public class TLRPC {
         public double duration;
         public String file_name;
         public int flags;
-        public int h;
+
+        /* renamed from: h */
+        public int f50270h;
         public boolean mask;
         public TL_maskCoords mask_coords;
         public boolean nosound;
@@ -1524,7 +1557,9 @@ public class TLRPC {
         public String video_codec;
         public double video_start_ts;
         public boolean voice;
-        public int w;
+
+        /* renamed from: w */
+        public int f50271w;
         public byte[] waveform;
 
         public static DocumentAttribute TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -1755,7 +1790,9 @@ public class TLRPC {
         public byte[] g_a;
         public byte[] g_a_or_b;
         public boolean history_deleted;
-        public int id;
+
+        /* renamed from: id */
+        public int f50272id;
         public int in_seq_no;
         public int key_create_date;
         public long key_fingerprint;
@@ -1822,7 +1859,9 @@ public class TLRPC {
     public static abstract class EncryptedFile extends TLObject {
         public long access_hash;
         public int dc_id;
-        public long id;
+
+        /* renamed from: id */
+        public long f50273id;
         public int key_fingerprint;
         public long size;
 
@@ -1882,7 +1921,9 @@ public class TLRPC {
     public static abstract class FileLocation extends TLObject {
         public int dc_id;
         public byte[] file_reference;
-        public byte[] iv;
+
+        /* renamed from: iv */
+        public byte[] f50274iv;
         public byte[] key;
         public int local_id;
         public long secret;
@@ -1998,7 +2039,9 @@ public class TLRPC {
         public Peer default_send_as;
         public int duration;
         public int flags;
-        public long id;
+
+        /* renamed from: id */
+        public long f50275id;
         public String invite_link;
         public boolean join_date_asc;
         public boolean join_muted;
@@ -2048,7 +2091,9 @@ public class TLRPC {
         public int flags;
         public boolean from_admin;
         public Peer from_id;
-        public int id;
+
+        /* renamed from: id */
+        public int f50276id;
         public TL_textWithEntities message;
         public long paid_message_stars;
 
@@ -2061,7 +2106,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.from_admin = TLObject.hasFlag(readInt32, 2);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50276id = inputSerializedData.readInt32(z);
             this.from_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.date = inputSerializedData.readInt32(z);
             this.message = TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -2076,7 +2121,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 2, this.from_admin);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50276id);
             this.from_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.date);
             this.message.serializeToStream(outputSerializedData);
@@ -2256,7 +2301,9 @@ public class TLRPC {
     public static abstract class InputDocument extends TLObject {
         public long access_hash;
         public byte[] file_reference;
-        public long id;
+
+        /* renamed from: id */
+        public long f50277id;
 
         public static InputDocument TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (InputDocument) TLObject.TLdeserialize(InputDocument.class, i != 448771445 ? i != 1928391342 ? null : new TL_inputDocumentEmpty() : new TL_inputDocument(), inputSerializedData, i, z);
@@ -2266,7 +2313,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class InputEncryptedFile extends TLObject {
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50278id;
         public int key_fingerprint;
         public String md5_checksum;
         public int parts;
@@ -2296,7 +2345,9 @@ public class TLRPC {
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class InputFile extends TLObject {
-        public long id;
+
+        /* renamed from: id */
+        public long f50279id;
         public String md5_checksum;
         public String name;
         public int parts;
@@ -2311,7 +2362,9 @@ public class TLRPC {
         public long access_hash;
         public byte[] file_reference;
         public int flags;
-        public long id;
+
+        /* renamed from: id */
+        public long f50280id;
         public int local_id;
         public long secret;
         public String thumb_size;
@@ -2356,7 +2409,9 @@ public class TLRPC {
     public static abstract class InputGame extends TLObject {
         public long access_hash;
         public InputUser bot_id;
-        public long id;
+
+        /* renamed from: id */
+        public long f50281id;
         public String short_name;
 
         public static InputGame TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -2379,7 +2434,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class InputGroupCall extends TLObject {
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50282id;
         public int msg_id;
         public String slug;
 
@@ -2460,7 +2517,9 @@ public class TLRPC {
     public static abstract class InputPaymentCredentials extends TLObject {
         public TL_dataJSON data;
         public int flags;
-        public String id;
+
+        /* renamed from: id */
+        public String f50283id;
         public TL_dataJSON payment_token;
         public boolean save;
         public byte[] tmp_password;
@@ -2530,7 +2589,9 @@ public class TLRPC {
     public static abstract class InputPhoto extends TLObject {
         public long access_hash;
         public byte[] file_reference;
-        public long id;
+
+        /* renamed from: id */
+        public long f50284id;
 
         public static InputPhoto TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (InputPhoto) TLObject.TLdeserialize(InputPhoto.class, i != 483901197 ? i != 1001634122 ? null : new TL_inputPhoto() : new TL_inputPhotoEmpty(), inputSerializedData, i, z);
@@ -2706,7 +2767,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class InputStickerSet extends TLObject {
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50285id;
         public String short_name;
 
         public static InputStickerSet TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -2954,7 +3017,9 @@ public class TLRPC {
         public MessageFwdHeader fwd_from;
         public long grouped_id;
         public Peer guestchat_via_from;
-        public int id;
+
+        /* renamed from: id */
+        public int f50286id;
         public boolean invert_media;
         public boolean isThreadMessage;
         public int layer;
@@ -3036,7 +3101,7 @@ public class TLRPC {
         public static Message TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             Message message = (Message) TLObject.TLdeserialize(Message.class, fromConstructor(i), inputSerializedData, i, z);
             if (message != null && message.from_id == null) {
-                if (message.id < 0 && message.random_id == 0) {
+                if (message.f50286id < 0 && message.random_id == 0) {
                     message.from_id = new TL_peerUser();
                     return message;
                 }
@@ -3162,20 +3227,114 @@ public class TLRPC {
         /* JADX WARN: Removed duplicated region for block: B:54:0x00a9  */
         /*
             Code decompiled incorrectly, please refer to instructions dump.
-            To view partially-correct add '--show-bad-code' argument
         */
-        public void readAttachPath(org.telegram.tgnet.InputSerializedData r12, long r13) {
-            /*
-                Method dump skipped, instructions count: 356
-                To view this dump add '--comments-level debug' option
-            */
-            throw new UnsupportedOperationException("Method not decompiled: org.telegram.tgnet.TLRPC.Message.readAttachPath(org.telegram.tgnet.InputSerializedData, long):void");
+        public void readAttachPath(InputSerializedData inputSerializedData, long j) {
+            boolean z;
+            boolean z2;
+            Peer peer;
+            MessageMedia messageMedia = this.media;
+            boolean z3 = (messageMedia == null || (messageMedia instanceof TL_messageMediaEmpty) || (messageMedia instanceof TL_messageMediaWebPage)) ? false : true;
+            if (!TextUtils.isEmpty(this.message)) {
+                MessageMedia messageMedia2 = this.media;
+                if (((messageMedia2 instanceof TL_messageMediaPhoto_old) || (messageMedia2 instanceof TL_messageMediaPhoto_layer68) || (messageMedia2 instanceof TL_messageMediaPhoto_layer74) || (messageMedia2 instanceof TL_messageMediaDocument_old) || (messageMedia2 instanceof TL_messageMediaDocument_layer68) || (messageMedia2 instanceof TL_messageMediaDocument_layer74)) && this.message.startsWith("-1")) {
+                    z = true;
+                    if (!this.out) {
+                        Peer peer2 = this.peer_id;
+                        if (peer2 != null && (peer = this.from_id) != null) {
+                            long j2 = peer2.user_id;
+                            if (j2 != 0) {
+                                long j3 = peer.user_id;
+                                if (j2 == j3) {
+                                }
+                            }
+                        }
+                    }
+                    if (this.f50286id >= 0) {
+                        if (!z3) {
+                        }
+                    }
+                    if (z3 && z) {
+                        if (this.message.length() > 6 && this.message.charAt(2) == '_') {
+                            HashMap<String, String> hashMap = new HashMap<>();
+                            this.params = hashMap;
+                            hashMap.put("ve", this.message);
+                        }
+                        if (this.params == null || this.message.length() == 2) {
+                            this.message = "";
+                        }
+                    }
+                    if (inputSerializedData.remaining() > 0) {
+                        String readString = inputSerializedData.readString(false);
+                        this.attachPath = readString;
+                        if (readString != null) {
+                            if (readString.startsWith("poll_with_media=")) {
+                                this.attachPath = this.attachPath.substring(16);
+                                z2 = true;
+                            } else {
+                                z2 = false;
+                            }
+                            if ((this.f50286id < 0 || this.send_state == 3 || this.legacy || z2) && this.attachPath.startsWith("||")) {
+                                String[] split = this.attachPath.split("\\|\\|");
+                                if (split.length > 0) {
+                                    if (this.params == null) {
+                                        this.params = new HashMap<>();
+                                    }
+                                    for (int i = 1; i < split.length - 1; i++) {
+                                        String[] split2 = split[i].split("\\|=\\|");
+                                        if (split2.length == 2) {
+                                            String str = split2[0];
+                                            String str2 = split2[1];
+                                            if (z2 && str.startsWith("poll_attach_path_at_")) {
+                                                try {
+                                                    bf8.m2722j(this, str2, Integer.parseInt(str.substring(20)));
+                                                } catch (Throwable unused) {
+                                                }
+                                            } else {
+                                                this.params.put(str, str2);
+                                            }
+                                        }
+                                    }
+                                    this.attachPath = split[split.length - 1].trim();
+                                    if (this.legacy) {
+                                        this.layer = Utilities.m18171z(this.params.get("legacy_layer")).intValue();
+                                    }
+                                }
+                            } else {
+                                this.attachPath = this.attachPath.trim();
+                            }
+                        }
+                    }
+                    if ((this.flags & 4) != 0 || this.f50286id >= 0) {
+                    }
+                    this.fwd_msg_id = inputSerializedData.readInt32(false);
+                    return;
+                }
+            }
+            z = false;
+            if (!this.out) {
+            }
+            if (this.f50286id >= 0) {
+            }
+            if (z3) {
+                if (this.message.length() > 6) {
+                    HashMap<String, String> hashMap2 = new HashMap<>();
+                    this.params = hashMap2;
+                    hashMap2.put("ve", this.message);
+                }
+                if (this.params == null) {
+                }
+                this.message = "";
+            }
+            if (inputSerializedData.remaining() > 0) {
+            }
+            if ((this.flags & 4) != 0) {
+            }
         }
 
         public void writeAttachPath(OutputSerializedData outputSerializedData) {
             HashMap<String, String> hashMap;
             HashMap<String, String> hashMap2;
-            org.telegram.messenger.a.k();
+            AbstractApplicationC1159a.m18183k();
             boolean z = true;
             if ((this instanceof TL_message_secret) || (this instanceof TL_message_secret_layer72)) {
                 String str = this.attachPath;
@@ -3187,7 +3346,7 @@ public class TLRPC {
                         StringBuilder sb = new StringBuilder();
                         sb.append(entry.getKey());
                         sb.append("|=|");
-                        str = ws6.o(entry.getValue(), "||", str, sb);
+                        str = ws6.m29757o(entry.getValue(), "||", str, sb);
                     }
                     str = "||".concat(str);
                 }
@@ -3218,20 +3377,20 @@ public class TLRPC {
                     this.params.put("poll_attach_path_at_" + keyAt, valueAt);
                 }
             }
-            if ((this.id < 0 || this.send_state == 3 || this.legacy || z) && (hashMap2 = this.params) != null && hashMap2.size() > 0) {
+            if ((this.f50286id < 0 || this.send_state == 3 || this.legacy || z) && (hashMap2 = this.params) != null && hashMap2.size() > 0) {
                 for (Map.Entry<String, String> entry2 : this.params.entrySet()) {
                     StringBuilder sb2 = new StringBuilder();
                     sb2.append(entry2.getKey());
                     sb2.append("|=|");
-                    str2 = ws6.o(entry2.getValue(), "||", str2, sb2);
+                    str2 = ws6.m29757o(entry2.getValue(), "||", str2, sb2);
                 }
-                str2 = pw.k("||", str2);
+                str2 = AbstractC1442pw.m22208k("||", str2);
             }
             if (z) {
-                str2 = pw.k("poll_with_media=", str2);
+                str2 = AbstractC1442pw.m22208k("poll_with_media=", str2);
             }
             outputSerializedData.writeString(str2);
-            if ((this.flags & 4) == 0 || this.id >= 0) {
+            if ((this.flags & 4) == 0 || this.f50286id >= 0) {
                 return;
             }
             outputSerializedData.writeInt32(this.fwd_msg_id);
@@ -3543,7 +3702,7 @@ public class TLRPC {
                 fromJsonConstructor.deserializeFromJson(tLJsonParser);
                 return fromJsonConstructor;
             } catch (Exception e) {
-                f84.g(e);
+                f84.m7252g(e);
                 return null;
             }
         }
@@ -3818,7 +3977,9 @@ public class TLRPC {
         public boolean anonymous;
         public int count;
         public int flags;
-        public boolean my;
+
+        /* renamed from: my */
+        public boolean f50288my;
         public Peer peer_id;
         public boolean top;
 
@@ -4012,7 +4173,7 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class PasswordKdfAlgo extends TLObject {
         public static PasswordKdfAlgo TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
-            return (PasswordKdfAlgo) TLObject.TLdeserialize(PasswordKdfAlgo.class, i != -732254058 ? i != 982592842 ? null : new TL_passwordKdfAlgoSHA256SHA256PBKDF2HMACSHA512iter100000SHA256ModPow() : new TL_passwordKdfAlgoUnknown(), inputSerializedData, i, z);
+            return (PasswordKdfAlgo) TLObject.TLdeserialize(PasswordKdfAlgo.class, i != -732254058 ? i != 982592842 ? null : new C1218xb6caa888() : new TL_passwordKdfAlgoUnknown(), inputSerializedData, i, z);
         }
     }
 
@@ -4254,8 +4415,12 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class PhoneConnection extends TLObject {
         public int flags;
-        public long id;
-        public String ip;
+
+        /* renamed from: id */
+        public long f50289id;
+
+        /* renamed from: ip */
+        public String f50290ip;
         public String ipv6;
         public String password;
         public byte[] peer_tag;
@@ -4280,7 +4445,9 @@ public class TLRPC {
         public int flags;
         public GeoPoint geo;
         public boolean has_stickers;
-        public long id;
+
+        /* renamed from: id */
+        public long f50291id;
         public long user_id;
         public ArrayList<PhotoSize> sizes = new ArrayList<>();
         public ArrayList<VideoSize> video_sizes = new ArrayList<>();
@@ -4968,7 +5135,9 @@ public class TLRPC {
         public int flags;
         public boolean gifs;
         public int hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50295id;
         public boolean installed;
         public int installed_date;
         public boolean masks;
@@ -5120,7 +5289,9 @@ public class TLRPC {
         public static final int constructor = -1301859671;
         public InputDocument after_id;
         public int flags;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50296id;
         public boolean unsave;
 
         @Override // org.telegram.tgnet.TLObject
@@ -5134,7 +5305,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.unsave);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50296id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.after_id.serializeToStream(outputSerializedData);
             }
@@ -5474,13 +5645,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50255id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50255id);
         }
     }
 
@@ -5490,7 +5661,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_audio_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50255id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -5498,13 +5669,13 @@ public class TLRPC {
             this.size = inputSerializedData.readInt32(z);
             this.dc_id = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50256iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_audio_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50255id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -5512,7 +5683,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.size);
             outputSerializedData.writeInt32(this.dc_id);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50256iv);
         }
     }
 
@@ -5522,7 +5693,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50255id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.duration = inputSerializedData.readInt32(z);
@@ -5534,7 +5705,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50255id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32(this.duration);
@@ -5550,7 +5721,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_audio_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50255id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -5562,7 +5733,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_audio_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50255id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -5578,7 +5749,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_audio_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50255id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -5591,7 +5762,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_audio_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50255id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -5835,7 +6006,9 @@ public class TLRPC {
     public static class TL_auth_exportedAuthorization extends TLObject {
         public static final int constructor = -1271602504;
         public byte[] bytes;
-        public long id;
+
+        /* renamed from: id */
+        public long f50297id;
 
         public static TL_auth_exportedAuthorization TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TL_auth_exportedAuthorization) TLObject.TLdeserialize(TL_auth_exportedAuthorization.class, -1271602504 != i ? null : new TL_auth_exportedAuthorization(), inputSerializedData, i, z);
@@ -5843,14 +6016,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50297id = inputSerializedData.readInt64(z);
             this.bytes = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50297id);
             outputSerializedData.writeByteArray(this.bytes);
         }
     }
@@ -5883,7 +6056,9 @@ public class TLRPC {
     public static class TL_auth_importAuthorization extends TLObject {
         public static final int constructor = -1518699091;
         public byte[] bytes;
-        public long id;
+
+        /* renamed from: id */
+        public long f50298id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -5893,7 +6068,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50298id);
             outputSerializedData.writeByteArray(this.bytes);
         }
     }
@@ -6612,7 +6787,9 @@ public class TLRPC {
         public boolean encrypted_requests_disabled;
         public int flags;
         public long hash;
-        public String ip;
+
+        /* renamed from: ip */
+        public String f50299ip;
         public boolean official_app;
         public boolean password_pending;
         public String platform;
@@ -6645,7 +6822,7 @@ public class TLRPC {
             this.app_version = inputSerializedData.readString(z);
             this.date_created = inputSerializedData.readInt32(z);
             this.date_active = inputSerializedData.readInt32(z);
-            this.ip = inputSerializedData.readString(z);
+            this.f50299ip = inputSerializedData.readString(z);
             this.country = inputSerializedData.readString(z);
             this.region = inputSerializedData.readString(z);
         }
@@ -6677,7 +6854,7 @@ public class TLRPC {
             outputSerializedData.writeString(this.app_version);
             outputSerializedData.writeInt32(this.date_created);
             outputSerializedData.writeInt32(this.date_active);
-            outputSerializedData.writeString(this.ip);
+            outputSerializedData.writeString(this.f50299ip);
             outputSerializedData.writeString(this.country);
             outputSerializedData.writeString(this.region);
         }
@@ -6746,7 +6923,9 @@ public class TLRPC {
         public long effect_sticker_id;
         public String emoticon;
         public int flags;
-        public long id;
+
+        /* renamed from: id */
+        public long f50300id;
         public boolean premium_required;
         public long static_icon_id;
 
@@ -6759,7 +6938,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.premium_required = TLObject.hasFlag(readInt32, 4);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50300id = inputSerializedData.readInt64(z);
             this.emoticon = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.static_icon_id = inputSerializedData.readInt64(z);
@@ -6776,7 +6955,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 4, this.premium_required);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50300id);
             outputSerializedData.writeString(this.emoticon);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.static_icon_id);
@@ -6955,7 +7134,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50257id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.short_name = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
@@ -6971,7 +7150,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50257id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.short_name);
             outputSerializedData.writeString(this.title);
@@ -7033,7 +7212,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readString(z);
+            this.f50258id = inputSerializedData.readString(z);
             this.type = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.photo = Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -7054,7 +7233,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50258id);
             outputSerializedData.writeString(this.type);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.photo.serializeToStream(outputSerializedData);
@@ -7580,7 +7759,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readString(z);
+            this.f50258id = inputSerializedData.readString(z);
             this.type = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.title = inputSerializedData.readString(z);
@@ -7604,7 +7783,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50258id);
             outputSerializedData.writeString(this.type);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.title);
@@ -7744,7 +7923,7 @@ public class TLRPC {
             this.forum_tabs = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.in_news = TLObject.hasFlag(this.flags2, TLObject.FLAG_21);
             this.forum_sidebar = TLObject.hasFlag(this.flags2, TLObject.FLAG_23);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -7872,7 +8051,7 @@ public class TLRPC {
             int flag30 = TLObject.setFlag(flag29, TLObject.FLAG_23, this.forum_sidebar);
             this.flags2 = flag30;
             outputSerializedData.writeInt32(flag30);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -7941,7 +8120,9 @@ public class TLRPC {
         public static final int constructor = 531458253;
         public ChannelAdminLogEventAction action;
         public int date;
-        public long id;
+
+        /* renamed from: id */
+        public long f50301id;
         public long user_id;
 
         public static TL_channelAdminLogEvent TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -7950,7 +8131,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50301id = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.user_id = inputSerializedData.readInt64(z);
             this.action = ChannelAdminLogEventAction.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -7959,7 +8140,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50301id);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt64(this.user_id);
             this.action.serializeToStream(outputSerializedData);
@@ -9225,7 +9406,7 @@ public class TLRPC {
             this.broadcast = TLObject.hasFlag(readInt32, 32);
             this.megagroup = TLObject.hasFlag(this.flags, 256);
             this.monoforum = TLObject.hasFlag(this.flags, 1024);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 65536)) {
@@ -9243,7 +9424,7 @@ public class TLRPC {
             int flag3 = TLObject.setFlag(flag2, 1024, this.monoforum);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             if (TLObject.hasFlag(this.flags, 65536)) {
@@ -9262,7 +9443,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.broadcast = TLObject.hasFlag(readInt32, 32);
             this.megagroup = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 65536)) {
@@ -9278,7 +9459,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.megagroup);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             if (TLObject.hasFlag(this.flags, 65536)) {
@@ -9293,7 +9474,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_channelForbidden, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
         }
@@ -9301,7 +9482,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_channelForbidden, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
         }
@@ -9317,7 +9498,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.broadcast = TLObject.hasFlag(readInt32, 32);
             this.megagroup = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
         }
@@ -9330,7 +9511,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.megagroup);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
         }
@@ -9368,7 +9549,7 @@ public class TLRPC {
             this.stargifts_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.paid_messages_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
             this.has_welcome_messages = TLObject.hasFlag(this.flags2, 16777216);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -9546,7 +9727,7 @@ public class TLRPC {
             int flag24 = TLObject.setFlag(flag23, 33554432, this.share_theme != null);
             this.flags2 = flag24;
             outputSerializedData.writeInt32(flag24);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -9685,7 +9866,7 @@ public class TLRPC {
             this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
             this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -9750,7 +9931,7 @@ public class TLRPC {
             int flag5 = TLObject.setFlag(flag4, TLObject.FLAG_12, this.can_view_stats);
             this.flags = flag5;
             outputSerializedData.writeInt32(flag5);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -9813,7 +9994,7 @@ public class TLRPC {
             this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.can_set_location = TLObject.hasFlag(this.flags, 65536);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -9883,7 +10064,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, 65536, this.can_set_location);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -9950,7 +10131,7 @@ public class TLRPC {
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.can_set_location = TLObject.hasFlag(this.flags, 65536);
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -10028,7 +10209,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_19, this.has_scheduled);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -10102,7 +10283,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -10185,7 +10366,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -10262,7 +10443,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -10348,7 +10529,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -10433,7 +10614,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -10518,7 +10699,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -10600,7 +10781,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -10691,7 +10872,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -10779,7 +10960,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -10873,7 +11054,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -10964,7 +11145,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -11061,7 +11242,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -11155,7 +11336,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -11252,7 +11433,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -11346,7 +11527,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -11449,7 +11630,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -11549,7 +11730,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -11655,7 +11836,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -11758,7 +11939,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -11867,7 +12048,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_22, this.blocked);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -11976,7 +12157,7 @@ public class TLRPC {
             int readInt322 = inputSerializedData.readInt32(z);
             this.flags2 = readInt322;
             this.can_delete_channel = TLObject.hasFlag(readInt322, 1);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -12088,7 +12269,7 @@ public class TLRPC {
             int flag9 = TLObject.setFlag(this.flags2, 1, this.can_delete_channel);
             this.flags2 = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -12200,7 +12381,7 @@ public class TLRPC {
             this.antispam = TLObject.hasFlag(this.flags2, 2);
             this.participants_hidden = TLObject.hasFlag(this.flags2, 4);
             this.translations_disabled = TLObject.hasFlag(this.flags2, 8);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -12318,7 +12499,7 @@ public class TLRPC {
             int flag12 = TLObject.setFlag(flag11, 8, this.translations_disabled);
             this.flags2 = flag12;
             outputSerializedData.writeInt32(flag12);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -12432,7 +12613,7 @@ public class TLRPC {
             this.translations_disabled = TLObject.hasFlag(this.flags2, 8);
             this.stories_pinned_available = TLObject.hasFlag(this.flags2, 32);
             this.view_forum_as_messages = TLObject.hasFlag(this.flags2, 64);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -12557,7 +12738,7 @@ public class TLRPC {
             int flag14 = TLObject.setFlag(flag13, 64, this.view_forum_as_messages);
             this.flags2 = flag14;
             outputSerializedData.writeInt32(flag14);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -12674,7 +12855,7 @@ public class TLRPC {
             this.translations_disabled = TLObject.hasFlag(this.flags2, 8);
             this.stories_pinned_available = TLObject.hasFlag(this.flags2, 32);
             this.view_forum_as_messages = TLObject.hasFlag(this.flags2, 64);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -12802,7 +12983,7 @@ public class TLRPC {
             int flag14 = TLObject.setFlag(flag13, 64, this.view_forum_as_messages);
             this.flags2 = flag14;
             outputSerializedData.writeInt32(flag14);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -12922,7 +13103,7 @@ public class TLRPC {
             this.translations_disabled = TLObject.hasFlag(this.flags2, 8);
             this.stories_pinned_available = TLObject.hasFlag(this.flags2, 32);
             this.view_forum_as_messages = TLObject.hasFlag(this.flags2, 64);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -13059,7 +13240,7 @@ public class TLRPC {
             int flag14 = TLObject.setFlag(flag13, 64, this.view_forum_as_messages);
             this.flags2 = flag14;
             outputSerializedData.writeInt32(flag14);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -13191,7 +13372,7 @@ public class TLRPC {
             this.restricted_sponsored = TLObject.hasFlag(this.flags2, 2048);
             this.can_view_revenue = TLObject.hasFlag(this.flags2, TLObject.FLAG_12);
             this.can_view_stars_revenue = TLObject.hasFlag(this.flags2, 32768);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -13334,7 +13515,7 @@ public class TLRPC {
             int flag17 = TLObject.setFlag(flag16, 32768, this.can_view_stars_revenue);
             this.flags2 = flag17;
             outputSerializedData.writeInt32(flag17);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -13468,7 +13649,7 @@ public class TLRPC {
             this.can_view_stars_revenue = TLObject.hasFlag(this.flags2, 32768);
             this.paid_media_allowed = TLObject.hasFlag(this.flags2, TLObject.FLAG_14);
             this.paid_reactions_available = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -13618,7 +13799,7 @@ public class TLRPC {
             int flag19 = TLObject.setFlag(flag18, 65536, this.paid_reactions_available);
             this.flags2 = flag19;
             outputSerializedData.writeInt32(flag19);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -13755,7 +13936,7 @@ public class TLRPC {
             this.can_view_stars_revenue = TLObject.hasFlag(this.flags2, 32768);
             this.paid_media_allowed = TLObject.hasFlag(this.flags2, TLObject.FLAG_14);
             this.paid_reactions_available = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -13908,7 +14089,7 @@ public class TLRPC {
             int flag19 = TLObject.setFlag(flag18, 65536, this.paid_reactions_available);
             this.flags2 = flag19;
             outputSerializedData.writeInt32(flag19);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -14050,7 +14231,7 @@ public class TLRPC {
             this.paid_reactions_available = TLObject.hasFlag(this.flags2, 65536);
             this.stargifts_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.paid_messages_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -14210,7 +14391,7 @@ public class TLRPC {
             int flag21 = TLObject.setFlag(flag20, TLObject.FLAG_20, this.paid_messages_available);
             this.flags2 = flag21;
             outputSerializedData.writeInt32(flag21);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -14355,7 +14536,7 @@ public class TLRPC {
             this.paid_reactions_available = TLObject.hasFlag(this.flags2, 65536);
             this.stargifts_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.paid_messages_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -14518,7 +14699,7 @@ public class TLRPC {
             int flag21 = TLObject.setFlag(flag20, TLObject.FLAG_20, this.paid_messages_available);
             this.flags2 = flag21;
             outputSerializedData.writeInt32(flag21);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -14666,7 +14847,7 @@ public class TLRPC {
             this.paid_reactions_available = TLObject.hasFlag(this.flags2, 65536);
             this.stargifts_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.paid_messages_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -14834,7 +15015,7 @@ public class TLRPC {
             int flag22 = TLObject.setFlag(flag21, TLObject.FLAG_22, this.main_tab != null);
             this.flags2 = flag22;
             outputSerializedData.writeInt32(flag22);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -14986,7 +15167,7 @@ public class TLRPC {
             this.stargifts_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.paid_messages_available = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
             this.has_welcome_messages = TLObject.hasFlag(this.flags2, 16777216);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15159,7 +15340,7 @@ public class TLRPC {
             int flag23 = TLObject.setFlag(flag22, 16777216, this.has_welcome_messages);
             this.flags2 = flag23;
             outputSerializedData.writeInt32(flag23);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15291,7 +15472,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.can_view_participants = TLObject.hasFlag(readInt32, 8);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15326,7 +15507,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 8, this.can_view_participants);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15363,7 +15544,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_view_participants = TLObject.hasFlag(readInt32, 8);
             this.can_set_username = TLObject.hasFlag(this.flags, 64);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15403,7 +15584,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 64, this.can_set_username);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15443,7 +15624,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_view_participants = TLObject.hasFlag(readInt32, 8);
             this.can_set_username = TLObject.hasFlag(this.flags, 64);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15483,7 +15664,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 64, this.can_set_username);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15523,7 +15704,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_view_participants = TLObject.hasFlag(readInt32, 8);
             this.can_set_username = TLObject.hasFlag(this.flags, 64);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15566,7 +15747,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 64, this.can_set_username);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15610,7 +15791,7 @@ public class TLRPC {
             this.can_view_participants = TLObject.hasFlag(readInt32, 8);
             this.can_set_username = TLObject.hasFlag(this.flags, 64);
             this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15658,7 +15839,7 @@ public class TLRPC {
             int flag3 = TLObject.setFlag(flag2, 128, this.can_set_stickers);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15706,7 +15887,7 @@ public class TLRPC {
             this.can_set_username = TLObject.hasFlag(this.flags, 64);
             this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
             this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15759,7 +15940,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 1024, this.hidden_prehistory);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15810,7 +15991,7 @@ public class TLRPC {
             this.can_set_username = TLObject.hasFlag(this.flags, 64);
             this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
             this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15866,7 +16047,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 1024, this.hidden_prehistory);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -15921,7 +16102,7 @@ public class TLRPC {
             this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
             this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -15979,7 +16160,7 @@ public class TLRPC {
             int flag5 = TLObject.setFlag(flag4, TLObject.FLAG_12, this.can_view_stats);
             this.flags = flag5;
             outputSerializedData.writeInt32(flag5);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -16034,7 +16215,7 @@ public class TLRPC {
             this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
             this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
             this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -16096,7 +16277,7 @@ public class TLRPC {
             int flag5 = TLObject.setFlag(flag4, TLObject.FLAG_12, this.can_view_stats);
             this.flags = flag5;
             outputSerializedData.writeInt32(flag5);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -16151,7 +16332,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.can_view_participants = TLObject.hasFlag(readInt32, 8);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.participants_count = inputSerializedData.readInt32(z);
@@ -16179,7 +16360,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 8, this.can_view_participants);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.participants_count);
@@ -17040,13 +17221,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.q = inputSerializedData.readString(z);
+            this.f50259q = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50259q);
         }
     }
 
@@ -17066,13 +17247,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.q = inputSerializedData.readString(z);
+            this.f50259q = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50259q);
         }
     }
 
@@ -17082,13 +17263,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.q = inputSerializedData.readString(z);
+            this.f50259q = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50259q);
         }
     }
 
@@ -17103,7 +17284,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             if (TLObject.hasFlag(readInt32, 1)) {
-                this.q = inputSerializedData.readString(z);
+                this.f50259q = inputSerializedData.readString(z);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.top_msg_id = inputSerializedData.readInt32(z);
@@ -17115,7 +17296,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             if (TLObject.hasFlag(this.flags, 1)) {
-                outputSerializedData.writeString(this.q);
+                outputSerializedData.writeString(this.f50259q);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeInt32(this.top_msg_id);
@@ -17139,13 +17320,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.q = inputSerializedData.readString(z);
+            this.f50259q = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50259q);
         }
     }
 
@@ -17169,7 +17350,7 @@ public class TLRPC {
             this.has_link = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.has_geo = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
             this.slowmode_enabled = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -17225,7 +17406,7 @@ public class TLRPC {
             int flag12 = TLObject.setFlag(flag11, TLObject.FLAG_22, this.slowmode_enabled);
             this.flags = flag12;
             outputSerializedData.writeInt32(flag12);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -17278,7 +17459,7 @@ public class TLRPC {
             this.call_not_empty = TLObject.hasFlag(this.flags, 16777216);
             this.fake = TLObject.hasFlag(this.flags, 33554432);
             this.gigagroup = TLObject.hasFlag(this.flags, 67108864);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -17342,7 +17523,7 @@ public class TLRPC {
             int flag16 = TLObject.setFlag(flag15, 67108864, this.gigagroup);
             this.flags = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -17399,7 +17580,7 @@ public class TLRPC {
             this.join_to_send = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
             this.join_request = TLObject.hasFlag(this.flags, TLObject.FLAG_29);
             this.forum = TLObject.hasFlag(this.flags, TLObject.FLAG_30);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -17470,7 +17651,7 @@ public class TLRPC {
             int flag20 = TLObject.setFlag(flag19, TLObject.FLAG_30, this.forum);
             this.flags = flag20;
             outputSerializedData.writeInt32(flag20);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -17531,7 +17712,7 @@ public class TLRPC {
             this.stories_hidden = TLObject.hasFlag(readInt322, 2);
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -17618,7 +17799,7 @@ public class TLRPC {
             int flag23 = TLObject.setFlag(flag22, 8, this.stories_unavailable);
             this.flags2 = flag23;
             outputSerializedData.writeInt32(flag23);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -17686,7 +17867,7 @@ public class TLRPC {
             this.stories_hidden = TLObject.hasFlag(readInt322, 2);
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -17787,7 +17968,7 @@ public class TLRPC {
             int flag23 = TLObject.setFlag(flag22, 8, this.stories_unavailable);
             this.flags2 = flag23;
             outputSerializedData.writeInt32(flag23);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -17821,7 +18002,7 @@ public class TLRPC {
             }
             if (TLObject.hasFlag(this.flags2, 64)) {
                 PeerColor peerColor = this.color;
-                outputSerializedData.writeInt32(peerColor == null ? (int) (this.id % 7) : peerColor.color);
+                outputSerializedData.writeInt32(peerColor == null ? (int) (this.f50260id % 7) : peerColor.color);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 PeerColor peerColor2 = this.color;
@@ -17863,7 +18044,7 @@ public class TLRPC {
             this.stories_hidden = TLObject.hasFlag(readInt322, 2);
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -17953,7 +18134,7 @@ public class TLRPC {
             int flag23 = TLObject.setFlag(flag22, 8, this.stories_unavailable);
             this.flags2 = flag23;
             outputSerializedData.writeInt32(flag23);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -18024,7 +18205,7 @@ public class TLRPC {
             this.stories_hidden = TLObject.hasFlag(readInt322, 2);
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -18123,7 +18304,7 @@ public class TLRPC {
             int flag23 = TLObject.setFlag(flag22, 8, this.stories_unavailable);
             this.flags2 = flag23;
             outputSerializedData.writeInt32(flag23);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -18204,7 +18385,7 @@ public class TLRPC {
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
             this.signature_profiles = TLObject.hasFlag(this.flags2, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -18308,7 +18489,7 @@ public class TLRPC {
             int flag24 = TLObject.setFlag(flag23, TLObject.FLAG_12, this.signature_profiles);
             this.flags2 = flag24;
             outputSerializedData.writeInt32(flag24);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -18392,7 +18573,7 @@ public class TLRPC {
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
             this.signature_profiles = TLObject.hasFlag(this.flags2, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -18499,7 +18680,7 @@ public class TLRPC {
             int flag24 = TLObject.setFlag(flag23, TLObject.FLAG_12, this.signature_profiles);
             this.flags2 = flag24;
             outputSerializedData.writeInt32(flag24);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -18587,7 +18768,7 @@ public class TLRPC {
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 8);
             this.signature_profiles = TLObject.hasFlag(this.flags2, TLObject.FLAG_12);
             this.autotranslation = TLObject.hasFlag(this.flags2, 32768);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -18699,7 +18880,7 @@ public class TLRPC {
             int flag25 = TLObject.setFlag(flag24, 32768, this.autotranslation);
             this.flags2 = flag25;
             outputSerializedData.writeInt32(flag25);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -18793,7 +18974,7 @@ public class TLRPC {
             this.broadcast_messages_allowed = TLObject.hasFlag(this.flags2, 65536);
             this.monoforum = TLObject.hasFlag(this.flags2, 131072);
             this.forum_tabs = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -18914,7 +19095,7 @@ public class TLRPC {
             int flag28 = TLObject.setFlag(flag27, TLObject.FLAG_19, this.forum_tabs);
             this.flags2 = flag28;
             outputSerializedData.writeInt32(flag28);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19011,7 +19192,7 @@ public class TLRPC {
             this.broadcast_messages_allowed = TLObject.hasFlag(this.flags2, 65536);
             this.monoforum = TLObject.hasFlag(this.flags2, 131072);
             this.forum_tabs = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -19129,7 +19310,7 @@ public class TLRPC {
             int flag28 = TLObject.setFlag(flag27, TLObject.FLAG_19, this.forum_tabs);
             this.flags2 = flag28;
             outputSerializedData.writeInt32(flag28);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19226,7 +19407,7 @@ public class TLRPC {
             this.monoforum = TLObject.hasFlag(this.flags2, 131072);
             this.forum_tabs = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.in_news = TLObject.hasFlag(this.flags2, TLObject.FLAG_21);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -19349,7 +19530,7 @@ public class TLRPC {
             int flag29 = TLObject.setFlag(flag28, TLObject.FLAG_21, this.in_news);
             this.flags2 = flag29;
             outputSerializedData.writeInt32(flag29);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19427,7 +19608,7 @@ public class TLRPC {
             this.megagroup = TLObject.hasFlag(this.flags, 256);
             this.restricted = TLObject.hasFlag(this.flags, 512);
             this.signatures = TLObject.hasFlag(this.flags, 2048);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 64)) {
@@ -19463,7 +19644,7 @@ public class TLRPC {
             int flag9 = TLObject.setFlag(flag8, 2048, this.signatures);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             if (TLObject.hasFlag(this.flags, 64)) {
@@ -19496,7 +19677,7 @@ public class TLRPC {
             this.restricted = TLObject.hasFlag(this.flags, 512);
             this.signatures = TLObject.hasFlag(this.flags, 2048);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -19536,7 +19717,7 @@ public class TLRPC {
             int flag10 = TLObject.setFlag(flag9, TLObject.FLAG_12, this.min);
             this.flags = flag10;
             outputSerializedData.writeInt32(flag10);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19569,7 +19750,7 @@ public class TLRPC {
             this.restricted = TLObject.hasFlag(this.flags, 512);
             this.signatures = TLObject.hasFlag(this.flags, 2048);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -19617,7 +19798,7 @@ public class TLRPC {
             int flag9 = TLObject.setFlag(flag8, TLObject.FLAG_12, this.min);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19656,7 +19837,7 @@ public class TLRPC {
             this.restricted = TLObject.hasFlag(this.flags, 512);
             this.signatures = TLObject.hasFlag(this.flags, 2048);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -19705,7 +19886,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_12, this.min);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19747,7 +19928,7 @@ public class TLRPC {
             this.restricted = TLObject.hasFlag(this.flags, 512);
             this.signatures = TLObject.hasFlag(this.flags, 2048);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -19796,7 +19977,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_12, this.min);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -19838,7 +20019,7 @@ public class TLRPC {
             this.verified = TLObject.hasFlag(this.flags, 128);
             this.megagroup = TLObject.hasFlag(this.flags, 256);
             this.explicit_content = TLObject.hasFlag(this.flags, 512);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 64)) {
@@ -19869,7 +20050,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, 512, this.explicit_content);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             if (TLObject.hasFlag(this.flags, 64)) {
@@ -20280,7 +20461,9 @@ public class TLRPC {
         public InputChannel channel;
         public int flags;
         public boolean grouped;
-        public int id;
+
+        /* renamed from: id */
+        public int f50303id;
         public boolean thread;
 
         @Override // org.telegram.tgnet.TLObject
@@ -20297,7 +20480,7 @@ public class TLRPC {
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             this.channel.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50303id);
         }
     }
 
@@ -20311,7 +20494,9 @@ public class TLRPC {
         public int limit;
         public long max_id;
         public long min_id;
-        public String q;
+
+        /* renamed from: q */
+        public String f50304q;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -20323,7 +20508,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             this.channel.serializeToStream(outputSerializedData);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50304q);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.events_filter.serializeToStream(outputSerializedData);
             }
@@ -20360,7 +20545,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_channels_getChannels extends TLObject {
         public static final int constructor = 176122811;
-        public ArrayList<InputChannel> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<InputChannel> f50305id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -20370,7 +20557,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serialize(outputSerializedData, this.id);
+            Vector.serialize(outputSerializedData, this.f50305id);
         }
     }
 
@@ -20425,7 +20612,9 @@ public class TLRPC {
     public static class TL_channels_getMessageAuthor extends TLObject {
         public static final int constructor = -320691994;
         public InputChannel channel;
-        public int id;
+
+        /* renamed from: id */
+        public int f50306id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -20436,7 +20625,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.channel.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50306id);
         }
     }
 
@@ -20444,7 +20633,9 @@ public class TLRPC {
     public static class TL_channels_getMessages extends TLObject {
         public static final int constructor = -1814580409;
         public InputChannel channel;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50307id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -20455,7 +20646,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.channel.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50307id);
         }
     }
 
@@ -20543,7 +20734,9 @@ public class TLRPC {
     public static class TL_channels_readMessageContents extends TLObject {
         public static final int constructor = -357180360;
         public InputChannel channel;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50308id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -20554,7 +20747,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.channel.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50308id);
         }
     }
 
@@ -20600,7 +20793,9 @@ public class TLRPC {
     public static class TL_channels_reportSpam extends TLObject {
         public static final int constructor = -196443371;
         public InputChannel channel;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50309id = new ArrayList<>();
         public InputPeer participant;
 
         @Override // org.telegram.tgnet.TLObject
@@ -20613,7 +20808,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             this.channel.serializeToStream(outputSerializedData);
             this.participant.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50309id);
         }
     }
 
@@ -21333,7 +21528,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             boolean z;
             outputSerializedData.writeInt32(constructor);
-            org.telegram.messenger.a.k();
+            AbstractApplicationC1159a.m18183k();
             if (this.send_photos && this.send_videos && this.send_roundvideos && this.send_audios && this.send_voices && this.send_docs) {
                 this.send_media = true;
                 z = true;
@@ -21408,14 +21603,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             this.title = "DELETED";
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
         }
     }
 
@@ -21425,14 +21620,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_chatEmpty, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = "DELETED";
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_chatEmpty, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
         }
     }
 
@@ -21442,14 +21637,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             outputSerializedData.writeString(this.title);
         }
     }
@@ -21460,14 +21655,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_chatForbidden, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_chatForbidden, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeString(this.title);
         }
     }
@@ -21478,7 +21673,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_chatForbidden, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.date = inputSerializedData.readInt32(z);
         }
@@ -21486,7 +21681,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_chatForbidden, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeInt32(this.date);
         }
@@ -21503,7 +21698,7 @@ public class TLRPC {
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
             this.has_welcome_messages = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21560,7 +21755,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, TLObject.FLAG_21, this.has_welcome_messages);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21616,7 +21811,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21646,7 +21841,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21676,7 +21871,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21709,7 +21904,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21742,7 +21937,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21774,7 +21969,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21809,7 +22004,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21844,7 +22039,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21882,7 +22077,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21920,7 +22115,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -21961,7 +22156,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22002,7 +22197,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22046,7 +22241,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22087,7 +22282,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22131,7 +22326,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22178,7 +22373,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22228,7 +22423,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22278,7 +22473,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22331,7 +22526,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, 256);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22381,7 +22576,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 256, this.has_scheduled);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22430,7 +22625,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_chatFull, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.chat_photo = Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.notify_settings = PeerNotifySettings.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -22444,7 +22639,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_chatFull, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             this.participants.serializeToStream(outputSerializedData);
             this.chat_photo.serializeToStream(outputSerializedData);
             this.notify_settings.serializeToStream(outputSerializedData);
@@ -22460,7 +22655,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_chatFull, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.chat_photo = Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -22482,7 +22677,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.chat_photo.serializeToStream(outputSerializedData);
@@ -22507,7 +22702,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.can_set_username = TLObject.hasFlag(readInt32, 128);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50261id = inputSerializedData.readInt32(z);
             this.about = inputSerializedData.readString(z);
             this.participants = ChatParticipants.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -22532,7 +22727,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 128, this.can_set_username);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50261id);
             outputSerializedData.writeString(this.about);
             this.participants.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -23675,9 +23870,9 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.stripped_thumb = inputSerializedData.readByteArray(z);
                 try {
-                    this.strippedBitmap = new BitmapDrawable(uj5.B("b", this.stripped_thumb));
+                    this.strippedBitmap = new BitmapDrawable(uj5.m26753B("b", this.stripped_thumb));
                 } catch (Throwable th) {
-                    f84.g(th);
+                    f84.m7252g(th);
                 }
             }
             this.dc_id = inputSerializedData.readInt32(z);
@@ -23816,7 +24011,7 @@ public class TLRPC {
             this.deactivated = TLObject.hasFlag(this.flags, 32);
             this.call_active = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
             this.call_not_empty = TLObject.hasFlag(this.flags, 16777216);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.photo = ChatPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.participants_count = inputSerializedData.readInt32(z);
@@ -23849,7 +24044,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, 16777216, this.call_not_empty);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeString(this.title);
             this.photo.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.participants_count);
@@ -23879,7 +24074,7 @@ public class TLRPC {
             this.kicked = TLObject.hasFlag(this.flags, 2);
             this.left = TLObject.hasFlag(this.flags, 4);
             this.deactivated = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.photo = ChatPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.participants_count = inputSerializedData.readInt32(z);
@@ -23902,7 +24097,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.deactivated);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeString(this.title);
             this.photo.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.participants_count);
@@ -23920,7 +24115,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_chat, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.photo = ChatPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.participants_count = inputSerializedData.readInt32(z);
@@ -23932,7 +24127,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_chat, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeString(this.title);
             this.photo.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.participants_count);
@@ -23954,7 +24149,7 @@ public class TLRPC {
             this.kicked = TLObject.hasFlag(this.flags, 2);
             this.left = TLObject.hasFlag(this.flags, 4);
             this.deactivated = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50260id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.photo = ChatPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.participants_count = inputSerializedData.readInt32(z);
@@ -23974,7 +24169,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.deactivated);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50260id);
             outputSerializedData.writeString(this.title);
             this.photo.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.participants_count);
@@ -24079,7 +24274,7 @@ public class TLRPC {
             this.left = TLObject.hasFlag(this.flags, 4);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.collapsed_in_dialogs = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -24111,7 +24306,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(this.flags2, TLObject.FLAG_20, this.collapsed_in_dialogs);
             this.flags2 = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -24134,7 +24329,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -24145,7 +24340,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -24160,7 +24355,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.chat_photo = Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.linked_peers = Vector.deserialize(inputSerializedData, new y6b((byte) 21), z);
@@ -24184,7 +24379,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 8, this.notify_settings != null);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.chat_photo.serializeToStream(outputSerializedData);
             Vector.serialize(outputSerializedData, this.linked_peers);
@@ -24210,7 +24405,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50261id = inputSerializedData.readInt64(z);
             this.about = inputSerializedData.readString(z);
             this.chat_photo = Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.linked_peers = Vector.deserialize(inputSerializedData, new y6b((byte) 21), z);
@@ -24229,7 +24424,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50261id);
             outputSerializedData.writeString(this.about);
             this.chat_photo.serializeToStream(outputSerializedData);
             Vector.serialize(outputSerializedData, this.linked_peers);
@@ -24594,7 +24789,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_contacts_acceptContact extends TLObject {
         public static final int constructor = -130964977;
-        public InputUser id;
+
+        /* renamed from: id */
+        public InputUser f50310id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -24604,7 +24801,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50310id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -24614,7 +24811,9 @@ public class TLRPC {
         public boolean add_phone_privacy_exception;
         public String first_name;
         public int flags;
-        public InputUser id;
+
+        /* renamed from: id */
+        public InputUser f50311id;
         public String last_name;
         public TL_textWithEntities note;
         public String phone;
@@ -24630,7 +24829,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.add_phone_privacy_exception);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50311id.serializeToStream(outputSerializedData);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.phone);
@@ -24645,7 +24844,9 @@ public class TLRPC {
     public static class TL_contacts_block extends TLObject {
         public static final int constructor = 774801204;
         public int flags;
-        public InputPeer id;
+
+        /* renamed from: id */
+        public InputPeer f50312id;
         public boolean my_stories_from;
 
         @Override // org.telegram.tgnet.TLObject
@@ -24659,7 +24860,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.my_stories_from);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50312id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -24783,7 +24984,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_contacts_deleteContacts extends TLObject {
         public static final int constructor = 157945344;
-        public ArrayList<InputUser> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<InputUser> f50313id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -24793,7 +24996,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serialize(outputSerializedData, this.id);
+            Vector.serialize(outputSerializedData, this.f50313id);
         }
     }
 
@@ -24887,7 +25090,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_contacts_getSponsoredPeers extends TLObject {
         public static final int constructor = -1228356717;
-        public String q;
+
+        /* renamed from: q */
+        public String f50314q;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -24897,7 +25102,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50314q);
         }
     }
 
@@ -25130,7 +25335,9 @@ public class TLRPC {
     public static class TL_contacts_setBlocked extends TLObject {
         public static final int constructor = -1798939530;
         public int flags;
-        public ArrayList<InputPeer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<InputPeer> f50316id = new ArrayList<>();
         public int limit;
         public boolean my_stories_from;
 
@@ -25145,7 +25352,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.my_stories_from);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            Vector.serialize(outputSerializedData, this.id);
+            Vector.serialize(outputSerializedData, this.f50316id);
             outputSerializedData.writeInt32(this.limit);
         }
     }
@@ -25248,7 +25455,9 @@ public class TLRPC {
     public static class TL_contacts_unblock extends TLObject {
         public static final int constructor = -1252994264;
         public int flags;
-        public InputPeer id;
+
+        /* renamed from: id */
+        public InputPeer f50317id;
         public boolean my_stories_from;
 
         @Override // org.telegram.tgnet.TLObject
@@ -25262,7 +25471,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.my_stories_from);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50317id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -25292,7 +25501,9 @@ public class TLRPC {
         public static final int constructor = 414687501;
         public boolean cdn;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50318id;
         public String ip_address;
         public boolean ipv6;
         public boolean isStatic;
@@ -25314,7 +25525,7 @@ public class TLRPC {
             this.tcpo_only = TLObject.hasFlag(this.flags, 4);
             this.cdn = TLObject.hasFlag(this.flags, 8);
             this.isStatic = TLObject.hasFlag(this.flags, 16);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50318id = inputSerializedData.readInt32(z);
             this.ip_address = inputSerializedData.readString(z);
             this.port = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1024)) {
@@ -25336,7 +25547,7 @@ public class TLRPC {
             int flag5 = TLObject.setFlag(flag4, 16, this.isStatic);
             this.flags = flag5;
             outputSerializedData.writeInt32(flag5);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50318id);
             outputSerializedData.writeString(this.ip_address);
             outputSerializedData.writeInt32(this.port);
             if (TLObject.hasFlag(this.flags, 1024)) {
@@ -25363,7 +25574,7 @@ public class TLRPC {
                 if (z) {
                     z2 = true;
                 } else {
-                    boolean z3 = cy0.a;
+                    boolean z3 = cy0.f10488a;
                     z2 = false;
                 }
                 this.media = DecryptedMessageMedia.TLdeserialize(inputSerializedData, readInt322, z2);
@@ -25380,7 +25591,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 131072)) {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
-            epb.i(this.message, this.entities);
+            epb.m6814i(this.message, this.entities);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -25659,7 +25870,7 @@ public class TLRPC {
             this.mime_type = inputSerializedData.readString(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -25669,7 +25880,7 @@ public class TLRPC {
             outputSerializedData.writeString(this.mime_type);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
         }
     }
 
@@ -25682,7 +25893,7 @@ public class TLRPC {
             this.duration = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_decryptedMessageMediaAudio, org.telegram.tgnet.TLObject
@@ -25691,7 +25902,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.duration);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
         }
     }
 
@@ -25730,7 +25941,7 @@ public class TLRPC {
             this.mime_type = inputSerializedData.readString(z);
             this.size = inputSerializedData.readInt64(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
             this.attributes = Vector.deserialize(inputSerializedData, new odb((byte) 0), z);
             this.caption = inputSerializedData.readString(z);
         }
@@ -25744,7 +25955,7 @@ public class TLRPC {
             outputSerializedData.writeString(this.mime_type);
             outputSerializedData.writeInt64(this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
             Vector.serialize(outputSerializedData, this.attributes);
             outputSerializedData.writeString(this.caption);
         }
@@ -25763,7 +25974,7 @@ public class TLRPC {
             this.mime_type = inputSerializedData.readString(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
             this.attributes = Vector.deserialize(inputSerializedData, new odb((byte) 0), z);
             this.caption = inputSerializedData.readString(z);
         }
@@ -25777,7 +25988,7 @@ public class TLRPC {
             outputSerializedData.writeString(this.mime_type);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
             Vector.serialize(outputSerializedData, this.attributes);
             outputSerializedData.writeString(this.caption);
         }
@@ -25797,7 +26008,7 @@ public class TLRPC {
             this.mime_type = inputSerializedData.readString(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_decryptedMessageMediaDocument, org.telegram.tgnet.TLObject
@@ -25810,7 +26021,7 @@ public class TLRPC {
             outputSerializedData.writeString(this.mime_type);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
         }
     }
 
@@ -25831,12 +26042,12 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50263id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.mime_type = inputSerializedData.readString(z);
             this.size = inputSerializedData.readInt32(z);
-            this.thumb = PhotoSize.TLdeserialize(0L, this.id, 0L, inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.thumb = PhotoSize.TLdeserialize(0L, this.f50263id, 0L, inputSerializedData, inputSerializedData.readInt32(z), z);
             this.dc_id = inputSerializedData.readInt32(z);
             this.attributes = Vector.deserialize(inputSerializedData, new odb((byte) 0), z);
         }
@@ -25844,7 +26055,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50263id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeString(this.mime_type);
@@ -25883,11 +26094,11 @@ public class TLRPC {
             this.thumb = inputSerializedData.readByteArray(z);
             this.thumb_w = inputSerializedData.readInt32(z);
             this.thumb_h = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50265w = inputSerializedData.readInt32(z);
+            this.f50262h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
             this.caption = inputSerializedData.readString(z);
         }
 
@@ -25897,11 +26108,11 @@ public class TLRPC {
             outputSerializedData.writeByteArray(this.thumb);
             outputSerializedData.writeInt32(this.thumb_w);
             outputSerializedData.writeInt32(this.thumb_h);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50265w);
+            outputSerializedData.writeInt32(this.f50262h);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
             outputSerializedData.writeString(this.caption);
         }
     }
@@ -25916,11 +26127,11 @@ public class TLRPC {
             this.thumb = inputSerializedData.readByteArray(z);
             this.thumb_w = inputSerializedData.readInt32(z);
             this.thumb_h = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50265w = inputSerializedData.readInt32(z);
+            this.f50262h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_decryptedMessageMediaPhoto, org.telegram.tgnet.TLObject
@@ -25929,11 +26140,11 @@ public class TLRPC {
             outputSerializedData.writeByteArray(this.thumb);
             outputSerializedData.writeInt32(this.thumb_w);
             outputSerializedData.writeInt32(this.thumb_h);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50265w);
+            outputSerializedData.writeInt32(this.f50262h);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
         }
     }
 
@@ -25975,11 +26186,11 @@ public class TLRPC {
             this.thumb_h = inputSerializedData.readInt32(z);
             this.duration = inputSerializedData.readInt32(z);
             this.mime_type = inputSerializedData.readString(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50265w = inputSerializedData.readInt32(z);
+            this.f50262h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
             this.caption = inputSerializedData.readString(z);
         }
 
@@ -25991,11 +26202,11 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.thumb_h);
             outputSerializedData.writeInt32(this.duration);
             outputSerializedData.writeString(this.mime_type);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50265w);
+            outputSerializedData.writeInt32(this.f50262h);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
             outputSerializedData.writeString(this.caption);
         }
     }
@@ -26012,11 +26223,11 @@ public class TLRPC {
             this.thumb_h = inputSerializedData.readInt32(z);
             this.duration = inputSerializedData.readInt32(z);
             this.mime_type = inputSerializedData.readString(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50265w = inputSerializedData.readInt32(z);
+            this.f50262h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_decryptedMessageMediaVideo, org.telegram.tgnet.TLObject
@@ -26027,11 +26238,11 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.thumb_h);
             outputSerializedData.writeInt32(this.duration);
             outputSerializedData.writeString(this.mime_type);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50265w);
+            outputSerializedData.writeInt32(this.f50262h);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
         }
     }
 
@@ -26046,11 +26257,11 @@ public class TLRPC {
             this.thumb_w = inputSerializedData.readInt32(z);
             this.thumb_h = inputSerializedData.readInt32(z);
             this.duration = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50265w = inputSerializedData.readInt32(z);
+            this.f50262h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50264iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_decryptedMessageMediaVideo, org.telegram.tgnet.TLObject
@@ -26060,11 +26271,11 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.thumb_w);
             outputSerializedData.writeInt32(this.thumb_h);
             outputSerializedData.writeInt32(this.duration);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50265w);
+            outputSerializedData.writeInt32(this.f50262h);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50264iv);
         }
     }
 
@@ -26166,7 +26377,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.reply_to_random_id = inputSerializedData.readInt64(z);
             }
-            epb.i(this.message, this.entities);
+            epb.m6814i(this.message, this.entities);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_decryptedMessage, org.telegram.tgnet.TLObject
@@ -26366,7 +26577,7 @@ public class TLRPC {
             this.exclude_read = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.exclude_archived = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.title_noanimate = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50267id = inputSerializedData.readInt32(z);
             this.title = TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.emoticon = inputSerializedData.readString(z);
@@ -26401,7 +26612,7 @@ public class TLRPC {
             int flag9 = TLObject.setFlag(flag8, TLObject.FLAG_28, this.title_noanimate);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50267id);
             this.title.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 outputSerializedData.writeString(this.emoticon);
@@ -26425,7 +26636,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.has_my_invites = TLObject.hasFlag(readInt32, 67108864);
             this.title_noanimate = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50267id = inputSerializedData.readInt32(z);
             this.title = TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.emoticon = inputSerializedData.readString(z);
@@ -26446,7 +26657,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, TLObject.FLAG_28, this.title_noanimate);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50267id);
             this.title.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 outputSerializedData.writeString(this.emoticon);
@@ -26468,7 +26679,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.has_my_invites = TLObject.hasFlag(readInt32, 67108864);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50267id = inputSerializedData.readInt32(z);
             TL_textWithEntities tL_textWithEntities = new TL_textWithEntities();
             this.title = tL_textWithEntities;
             tL_textWithEntities.text = inputSerializedData.readString(z);
@@ -26486,7 +26697,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 67108864, this.has_my_invites);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50267id);
             TL_textWithEntities tL_textWithEntities = this.title;
             outputSerializedData.writeString(tL_textWithEntities == null ? "" : tL_textWithEntities.text);
             if (TLObject.hasFlag(this.flags, 33554432)) {
@@ -26506,7 +26717,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.has_my_invites = TLObject.hasFlag(readInt32, 67108864);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50267id = inputSerializedData.readInt32(z);
             TL_textWithEntities tL_textWithEntities = new TL_textWithEntities();
             this.title = tL_textWithEntities;
             tL_textWithEntities.text = inputSerializedData.readString(z);
@@ -26527,7 +26738,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 67108864, this.has_my_invites);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50267id);
             TL_textWithEntities tL_textWithEntities = this.title;
             outputSerializedData.writeString(tL_textWithEntities == null ? "" : tL_textWithEntities.text);
             if (TLObject.hasFlag(this.flags, 33554432)) {
@@ -26592,7 +26803,7 @@ public class TLRPC {
             this.exclude_muted = TLObject.hasFlag(this.flags, 2048);
             this.exclude_read = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.exclude_archived = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50267id = inputSerializedData.readInt32(z);
             TL_textWithEntities tL_textWithEntities = new TL_textWithEntities();
             this.title = tL_textWithEntities;
             tL_textWithEntities.text = inputSerializedData.readString(z);
@@ -26624,7 +26835,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_13, this.exclude_archived);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50267id);
             TL_textWithEntities tL_textWithEntities = this.title;
             outputSerializedData.writeString(tL_textWithEntities == null ? "" : tL_textWithEntities.text);
             if (TLObject.hasFlag(this.flags, 33554432)) {
@@ -26653,7 +26864,7 @@ public class TLRPC {
             this.exclude_muted = TLObject.hasFlag(this.flags, 2048);
             this.exclude_read = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.exclude_archived = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50267id = inputSerializedData.readInt32(z);
             TL_textWithEntities tL_textWithEntities = new TL_textWithEntities();
             this.title = tL_textWithEntities;
             tL_textWithEntities.text = inputSerializedData.readString(z);
@@ -26688,7 +26899,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_13, this.exclude_archived);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50267id);
             TL_textWithEntities tL_textWithEntities = this.title;
             outputSerializedData.writeString(tL_textWithEntities == null ? "" : tL_textWithEntities.text);
             if (TLObject.hasFlag(this.flags, 33554432)) {
@@ -26928,18 +27139,18 @@ public class TLRPC {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ PhotoSize lambda$readParams$0(InputSerializedData inputSerializedData, int i, boolean z) {
-            return PhotoSize.TLdeserialize(0L, this.id, 0L, inputSerializedData, i, z);
+            return PhotoSize.TLdeserialize(0L, this.f50268id, 0L, inputSerializedData, i, z);
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ VideoSize lambda$readParams$1(InputSerializedData inputSerializedData, int i, boolean z) {
-            return VideoSize.TLdeserialize(0L, this.id, inputSerializedData, i, z);
+            return VideoSize.TLdeserialize(0L, this.f50268id, inputSerializedData, i, z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
@@ -26949,10 +27160,12 @@ public class TLRPC {
             final byte b2 = 0;
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.thumbs = Vector.deserialize(inputSerializedData, new Vector.TLDeserializer(this) { // from class: pdb
-                    public final /* synthetic */ TLRPC.TL_document b;
+
+                    /* renamed from: b */
+                    public final /* synthetic */ TLRPC.TL_document f56862b;
 
                     {
-                        this.b = this;
+                        this.f56862b = this;
                     }
 
                     @Override // org.telegram.tgnet.Vector.TLDeserializer
@@ -26960,7 +27173,7 @@ public class TLRPC {
                         TLRPC.PhotoSize lambda$readParams$0;
                         TLRPC.VideoSize lambda$readParams$1;
                         byte b3 = b2;
-                        TLRPC.TL_document tL_document = this.b;
+                        TLRPC.TL_document tL_document = this.f56862b;
                         switch (b3) {
                             case 0:
                                 lambda$readParams$0 = tL_document.lambda$readParams$0(inputSerializedData2, i, z2);
@@ -26974,10 +27187,12 @@ public class TLRPC {
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.video_thumbs = Vector.deserialize(inputSerializedData, new Vector.TLDeserializer(this) { // from class: pdb
-                    public final /* synthetic */ TLRPC.TL_document b;
+
+                    /* renamed from: b */
+                    public final /* synthetic */ TLRPC.TL_document f56862b;
 
                     {
-                        this.b = this;
+                        this.f56862b = this;
                     }
 
                     @Override // org.telegram.tgnet.Vector.TLDeserializer
@@ -26985,7 +27200,7 @@ public class TLRPC {
                         TLRPC.PhotoSize lambda$readParams$0;
                         TLRPC.VideoSize lambda$readParams$1;
                         byte b3 = b;
-                        TLRPC.TL_document tL_document = this.b;
+                        TLRPC.TL_document tL_document = this.f56862b;
                         switch (b3) {
                             case 0:
                                 lambda$readParams$0 = tL_document.lambda$readParams$0(inputSerializedData2, i, z2);
@@ -27005,7 +27220,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -27169,15 +27384,15 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50271w = inputSerializedData.readInt32(z);
+            this.f50270h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50271w);
+            outputSerializedData.writeInt32(this.f50270h);
         }
     }
 
@@ -27257,8 +27472,8 @@ public class TLRPC {
             this.supports_streaming = TLObject.hasFlag(this.flags, 2);
             this.nosound = TLObject.hasFlag(this.flags, 8);
             this.duration = inputSerializedData.readDouble(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50271w = inputSerializedData.readInt32(z);
+            this.f50270h = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.preload_prefix_size = inputSerializedData.readInt32(z);
             }
@@ -27281,8 +27496,8 @@ public class TLRPC {
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
             outputSerializedData.writeDouble(this.duration);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50271w);
+            outputSerializedData.writeInt32(this.f50270h);
             if (TLObject.hasFlag(this.flags, 4)) {
                 outputSerializedData.writeInt32(this.preload_prefix_size);
             }
@@ -27306,8 +27521,8 @@ public class TLRPC {
             this.round_message = TLObject.hasFlag(readInt32, 1);
             this.supports_streaming = TLObject.hasFlag(this.flags, 2);
             this.duration = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50271w = inputSerializedData.readInt32(z);
+            this.f50270h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_documentAttributeVideo, org.telegram.tgnet.TLObject
@@ -27319,8 +27534,8 @@ public class TLRPC {
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             outputSerializedData.writeInt32((int) this.duration);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50271w);
+            outputSerializedData.writeInt32(this.f50270h);
         }
     }
 
@@ -27336,8 +27551,8 @@ public class TLRPC {
             this.supports_streaming = TLObject.hasFlag(this.flags, 2);
             this.nosound = TLObject.hasFlag(this.flags, 8);
             this.duration = inputSerializedData.readDouble(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50271w = inputSerializedData.readInt32(z);
+            this.f50270h = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.preload_prefix_size = inputSerializedData.readInt32(z);
             }
@@ -27354,8 +27569,8 @@ public class TLRPC {
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
             outputSerializedData.writeDouble(this.duration);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50271w);
+            outputSerializedData.writeInt32(this.f50270h);
             if (TLObject.hasFlag(this.flags, 4)) {
                 outputSerializedData.writeInt32(this.preload_prefix_size);
             }
@@ -27374,8 +27589,8 @@ public class TLRPC {
             this.supports_streaming = TLObject.hasFlag(this.flags, 2);
             this.nosound = TLObject.hasFlag(this.flags, 8);
             this.duration = inputSerializedData.readDouble(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50271w = inputSerializedData.readInt32(z);
+            this.f50270h = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.preload_prefix_size = inputSerializedData.readInt32(z);
             }
@@ -27395,8 +27610,8 @@ public class TLRPC {
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
             outputSerializedData.writeDouble(this.duration);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50271w);
+            outputSerializedData.writeInt32(this.f50270h);
             if (TLObject.hasFlag(this.flags, 4)) {
                 outputSerializedData.writeInt32(this.preload_prefix_size);
             }
@@ -27413,16 +27628,16 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_documentAttributeVideo, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.duration = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50271w = inputSerializedData.readInt32(z);
+            this.f50270h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_documentAttributeVideo, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32((int) this.duration);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50271w);
+            outputSerializedData.writeInt32(this.f50270h);
         }
     }
 
@@ -27432,13 +27647,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
         }
     }
 
@@ -27448,7 +27663,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.mime_type = inputSerializedData.readString(z);
@@ -27457,13 +27672,13 @@ public class TLRPC {
             this.dc_id = inputSerializedData.readInt32(z);
             this.attributes = Vector.deserialize(inputSerializedData, new odb((byte) 0), z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50269iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeString(this.mime_type);
@@ -27472,7 +27687,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.dc_id);
             Vector.serialize(outputSerializedData, this.attributes);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50269iv);
         }
     }
 
@@ -27482,7 +27697,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -27492,13 +27707,13 @@ public class TLRPC {
             this.thumbs.add(PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z));
             this.dc_id = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50269iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -27508,7 +27723,7 @@ public class TLRPC {
             this.thumbs.get(0).serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.dc_id);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50269iv);
         }
     }
 
@@ -27519,7 +27734,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
@@ -27536,7 +27751,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -27556,18 +27771,18 @@ public class TLRPC {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ PhotoSize lambda$readParams$0(InputSerializedData inputSerializedData, int i, boolean z) {
-            return PhotoSize.TLdeserialize(0L, this.id, 0L, inputSerializedData, i, z);
+            return PhotoSize.TLdeserialize(0L, this.f50268id, 0L, inputSerializedData, i, z);
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ VideoSize lambda$readParams$1(InputSerializedData inputSerializedData, int i, boolean z) {
-            return VideoSize.TLdeserialize(0L, this.id, inputSerializedData, i, z);
+            return VideoSize.TLdeserialize(0L, this.f50268id, inputSerializedData, i, z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
@@ -27577,10 +27792,12 @@ public class TLRPC {
             final byte b2 = 0;
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.thumbs = Vector.deserialize(inputSerializedData, new Vector.TLDeserializer(this) { // from class: qdb
-                    public final /* synthetic */ TLRPC.TL_document_layer142 b;
+
+                    /* renamed from: b */
+                    public final /* synthetic */ TLRPC.TL_document_layer142 f59568b;
 
                     {
-                        this.b = this;
+                        this.f59568b = this;
                     }
 
                     @Override // org.telegram.tgnet.Vector.TLDeserializer
@@ -27588,7 +27805,7 @@ public class TLRPC {
                         TLRPC.PhotoSize lambda$readParams$0;
                         TLRPC.VideoSize lambda$readParams$1;
                         byte b3 = b2;
-                        TLRPC.TL_document_layer142 tL_document_layer142 = this.b;
+                        TLRPC.TL_document_layer142 tL_document_layer142 = this.f59568b;
                         switch (b3) {
                             case 0:
                                 lambda$readParams$0 = tL_document_layer142.lambda$readParams$0(inputSerializedData2, i, z2);
@@ -27602,10 +27819,12 @@ public class TLRPC {
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.video_thumbs = Vector.deserialize(inputSerializedData, new Vector.TLDeserializer(this) { // from class: qdb
-                    public final /* synthetic */ TLRPC.TL_document_layer142 b;
+
+                    /* renamed from: b */
+                    public final /* synthetic */ TLRPC.TL_document_layer142 f59568b;
 
                     {
-                        this.b = this;
+                        this.f59568b = this;
                     }
 
                     @Override // org.telegram.tgnet.Vector.TLDeserializer
@@ -27613,7 +27832,7 @@ public class TLRPC {
                         TLRPC.PhotoSize lambda$readParams$0;
                         TLRPC.VideoSize lambda$readParams$1;
                         byte b3 = b;
-                        TLRPC.TL_document_layer142 tL_document_layer142 = this.b;
+                        TLRPC.TL_document_layer142 tL_document_layer142 = this.f59568b;
                         switch (b3) {
                             case 0:
                                 lambda$readParams$0 = tL_document_layer142.lambda$readParams$0(inputSerializedData2, i, z2);
@@ -27633,7 +27852,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -27656,7 +27875,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.mime_type = inputSerializedData.readString(z);
@@ -27669,7 +27888,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeString(this.mime_type);
@@ -27686,7 +27905,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.mime_type = inputSerializedData.readString(z);
@@ -27700,7 +27919,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeString(this.mime_type);
@@ -27718,7 +27937,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
@@ -27732,7 +27951,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -27750,7 +27969,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50268id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -27764,7 +27983,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_document, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50268id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -28180,7 +28399,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_editCloseFriends extends TLObject {
         public static final int constructor = -1167653392;
-        public ArrayList<Long> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Long> f50319id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -28190,7 +28411,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serializeLong(outputSerializedData, this.id);
+            Vector.serializeLong(outputSerializedData, this.f50319id);
         }
     }
 
@@ -28681,7 +28902,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt64(z);
@@ -28693,7 +28914,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt64(this.admin_id);
@@ -28712,7 +28933,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.history_deleted = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -28721,7 +28942,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.history_deleted);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
         }
     }
 
@@ -28731,13 +28952,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChatDiscarded, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChatDiscarded, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
         }
     }
 
@@ -28747,13 +28968,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
         }
     }
 
@@ -28768,7 +28989,7 @@ public class TLRPC {
             if (TLObject.hasFlag(readInt32, 1)) {
                 this.folder_id = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt64(z);
@@ -28783,7 +29004,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.folder_id);
             }
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt64(this.admin_id);
@@ -28798,7 +29019,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt32(z);
@@ -28809,7 +29030,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32((int) this.admin_id);
@@ -28829,7 +29050,7 @@ public class TLRPC {
             if (TLObject.hasFlag(readInt32, 1)) {
                 this.folder_id = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt32(z);
@@ -28844,7 +29065,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.folder_id);
             }
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32((int) this.admin_id);
@@ -28859,7 +29080,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChatRequested, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt32(z);
@@ -28871,7 +29092,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChatRequested, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32((int) this.admin_id);
@@ -28887,7 +29108,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt64(z);
@@ -28897,7 +29118,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt64(this.admin_id);
@@ -28911,7 +29132,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChatWaiting, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt32(z);
@@ -28921,7 +29142,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChatWaiting, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32((int) this.admin_id);
@@ -28935,7 +29156,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChat, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt32(z);
@@ -28947,7 +29168,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChat, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32((int) this.admin_id);
@@ -28963,7 +29184,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChat, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50272id = inputSerializedData.readInt32(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.admin_id = inputSerializedData.readInt32(z);
@@ -28976,7 +29197,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_encryptedChat, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50272id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32((int) this.admin_id);
@@ -28993,7 +29214,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50273id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.size = inputSerializedData.readInt64(z);
             this.dc_id = inputSerializedData.readInt32(z);
@@ -29003,7 +29224,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50273id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt64(this.size);
             outputSerializedData.writeInt32(this.dc_id);
@@ -29027,7 +29248,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50273id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.size = inputSerializedData.readInt32(z);
             this.dc_id = inputSerializedData.readInt32(z);
@@ -29037,7 +29258,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50273id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeInt32(this.dc_id);
@@ -29294,7 +29515,7 @@ public class TLRPC {
             this.local_id = inputSerializedData.readInt32(z);
             this.secret = inputSerializedData.readInt64(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50274iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -29305,7 +29526,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.local_id);
             outputSerializedData.writeInt64(this.secret);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50274iv);
         }
     }
 
@@ -29427,7 +29648,9 @@ public class TLRPC {
         public boolean autofill_new_correspondents;
         public boolean autofill_public_groups;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50320id;
         public ChatPhoto photo;
         public String title;
 
@@ -29442,7 +29665,7 @@ public class TLRPC {
             this.autofill_new_broadcasts = TLObject.hasFlag(readInt32, 1);
             this.autofill_public_groups = TLObject.hasFlag(this.flags, 2);
             this.autofill_new_correspondents = TLObject.hasFlag(this.flags, 4);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50320id = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.photo = ChatPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -29459,7 +29682,7 @@ public class TLRPC {
             int flag3 = TLObject.setFlag(flag2, 4, this.autofill_new_correspondents);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50320id);
             outputSerializedData.writeString(this.title);
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.photo.serializeToStream(outputSerializedData);
@@ -29537,9 +29760,13 @@ public class TLRPC {
         public boolean hidden;
         public int icon_color;
         public long icon_emoji_id;
-        public int id;
+
+        /* renamed from: id */
+        public int f50321id;
         public boolean isShort;
-        public boolean my;
+
+        /* renamed from: my */
+        public boolean f50322my;
         public boolean nopaid_messages_exception;
         public PeerNotifySettings notify_settings;
         public Peer peer;
@@ -29567,13 +29794,13 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
-            this.my = TLObject.hasFlag(readInt32, 2);
+            this.f50322my = TLObject.hasFlag(readInt32, 2);
             this.closed = TLObject.hasFlag(this.flags, 4);
             this.pinned = TLObject.hasFlag(this.flags, 8);
             this.isShort = TLObject.hasFlag(this.flags, 32);
             this.hidden = TLObject.hasFlag(this.flags, 64);
             this.title_missing = TLObject.hasFlag(this.flags, 128);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50321id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
             this.peer = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.title = inputSerializedData.readString(z);
@@ -29598,7 +29825,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            int flag = TLObject.setFlag(this.flags, 2, this.my);
+            int flag = TLObject.setFlag(this.flags, 2, this.f50322my);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 4, this.closed);
             this.flags = flag2;
@@ -29611,7 +29838,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, 128, this.title_missing);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50321id);
             outputSerializedData.writeInt32(this.date);
             Peer peer = this.peer;
             if (peer == null) {
@@ -29645,13 +29872,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_forumTopic, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50321id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_forumTopic, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50321id);
         }
     }
 
@@ -29663,10 +29890,10 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
-            this.my = TLObject.hasFlag(readInt32, 2);
+            this.f50322my = TLObject.hasFlag(readInt32, 2);
             this.closed = TLObject.hasFlag(this.flags, 4);
             this.pinned = TLObject.hasFlag(this.flags, 8);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50321id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.icon_color = inputSerializedData.readInt32(z);
@@ -29686,14 +29913,14 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_forumTopic, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            int flag = TLObject.setFlag(this.flags, 2, this.my);
+            int flag = TLObject.setFlag(this.flags, 2, this.f50322my);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 4, this.closed);
             this.flags = flag2;
             int flag3 = TLObject.setFlag(flag2, 8, this.pinned);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50321id);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeInt32(this.icon_color);
@@ -29719,12 +29946,12 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
-            this.my = TLObject.hasFlag(readInt32, 2);
+            this.f50322my = TLObject.hasFlag(readInt32, 2);
             this.closed = TLObject.hasFlag(this.flags, 4);
             this.pinned = TLObject.hasFlag(this.flags, 8);
             this.isShort = TLObject.hasFlag(this.flags, 32);
             this.hidden = TLObject.hasFlag(this.flags, 64);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50321id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
             this.title = inputSerializedData.readString(z);
             this.icon_color = inputSerializedData.readInt32(z);
@@ -29747,7 +29974,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_forumTopic, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            int flag = TLObject.setFlag(this.flags, 2, this.my);
+            int flag = TLObject.setFlag(this.flags, 2, this.f50322my);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 4, this.closed);
             this.flags = flag2;
@@ -29758,7 +29985,7 @@ public class TLRPC {
             int flag5 = TLObject.setFlag(flag4, 64, this.hidden);
             this.flags = flag5;
             outputSerializedData.writeInt32(flag5);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50321id);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeInt32(this.icon_color);
@@ -29787,13 +30014,13 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
-            this.my = TLObject.hasFlag(readInt32, 2);
+            this.f50322my = TLObject.hasFlag(readInt32, 2);
             this.closed = TLObject.hasFlag(this.flags, 4);
             this.pinned = TLObject.hasFlag(this.flags, 8);
             this.isShort = TLObject.hasFlag(this.flags, 32);
             this.hidden = TLObject.hasFlag(this.flags, 64);
             this.title_missing = TLObject.hasFlag(this.flags, 128);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50321id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
             this.peer = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.title = inputSerializedData.readString(z);
@@ -29817,7 +30044,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_forumTopic, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            int flag = TLObject.setFlag(this.flags, 2, this.my);
+            int flag = TLObject.setFlag(this.flags, 2, this.f50322my);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 4, this.closed);
             this.flags = flag2;
@@ -29830,7 +30057,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, 128, this.title_missing);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50321id);
             outputSerializedData.writeInt32(this.date);
             Peer peer = this.peer;
             if (peer == null) {
@@ -29864,7 +30091,9 @@ public class TLRPC {
         public String description;
         public Document document;
         public int flags;
-        public long id;
+
+        /* renamed from: id */
+        public long f50323id;
         public Photo photo;
         public String short_name;
         public String title;
@@ -29876,7 +30105,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50323id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.short_name = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
@@ -29891,7 +30120,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50323id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.short_name);
             outputSerializedData.writeString(this.title);
@@ -30002,7 +30231,9 @@ public class TLRPC {
     public static class TL_getSavedMusic extends TLObject {
         public static final int constructor = 2022539235;
         public long hash;
-        public InputUser id;
+
+        /* renamed from: id */
+        public InputUser f50324id;
         public int limit;
         public int offset;
 
@@ -30014,7 +30245,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50324id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.offset);
             outputSerializedData.writeInt32(this.limit);
             outputSerializedData.writeInt64(this.hash);
@@ -30127,7 +30358,7 @@ public class TLRPC {
             this.messages_enabled = TLObject.hasFlag(this.flags, 131072);
             this.can_change_messages_enabled = TLObject.hasFlag(this.flags, 262144);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50275id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.participants_count = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30188,7 +30419,7 @@ public class TLRPC {
             int flag13 = TLObject.setFlag(flag12, TLObject.FLAG_19, this.min);
             this.flags = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50275id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.participants_count);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30226,7 +30457,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50275id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.duration = inputSerializedData.readInt32(z);
         }
@@ -30234,7 +30465,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50275id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.duration);
         }
@@ -30255,7 +30486,7 @@ public class TLRPC {
                 tL_groupCallMessage.deserializeFromJson(tLJsonParser);
                 return tL_groupCallMessage;
             } catch (Exception e) {
-                f84.g(e);
+                f84.m7252g(e);
                 return null;
             }
         }
@@ -30263,7 +30494,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.json.TLJsonParser.Deserializable
         public void deserializeFromJson(TLJsonParser tLJsonParser) {
             this.random_id = tLJsonParser.readInt64("random_id", 0);
-            TL_textWithEntities tL_textWithEntities = (TL_textWithEntities) tLJsonParser.readObject("message", new qb((byte) 11));
+            TL_textWithEntities tL_textWithEntities = (TL_textWithEntities) tLJsonParser.readObject("message", new C1458qb((byte) 11));
             this.message = tL_textWithEntities;
             Objects.requireNonNull(tL_textWithEntities);
         }
@@ -30540,7 +30771,7 @@ public class TLRPC {
             this.rtmp_stream = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.listeners_hidden = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.conference = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50275id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.participants_count = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30587,7 +30818,7 @@ public class TLRPC {
             int flag9 = TLObject.setFlag(flag8, TLObject.FLAG_14, this.conference);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50275id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.participants_count);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30631,7 +30862,7 @@ public class TLRPC {
             this.listeners_hidden = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.conference = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.creator = TLObject.hasFlag(this.flags, 32768);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50275id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.participants_count = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30680,7 +30911,7 @@ public class TLRPC {
             int flag10 = TLObject.setFlag(flag9, 32768, this.creator);
             this.flags = flag10;
             outputSerializedData.writeInt32(flag10);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50275id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.participants_count);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30727,7 +30958,7 @@ public class TLRPC {
             this.messages_enabled = TLObject.hasFlag(this.flags, 131072);
             this.can_change_messages_enabled = TLObject.hasFlag(this.flags, 262144);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50275id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.participants_count = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30782,7 +31013,7 @@ public class TLRPC {
             int flag13 = TLObject.setFlag(flag12, TLObject.FLAG_19, this.min);
             this.flags = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50275id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.participants_count);
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -30811,7 +31042,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_help_acceptTermsOfService extends TLObject {
         public static final int constructor = -294455398;
-        public TL_dataJSON id;
+
+        /* renamed from: id */
+        public TL_dataJSON f50325id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -30821,7 +31054,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50325id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -30862,7 +31095,9 @@ public class TLRPC {
         public Document document;
         public ArrayList<MessageEntity> entities = new ArrayList<>();
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50326id;
         public Document sticker;
         public String text;
         public String url;
@@ -30873,7 +31108,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.can_not_skip = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50326id = inputSerializedData.readInt32(z);
             this.version = inputSerializedData.readString(z);
             this.text = inputSerializedData.readString(z);
             this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
@@ -30894,7 +31129,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.can_not_skip);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50326id);
             outputSerializedData.writeString(this.version);
             outputSerializedData.writeString(this.text);
             Vector.serialize(outputSerializedData, this.entities);
@@ -31926,7 +32161,9 @@ public class TLRPC {
         public static final int constructor = 2013922064;
         public ArrayList<MessageEntity> entities = new ArrayList<>();
         public int flags;
-        public TL_dataJSON id;
+
+        /* renamed from: id */
+        public TL_dataJSON f50327id;
         public int min_age_confirm;
         public boolean popup;
         public String text;
@@ -31940,7 +32177,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.popup = TLObject.hasFlag(readInt32, 1);
-            this.id = TL_dataJSON.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50327id = TL_dataJSON.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.text = inputSerializedData.readString(z);
             this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
             if (TLObject.hasFlag(this.flags, 2)) {
@@ -31954,7 +32191,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.popup);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50327id.serializeToStream(outputSerializedData);
             outputSerializedData.writeString(this.text);
             Vector.serialize(outputSerializedData, this.entities);
             if (TLObject.hasFlag(this.flags, 2)) {
@@ -32258,18 +32495,20 @@ public class TLRPC {
     public static class TL_inputBotAppID extends InputBotApp {
         public static final int constructor = -1457472134;
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50328id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50328id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50328id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -32299,7 +32538,9 @@ public class TLRPC {
         public static final int constructor = -1995686519;
         public long access_hash;
         public int dc_id;
-        public long id;
+
+        /* renamed from: id */
+        public long f50329id;
 
         public static TL_inputBotInlineMessageID TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TL_inputBotInlineMessageID) TLObject.TLdeserialize(TL_inputBotInlineMessageID.class, -1995686519 != i ? null : new TL_inputBotInlineMessageID(), inputSerializedData, i, z);
@@ -32308,7 +32549,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.dc_id = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50329id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
@@ -32316,7 +32557,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.dc_id);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50329id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -32412,17 +32653,19 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputChatPhoto extends InputChatPhoto {
         public static final int constructor = -1991004873;
-        public InputPhoto id;
+
+        /* renamed from: id */
+        public InputPhoto f50330id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50330id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50330id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -32495,23 +32738,27 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputCheckPasswordSRP extends InputCheckPasswordSRP {
         public static final int constructor = -763367294;
-        public byte[] A;
-        public byte[] M1;
+
+        /* renamed from: A */
+        public byte[] f50331A;
+
+        /* renamed from: M1 */
+        public byte[] f50332M1;
         public long srp_id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.srp_id = inputSerializedData.readInt64(z);
-            this.A = inputSerializedData.readByteArray(z);
-            this.M1 = inputSerializedData.readByteArray(z);
+            this.f50331A = inputSerializedData.readByteArray(z);
+            this.f50332M1 = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt64(this.srp_id);
-            outputSerializedData.writeByteArray(this.A);
-            outputSerializedData.writeByteArray(this.M1);
+            outputSerializedData.writeByteArray(this.f50331A);
+            outputSerializedData.writeByteArray(this.f50332M1);
         }
     }
 
@@ -32572,7 +32819,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50277id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
         }
@@ -32580,7 +32827,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50277id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
         }
@@ -32602,7 +32849,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50280id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.thumb_size = inputSerializedData.readString(z);
@@ -32611,7 +32858,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50280id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeString(this.thumb_size);
@@ -32675,14 +32922,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50278id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50278id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -32693,7 +32940,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50278id = inputSerializedData.readInt64(z);
             this.parts = inputSerializedData.readInt32(z);
             this.key_fingerprint = inputSerializedData.readInt32(z);
         }
@@ -32701,7 +32948,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50278id);
             outputSerializedData.writeInt32(this.parts);
             outputSerializedData.writeInt32(this.key_fingerprint);
         }
@@ -32723,14 +32970,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50280id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50280id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -32741,7 +32988,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50278id = inputSerializedData.readInt64(z);
             this.parts = inputSerializedData.readInt32(z);
             this.md5_checksum = inputSerializedData.readString(z);
             this.key_fingerprint = inputSerializedData.readInt32(z);
@@ -32750,7 +32997,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50278id);
             outputSerializedData.writeInt32(this.parts);
             outputSerializedData.writeString(this.md5_checksum);
             outputSerializedData.writeInt32(this.key_fingerprint);
@@ -32847,7 +33094,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50279id = inputSerializedData.readInt64(z);
             this.parts = inputSerializedData.readInt32(z);
             this.name = inputSerializedData.readString(z);
             this.md5_checksum = inputSerializedData.readString(z);
@@ -32856,7 +33103,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50279id);
             outputSerializedData.writeInt32(this.parts);
             outputSerializedData.writeString(this.name);
             outputSerializedData.writeString(this.md5_checksum);
@@ -32869,7 +33116,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50279id = inputSerializedData.readInt64(z);
             this.parts = inputSerializedData.readInt32(z);
             this.name = inputSerializedData.readString(z);
         }
@@ -32877,7 +33124,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50279id);
             outputSerializedData.writeInt32(this.parts);
             outputSerializedData.writeString(this.name);
         }
@@ -32953,14 +33200,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50281id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50281id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -33025,14 +33272,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50282id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50282id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -33500,7 +33747,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputMediaDocument extends InputMedia {
         public static final int constructor = -1468646731;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50333id;
         public String query;
 
         @Override // org.telegram.tgnet.TLObject
@@ -33508,7 +33757,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.spoiler = TLObject.hasFlag(readInt32, 4);
-            this.id = InputDocument.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50333id = InputDocument.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.video_cover = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -33529,7 +33778,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 4, this.spoiler);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50333id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.video_cover.serializeToStream(outputSerializedData);
             }
@@ -33599,17 +33848,19 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputMediaGame extends InputMedia {
         public static final int constructor = -750828557;
-        public InputGame id;
+
+        /* renamed from: id */
+        public InputGame f50334id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = InputGame.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50334id = InputGame.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50334id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -33782,7 +34033,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputMediaPhoto extends InputMedia {
         public static final int constructor = -475053004;
-        public InputPhoto id;
+
+        /* renamed from: id */
+        public InputPhoto f50335id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
@@ -33790,7 +34043,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.spoiler = TLObject.hasFlag(readInt32, 2);
             this.live_photo = TLObject.hasFlag(this.flags, 4);
-            this.id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50335id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.ttl_seconds = inputSerializedData.readInt32(z);
             }
@@ -33807,7 +34060,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 4, this.video != null);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50335id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.ttl_seconds);
             }
@@ -33855,7 +34108,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.spoiler = TLObject.hasFlag(readInt32, 2);
-            this.id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50335id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.ttl_seconds = inputSerializedData.readInt32(z);
             }
@@ -33867,7 +34120,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 2, this.spoiler);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50335id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.ttl_seconds);
             }
@@ -34015,20 +34268,22 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputMediaStory extends InputMedia {
         public static final int constructor = -1979852936;
-        public int id;
+
+        /* renamed from: id */
+        public int f50336id;
         public InputPeer peer;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.peer = InputPeer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50336id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50336id);
         }
     }
 
@@ -34730,14 +34985,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readString(z);
+            this.f50283id = inputSerializedData.readString(z);
             this.tmp_password = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50283id);
             outputSerializedData.writeByteArray(this.tmp_password);
         }
     }
@@ -35064,7 +35319,9 @@ public class TLRPC {
     public static class TL_inputPhoneCall extends TLObject {
         public static final int constructor = 506920429;
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50337id;
 
         public static TL_inputPhoneCall TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TL_inputPhoneCall) TLObject.TLdeserialize(TL_inputPhoneCall.class, 506920429 != i ? null : new TL_inputPhoneCall(), inputSerializedData, i, z);
@@ -35072,14 +35329,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50337id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50337id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -35130,7 +35387,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50284id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
         }
@@ -35138,7 +35395,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50284id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
         }
@@ -35160,7 +35417,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50280id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.thumb_size = inputSerializedData.readString(z);
@@ -35169,7 +35426,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50280id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeString(this.thumb_size);
@@ -35527,17 +35784,19 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputReplyToEphemeralMessage extends InputReplyTo {
         public static final int constructor = 1092204894;
-        public int id;
+
+        /* renamed from: id */
+        public int f50338id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50338id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50338id);
         }
     }
 
@@ -36061,18 +36320,20 @@ public class TLRPC {
     public static class TL_inputSecureFile extends InputSecureFile {
         public static final int constructor = 1399317950;
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50339id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50339id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50339id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -36083,14 +36344,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50280id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50280id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -36099,14 +36360,16 @@ public class TLRPC {
     public static class TL_inputSecureFileUploaded extends InputSecureFile {
         public static final int constructor = 859091184;
         public byte[] file_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50340id;
         public String md5_checksum;
         public int parts;
         public byte[] secret;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50340id = inputSerializedData.readInt64(z);
             this.parts = inputSerializedData.readInt32(z);
             this.md5_checksum = inputSerializedData.readString(z);
             this.file_hash = inputSerializedData.readByteArray(z);
@@ -36116,7 +36379,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50340id);
             outputSerializedData.writeInt32(this.parts);
             outputSerializedData.writeString(this.md5_checksum);
             outputSerializedData.writeByteArray(this.file_hash);
@@ -36335,14 +36598,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50285id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50285id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -36440,34 +36703,38 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputStickeredMediaDocument extends InputStickeredMedia {
         public static final int constructor = 70813275;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50341id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = InputDocument.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50341id = InputDocument.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50341id.serializeToStream(outputSerializedData);
         }
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputStickeredMediaPhoto extends InputStickeredMedia {
         public static final int constructor = 1251549527;
-        public InputPhoto id;
+
+        /* renamed from: id */
+        public InputPhoto f50342id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.f50342id = InputPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50342id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -36812,18 +37079,20 @@ public class TLRPC {
     public static class TL_inputTheme extends InputTheme {
         public static final int constructor = 1012306921;
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50343id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50343id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50343id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -37009,18 +37278,20 @@ public class TLRPC {
     public static class TL_inputWallPaper extends InputWallPaper {
         public static final int constructor = -433014407;
         public long access_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50344id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50344id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50344id);
             outputSerializedData.writeInt64(this.access_hash);
         }
     }
@@ -37028,17 +37299,19 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_inputWallPaperNoFile extends InputWallPaper {
         public static final int constructor = -1770371538;
-        public long id;
+
+        /* renamed from: id */
+        public long f50345id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50345id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50345id);
         }
     }
 
@@ -37094,17 +37367,21 @@ public class TLRPC {
         public static final int constructor = -1625153079;
         public long access_hash;
         public InputGeoPoint geo_point;
-        public int h;
+
+        /* renamed from: h */
+        public int f50346h;
         public int scale;
-        public int w;
+
+        /* renamed from: w */
+        public int f50347w;
         public int zoom;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.geo_point = InputGeoPoint.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.access_hash = inputSerializedData.readInt64(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50347w = inputSerializedData.readInt32(z);
+            this.f50346h = inputSerializedData.readInt32(z);
             this.zoom = inputSerializedData.readInt32(z);
             this.scale = inputSerializedData.readInt32(z);
         }
@@ -37114,8 +37391,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             this.geo_point.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt64(this.access_hash);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50347w);
+            outputSerializedData.writeInt32(this.f50346h);
             outputSerializedData.writeInt32(this.zoom);
             outputSerializedData.writeInt32(this.scale);
         }
@@ -37791,9 +38068,15 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_maskCoords extends TLObject {
         public static final int constructor = -1361650766;
-        public int n;
-        public double x;
-        public double y;
+
+        /* renamed from: n */
+        public int f50348n;
+
+        /* renamed from: x */
+        public double f50349x;
+
+        /* renamed from: y */
+        public double f50350y;
         public double zoom;
 
         public static TL_maskCoords TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -37802,18 +38085,18 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.n = inputSerializedData.readInt32(z);
-            this.x = inputSerializedData.readDouble(z);
-            this.y = inputSerializedData.readDouble(z);
+            this.f50348n = inputSerializedData.readInt32(z);
+            this.f50349x = inputSerializedData.readDouble(z);
+            this.f50350y = inputSerializedData.readDouble(z);
             this.zoom = inputSerializedData.readDouble(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.n);
-            outputSerializedData.writeDouble(this.x);
-            outputSerializedData.writeDouble(this.y);
+            outputSerializedData.writeInt32(this.f50348n);
+            outputSerializedData.writeDouble(this.f50349x);
+            outputSerializedData.writeDouble(this.f50350y);
             outputSerializedData.writeDouble(this.zoom);
         }
     }
@@ -37843,7 +38126,7 @@ public class TLRPC {
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
             this.paid_suggested_post_stars = TLObject.hasFlag(this.flags2, 256);
             this.paid_suggested_post_ton = TLObject.hasFlag(this.flags2, 512);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -37989,7 +38272,7 @@ public class TLRPC {
             int flag19 = TLObject.setFlag(flag18, TLObject.FLAG_19, this.guestchat_via_from != null);
             this.flags2 = flag19;
             outputSerializedData.writeInt32(flag19);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -41666,7 +41949,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.peer_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             } else {
@@ -41678,7 +41961,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.peer_id.serializeToStream(outputSerializedData);
             }
@@ -41691,14 +41974,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_messageEmpty, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             this.peer_id = new TL_peerUser();
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_messageEmpty, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
         }
     }
 
@@ -42654,20 +42937,24 @@ public class TLRPC {
     public static class TL_messageExtendedMediaPreview extends MessageExtendedMedia {
         public static final int constructor = -1386050360;
         public int flags;
-        public int h;
+
+        /* renamed from: h */
+        public int f50351h;
         public PhotoSize thumb;
         public int video_duration;
-        public int w;
+
+        /* renamed from: w */
+        public int f50352w;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             if (TLObject.hasFlag(readInt32, 1)) {
-                this.w = inputSerializedData.readInt32(z);
+                this.f50352w = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, 1)) {
-                this.h = inputSerializedData.readInt32(z);
+                this.f50351h = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.thumb = PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -42682,10 +42969,10 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             if (TLObject.hasFlag(this.flags, 1)) {
-                outputSerializedData.writeInt32(this.w);
+                outputSerializedData.writeInt32(this.f50352w);
             }
             if (TLObject.hasFlag(this.flags, 1)) {
-                outputSerializedData.writeInt32(this.h);
+                outputSerializedData.writeInt32(this.f50351h);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.thumb.serializeToStream(outputSerializedData);
@@ -42702,7 +42989,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_messageForwarded_old2, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_messageFwdHeader tL_messageFwdHeader = new TL_messageFwdHeader();
             this.fwd_from = tL_messageFwdHeader;
             tL_messageFwdHeader.from_id = new TL_peerUser();
@@ -42730,7 +43017,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_messageForwarded_old2, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.fwd_from.from_id.user_id);
             outputSerializedData.writeInt32(this.fwd_from.date);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
@@ -42756,7 +43043,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_messageFwdHeader tL_messageFwdHeader = new TL_messageFwdHeader();
             this.fwd_from = tL_messageFwdHeader;
             tL_messageFwdHeader.from_id = new TL_peerUser();
@@ -42791,7 +43078,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.fwd_from.from_id.user_id);
             outputSerializedData.writeInt32(this.fwd_from.date);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
@@ -44391,7 +44678,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.via_mention = TLObject.hasFlag(readInt32, 2);
             this.peer = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50287id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem = TL_stories.StoryItem.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -44404,7 +44691,7 @@ public class TLRPC {
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50287id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem.serializeToStream(outputSerializedData);
             }
@@ -44421,7 +44708,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.via_mention = TLObject.hasFlag(readInt32, 2);
             this.user_id = inputSerializedData.readInt64(z);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50287id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem = TL_stories.StoryItem.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -44440,7 +44727,7 @@ public class TLRPC {
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
             outputSerializedData.writeInt64(this.peer.user_id);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50287id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem.serializeToStream(outputSerializedData);
             }
@@ -45113,7 +45400,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.top = TLObject.hasFlag(readInt32, 1);
-            this.my = TLObject.hasFlag(this.flags, 2);
+            this.f50288my = TLObject.hasFlag(this.flags, 2);
             this.anonymous = TLObject.hasFlag(this.flags, 4);
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.peer_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -45126,7 +45413,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             int flag = TLObject.setFlag(this.flags, 1, this.top);
             this.flags = flag;
-            int flag2 = TLObject.setFlag(flag, 2, this.my);
+            int flag2 = TLObject.setFlag(flag, 2, this.f50288my);
             this.flags = flag2;
             int flag3 = TLObject.setFlag(flag2, 4, this.anonymous);
             this.flags = flag3;
@@ -45147,7 +45434,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.top = TLObject.hasFlag(readInt32, 1);
-            this.my = TLObject.hasFlag(this.flags, 2);
+            this.f50288my = TLObject.hasFlag(this.flags, 2);
             this.peer_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.count = inputSerializedData.readInt32(z);
         }
@@ -45157,7 +45444,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             int flag = TLObject.setFlag(this.flags, 1, this.top);
             this.flags = flag;
-            int flag2 = TLObject.setFlag(flag, 2, this.my);
+            int flag2 = TLObject.setFlag(flag, 2, this.f50288my);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             this.peer_id.serializeToStream(outputSerializedData);
@@ -45311,9 +45598,9 @@ public class TLRPC {
                 if (deserialize == null || this.quote_text != null) {
                     return;
                 }
-                org.telegram.messenger.a.k();
+                AbstractApplicationC1159a.m18183k();
                 ArrayList<MessageEntity> arrayList = new ArrayList<>();
-                this.quote_text = li9.h(this.quote_rich, arrayList);
+                this.quote_text = li9.m14941h(this.quote_rich, arrayList);
                 this.flags |= 64;
                 this.quote_entities = arrayList;
                 if (arrayList.isEmpty()) {
@@ -45862,7 +46149,7 @@ public class TLRPC {
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.reactions_are_possible = TLObject.hasFlag(this.flags, 512);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -45901,7 +46188,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, 512, this.reactions_are_possible);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -45938,7 +46225,7 @@ public class TLRPC {
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -45973,7 +46260,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_19, this.legacy);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46001,7 +46288,7 @@ public class TLRPC {
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -46029,7 +46316,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, TLObject.FLAG_19, this.legacy);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -46057,7 +46344,7 @@ public class TLRPC {
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -46088,7 +46375,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, TLObject.FLAG_19, this.legacy);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -46119,7 +46406,7 @@ public class TLRPC {
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.reactions_are_possible = TLObject.hasFlag(this.flags, 512);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -46155,7 +46442,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, 512, this.reactions_are_possible);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -46188,7 +46475,7 @@ public class TLRPC {
             this.media_unread = TLObject.hasFlag(this.flags, 32);
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -46219,7 +46506,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(flag5, TLObject.FLAG_14, this.post);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46235,7 +46522,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_messageService, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -46250,7 +46537,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_messageService, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeBool(this.out);
@@ -46272,7 +46559,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -46294,7 +46581,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.date);
@@ -46360,7 +46647,7 @@ public class TLRPC {
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.from_scheduled = TLObject.hasFlag(this.flags, 262144);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -46429,7 +46716,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_19, this.legacy);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46486,7 +46773,7 @@ public class TLRPC {
             this.from_scheduled = TLObject.hasFlag(this.flags, 262144);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.edit_hide = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -46560,7 +46847,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_21, this.edit_hide);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46616,7 +46903,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -46680,7 +46967,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46731,7 +47018,7 @@ public class TLRPC {
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
             this.with_my_score = TLObject.hasFlag(this.flags, TLObject.FLAG_30);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -46797,7 +47084,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_30, this.with_my_score);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46845,7 +47132,7 @@ public class TLRPC {
             this.media_unread = TLObject.hasFlag(this.flags, 32);
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.post = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -46907,7 +47194,7 @@ public class TLRPC {
             int flag5 = TLObject.setFlag(flag4, TLObject.FLAG_14, this.post);
             this.flags = flag5;
             outputSerializedData.writeInt32(flag5);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -46951,7 +47238,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_message, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -46972,7 +47259,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_message, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeBool(this.out);
@@ -46996,7 +47283,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -47023,7 +47310,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.date);
@@ -47045,7 +47332,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -47087,7 +47374,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -47116,7 +47403,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -47160,7 +47447,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -47192,7 +47479,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -47239,7 +47526,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -47274,7 +47561,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt32(z);
@@ -47325,7 +47612,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 4)) {
@@ -47362,7 +47649,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
                 TL_peerUser tL_peerUser = new TL_peerUser();
                 this.from_id = tL_peerUser;
@@ -47423,7 +47710,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -47468,7 +47755,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             this.ttl = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
@@ -47493,7 +47780,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 131072)) {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
-            epb.i(this.message, this.entities);
+            epb.m6814i(this.message, this.entities);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_message, org.telegram.tgnet.TLObject
@@ -47508,7 +47795,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32(this.ttl);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
@@ -47541,7 +47828,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             this.ttl = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
@@ -47563,7 +47850,7 @@ public class TLRPC {
                 this.reply_to = tL_messageReplyHeader;
                 tL_messageReplyHeader.reply_to_random_id = inputSerializedData.readInt64(z);
             }
-            epb.i(this.message, this.entities);
+            epb.m6814i(this.message, this.entities);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_message, org.telegram.tgnet.TLObject
@@ -47578,7 +47865,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32(this.ttl);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
@@ -47608,7 +47895,7 @@ public class TLRPC {
             this.out = TLObject.hasFlag(this.flags, 2);
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50286id = inputSerializedData.readInt32(z);
             this.ttl = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.from_id = tL_peerUser;
@@ -47621,7 +47908,7 @@ public class TLRPC {
             if (TLdeserialize != null && !TextUtils.isEmpty(TLdeserialize.captionLegacy)) {
                 this.message = this.media.captionLegacy;
             }
-            epb.i(this.message, this.entities);
+            epb.m6814i(this.message, this.entities);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_message_secret, org.telegram.tgnet.TLRPC.TL_message, org.telegram.tgnet.TLObject
@@ -47636,7 +47923,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 32, this.media_unread);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50286id);
             outputSerializedData.writeInt32(this.ttl);
             outputSerializedData.writeInt32((int) this.from_id.user_id);
             this.peer_id.serializeToStream(outputSerializedData);
@@ -48597,7 +48884,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_deleteQuickReplyMessages extends TLObject {
         public static final int constructor = -519706352;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50354id = new ArrayList<>();
         public int shortcut_id;
 
         @Override // org.telegram.tgnet.TLObject
@@ -48609,7 +48898,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.shortcut_id);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50354id);
         }
     }
 
@@ -48687,7 +48976,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_deleteScheduledMessages extends TLObject {
         public static final int constructor = 1504586518;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50355id = new ArrayList<>();
         public InputPeer peer;
 
         public static TL_messages_deleteScheduledMessages TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -48702,14 +48993,14 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.peer = InputPeer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.id = Vector.deserializeInt(inputSerializedData, z);
+            this.f50355id = Vector.deserializeInt(inputSerializedData, z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50355id);
         }
     }
 
@@ -48719,8 +49010,8 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.g = inputSerializedData.readInt32(z);
-            this.p = inputSerializedData.readByteArray(z);
+            this.f50436g = inputSerializedData.readInt32(z);
+            this.f50437p = inputSerializedData.readByteArray(z);
             this.version = inputSerializedData.readInt32(z);
             this.random = inputSerializedData.readByteArray(z);
         }
@@ -48728,8 +49019,8 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.g);
-            outputSerializedData.writeByteArray(this.p);
+            outputSerializedData.writeInt32(this.f50436g);
+            outputSerializedData.writeByteArray(this.f50437p);
             outputSerializedData.writeInt32(this.version);
             outputSerializedData.writeByteArray(this.random);
         }
@@ -49064,7 +49355,9 @@ public class TLRPC {
         public static final int constructor = -1541162159;
         public ArrayList<MessageEntity> entities = new ArrayList<>();
         public int flags;
-        public TL_inputBotInlineMessageID id;
+
+        /* renamed from: id */
+        public TL_inputBotInlineMessageID f50356id;
         public boolean invert_media;
         public InputMedia media;
         public String message;
@@ -49087,7 +49380,7 @@ public class TLRPC {
             int flag3 = TLObject.setFlag(flag2, TLObject.FLAG_23, this.rich_message != null);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50356id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 2048)) {
                 outputSerializedData.writeString(this.message);
             }
@@ -49119,7 +49412,7 @@ public class TLRPC {
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50358id);
             if (TLObject.hasFlag(this.flags, 2048)) {
                 outputSerializedData.writeString(this.message);
             }
@@ -49330,7 +49623,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_faveSticker extends TLObject {
         public static final int constructor = -1174420133;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50360id;
         public boolean unfave;
 
         @Override // org.telegram.tgnet.TLObject
@@ -49341,7 +49636,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50360id.serializeToStream(outputSerializedData);
             outputSerializedData.writeBool(this.unfave);
         }
     }
@@ -49483,7 +49778,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_forwardMessage extends TLObject {
         public static final int constructor = 865483769;
-        public int id;
+
+        /* renamed from: id */
+        public int f50361id;
         public InputPeer peer;
         public long random_id;
 
@@ -49496,7 +49793,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50361id);
             outputSerializedData.writeInt64(this.random_id);
         }
     }
@@ -49803,7 +50100,9 @@ public class TLRPC {
         public int offset_date;
         public InputUser offset_user;
         public InputPeer peer;
-        public String q;
+
+        /* renamed from: q */
+        public String f50363q;
         public boolean requested;
         public boolean subscription_expired;
 
@@ -49825,7 +50124,7 @@ public class TLRPC {
                 outputSerializedData.writeString(this.link);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                outputSerializedData.writeString(this.q);
+                outputSerializedData.writeString(this.f50363q);
             }
             outputSerializedData.writeInt32(this.offset_date);
             this.offset_user.serializeToStream(outputSerializedData);
@@ -49836,7 +50135,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getChats extends TLObject {
         public static final int constructor = 1240027791;
-        public ArrayList<Long> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Long> f50364id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -49846,7 +50147,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serializeLong(outputSerializedData, this.id);
+            Vector.serializeLong(outputSerializedData, this.f50364id);
         }
     }
 
@@ -50262,7 +50563,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getExtendedMedia extends TLObject {
         public static final int constructor = -2064119788;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50365id = new ArrayList<>();
         public InputPeer peer;
 
         @Override // org.telegram.tgnet.TLObject
@@ -50274,7 +50577,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50365id);
         }
     }
 
@@ -50349,7 +50652,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getGameHighScores extends TLObject {
         public static final int constructor = -400399203;
-        public int id;
+
+        /* renamed from: id */
+        public int f50366id;
         public InputPeer peer;
         public InputUser user_id;
 
@@ -50362,7 +50667,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50366id);
             this.user_id.serializeToStream(outputSerializedData);
         }
     }
@@ -50401,7 +50706,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getInlineGameHighScores extends TLObject {
         public static final int constructor = 258170395;
-        public TL_inputBotInlineMessageID id;
+
+        /* renamed from: id */
+        public TL_inputBotInlineMessageID f50367id;
         public InputUser user_id;
 
         @Override // org.telegram.tgnet.TLObject
@@ -50412,7 +50719,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50367id.serializeToStream(outputSerializedData);
             this.user_id.serializeToStream(outputSerializedData);
         }
     }
@@ -50437,7 +50744,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getMessageEditData extends TLObject {
         public static final int constructor = -39416522;
-        public int id;
+
+        /* renamed from: id */
+        public int f50368id;
         public InputPeer peer;
 
         @Override // org.telegram.tgnet.TLObject
@@ -50449,7 +50758,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50368id);
         }
     }
 
@@ -50457,7 +50766,9 @@ public class TLRPC {
     public static class TL_messages_getMessageReactionsList extends TLObject {
         public static final int constructor = 1176190792;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50369id;
         public int limit;
         public String offset;
         public InputPeer peer;
@@ -50473,7 +50784,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50369id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.reaction.serializeToStream(outputSerializedData);
             }
@@ -50506,7 +50817,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getMessages extends TLObject {
         public static final int constructor = 1109588596;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50370id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -50516,14 +50829,16 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50370id);
         }
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getMessagesReactions extends TLObject {
         public static final int constructor = -1950707482;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50371id = new ArrayList<>();
         public InputPeer peer;
 
         @Override // org.telegram.tgnet.TLObject
@@ -50535,14 +50850,16 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50371id);
         }
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getMessagesViews extends TLObject {
         public static final int constructor = 1468322785;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50372id = new ArrayList<>();
         public boolean increment;
         public InputPeer peer;
 
@@ -50555,7 +50872,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50372id);
             outputSerializedData.writeBool(this.increment);
         }
     }
@@ -50721,7 +51038,9 @@ public class TLRPC {
     public static class TL_messages_getPreparedInlineMessage extends TLObject {
         public static final int constructor = -2055291464;
         public InputUser bot;
-        public String id;
+
+        /* renamed from: id */
+        public String f50374id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -50732,7 +51051,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.bot.serializeToStream(outputSerializedData);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50374id);
         }
     }
 
@@ -50758,7 +51077,9 @@ public class TLRPC {
         public static final int constructor = -1801153085;
         public int flags;
         public long hash;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50375id = new ArrayList<>();
         public int shortcut_id;
 
         @Override // org.telegram.tgnet.TLObject
@@ -50772,7 +51093,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.flags);
             outputSerializedData.writeInt32(this.shortcut_id);
             if (TLObject.hasFlag(this.flags, 1)) {
-                Vector.serializeInt(outputSerializedData, this.id);
+                Vector.serializeInt(outputSerializedData, this.f50375id);
             }
             outputSerializedData.writeInt64(this.hash);
         }
@@ -51033,7 +51354,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_getScheduledMessages extends TLObject {
         public static final int constructor = -1111817116;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50376id = new ArrayList<>();
         public InputPeer peer;
 
         @Override // org.telegram.tgnet.TLObject
@@ -51045,7 +51368,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50376id);
         }
     }
 
@@ -51481,7 +51804,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_historyImport extends TLObject {
         public static final int constructor = 375566091;
-        public long id;
+
+        /* renamed from: id */
+        public long f50377id;
 
         public static TL_messages_historyImport TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TL_messages_historyImport) TLObject.TLdeserialize(TL_messages_historyImport.class, 375566091 != i ? null : new TL_messages_historyImport(), inputSerializedData, i, z);
@@ -51489,13 +51814,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50377id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50377id);
         }
     }
 
@@ -51504,7 +51829,9 @@ public class TLRPC {
         public static final int constructor = 1578088377;
         public int flags;
         public boolean group;
-        public boolean pm;
+
+        /* renamed from: pm */
+        public boolean f50378pm;
         public String title;
 
         public static TL_messages_historyImportParsed TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -51515,7 +51842,7 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
-            this.pm = TLObject.hasFlag(readInt32, 1);
+            this.f50378pm = TLObject.hasFlag(readInt32, 1);
             this.group = TLObject.hasFlag(this.flags, 2);
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.title = inputSerializedData.readString(z);
@@ -51525,7 +51852,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            int flag = TLObject.setFlag(this.flags, 1, this.pm);
+            int flag = TLObject.setFlag(this.flags, 1, this.f50378pm);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.group);
             this.flags = flag2;
@@ -52273,7 +52600,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_readFeaturedStickers extends TLObject {
         public static final int constructor = 1527873830;
-        public ArrayList<Long> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Long> f50379id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -52283,7 +52612,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serializeLong(outputSerializedData, this.id);
+            Vector.serializeLong(outputSerializedData, this.f50379id);
         }
     }
 
@@ -52332,7 +52661,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_readMessageContents extends TLObject {
         public static final int constructor = 916930423;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50380id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -52342,7 +52673,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50380id);
         }
     }
 
@@ -52521,7 +52852,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_reportReaction extends TLObject {
         public static final int constructor = 1631726152;
-        public int id;
+
+        /* renamed from: id */
+        public int f50383id;
         public InputPeer peer;
         public InputUser user_id;
 
@@ -52534,7 +52867,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50383id);
             this.user_id.serializeToStream(outputSerializedData);
         }
     }
@@ -52859,7 +53192,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_saveGif extends TLObject {
         public static final int constructor = 846868683;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50384id;
         public boolean unsave;
 
         @Override // org.telegram.tgnet.TLObject
@@ -52870,7 +53205,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50384id.serializeToStream(outputSerializedData);
             outputSerializedData.writeBool(this.unsave);
         }
     }
@@ -52880,7 +53215,9 @@ public class TLRPC {
         public static final int constructor = 958863608;
         public boolean attached;
         public int flags;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50385id;
         public boolean unsave;
 
         @Override // org.telegram.tgnet.TLObject
@@ -52894,7 +53231,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.attached);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50385id.serializeToStream(outputSerializedData);
             outputSerializedData.writeBool(this.unsave);
         }
     }
@@ -53256,7 +53593,9 @@ public class TLRPC {
         public boolean clear_draft;
         public int flags;
         public boolean hide_via;
-        public String id;
+
+        /* renamed from: id */
+        public String f50391id;
         public InputPeer peer;
         public long query_id;
         public InputQuickReplyShortcut quick_reply_shortcut;
@@ -53289,7 +53628,7 @@ public class TLRPC {
             }
             outputSerializedData.writeInt64(this.random_id);
             outputSerializedData.writeInt64(this.query_id);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50391id);
             if (TLObject.hasFlag(this.flags, 1024)) {
                 outputSerializedData.writeInt32(this.schedule_date);
             }
@@ -53332,7 +53671,7 @@ public class TLRPC {
             }
             outputSerializedData.writeInt64(this.random_id);
             outputSerializedData.writeInt64(this.query_id);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50391id);
             if (TLObject.hasFlag(this.flags, 1024)) {
                 outputSerializedData.writeInt32(this.schedule_date);
             }
@@ -53689,7 +54028,9 @@ public class TLRPC {
         public static final int constructor = 1819610593;
         public InputPeer peer;
         public int shortcut_id;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50392id = new ArrayList<>();
         public ArrayList<Long> random_id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
@@ -53702,7 +54043,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.shortcut_id);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50392id);
             Vector.serializeLong(outputSerializedData, this.random_id);
         }
     }
@@ -53741,7 +54082,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_sendScheduledMessages extends TLObject {
         public static final int constructor = -1120369398;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50393id = new ArrayList<>();
         public InputPeer peer;
 
         @Override // org.telegram.tgnet.TLObject
@@ -53753,7 +54096,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50393id);
         }
     }
 
@@ -53939,7 +54282,9 @@ public class TLRPC {
         public static final int constructor = -1879389471;
         public int flags;
         public boolean for_both;
-        public int id;
+
+        /* renamed from: id */
+        public int f50394id;
         public InputPeer peer;
         public boolean revert;
         public WallPaperSettings settings;
@@ -53966,7 +54311,7 @@ public class TLRPC {
                 this.settings.serializeToStream(outputSerializedData);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
-                outputSerializedData.writeInt32(this.id);
+                outputSerializedData.writeInt32(this.f50394id);
             }
         }
     }
@@ -54030,7 +54375,9 @@ public class TLRPC {
         public boolean edit_message;
         public int flags;
         public boolean force;
-        public int id;
+
+        /* renamed from: id */
+        public int f50395id;
         public InputPeer peer;
         public int score;
         public InputUser user_id;
@@ -54049,7 +54396,7 @@ public class TLRPC {
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50395id);
             this.user_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.score);
         }
@@ -54080,7 +54427,9 @@ public class TLRPC {
         public boolean edit_message;
         public int flags;
         public boolean force;
-        public TL_inputBotInlineMessageID id;
+
+        /* renamed from: id */
+        public TL_inputBotInlineMessageID f50396id;
         public int score;
         public InputUser user_id;
 
@@ -54097,7 +54446,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 2, this.force);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50396id.serializeToStream(outputSerializedData);
             this.user_id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.score);
         }
@@ -54697,7 +55046,9 @@ public class TLRPC {
         public static final int constructor = 450142282;
         public TL_dialogFilter filter;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50400id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -54708,7 +55059,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50400id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.filter.serializeToStream(outputSerializedData);
             }
@@ -54736,7 +55087,9 @@ public class TLRPC {
     public static class TL_messages_updatePinnedMessage extends TLObject {
         public static final int constructor = -760547348;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50401id;
         public InputPeer peer;
         public boolean pm_oneside;
         public boolean silent;
@@ -54758,7 +55111,7 @@ public class TLRPC {
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50401id);
         }
     }
 
@@ -55138,17 +55491,19 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_notificationSoundRingtone extends NotificationSound {
         public static final int constructor = -9666487;
-        public long id;
+
+        /* renamed from: id */
+        public long f50402id;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50402id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50402id);
         }
     }
 
@@ -55272,10 +55627,15 @@ public class TLRPC {
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    public static class TL_passwordKdfAlgoSHA256SHA256PBKDF2HMACSHA512iter100000SHA256ModPow extends PasswordKdfAlgo {
+    /* renamed from: org.telegram.tgnet.TLRPC$TL_passwordKdfAlgoSHA256SHA256PBKDF2HMACSHA512iter100000SHA256ModPow */
+    public static class C1218xb6caa888 extends PasswordKdfAlgo {
         public static final int constructor = 982592842;
-        public int g;
-        public byte[] p;
+
+        /* renamed from: g */
+        public int f50403g;
+
+        /* renamed from: p */
+        public byte[] f50404p;
         public byte[] salt1;
         public byte[] salt2;
 
@@ -55283,8 +55643,8 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.salt1 = inputSerializedData.readByteArray(z);
             this.salt2 = inputSerializedData.readByteArray(z);
-            this.g = inputSerializedData.readInt32(z);
-            this.p = inputSerializedData.readByteArray(z);
+            this.f50403g = inputSerializedData.readInt32(z);
+            this.f50404p = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -55292,8 +55652,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeByteArray(this.salt1);
             outputSerializedData.writeByteArray(this.salt2);
-            outputSerializedData.writeInt32(this.g);
-            outputSerializedData.writeByteArray(this.p);
+            outputSerializedData.writeInt32(this.f50403g);
+            outputSerializedData.writeByteArray(this.f50404p);
         }
     }
 
@@ -55310,7 +55670,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_paymentCharge extends TLObject {
         public static final int constructor = -368917890;
-        public String id;
+
+        /* renamed from: id */
+        public String f50405id;
         public String provider_charge_id;
 
         public static TL_paymentCharge TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -55319,14 +55681,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readString(z);
+            this.f50405id = inputSerializedData.readString(z);
             this.provider_charge_id = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50405id);
             outputSerializedData.writeString(this.provider_charge_id);
         }
     }
@@ -55408,7 +55770,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_paymentSavedCredentialsCard extends TLObject {
         public static final int constructor = -842892769;
-        public String id;
+
+        /* renamed from: id */
+        public String f50406id;
         public String title;
 
         public static TL_paymentSavedCredentialsCard TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -55417,14 +55781,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readString(z);
+            this.f50406id = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50406id);
             outputSerializedData.writeString(this.title);
         }
     }
@@ -56450,7 +56814,9 @@ public class TLRPC {
     public static class TL_payments_validatedRequestedInfo extends TLObject {
         public static final int constructor = -784000893;
         public int flags;
-        public String id;
+
+        /* renamed from: id */
+        public String f50407id;
         public ArrayList<TL_shippingOption> shipping_options = new ArrayList<>();
 
         public static TL_payments_validatedRequestedInfo TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -56462,7 +56828,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             if (TLObject.hasFlag(readInt32, 1)) {
-                this.id = inputSerializedData.readString(z);
+                this.f50407id = inputSerializedData.readString(z);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.shipping_options = Vector.deserialize(inputSerializedData, new sdb((byte) 9), z);
@@ -56474,7 +56840,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             if (TLObject.hasFlag(this.flags, 1)) {
-                outputSerializedData.writeString(this.id);
+                outputSerializedData.writeString(this.f50407id);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 Vector.serialize(outputSerializedData, this.shipping_options);
@@ -57444,8 +57810,8 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.tcp = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt64(z);
-            this.ip = inputSerializedData.readString(z);
+            this.f50289id = inputSerializedData.readInt64(z);
+            this.f50290ip = inputSerializedData.readString(z);
             this.ipv6 = inputSerializedData.readString(z);
             this.port = inputSerializedData.readInt32(z);
             this.peer_tag = inputSerializedData.readByteArray(z);
@@ -57457,8 +57823,8 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.tcp);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
-            outputSerializedData.writeString(this.ip);
+            outputSerializedData.writeInt64(this.f50289id);
+            outputSerializedData.writeString(this.f50290ip);
             outputSerializedData.writeString(this.ipv6);
             outputSerializedData.writeInt32(this.port);
             outputSerializedData.writeByteArray(this.peer_tag);
@@ -57475,8 +57841,8 @@ public class TLRPC {
             this.flags = readInt32;
             this.turn = TLObject.hasFlag(readInt32, 1);
             this.stun = TLObject.hasFlag(this.flags, 2);
-            this.id = inputSerializedData.readInt64(z);
-            this.ip = inputSerializedData.readString(z);
+            this.f50289id = inputSerializedData.readInt64(z);
+            this.f50290ip = inputSerializedData.readString(z);
             this.ipv6 = inputSerializedData.readString(z);
             this.port = inputSerializedData.readInt32(z);
             this.username = inputSerializedData.readString(z);
@@ -57491,8 +57857,8 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 2, this.stun);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
-            outputSerializedData.writeString(this.ip);
+            outputSerializedData.writeInt64(this.f50289id);
+            outputSerializedData.writeString(this.f50290ip);
             outputSerializedData.writeString(this.ipv6);
             outputSerializedData.writeInt32(this.port);
             outputSerializedData.writeString(this.username);
@@ -57506,12 +57872,12 @@ public class TLRPC {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ PhotoSize lambda$readParams$0(InputSerializedData inputSerializedData, int i, boolean z) {
-            return PhotoSize.TLdeserialize(this.id, 0L, 0L, inputSerializedData, i, z);
+            return PhotoSize.TLdeserialize(this.f50291id, 0L, 0L, inputSerializedData, i, z);
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ VideoSize lambda$readParams$1(InputSerializedData inputSerializedData, int i, boolean z) {
-            return VideoSize.TLdeserialize(this.id, 0L, inputSerializedData, i, z);
+            return VideoSize.TLdeserialize(this.f50291id, 0L, inputSerializedData, i, z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -57520,16 +57886,18 @@ public class TLRPC {
             this.flags = readInt32;
             final byte b = 1;
             this.has_stickers = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
             final byte b2 = 0;
             this.sizes = Vector.deserialize(inputSerializedData, new Vector.TLDeserializer(this) { // from class: tdb
-                public final /* synthetic */ TLRPC.TL_photo b;
+
+                /* renamed from: b */
+                public final /* synthetic */ TLRPC.TL_photo f70055b;
 
                 {
-                    this.b = this;
+                    this.f70055b = this;
                 }
 
                 @Override // org.telegram.tgnet.Vector.TLDeserializer
@@ -57537,7 +57905,7 @@ public class TLRPC {
                     TLRPC.PhotoSize lambda$readParams$0;
                     TLRPC.VideoSize lambda$readParams$1;
                     byte b3 = b2;
-                    TLRPC.TL_photo tL_photo = this.b;
+                    TLRPC.TL_photo tL_photo = this.f70055b;
                     switch (b3) {
                         case 0:
                             lambda$readParams$0 = tL_photo.lambda$readParams$0(inputSerializedData2, i, z2);
@@ -57550,10 +57918,12 @@ public class TLRPC {
             }, z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.video_sizes = Vector.deserialize(inputSerializedData, new Vector.TLDeserializer(this) { // from class: tdb
-                    public final /* synthetic */ TLRPC.TL_photo b;
+
+                    /* renamed from: b */
+                    public final /* synthetic */ TLRPC.TL_photo f70055b;
 
                     {
-                        this.b = this;
+                        this.f70055b = this;
                     }
 
                     @Override // org.telegram.tgnet.Vector.TLDeserializer
@@ -57561,7 +57931,7 @@ public class TLRPC {
                         TLRPC.PhotoSize lambda$readParams$0;
                         TLRPC.VideoSize lambda$readParams$1;
                         byte b3 = b;
-                        TLRPC.TL_photo tL_photo = this.b;
+                        TLRPC.TL_photo tL_photo = this.f70055b;
                         switch (b3) {
                             case 0:
                                 lambda$readParams$0 = tL_photo.lambda$readParams$0(inputSerializedData2, i, z2);
@@ -57582,7 +57952,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.has_stickers);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -57601,8 +57971,8 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50293w = inputSerializedData.readInt32(z);
+            this.f50292h = inputSerializedData.readInt32(z);
             this.bytes = inputSerializedData.readByteArray(z);
         }
 
@@ -57610,8 +57980,8 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50293w);
+            outputSerializedData.writeInt32(this.f50292h);
             outputSerializedData.writeByteArray(this.bytes);
         }
     }
@@ -57624,8 +57994,8 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
             this.location = FileLocation.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50293w = inputSerializedData.readInt32(z);
+            this.f50292h = inputSerializedData.readInt32(z);
             this.bytes = inputSerializedData.readByteArray(z);
         }
 
@@ -57634,8 +58004,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
             this.location.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50293w);
+            outputSerializedData.writeInt32(this.f50292h);
             outputSerializedData.writeByteArray(this.bytes);
         }
     }
@@ -57646,13 +58016,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
         }
     }
 
@@ -57666,9 +58036,9 @@ public class TLRPC {
             this.type = inputSerializedData.readString(z);
             byte[] readByteArray = inputSerializedData.readByteArray(z);
             this.bytes = readByteArray;
-            this.h = 512;
-            this.w = 512;
-            this.svgPath = qcb.b(qcb.a(readByteArray));
+            this.f50292h = 512;
+            this.f50293w = 512;
+            this.svgPath = qcb.m22608b(qcb.m22607a(readByteArray));
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -57686,8 +58056,8 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50293w = inputSerializedData.readInt32(z);
+            this.f50292h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
         }
 
@@ -57695,8 +58065,8 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50293w);
+            outputSerializedData.writeInt32(this.f50292h);
             outputSerializedData.writeInt32(this.size);
         }
     }
@@ -57725,22 +58095,22 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50293w = inputSerializedData.readInt32(z);
+            this.f50292h = inputSerializedData.readInt32(z);
             ArrayList<Integer> deserializeInt = Vector.deserializeInt(inputSerializedData, z);
             this.sizes = deserializeInt;
             if (deserializeInt.isEmpty()) {
                 return;
             }
-            this.size = ((Integer) pw.i(1, this.sizes)).intValue();
+            this.size = ((Integer) AbstractC1442pw.m22206i(1, this.sizes)).intValue();
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50293w);
+            outputSerializedData.writeInt32(this.f50292h);
             Vector.serializeInt(outputSerializedData, this.sizes);
         }
     }
@@ -57753,14 +58123,14 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
             this.location = FileLocation.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50293w = inputSerializedData.readInt32(z);
+            this.f50292h = inputSerializedData.readInt32(z);
             ArrayList<Integer> deserializeInt = Vector.deserializeInt(inputSerializedData, z);
             this.sizes = deserializeInt;
             if (deserializeInt.isEmpty()) {
                 return;
             }
-            this.size = ((Integer) pw.i(1, this.sizes)).intValue();
+            this.size = ((Integer) AbstractC1442pw.m22206i(1, this.sizes)).intValue();
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_photoSizeProgressive, org.telegram.tgnet.TLObject
@@ -57768,8 +58138,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
             this.location.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50293w);
+            outputSerializedData.writeInt32(this.f50292h);
             Vector.serializeInt(outputSerializedData, this.sizes);
         }
     }
@@ -57782,8 +58152,8 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
             this.location = FileLocation.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50293w = inputSerializedData.readInt32(z);
+            this.f50292h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
         }
 
@@ -57792,8 +58162,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
             this.location.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50293w);
+            outputSerializedData.writeInt32(this.f50292h);
             outputSerializedData.writeInt32(this.size);
         }
     }
@@ -57806,8 +58176,8 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
             this.bytes = inputSerializedData.readByteArray(z);
-            this.h = 50;
-            this.w = 50;
+            this.f50292h = 50;
+            this.f50293w = 50;
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -57827,7 +58197,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.has_stickers = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
@@ -57841,7 +58211,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.has_stickers);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -57856,7 +58226,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_photo, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.sizes = Vector.deserialize(inputSerializedData, new odb((byte) 2), z);
@@ -57865,7 +58235,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_photo, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             Vector.serialize(outputSerializedData, this.sizes);
@@ -57881,7 +58251,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.has_stickers = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.sizes = Vector.deserialize(inputSerializedData, new odb((byte) 2), z);
@@ -57893,7 +58263,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.has_stickers);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             Vector.serialize(outputSerializedData, this.sizes);
@@ -57909,7 +58279,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.has_stickers = TLObject.hasFlag(readInt32, 1);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.file_reference = inputSerializedData.readByteArray(z);
             this.date = inputSerializedData.readInt32(z);
@@ -57922,7 +58292,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.has_stickers);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeByteArray(this.file_reference);
             outputSerializedData.writeInt32(this.date);
@@ -57936,7 +58306,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_photo, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -57948,7 +58318,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_photo, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -57964,7 +58334,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_photo, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50291id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -57975,7 +58345,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_photo, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50291id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -57987,7 +58357,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_photos_deletePhotos extends TLObject {
         public static final int constructor = -2016444625;
-        public ArrayList<InputPhoto> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<InputPhoto> f50408id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -57997,7 +58369,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serialize(outputSerializedData, this.id);
+            Vector.serialize(outputSerializedData, this.f50408id);
         }
     }
 
@@ -58092,7 +58464,9 @@ public class TLRPC {
         public InputUser bot;
         public boolean fallback;
         public int flags;
-        public InputPhoto id;
+
+        /* renamed from: id */
+        public InputPhoto f50409id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -58108,7 +58482,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.bot.serializeToStream(outputSerializedData);
             }
-            this.id.serializeToStream(outputSerializedData);
+            this.f50409id.serializeToStream(outputSerializedData);
         }
     }
 
@@ -58199,7 +58573,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50294id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.closed = TLObject.hasFlag(readInt32, 1);
@@ -58229,7 +58603,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50294id);
             int flag = TLObject.setFlag(this.flags, 1, this.closed);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.public_voters);
@@ -58688,7 +59062,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50294id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.closed = TLObject.hasFlag(readInt32, 1);
@@ -58704,7 +59078,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50294id);
             int flag = TLObject.setFlag(this.flags, 1, this.closed);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.public_voters);
@@ -58726,7 +59100,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50294id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.closed = TLObject.hasFlag(readInt32, 1);
@@ -58748,7 +59122,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50294id);
             int flag = TLObject.setFlag(this.flags, 1, this.closed);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.public_voters);
@@ -58776,7 +59150,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50294id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.closed = TLObject.hasFlag(readInt32, 1);
@@ -58800,7 +59174,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50294id);
             int flag = TLObject.setFlag(this.flags, 1, this.closed);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.public_voters);
@@ -58835,7 +59209,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50294id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.closed = TLObject.hasFlag(readInt32, 1);
@@ -58861,7 +59235,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50294id);
             int flag = TLObject.setFlag(this.flags, 1, this.closed);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.public_voters);
@@ -58899,7 +59273,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50294id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.closed = TLObject.hasFlag(readInt32, 1);
@@ -58918,7 +59292,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_poll, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50294id);
             int flag = TLObject.setFlag(this.flags, 1, this.closed);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.public_voters);
@@ -59753,7 +60127,9 @@ public class TLRPC {
     public static class TL_receivedNotifyMessage extends TLObject {
         public static final int constructor = -1551583367;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50410id;
 
         public static TL_receivedNotifyMessage TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TL_receivedNotifyMessage) TLObject.TLdeserialize(TL_receivedNotifyMessage.class, -1551583367 != i ? null : new TL_receivedNotifyMessage(), inputSerializedData, i, z);
@@ -59761,14 +60137,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50410id = inputSerializedData.readInt32(z);
             this.flags = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50410id);
             outputSerializedData.writeInt32(this.flags);
         }
     }
@@ -60100,7 +60476,9 @@ public class TLRPC {
     public static class TL_reportMessagesDelivery extends TLObject {
         public static final int constructor = 1517122453;
         public int flags;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50411id = new ArrayList<>();
         public InputPeer peer;
         public boolean push;
 
@@ -60118,7 +60496,7 @@ public class TLRPC {
             this.flags = i2;
             outputSerializedData.writeInt32(i2);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50411id);
         }
     }
 
@@ -60569,13 +60947,15 @@ public class TLRPC {
         public int date;
         public int dc_id;
         public byte[] file_hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50412id;
         public byte[] secret;
         public long size;
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50412id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.size = inputSerializedData.readInt64(z);
             this.dc_id = inputSerializedData.readInt32(z);
@@ -60587,7 +60967,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50412id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt64(this.size);
             outputSerializedData.writeInt32(this.dc_id);
@@ -60613,7 +60993,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_secureFile, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50412id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.size = inputSerializedData.readInt32(z);
             this.dc_id = inputSerializedData.readInt32(z);
@@ -60625,7 +61005,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_secureFile, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50412id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.size);
             outputSerializedData.writeInt32(this.dc_id);
@@ -61696,7 +62076,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_shippingOption extends TLObject {
         public static final int constructor = -1239335713;
-        public String id;
+
+        /* renamed from: id */
+        public String f50413id;
         public ArrayList<TL_labeledPrice> prices = new ArrayList<>();
         public String title;
 
@@ -61706,7 +62088,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readString(z);
+            this.f50413id = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
             this.prices = Vector.deserialize(inputSerializedData, new odb((byte) 17), z);
         }
@@ -61714,7 +62096,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50413id);
             outputSerializedData.writeString(this.title);
             Vector.serialize(outputSerializedData, this.prices);
         }
@@ -62031,7 +62413,7 @@ public class TLRPC {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ PhotoSize lambda$readParams$0(InputSerializedData inputSerializedData, int i, boolean z) {
-            return PhotoSize.TLdeserialize(0L, 0L, this.id, inputSerializedData, i, z);
+            return PhotoSize.TLdeserialize(0L, 0L, this.f50295id, inputSerializedData, i, z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -62048,7 +62430,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.installed_date = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62089,7 +62471,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.installed_date);
             }
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62222,7 +62604,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.installed_date = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62249,7 +62631,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.installed_date);
             }
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62279,7 +62661,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.installed_date = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62306,7 +62688,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.installed_date);
             }
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62327,7 +62709,7 @@ public class TLRPC {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ PhotoSize lambda$readParams$0(InputSerializedData inputSerializedData, int i, boolean z) {
-            return PhotoSize.TLdeserialize(0L, 0L, this.id, inputSerializedData, i, z);
+            return PhotoSize.TLdeserialize(0L, 0L, this.f50295id, inputSerializedData, i, z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_stickerSet, org.telegram.tgnet.TLObject
@@ -62341,7 +62723,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.installed_date = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62376,7 +62758,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.installed_date);
             }
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62409,7 +62791,7 @@ public class TLRPC {
             this.archived = TLObject.hasFlag(this.flags, 2);
             this.official = TLObject.hasFlag(this.flags, 4);
             this.masks = TLObject.hasFlag(this.flags, 8);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62429,7 +62811,7 @@ public class TLRPC {
             int flag4 = TLObject.setFlag(flag3, 8, this.masks);
             this.flags = flag4;
             outputSerializedData.writeInt32(flag4);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62452,7 +62834,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.installed_date = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62473,7 +62855,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.installed_date);
             }
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62497,7 +62879,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.installed_date = inputSerializedData.readInt32(z);
             }
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62521,7 +62903,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt32(this.installed_date);
             }
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62539,7 +62921,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_stickerSet, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50295id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.short_name = inputSerializedData.readString(z);
@@ -62548,7 +62930,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_stickerSet, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50295id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.title);
             outputSerializedData.writeString(this.short_name);
@@ -62933,7 +63315,7 @@ public class TLRPC {
                 tL_textWithEntities.deserializeFromJson(tLJsonParser);
                 return tL_textWithEntities;
             } catch (Exception e) {
-                f84.g(e);
+                f84.m7252g(e);
                 return null;
             }
         }
@@ -62945,9 +63327,9 @@ public class TLRPC {
         @Override // org.telegram.tgnet.json.TLJsonParser.Deserializable
         public void deserializeFromJson(TLJsonParser tLJsonParser) {
             this.text = tLJsonParser.readString("text");
-            ArrayList<MessageEntity> readVector = tLJsonParser.readVector("entities", new qb((byte) 12));
+            ArrayList<MessageEntity> readVector = tLJsonParser.readVector("entities", new C1458qb((byte) 12));
             this.entities = readVector;
-            epb.i(this.text, readVector);
+            epb.m6814i(this.text, readVector);
         }
 
         public boolean equals(Object obj) {
@@ -62958,7 +63340,7 @@ public class TLRPC {
                 return (obj instanceof String) && this.entities.isEmpty() && TextUtils.equals(this.text, (String) obj);
             }
             TL_textWithEntities tL_textWithEntities = (TL_textWithEntities) obj;
-            return TextUtils.equals(this.text, tL_textWithEntities.text) && ho6.M(this.entities, tL_textWithEntities.entities);
+            return TextUtils.equals(this.text, tL_textWithEntities.text) && ho6.m10850M(this.entities, tL_textWithEntities.entities);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -62966,7 +63348,7 @@ public class TLRPC {
             this.text = inputSerializedData.readString(z);
             ArrayList<MessageEntity> deserialize = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
             this.entities = deserialize;
-            epb.i(this.text, deserialize);
+            epb.m6814i(this.text, deserialize);
         }
 
         @Override // org.telegram.tgnet.json.TLJsonBuilder.Serializable
@@ -62993,7 +63375,9 @@ public class TLRPC {
         public String emoticon;
         public int flags;
         public boolean for_chat;
-        public long id;
+
+        /* renamed from: id */
+        public long f50414id;
         public int installs_count;
         public boolean isDefault;
         public ArrayList<ThemeSettings> settings = new ArrayList<>();
@@ -63007,7 +63391,7 @@ public class TLRPC {
             this.creator = TLObject.hasFlag(readInt32, 1);
             this.isDefault = TLObject.hasFlag(this.flags, 2);
             this.for_chat = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50414id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.slug = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
@@ -63035,7 +63419,7 @@ public class TLRPC {
             int flag3 = TLObject.setFlag(flag2, 32, this.for_chat);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50414id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.slug);
             outputSerializedData.writeString(this.title);
@@ -63196,7 +63580,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.creator = TLObject.hasFlag(readInt32, 1);
             this.isDefault = TLObject.hasFlag(this.flags, 2);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50414id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.slug = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
@@ -63214,7 +63598,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 2, this.isDefault);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50414id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.slug);
             outputSerializedData.writeString(this.title);
@@ -63235,7 +63619,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.creator = TLObject.hasFlag(readInt32, 1);
             this.isDefault = TLObject.hasFlag(this.flags, 2);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50414id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.slug = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
@@ -63256,7 +63640,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 2, this.isDefault);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50414id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.slug);
             outputSerializedData.writeString(this.title);
@@ -63281,7 +63665,7 @@ public class TLRPC {
             this.creator = TLObject.hasFlag(readInt32, 1);
             this.isDefault = TLObject.hasFlag(this.flags, 2);
             this.for_chat = TLObject.hasFlag(this.flags, 32);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50414id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.slug = inputSerializedData.readString(z);
             this.title = inputSerializedData.readString(z);
@@ -63306,7 +63690,7 @@ public class TLRPC {
             int flag3 = TLObject.setFlag(flag2, 32, this.for_chat);
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50414id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeString(this.slug);
             outputSerializedData.writeString(this.title);
@@ -63325,7 +63709,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_timezone extends TLObject {
         public static final int constructor = -7173643;
-        public String id;
+
+        /* renamed from: id */
+        public String f50415id;
         public String name;
         public int utc_offset;
 
@@ -63335,7 +63721,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readString(z);
+            this.f50415id = inputSerializedData.readString(z);
             this.name = inputSerializedData.readString(z);
             this.utc_offset = inputSerializedData.readInt32(z);
         }
@@ -63343,7 +63729,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeString(this.id);
+            outputSerializedData.writeString(this.f50415id);
             outputSerializedData.writeString(this.name);
             outputSerializedData.writeInt32(this.utc_offset);
         }
@@ -63355,7 +63741,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50423id = inputSerializedData.readInt32(z);
             this.completed_by = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.date = inputSerializedData.readInt32(z);
         }
@@ -63363,7 +63749,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50423id);
             this.completed_by.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.date);
         }
@@ -63375,7 +63761,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_todoCompletion, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50423id = inputSerializedData.readInt32(z);
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.completed_by = tL_peerUser;
             tL_peerUser.user_id = inputSerializedData.readInt64(z);
@@ -63385,8 +63771,8 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_todoCompletion, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
-            outputSerializedData.writeInt64(ib3.n(this.completed_by));
+            outputSerializedData.writeInt32(this.f50423id);
+            outputSerializedData.writeInt64(ib3.m11606n(this.completed_by));
             outputSerializedData.writeInt32(this.date);
         }
     }
@@ -63572,7 +63958,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_updateContactNote extends TLObject {
         public static final int constructor = 329212923;
-        public InputUser id;
+
+        /* renamed from: id */
+        public InputUser f50416id;
         public TL_textWithEntities note;
 
         @Override // org.telegram.tgnet.TLObject
@@ -63583,7 +63971,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50416id.serializeToStream(outputSerializedData);
             this.note.serializeToStream(outputSerializedData);
         }
     }
@@ -63618,7 +64006,7 @@ public class TLRPC {
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50425id = inputSerializedData.readInt32(z);
             this.from_id = inputSerializedData.readInt64(z);
             this.chat_id = inputSerializedData.readInt64(z);
             this.message = inputSerializedData.readString(z);
@@ -63646,7 +64034,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50425id);
             outputSerializedData.writeInt64(this.from_id);
             outputSerializedData.writeInt64(this.chat_id);
             outputSerializedData.writeString(this.message);
@@ -63683,7 +64071,7 @@ public class TLRPC {
             this.mentioned = TLObject.hasFlag(this.flags, 16);
             this.media_unread = TLObject.hasFlag(this.flags, 32);
             this.silent = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50425id = inputSerializedData.readInt32(z);
             this.user_id = inputSerializedData.readInt64(z);
             this.message = inputSerializedData.readString(z);
             this.pts = inputSerializedData.readInt32(z);
@@ -63710,7 +64098,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50425id);
             outputSerializedData.writeInt64(this.user_id);
             outputSerializedData.writeString(this.message);
             outputSerializedData.writeInt32(this.pts);
@@ -63743,7 +64131,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.out = TLObject.hasFlag(readInt32, 2);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50425id = inputSerializedData.readInt32(z);
             this.pts = inputSerializedData.readInt32(z);
             this.pts_count = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -63762,7 +64150,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50425id);
             outputSerializedData.writeInt32(this.pts);
             outputSerializedData.writeInt32(this.pts_count);
             outputSerializedData.writeInt32(this.date);
@@ -64538,7 +64926,9 @@ public class TLRPC {
         public String browser;
         public String domain;
         public int flags;
-        public String ip;
+
+        /* renamed from: ip */
+        public String f50417ip;
         public boolean is_app;
         public ArrayList<String> match_codes = new ArrayList<>();
         public boolean match_codes_first;
@@ -64566,7 +64956,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 4)) {
                 this.browser = inputSerializedData.readString(z);
                 this.platform = inputSerializedData.readString(z);
-                this.ip = inputSerializedData.readString(z);
+                this.f50417ip = inputSerializedData.readString(z);
                 this.region = inputSerializedData.readString(z);
             }
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -64605,7 +64995,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 4)) {
                 outputSerializedData.writeString(this.browser);
                 outputSerializedData.writeString(this.platform);
-                outputSerializedData.writeString(this.ip);
+                outputSerializedData.writeString(this.f50417ip);
                 outputSerializedData.writeString(this.region);
             }
             if (TLObject.hasFlag(this.flags, 8)) {
@@ -64667,7 +65057,7 @@ public class TLRPC {
             this.bot_guestchat = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.bot_guard = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
             this.bot_forum_sidebar = TLObject.hasFlag(this.flags2, TLObject.FLAG_22);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -64712,7 +65102,7 @@ public class TLRPC {
                     this.stories_max_id = TL_recentStory.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -64804,7 +65194,7 @@ public class TLRPC {
             int flag31 = TLObject.setFlag(flag30, TLObject.FLAG_22, this.bot_forum_sidebar);
             this.flags2 = flag31;
             outputSerializedData.writeInt32(flag31);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -64884,7 +65274,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userContact_old2, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.access_hash = inputSerializedData.readInt64(z);
@@ -64896,7 +65286,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_userContact_old2, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeInt64(this.access_hash);
@@ -64912,7 +65302,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.username = inputSerializedData.readString(z);
@@ -64925,7 +65315,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.username);
@@ -64942,7 +65332,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userDeleted_old2, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
         }
@@ -64950,7 +65340,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_userDeleted_old2, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
         }
@@ -64962,7 +65352,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.username = inputSerializedData.readString(z);
@@ -64971,7 +65361,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.username);
@@ -64984,13 +65374,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
         }
     }
 
@@ -65000,13 +65390,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userEmpty, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_userEmpty, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
         }
     }
 
@@ -65016,7 +65406,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userForeign_old2, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.access_hash = inputSerializedData.readInt64(z);
@@ -65027,7 +65417,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_userForeign_old2, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeInt64(this.access_hash);
@@ -65042,7 +65432,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.username = inputSerializedData.readString(z);
@@ -65054,7 +65444,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.username);
@@ -65094,7 +65484,7 @@ public class TLRPC {
             this.noforwards_my_enabled = TLObject.hasFlag(this.flags2, TLObject.FLAG_23);
             this.noforwards_peer_enabled = TLObject.hasFlag(this.flags2, 16777216);
             this.unofficial_security_risk = TLObject.hasFlag(this.flags2, 67108864);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -65270,7 +65660,7 @@ public class TLRPC {
             int flag27 = TLObject.setFlag(flag26, TLObject.FLAG_28, z && this.bot_profile_widget != null);
             this.flags2 = flag27;
             outputSerializedData.writeInt32(flag27);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -65702,7 +66092,7 @@ public class TLRPC {
             this.can_pin_message = TLObject.hasFlag(this.flags, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -65750,7 +66140,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(this.flags, 32768, theme_emoticon != null);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -65795,7 +66185,7 @@ public class TLRPC {
             this.can_pin_message = TLObject.hasFlag(this.flags, 128);
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -65849,7 +66239,7 @@ public class TLRPC {
             int flag6 = TLObject.setFlag(this.flags, 32768, theme_emoticon != null);
             this.flags = flag6;
             outputSerializedData.writeInt32(flag6);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -65901,7 +66291,7 @@ public class TLRPC {
             this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
             this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.voice_messages_forbidden = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -65960,7 +66350,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_20, this.voice_messages_forbidden);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66016,7 +66406,7 @@ public class TLRPC {
             this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.voice_messages_forbidden = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.translations_disabled = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -66083,7 +66473,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_23, this.translations_disabled);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66145,7 +66535,7 @@ public class TLRPC {
             this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
             this.voice_messages_forbidden = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.translations_disabled = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -66215,7 +66605,7 @@ public class TLRPC {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_23, this.translations_disabled);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66282,7 +66672,7 @@ public class TLRPC {
             this.translations_disabled = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
             this.stories_pinned_available = TLObject.hasFlag(this.flags, 67108864);
             this.blocked_my_stories_from = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -66359,7 +66749,7 @@ public class TLRPC {
             int flag10 = TLObject.setFlag(flag9, TLObject.FLAG_27, this.blocked_my_stories_from);
             this.flags = flag10;
             outputSerializedData.writeInt32(flag10);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66432,7 +66822,7 @@ public class TLRPC {
             this.wallpaper_overridden = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
             this.contact_require_premium = TLObject.hasFlag(this.flags, TLObject.FLAG_29);
             this.read_dates_private = TLObject.hasFlag(this.flags, TLObject.FLAG_30);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -66515,7 +66905,7 @@ public class TLRPC {
             int flag13 = TLObject.setFlag(flag12, TLObject.FLAG_30, this.read_dates_private);
             this.flags = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66589,7 +66979,7 @@ public class TLRPC {
             this.contact_require_premium = TLObject.hasFlag(this.flags, TLObject.FLAG_29);
             this.read_dates_private = TLObject.hasFlag(this.flags, TLObject.FLAG_30);
             this.flags2 = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -66685,7 +67075,7 @@ public class TLRPC {
             this.flags = flag13;
             outputSerializedData.writeInt32(flag13);
             outputSerializedData.writeInt32(this.flags2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66773,7 +67163,7 @@ public class TLRPC {
             int readInt322 = inputSerializedData.readInt32(z);
             this.flags2 = readInt322;
             this.sponsored_enabled = TLObject.hasFlag(readInt322, 128);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -66881,7 +67271,7 @@ public class TLRPC {
             int flag14 = TLObject.setFlag(this.flags2, 128, this.sponsored_enabled);
             this.flags2 = flag14;
             outputSerializedData.writeInt32(flag14);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -66981,7 +67371,7 @@ public class TLRPC {
             this.sponsored_enabled = TLObject.hasFlag(readInt322, 128);
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -67096,7 +67486,7 @@ public class TLRPC {
             int flag16 = TLObject.setFlag(flag15, 1024, this.bot_can_manage_emoji_status);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -67199,7 +67589,7 @@ public class TLRPC {
             this.sponsored_enabled = TLObject.hasFlag(readInt322, 128);
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -67317,7 +67707,7 @@ public class TLRPC {
             int flag16 = TLObject.setFlag(flag15, 1024, this.bot_can_manage_emoji_status);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -67423,7 +67813,7 @@ public class TLRPC {
             this.sponsored_enabled = TLObject.hasFlag(readInt322, 128);
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -67544,7 +67934,7 @@ public class TLRPC {
             int flag16 = TLObject.setFlag(flag15, 1024, this.bot_can_manage_emoji_status);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -67653,7 +68043,7 @@ public class TLRPC {
             this.sponsored_enabled = TLObject.hasFlag(readInt322, 128);
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -67774,7 +68164,7 @@ public class TLRPC {
             int flag16 = TLObject.setFlag(flag15, 1024, this.bot_can_manage_emoji_status);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -67884,7 +68274,7 @@ public class TLRPC {
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
             this.display_gifts_button = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -68010,7 +68400,7 @@ public class TLRPC {
             int flag17 = TLObject.setFlag(flag16, 65536, this.display_gifts_button);
             this.flags2 = flag17;
             outputSerializedData.writeInt32(flag17);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -68123,7 +68513,7 @@ public class TLRPC {
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
             this.display_gifts_button = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -68254,7 +68644,7 @@ public class TLRPC {
             int flag18 = TLObject.setFlag(flag17, 131072, this.stars_rating != null);
             this.flags2 = flag18;
             outputSerializedData.writeInt32(flag18);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -68370,7 +68760,7 @@ public class TLRPC {
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
             this.display_gifts_button = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -68507,7 +68897,7 @@ public class TLRPC {
             int flag19 = TLObject.setFlag(flag18, 262144, this.stars_my_pending_rating != null);
             this.flags2 = flag19;
             outputSerializedData.writeInt32(flag19);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -68627,7 +69017,7 @@ public class TLRPC {
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
             this.display_gifts_button = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -68772,7 +69162,7 @@ public class TLRPC {
             int flag20 = TLObject.setFlag(flag19, TLObject.FLAG_20, this.main_tab != null);
             this.flags2 = flag20;
             outputSerializedData.writeInt32(flag20);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -68898,7 +69288,7 @@ public class TLRPC {
             this.can_view_revenue = TLObject.hasFlag(this.flags2, 512);
             this.bot_can_manage_emoji_status = TLObject.hasFlag(this.flags2, 1024);
             this.display_gifts_button = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -69043,7 +69433,7 @@ public class TLRPC {
             int flag21 = TLObject.setFlag(flag20, TLObject.FLAG_20, this.main_tab != null);
             this.flags2 = flag21;
             outputSerializedData.writeInt32(flag21);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -69171,7 +69561,7 @@ public class TLRPC {
             this.display_gifts_button = TLObject.hasFlag(this.flags2, 65536);
             this.noforwards_my_enabled = TLObject.hasFlag(this.flags2, TLObject.FLAG_23);
             this.noforwards_peer_enabled = TLObject.hasFlag(this.flags2, 16777216);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -69323,7 +69713,7 @@ public class TLRPC {
             int flag23 = TLObject.setFlag(flag22, 16777216, this.noforwards_peer_enabled);
             this.flags2 = flag23;
             outputSerializedData.writeInt32(flag23);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -69455,7 +69845,7 @@ public class TLRPC {
             this.noforwards_my_enabled = TLObject.hasFlag(this.flags2, TLObject.FLAG_23);
             this.noforwards_peer_enabled = TLObject.hasFlag(this.flags2, 16777216);
             this.unofficial_security_risk = TLObject.hasFlag(this.flags2, 67108864);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -69612,7 +70002,7 @@ public class TLRPC {
             int flag24 = TLObject.setFlag(flag23, 67108864, this.unofficial_security_risk);
             this.flags2 = flag24;
             outputSerializedData.writeInt32(flag24);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -69747,7 +70137,7 @@ public class TLRPC {
             this.noforwards_my_enabled = TLObject.hasFlag(this.flags2, TLObject.FLAG_23);
             this.noforwards_peer_enabled = TLObject.hasFlag(this.flags2, 16777216);
             this.unofficial_security_risk = TLObject.hasFlag(this.flags2, 67108864);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50427id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.about = inputSerializedData.readString(z);
             }
@@ -69909,7 +70299,7 @@ public class TLRPC {
             int flag25 = TLObject.setFlag(flag24, 67108864, this.unofficial_security_risk);
             this.flags2 = flag25;
             outputSerializedData.writeInt32(flag25);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50427id);
             if (TLObject.hasFlag(this.flags, 2)) {
                 outputSerializedData.writeString(this.about);
             }
@@ -70114,9 +70504,9 @@ public class TLRPC {
             tL_fileLocationToBeDeprecated2.local_id = 99;
             if (this.stripped_thumb != null) {
                 try {
-                    this.strippedBitmap = new BitmapDrawable(uj5.B("b", this.stripped_thumb));
+                    this.strippedBitmap = new BitmapDrawable(uj5.m26753B("b", this.stripped_thumb));
                 } catch (Throwable th) {
-                    f84.g(th);
+                    f84.m7252g(th);
                 }
             }
         }
@@ -70212,9 +70602,9 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 2)) {
                 this.stripped_thumb = inputSerializedData.readByteArray(z);
                 try {
-                    this.strippedBitmap = new BitmapDrawable(uj5.B("b", this.stripped_thumb));
+                    this.strippedBitmap = new BitmapDrawable(uj5.m26753B("b", this.stripped_thumb));
                 } catch (Throwable th) {
-                    f84.g(th);
+                    f84.m7252g(th);
                 }
             }
             this.dc_id = inputSerializedData.readInt32(z);
@@ -70280,7 +70670,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userRequest_old2, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.access_hash = inputSerializedData.readInt64(z);
@@ -70292,7 +70682,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_userRequest_old2, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeInt64(this.access_hash);
@@ -70308,7 +70698,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.username = inputSerializedData.readString(z);
@@ -70321,7 +70711,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.username);
@@ -70338,7 +70728,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userSelf_old3, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.phone = inputSerializedData.readString(z);
@@ -70350,7 +70740,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_userSelf_old3, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.phone);
@@ -70366,7 +70756,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_userSelf_old3, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.username = inputSerializedData.readString(z);
@@ -70379,7 +70769,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_userSelf_old3, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.username);
@@ -70396,7 +70786,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             this.first_name = inputSerializedData.readString(z);
             this.last_name = inputSerializedData.readString(z);
             this.username = inputSerializedData.readString(z);
@@ -70408,7 +70798,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             outputSerializedData.writeString(this.first_name);
             outputSerializedData.writeString(this.last_name);
             outputSerializedData.writeString(this.username);
@@ -70580,7 +70970,7 @@ public class TLRPC {
             this.bot_inline_geo = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
             this.support = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
             this.scam = TLObject.hasFlag(this.flags, 16777216);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -70646,7 +71036,7 @@ public class TLRPC {
             int flag13 = TLObject.setFlag(flag12, 16777216, this.scam);
             this.flags = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -70706,7 +71096,7 @@ public class TLRPC {
             this.scam = TLObject.hasFlag(this.flags, 16777216);
             this.apply_min_photo = TLObject.hasFlag(this.flags, 33554432);
             this.fake = TLObject.hasFlag(this.flags, 67108864);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -70776,7 +71166,7 @@ public class TLRPC {
             int flag15 = TLObject.setFlag(flag14, 67108864, this.fake);
             this.flags = flag15;
             outputSerializedData.writeInt32(flag15);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -70838,7 +71228,7 @@ public class TLRPC {
             this.fake = TLObject.hasFlag(this.flags, 67108864);
             this.bot_attach_menu = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
             this.premium = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -70912,7 +71302,7 @@ public class TLRPC {
             int flag17 = TLObject.setFlag(flag16, TLObject.FLAG_28, this.premium);
             this.flags = flag17;
             outputSerializedData.writeInt32(flag17);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -70975,7 +71365,7 @@ public class TLRPC {
             this.bot_attach_menu = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
             this.premium = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
             this.attach_menu_enabled = TLObject.hasFlag(this.flags, TLObject.FLAG_29);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -71054,7 +71444,7 @@ public class TLRPC {
             int flag18 = TLObject.setFlag(flag17, TLObject.FLAG_29, this.attach_menu_enabled);
             this.flags = flag18;
             outputSerializedData.writeInt32(flag18);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -71125,7 +71515,7 @@ public class TLRPC {
             this.bot_can_edit = TLObject.hasFlag(readInt322, 2);
             this.close_friend = TLObject.hasFlag(this.flags2, 4);
             this.stories_hidden = TLObject.hasFlag(this.flags2, 32);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -71215,7 +71605,7 @@ public class TLRPC {
             this.flags2 = TLObject.setFlag(flag19, 32, this.stories_hidden);
             outputSerializedData.writeInt32(this.flags);
             outputSerializedData.writeInt32(this.flags2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -71290,7 +71680,7 @@ public class TLRPC {
             this.close_friend = TLObject.hasFlag(this.flags2, 4);
             this.stories_hidden = TLObject.hasFlag(this.flags2, 8);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 16);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -71338,7 +71728,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
         }
 
@@ -71394,7 +71784,7 @@ public class TLRPC {
             int flag22 = TLObject.setFlag(flag21, 16, this.stories_unavailable);
             this.flags2 = flag22;
             outputSerializedData.writeInt32(flag22);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -71473,7 +71863,7 @@ public class TLRPC {
             this.close_friend = TLObject.hasFlag(this.flags2, 4);
             this.stories_hidden = TLObject.hasFlag(this.flags2, 8);
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 16);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -71521,7 +71911,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 128)) {
                 TL_peerColor tL_peerColor = new TL_peerColor();
@@ -71591,7 +71981,7 @@ public class TLRPC {
             int flag22 = TLObject.setFlag(flag21, 16, this.stories_unavailable);
             this.flags2 = flag22;
             outputSerializedData.writeInt32(flag22);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -71678,7 +72068,7 @@ public class TLRPC {
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 16);
             this.contact_require_premium = TLObject.hasFlag(this.flags2, 1024);
             this.bot_business = TLObject.hasFlag(this.flags2, 2048);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -71726,7 +72116,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -71792,7 +72182,7 @@ public class TLRPC {
             int flag24 = TLObject.setFlag(flag23, 2048, this.bot_business);
             this.flags2 = flag24;
             outputSerializedData.writeInt32(flag24);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -71889,7 +72279,7 @@ public class TLRPC {
             this.stories_unavailable = TLObject.hasFlag(this.flags2, 16);
             this.contact_require_premium = TLObject.hasFlag(this.flags2, 1024);
             this.bot_business = TLObject.hasFlag(this.flags2, 2048);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -71937,7 +72327,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -72006,7 +72396,7 @@ public class TLRPC {
             int flag24 = TLObject.setFlag(flag23, 2048, this.bot_business);
             this.flags2 = flag24;
             outputSerializedData.writeInt32(flag24);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -72107,7 +72497,7 @@ public class TLRPC {
             this.contact_require_premium = TLObject.hasFlag(this.flags2, 1024);
             this.bot_business = TLObject.hasFlag(this.flags2, 2048);
             this.bot_has_main_app = TLObject.hasFlag(this.flags2, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -72155,7 +72545,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -72226,7 +72616,7 @@ public class TLRPC {
             int flag25 = TLObject.setFlag(flag24, TLObject.FLAG_13, this.bot_has_main_app);
             this.flags2 = flag25;
             outputSerializedData.writeInt32(flag25);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -72327,7 +72717,7 @@ public class TLRPC {
             this.contact_require_premium = TLObject.hasFlag(this.flags2, 1024);
             this.bot_business = TLObject.hasFlag(this.flags2, 2048);
             this.bot_has_main_app = TLObject.hasFlag(this.flags2, TLObject.FLAG_13);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -72375,7 +72765,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -72449,7 +72839,7 @@ public class TLRPC {
             int flag25 = TLObject.setFlag(flag24, TLObject.FLAG_13, this.bot_has_main_app);
             this.flags2 = flag25;
             outputSerializedData.writeInt32(flag25);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -72554,7 +72944,7 @@ public class TLRPC {
             this.bot_business = TLObject.hasFlag(this.flags2, 2048);
             this.bot_has_main_app = TLObject.hasFlag(this.flags2, TLObject.FLAG_13);
             this.bot_forum_view = TLObject.hasFlag(this.flags2, 65536);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -72602,7 +72992,7 @@ public class TLRPC {
                     tL_recentStory.max_id = inputSerializedData.readInt32(z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -72681,7 +73071,7 @@ public class TLRPC {
             int flag26 = TLObject.setFlag(flag25, 65536, this.bot_forum_view);
             this.flags2 = flag26;
             outputSerializedData.writeInt32(flag26);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -72793,7 +73183,7 @@ public class TLRPC {
             this.bot_can_manage_bots = TLObject.hasFlag(this.flags2, 262144);
             this.bot_guestchat = TLObject.hasFlag(this.flags2, TLObject.FLAG_19);
             this.bot_guard = TLObject.hasFlag(this.flags2, TLObject.FLAG_20);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50426id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -72838,7 +73228,7 @@ public class TLRPC {
                     this.stories_max_id = TL_recentStory.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
                 }
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
             if (TLObject.hasFlag(this.flags2, 256)) {
                 this.color = PeerColor.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -72925,7 +73315,7 @@ public class TLRPC {
             int flag30 = TLObject.setFlag(flag29, TLObject.FLAG_20, this.bot_guard);
             this.flags2 = flag30;
             outputSerializedData.writeInt32(flag30);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -73015,7 +73405,7 @@ public class TLRPC {
             this.restricted = TLObject.hasFlag(this.flags, 262144);
             this.min = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
             this.bot_inline_geo = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -73074,7 +73464,7 @@ public class TLRPC {
             int flag11 = TLObject.setFlag(flag10, TLObject.FLAG_21, this.bot_inline_geo);
             this.flags = flag11;
             outputSerializedData.writeInt32(flag11);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -73125,7 +73515,7 @@ public class TLRPC {
             this.bot_nochats = TLObject.hasFlag(this.flags, 65536);
             this.verified = TLObject.hasFlag(this.flags, 131072);
             this.explicit_content = TLObject.hasFlag(this.flags, 262144);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50426id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -73174,7 +73564,7 @@ public class TLRPC {
             int flag9 = TLObject.setFlag(flag8, 262144, this.explicit_content);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt32((int) this.id);
+            outputSerializedData.writeInt32((int) this.f50426id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -73280,7 +73670,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_users_getFullUser extends TLObject {
         public static final int constructor = -1240508136;
-        public InputUser id;
+
+        /* renamed from: id */
+        public InputUser f50418id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -73290,14 +73682,16 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50418id.serializeToStream(outputSerializedData);
         }
     }
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_users_getUsers extends TLObject {
         public static final int constructor = 227648840;
-        public ArrayList<InputUser> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<InputUser> f50419id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -73307,7 +73701,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            Vector.serialize(outputSerializedData, this.id);
+            Vector.serialize(outputSerializedData, this.f50419id);
         }
     }
 
@@ -73315,7 +73709,9 @@ public class TLRPC {
     public static class TL_users_suggestBirthday extends TLObject {
         public static final int constructor = -61656206;
         public TL_account.TL_birthday birthday;
-        public InputUser id;
+
+        /* renamed from: id */
+        public InputUser f50420id;
 
         @Override // org.telegram.tgnet.TLObject
         public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -73325,7 +73721,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50420id.serializeToStream(outputSerializedData);
             this.birthday.serializeToStream(outputSerializedData);
         }
     }
@@ -73363,13 +73759,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50429id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50429id);
         }
     }
 
@@ -73379,7 +73775,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50429id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -73388,16 +73784,16 @@ public class TLRPC {
             this.size = inputSerializedData.readInt32(z);
             this.thumb = PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.dc_id = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50431w = inputSerializedData.readInt32(z);
+            this.f50428h = inputSerializedData.readInt32(z);
             this.key = inputSerializedData.readByteArray(z);
-            this.iv = inputSerializedData.readByteArray(z);
+            this.f50430iv = inputSerializedData.readByteArray(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50429id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -73406,10 +73802,10 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.size);
             this.thumb.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.dc_id);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50431w);
+            outputSerializedData.writeInt32(this.f50428h);
             outputSerializedData.writeByteArray(this.key);
-            outputSerializedData.writeByteArray(this.iv);
+            outputSerializedData.writeByteArray(this.f50430iv);
         }
     }
 
@@ -73421,8 +73817,8 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
             this.type = inputSerializedData.readString(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50433w = inputSerializedData.readInt32(z);
+            this.f50432h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.video_start_ts = inputSerializedData.readDouble(z);
@@ -73434,8 +73830,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             outputSerializedData.writeString(this.type);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50433w);
+            outputSerializedData.writeInt32(this.f50432h);
             outputSerializedData.writeInt32(this.size);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeDouble(this.video_start_ts);
@@ -73492,8 +73888,8 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.type = inputSerializedData.readString(z);
             this.location = FileLocation.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50433w = inputSerializedData.readInt32(z);
+            this.f50432h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
         }
 
@@ -73502,8 +73898,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeString(this.type);
             this.location.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50433w);
+            outputSerializedData.writeInt32(this.f50432h);
             outputSerializedData.writeInt32(this.size);
         }
     }
@@ -73517,8 +73913,8 @@ public class TLRPC {
             this.flags = inputSerializedData.readInt32(z);
             this.type = inputSerializedData.readString(z);
             this.location = FileLocation.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50433w = inputSerializedData.readInt32(z);
+            this.f50432h = inputSerializedData.readInt32(z);
             this.size = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.video_start_ts = inputSerializedData.readDouble(z);
@@ -73531,8 +73927,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.flags);
             outputSerializedData.writeString(this.type);
             this.location.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50433w);
+            outputSerializedData.writeInt32(this.f50432h);
             outputSerializedData.writeInt32(this.size);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeDouble(this.video_start_ts);
@@ -73546,7 +73942,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50429id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
             this.duration = inputSerializedData.readInt32(z);
@@ -73554,14 +73950,14 @@ public class TLRPC {
             this.size = inputSerializedData.readInt32(z);
             this.thumb = PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.dc_id = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50431w = inputSerializedData.readInt32(z);
+            this.f50428h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50429id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32(this.date);
             outputSerializedData.writeInt32(this.duration);
@@ -73569,8 +73965,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.size);
             this.thumb.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.dc_id);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50431w);
+            outputSerializedData.writeInt32(this.f50428h);
         }
     }
 
@@ -73580,7 +73976,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50429id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -73589,14 +73985,14 @@ public class TLRPC {
             this.size = inputSerializedData.readInt32(z);
             this.thumb = PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.dc_id = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50431w = inputSerializedData.readInt32(z);
+            this.f50428h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50429id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -73605,8 +74001,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.size);
             this.thumb.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.dc_id);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50431w);
+            outputSerializedData.writeInt32(this.f50428h);
         }
     }
 
@@ -73616,7 +74012,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50429id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -73626,14 +74022,14 @@ public class TLRPC {
             this.size = inputSerializedData.readInt32(z);
             this.thumb = PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.dc_id = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50431w = inputSerializedData.readInt32(z);
+            this.f50428h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50429id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -73643,8 +74039,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.size);
             this.thumb.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.dc_id);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50431w);
+            outputSerializedData.writeInt32(this.f50428h);
         }
     }
 
@@ -73654,7 +74050,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50429id = inputSerializedData.readInt64(z);
             this.access_hash = inputSerializedData.readInt64(z);
             this.user_id = inputSerializedData.readInt32(z);
             this.date = inputSerializedData.readInt32(z);
@@ -73662,14 +74058,14 @@ public class TLRPC {
             this.size = inputSerializedData.readInt32(z);
             this.thumb = PhotoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             this.dc_id = inputSerializedData.readInt32(z);
-            this.w = inputSerializedData.readInt32(z);
-            this.h = inputSerializedData.readInt32(z);
+            this.f50431w = inputSerializedData.readInt32(z);
+            this.f50428h = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_video_layer45, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50429id);
             outputSerializedData.writeInt64(this.access_hash);
             outputSerializedData.writeInt32((int) this.user_id);
             outputSerializedData.writeInt32(this.date);
@@ -73677,8 +74073,8 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.size);
             this.thumb.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.dc_id);
-            outputSerializedData.writeInt32(this.w);
-            outputSerializedData.writeInt32(this.h);
+            outputSerializedData.writeInt32(this.f50431w);
+            outputSerializedData.writeInt32(this.f50428h);
         }
     }
 
@@ -73712,7 +74108,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50434id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.creator = TLObject.hasFlag(readInt32, 1);
@@ -73730,7 +74126,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50434id);
             int flag = TLObject.setFlag(this.flags, 1, this.creator);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.isDefault);
@@ -73755,7 +74151,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50434id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.isDefault = TLObject.hasFlag(readInt32, 2);
@@ -73768,7 +74164,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50434id);
             int flag = TLObject.setFlag(this.flags, 2, this.isDefault);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 16, this.dark);
@@ -74021,7 +74417,7 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_wallPaper, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50434id = inputSerializedData.readInt64(z);
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.creator = TLObject.hasFlag(readInt32, 1);
@@ -74034,7 +74430,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_wallPaper, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50434id);
             int flag = TLObject.setFlag(this.flags, 1, this.creator);
             this.flags = flag;
             int flag2 = TLObject.setFlag(flag, 2, this.isDefault);
@@ -74055,7 +74451,9 @@ public class TLRPC {
         public int date_created;
         public String domain;
         public long hash;
-        public String ip;
+
+        /* renamed from: ip */
+        public String f50421ip;
         public String platform;
         public String region;
 
@@ -74072,7 +74470,7 @@ public class TLRPC {
             this.platform = inputSerializedData.readString(z);
             this.date_created = inputSerializedData.readInt32(z);
             this.date_active = inputSerializedData.readInt32(z);
-            this.ip = inputSerializedData.readString(z);
+            this.f50421ip = inputSerializedData.readString(z);
             this.region = inputSerializedData.readString(z);
         }
 
@@ -74086,7 +74484,7 @@ public class TLRPC {
             outputSerializedData.writeString(this.platform);
             outputSerializedData.writeInt32(this.date_created);
             outputSerializedData.writeInt32(this.date_active);
-            outputSerializedData.writeString(this.ip);
+            outputSerializedData.writeString(this.f50421ip);
             outputSerializedData.writeString(this.region);
         }
     }
@@ -74173,7 +74571,7 @@ public class TLRPC {
             this.flags = readInt32;
             this.has_large_media = TLObject.hasFlag(readInt32, TLObject.FLAG_13);
             this.video_cover_photo = TLObject.hasFlag(this.flags, TLObject.FLAG_14);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             this.url = inputSerializedData.readString(z);
             this.display_url = inputSerializedData.readString(z);
             this.hash = inputSerializedData.readInt32(z);
@@ -74229,7 +74627,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, TLObject.FLAG_14, this.video_cover_photo);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             outputSerializedData.writeString(this.url);
             outputSerializedData.writeString(this.display_url);
             outputSerializedData.writeInt32(this.hash);
@@ -74405,7 +74803,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_webPageAttributeStory extends WebPageAttribute {
         public static final int constructor = 781501415;
-        public int id;
+
+        /* renamed from: id */
+        public int f50422id;
         public Peer peer;
         public TL_stories.StoryItem storyItem;
 
@@ -74413,7 +74813,7 @@ public class TLRPC {
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
             this.peer = Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.id = inputSerializedData.readInt32(z);
+            this.f50422id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem = TL_stories.StoryItem.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -74424,7 +74824,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50422id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem.serializeToStream(outputSerializedData);
             }
@@ -74442,7 +74842,7 @@ public class TLRPC {
             TL_peerUser tL_peerUser = new TL_peerUser();
             this.peer = tL_peerUser;
             tL_peerUser.user_id = readInt64;
-            this.id = inputSerializedData.readInt32(z);
+            this.f50422id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem = TL_stories.StoryItem.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
@@ -74460,7 +74860,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             outputSerializedData.writeInt64(this.peer.user_id);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50422id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.storyItem.serializeToStream(outputSerializedData);
             }
@@ -74522,7 +74922,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.url = inputSerializedData.readString(z);
             }
@@ -74532,7 +74932,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeString(this.url);
             }
@@ -74545,13 +74945,13 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_webPageEmpty, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_webPageEmpty, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
         }
     }
 
@@ -74586,7 +74986,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.url = inputSerializedData.readString(z);
             }
@@ -74597,7 +74997,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeString(this.url);
             }
@@ -74611,14 +75011,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLRPC.TL_webPagePending, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             this.date = inputSerializedData.readInt32(z);
         }
 
         @Override // org.telegram.tgnet.TLRPC.TL_webPagePending, org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             outputSerializedData.writeInt32(this.date);
         }
     }
@@ -74646,7 +75046,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_webPage, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             this.url = inputSerializedData.readString(z);
             this.display_url = inputSerializedData.readString(z);
             this.hash = inputSerializedData.readInt32(z);
@@ -74695,7 +75095,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             outputSerializedData.writeString(this.url);
             outputSerializedData.writeString(this.display_url);
             outputSerializedData.writeInt32(this.hash);
@@ -74748,7 +75148,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_webPage, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             this.url = inputSerializedData.readString(z);
             this.display_url = inputSerializedData.readString(z);
             this.hash = inputSerializedData.readInt32(z);
@@ -74803,7 +75203,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             outputSerializedData.writeString(this.url);
             outputSerializedData.writeString(this.display_url);
             outputSerializedData.writeInt32(this.hash);
@@ -74859,7 +75259,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_webPage, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             this.url = inputSerializedData.readString(z);
             this.display_url = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
@@ -74904,7 +75304,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             outputSerializedData.writeString(this.url);
             outputSerializedData.writeString(this.display_url);
             if (TLObject.hasFlag(this.flags, 1)) {
@@ -74953,7 +75353,7 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLRPC.TL_webPage, org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.flags = inputSerializedData.readInt32(z);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50435id = inputSerializedData.readInt64(z);
             this.url = inputSerializedData.readString(z);
             this.display_url = inputSerializedData.readString(z);
             if (TLObject.hasFlag(this.flags, 1)) {
@@ -74995,7 +75395,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50435id);
             outputSerializedData.writeString(this.url);
             outputSerializedData.writeString(this.display_url);
             if (TLObject.hasFlag(this.flags, 1)) {
@@ -75252,7 +75652,9 @@ public class TLRPC {
     public static class TodoCompletion extends TLObject {
         public Peer completed_by;
         public int date;
-        public int id;
+
+        /* renamed from: id */
+        public int f50423id;
 
         public static TodoCompletion TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TodoCompletion) TLObject.TLdeserialize(TodoCompletion.class, i != 572241380 ? i != 1287725239 ? null : new TL_todoCompletion_layer216() : new TL_todoCompletion(), inputSerializedData, i, z);
@@ -75262,7 +75664,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TodoItem extends TLObject {
         public static final int constructor = -878074577;
-        public int id;
+
+        /* renamed from: id */
+        public int f50424id;
         public TL_textWithEntities title;
 
         public static TodoItem TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -75271,14 +75675,14 @@ public class TLRPC {
 
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
-            this.id = inputSerializedData.readInt32(z);
+            this.f50424id = inputSerializedData.readInt32(z);
             this.title = TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50424id);
             this.title.serializeToStream(outputSerializedData);
         }
     }
@@ -75366,10 +75770,10 @@ public class TLRPC {
     /* loaded from: classes2.dex */
     public static abstract class Update extends TLObject {
         public static Update TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
-            org.telegram.messenger.a aVar;
+            AbstractApplicationC1159a abstractApplicationC1159a;
             TLObject fromConstructor = fromConstructor(i);
-            if (fromConstructor == null && (aVar = org.telegram.messenger.a.a) != null) {
-                ((ApplicationLoaderImpl) aVar).getClass();
+            if (fromConstructor == null && (abstractApplicationC1159a = AbstractApplicationC1159a.f50187a) != null) {
+                ((ApplicationLoaderImpl) abstractApplicationC1159a).getClass();
                 fromConstructor = i == -245208620 ? new TL_smsjobs.TL_updateSmsJob() : null;
             }
             return (Update) TLObject.TLdeserialize(Update.class, fromConstructor, inputSerializedData, i, z);
@@ -75720,7 +76124,9 @@ public class TLRPC {
         public int flags;
         public long from_id;
         public MessageFwdHeader fwd_from;
-        public int id;
+
+        /* renamed from: id */
+        public int f50425id;
         public MessageMedia media;
         public boolean media_unread;
         public boolean mentioned;
@@ -75811,7 +76217,9 @@ public class TLRPC {
         public int flags2;
         public long fromMessageDialogId;
         public int fromMessageId;
-        public long id;
+
+        /* renamed from: id */
+        public long f50426id;
         public boolean inactive;
         public String lang_code;
         public String last_name;
@@ -75935,7 +76343,9 @@ public class TLRPC {
         public int flags2;
         public int folder_id;
         public boolean has_scheduled;
-        public long id;
+
+        /* renamed from: id */
+        public long f50427id;
         public TL_contacts_link_layer101 link;
         public ProfileTab main_tab;
         public boolean noforwards_my_enabled;
@@ -76167,15 +76577,23 @@ public class TLRPC {
         public int date;
         public int dc_id;
         public int duration;
-        public int h;
-        public long id;
-        public byte[] iv;
+
+        /* renamed from: h */
+        public int f50428h;
+
+        /* renamed from: id */
+        public long f50429id;
+
+        /* renamed from: iv */
+        public byte[] f50430iv;
         public byte[] key;
         public String mime_type;
         public int size;
         public PhotoSize thumb;
         public long user_id;
-        public int w;
+
+        /* renamed from: w */
+        public int f50431w;
 
         public static Video TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             TLObject tL_videoEmpty_layer45;
@@ -76213,7 +76631,9 @@ public class TLRPC {
         public boolean dark;
         public Document document;
         public int flags;
-        public long id;
+
+        /* renamed from: id */
+        public long f50434id;
         public boolean isDefault;
         public boolean pattern;
         public WallPaperSettings settings;
@@ -76313,7 +76733,9 @@ public class TLRPC {
         public int flags;
         public boolean has_large_media;
         public int hash;
-        public long id;
+
+        /* renamed from: id */
+        public long f50435id;
         public Photo photo;
         public String site_name;
         public String title;
@@ -76748,8 +77170,12 @@ public class TLRPC {
 
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static abstract class messages_DhConfig extends TLObject {
-        public int g;
-        public byte[] p;
+
+        /* renamed from: g */
+        public int f50436g;
+
+        /* renamed from: p */
+        public byte[] f50437p;
         public byte[] random;
         public int version;
 
@@ -77275,7 +77701,9 @@ public class TLRPC {
     public static class TL_channels_deleteMessages extends TLMethod<TL_messages_affectedMessages> {
         public static final int constructor = -2067661490;
         public InputChannel channel;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50302id = new ArrayList<>();
 
         public static TL_channels_deleteMessages TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
             return (TL_channels_deleteMessages) TLObject.TLdeserialize(TL_channels_deleteMessages.class, -2067661490 != i ? null : new TL_channels_deleteMessages(), inputSerializedData, i, z);
@@ -77284,14 +77712,14 @@ public class TLRPC {
         @Override // org.telegram.tgnet.TLObject
         public void readParams(InputSerializedData inputSerializedData, boolean z) {
             this.channel = InputChannel.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-            this.id = Vector.deserializeInt(inputSerializedData, z);
+            this.f50302id = Vector.deserializeInt(inputSerializedData, z);
         }
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.channel.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50302id);
         }
 
         @Override // org.telegram.tgnet.TLMethod
@@ -77563,7 +77991,9 @@ public class TLRPC {
         public boolean broadcasts;
         public int flags;
         public int limit;
-        public String q;
+
+        /* renamed from: q */
+        public String f50315q;
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
@@ -77573,7 +78003,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 2, this.bots);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50315q);
             outputSerializedData.writeInt32(this.limit);
         }
 
@@ -77771,7 +78201,9 @@ public class TLRPC {
     public static class TL_messages_deleteMessages extends TLMethod<TL_messages_affectedMessages> {
         public static final int constructor = -443640366;
         public int flags;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50353id = new ArrayList<>();
         public boolean revoke;
 
         public static TL_messages_deleteMessages TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
@@ -77783,7 +78215,7 @@ public class TLRPC {
             int readInt32 = inputSerializedData.readInt32(z);
             this.flags = readInt32;
             this.revoke = TLObject.hasFlag(readInt32, 1);
-            this.id = Vector.deserializeInt(inputSerializedData, z);
+            this.f50353id = Vector.deserializeInt(inputSerializedData, z);
         }
 
         @Override // org.telegram.tgnet.TLObject
@@ -77792,7 +78224,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.revoke);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50353id);
         }
 
         @Override // org.telegram.tgnet.TLMethod
@@ -77907,7 +78339,9 @@ public class TLRPC {
         public static final int constructor = 1670827563;
         public String chat_data;
         public int flags;
-        public TL_inputBotInlineMessageID id;
+
+        /* renamed from: id */
+        public TL_inputBotInlineMessageID f50357id;
         public String public_data;
 
         @Override // org.telegram.tgnet.TLObject
@@ -77918,7 +78352,7 @@ public class TLRPC {
             int flag2 = TLObject.setFlag(flag, 2, this.chat_data != null);
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50357id.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeString(this.public_data);
             }
@@ -77938,7 +78372,9 @@ public class TLRPC {
         public static final int constructor = -1324947860;
         public ArrayList<MessageEntity> entities = new ArrayList<>();
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50358id;
         public boolean invert_media;
         public InputMedia media;
         public String message;
@@ -77961,7 +78397,7 @@ public class TLRPC {
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50358id);
             if (TLObject.hasFlag(this.flags, 2048)) {
                 outputSerializedData.writeString(this.message);
             }
@@ -77999,7 +78435,9 @@ public class TLRPC {
         public static final int constructor = -165364706;
         public String chat_data;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50359id;
         public InputPeer peer;
         public String public_data;
 
@@ -78012,7 +78450,7 @@ public class TLRPC {
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50359id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeString(this.public_data);
             }
@@ -78076,7 +78514,9 @@ public class TLRPC {
         public int top_msg_id;
         public int video_timestamp;
         public boolean with_my_score;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50362id = new ArrayList<>();
         public ArrayList<Long> random_id = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
@@ -78108,7 +78548,7 @@ public class TLRPC {
             this.flags = flag12;
             outputSerializedData.writeInt32(flag12);
             this.from_peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50362id);
             Vector.serializeLong(outputSerializedData, this.random_id);
             this.to_peer.serializeToStream(outputSerializedData);
             if (TLObject.hasFlag(this.flags, 512)) {
@@ -78274,7 +78714,9 @@ public class TLRPC {
     public static class TL_messages_getPollVotes extends TLMethod<TL_messages_votesList> {
         public static final int constructor = -1200736242;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50373id;
         public int limit;
         public String offset;
         public byte[] option;
@@ -78289,7 +78731,7 @@ public class TLRPC {
             this.flags = flag2;
             outputSerializedData.writeInt32(flag2);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50373id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeByteArray(this.option);
             }
@@ -78544,7 +78986,9 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_report extends TLMethod<ReportResult> {
         public static final int constructor = -59199589;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50381id = new ArrayList<>();
         public String message;
         public byte[] option;
         public InputPeer peer;
@@ -78553,7 +78997,7 @@ public class TLRPC {
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
             this.peer.serializeToStream(outputSerializedData);
-            Vector.serializeInt(outputSerializedData, this.id);
+            Vector.serializeInt(outputSerializedData, this.f50381id);
             outputSerializedData.writeByteArray(this.option);
             outputSerializedData.writeString(this.message);
         }
@@ -78584,13 +79028,15 @@ public class TLRPC {
     /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
     public static class TL_messages_reportMusicListen extends TLMethod<Bool> {
         public static final int constructor = -574826471;
-        public InputDocument id;
+
+        /* renamed from: id */
+        public InputDocument f50382id;
         public int listened_duration;
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
             outputSerializedData.writeInt32(constructor);
-            this.id.serializeToStream(outputSerializedData);
+            this.f50382id.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.listened_duration);
         }
 
@@ -78697,7 +79143,9 @@ public class TLRPC {
         public int min_id;
         public int offset_id;
         public InputPeer peer;
-        public String q;
+
+        /* renamed from: q */
+        public String f50386q;
         public InputPeer saved_peer_id;
         public ArrayList<Reaction> saved_reaction = new ArrayList<>();
         public int top_msg_id;
@@ -78713,7 +79161,7 @@ public class TLRPC {
             this.flags = flag3;
             outputSerializedData.writeInt32(flag3);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50386q);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -78749,7 +79197,9 @@ public class TLRPC {
         public boolean exclude_featured;
         public int flags;
         public long hash;
-        public String q;
+
+        /* renamed from: q */
+        public String f50387q;
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
@@ -78757,7 +79207,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.exclude_featured);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50387q);
             outputSerializedData.writeInt64(this.hash);
         }
 
@@ -78782,7 +79232,9 @@ public class TLRPC {
         public int offset_id;
         public InputPeer offset_peer;
         public int offset_rate;
-        public String q;
+
+        /* renamed from: q */
+        public String f50388q;
         public boolean users_only;
 
         @Override // org.telegram.tgnet.TLObject
@@ -78803,7 +79255,7 @@ public class TLRPC {
             if (TLObject.hasFlag(this.flags, 16)) {
                 this.community.serializeToStream(outputSerializedData);
             }
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50388q);
             this.filter.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.min_date);
             outputSerializedData.writeInt32(this.max_date);
@@ -78825,7 +79277,9 @@ public class TLRPC {
         public boolean exclude_featured;
         public int flags;
         public long hash;
-        public String q;
+
+        /* renamed from: q */
+        public String f50389q;
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
@@ -78833,7 +79287,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.exclude_featured);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50389q);
             outputSerializedData.writeInt64(this.hash);
         }
 
@@ -78853,7 +79307,9 @@ public class TLRPC {
         public ArrayList<String> lang_code = new ArrayList<>();
         public int limit;
         public int offset;
-        public String q;
+
+        /* renamed from: q */
+        public String f50390q;
 
         @Override // org.telegram.tgnet.TLObject
         public void serializeToStream(OutputSerializedData outputSerializedData) {
@@ -78861,7 +79317,7 @@ public class TLRPC {
             int flag = TLObject.setFlag(this.flags, 1, this.emojis);
             this.flags = flag;
             outputSerializedData.writeInt32(flag);
-            outputSerializedData.writeString(this.q);
+            outputSerializedData.writeString(this.f50390q);
             outputSerializedData.writeString(this.emoticon);
             Vector.serializeString(outputSerializedData, this.lang_code);
             outputSerializedData.writeInt32(this.offset);
@@ -79001,7 +79457,9 @@ public class TLRPC {
     public static class TL_messages_summarizeText extends TLMethod<TL_textWithEntities> {
         public static final int constructor = -1413754042;
         public int flags;
-        public int id;
+
+        /* renamed from: id */
+        public int f50397id;
         public InputPeer peer;
         public String to_lang;
         public String tone;
@@ -79011,7 +79469,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(constructor);
             outputSerializedData.writeInt32(this.flags);
             this.peer.serializeToStream(outputSerializedData);
-            outputSerializedData.writeInt32(this.id);
+            outputSerializedData.writeInt32(this.f50397id);
             if (TLObject.hasFlag(this.flags, 1)) {
                 outputSerializedData.writeString(this.to_lang);
             }
@@ -79058,7 +79516,9 @@ public class TLRPC {
         public InputPeer peer;
         public String to_lang;
         public String tone;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50398id = new ArrayList<>();
         public ArrayList<TL_iv.TL_inputRichMessage> text = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
@@ -79067,7 +79527,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.flags);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.peer.serializeToStream(outputSerializedData);
-                Vector.serializeInt(outputSerializedData, this.id);
+                Vector.serializeInt(outputSerializedData, this.f50398id);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 Vector.serialize(outputSerializedData, this.text);
@@ -79091,7 +79551,9 @@ public class TLRPC {
         public InputPeer peer;
         public String to_lang;
         public String tone;
-        public ArrayList<Integer> id = new ArrayList<>();
+
+        /* renamed from: id */
+        public ArrayList<Integer> f50399id = new ArrayList<>();
         public ArrayList<TL_textWithEntities> text = new ArrayList<>();
 
         @Override // org.telegram.tgnet.TLObject
@@ -79100,7 +79562,7 @@ public class TLRPC {
             outputSerializedData.writeInt32(this.flags);
             if (TLObject.hasFlag(this.flags, 1)) {
                 this.peer.serializeToStream(outputSerializedData);
-                Vector.serializeInt(outputSerializedData, this.id);
+                Vector.serializeInt(outputSerializedData, this.f50399id);
             }
             if (TLObject.hasFlag(this.flags, 2)) {
                 Vector.serialize(outputSerializedData, this.text);
@@ -79238,7 +79700,9 @@ public class TLRPC {
         public boolean gigagroup;
         public boolean has_geo;
         public boolean has_link;
-        public long id;
+
+        /* renamed from: id */
+        public long f50260id;
         public boolean in_news;
         public boolean join_request;
         public boolean join_to_send;
@@ -79510,7 +79974,9 @@ public class TLRPC {
         public int flags;
         public long hash;
         public boolean hide_results_until_close;
-        public long id;
+
+        /* renamed from: id */
+        public long f50294id;
         public boolean multiple_choice;
         public boolean open_answers;
         public boolean public_voters;
@@ -80123,9 +80589,9 @@ public class TLRPC {
                 return;
             }
             try {
-                this.strippedBitmap = new BitmapDrawable(uj5.B("b", this.stripped_thumb));
+                this.strippedBitmap = new BitmapDrawable(uj5.m26753B("b", this.stripped_thumb));
             } catch (Throwable th) {
-                f84.g(th);
+                f84.m7252g(th);
             }
         }
 
@@ -80152,12 +80618,16 @@ public class TLRPC {
     public static abstract class VideoSize extends TLObject {
         public ArrayList<Integer> background_colors = new ArrayList<>();
         public int flags;
-        public int h;
+
+        /* renamed from: h */
+        public int f50432h;
         public FileLocation location;
         public int size;
         public String type;
         public double video_start_ts;
-        public int w;
+
+        /* renamed from: w */
+        public int f50433w;
 
         public static VideoSize TLdeserialize(long j, long j2, InputSerializedData inputSerializedData, int i, boolean z) {
             TLObject tL_videoSize;
@@ -80210,11 +80680,15 @@ public class TLRPC {
         public byte[] bytes;
         public int gradientBottomColor;
         public int gradientTopColor;
-        public int h;
+
+        /* renamed from: h */
+        public int f50292h;
         public FileLocation location;
         public int size;
         public String type;
-        public int w;
+
+        /* renamed from: w */
+        public int f50293w;
 
         public static PhotoSize TLdeserialize(long j, long j2, long j3, InputSerializedData inputSerializedData, int i, boolean z) {
             TLObject tL_photoPathSize;
@@ -80296,7 +80770,7 @@ public class TLRPC {
             this.call_active = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
             this.call_not_empty = TLObject.hasFlag(this.flags, 16777216);
             this.noforwards = TLObject.hasFlag(this.flags, 33554432);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             this.title = inputSerializedData.readString(z);
             this.photo = ChatPhoto.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z, z2);
             this.participants_count = inputSerializedData.readInt32(z);
@@ -80331,7 +80805,7 @@ public class TLRPC {
             int flag7 = TLObject.setFlag(flag6, 33554432, this.noforwards);
             this.flags = flag7;
             outputSerializedData.writeInt32(flag7);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             outputSerializedData.writeString(this.title);
             this.photo.serializeToStream(outputSerializedData);
             outputSerializedData.writeInt32(this.participants_count);
@@ -80385,7 +80859,7 @@ public class TLRPC {
             this.flags2 = readInt322;
             this.stories_hidden = TLObject.hasFlag(readInt322, 2);
             this.stories_hidden_min = TLObject.hasFlag(this.flags2, 4);
-            this.id = inputSerializedData.readInt64(z);
+            this.f50260id = inputSerializedData.readInt64(z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 this.access_hash = inputSerializedData.readInt64(z);
             }
@@ -80464,7 +80938,7 @@ public class TLRPC {
             int flag22 = TLObject.setFlag(flag21, 4, this.stories_hidden_min);
             this.flags2 = flag22;
             outputSerializedData.writeInt32(flag22);
-            outputSerializedData.writeInt64(this.id);
+            outputSerializedData.writeInt64(this.f50260id);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
                 outputSerializedData.writeInt64(this.access_hash);
             }
@@ -80517,7 +80991,9 @@ public class TLRPC {
         public TL_game game;
         public GeoPoint geo;
         public int heading;
-        public int id;
+
+        /* renamed from: id */
+        public int f50287id;
         public String last_name;
         public boolean live_photo;
         public boolean manual;
@@ -80728,7 +81204,7 @@ public class TLRPC {
                         tL_messageMediaDocument.document = tL_document2;
                         Video video = messageMedia.video_unused;
                         tL_document2.key = video.key;
-                        tL_document2.iv = video.iv;
+                        tL_document2.f50269iv = video.f50430iv;
                     } else {
                         tL_document2 = new TL_document();
                         tL_messageMediaDocument.document = tL_document2;
@@ -80736,7 +81212,7 @@ public class TLRPC {
                     tL_messageMediaDocument.flags = 3;
                     tL_document2.file_reference = new byte[0];
                     Video video2 = messageMedia.video_unused;
-                    tL_document2.id = video2.id;
+                    tL_document2.f50268id = video2.f50429id;
                     tL_document2.access_hash = video2.access_hash;
                     tL_document2.date = video2.date;
                     String str = video2.mime_type;
@@ -80751,8 +81227,8 @@ public class TLRPC {
                     tL_messageMediaDocument.captionLegacy = messageMedia.captionLegacy;
                     TL_documentAttributeVideo tL_documentAttributeVideo = new TL_documentAttributeVideo();
                     Video video3 = messageMedia.video_unused;
-                    tL_documentAttributeVideo.w = video3.w;
-                    tL_documentAttributeVideo.h = video3.h;
+                    tL_documentAttributeVideo.f50271w = video3.f50431w;
+                    tL_documentAttributeVideo.f50270h = video3.f50428h;
                     tL_documentAttributeVideo.duration = video3.duration;
                     tL_messageMediaDocument.document.attributes.add(tL_documentAttributeVideo);
                     if (tL_messageMediaDocument.captionLegacy == null) {
@@ -80767,7 +81243,7 @@ public class TLRPC {
                         tL_messageMediaDocument2.document = tL_document;
                         Audio audio = messageMedia.audio_unused;
                         tL_document.key = audio.key;
-                        tL_document.iv = audio.iv;
+                        tL_document.f50269iv = audio.f50256iv;
                     } else {
                         tL_document = new TL_document();
                         tL_messageMediaDocument2.document = tL_document;
@@ -80775,7 +81251,7 @@ public class TLRPC {
                     tL_messageMediaDocument2.flags = 3;
                     tL_document.file_reference = new byte[0];
                     Audio audio2 = messageMedia.audio_unused;
-                    tL_document.id = audio2.id;
+                    tL_document.f50268id = audio2.f50255id;
                     tL_document.access_hash = audio2.access_hash;
                     tL_document.date = audio2.date;
                     String str2 = audio2.mime_type;
@@ -80805,8 +81281,8 @@ public class TLRPC {
 
         public Document getDocument() {
             if (!this.alt_documents.isEmpty()) {
-                d97 s1 = d97.s1(e7c.t0);
-                if (!s1.getUserConfig().p() || !s1.T3) {
+                d97 m5125s1 = d97.m5125s1(e7c.f14729t0);
+                if (!m5125s1.getUserConfig().m6227p() || !m5125s1.f11851T3) {
                     return this.alt_documents.get(0);
                 }
             }

@@ -5,38 +5,46 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.os.ResultReceiver;
 import com.google.android.gms.common.internal.ReflectedParcelable;
-import defpackage.a4;
-import defpackage.d01;
-import defpackage.wse;
 import java.util.ArrayList;
+import p000.AbstractC0005a4;
+import p000.d01;
+import p000.wse;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
-public final class GetCredentialRequest extends a4 implements ReflectedParcelable {
+public final class GetCredentialRequest extends AbstractC0005a4 implements ReflectedParcelable {
     public static final Parcelable.Creator<GetCredentialRequest> CREATOR = new d01((byte) 21);
-    public final ArrayList a;
-    public final Bundle b;
-    public final String c;
-    public final ResultReceiver d;
+
+    /* renamed from: a */
+    public final ArrayList f9580a;
+
+    /* renamed from: b */
+    public final Bundle f9581b;
+
+    /* renamed from: c */
+    public final String f9582c;
+
+    /* renamed from: d */
+    public final ResultReceiver f9583d;
 
     public GetCredentialRequest(ArrayList arrayList, Bundle bundle, String str, ResultReceiver resultReceiver) {
         arrayList.getClass();
         bundle.getClass();
         resultReceiver.getClass();
-        this.a = arrayList;
-        this.b = bundle;
-        this.c = str;
-        this.d = resultReceiver;
+        this.f9580a = arrayList;
+        this.f9581b = bundle;
+        this.f9582c = str;
+        this.f9583d = resultReceiver;
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
         parcel.getClass();
-        int r = wse.r(parcel, 20293);
-        wse.p(parcel, 1, this.a);
-        wse.b(parcel, 2, this.b);
-        wse.l(parcel, 3, this.c);
-        wse.k(parcel, 4, this.d, i);
-        wse.s(parcel, r);
+        int m29788r = wse.m29788r(parcel, 20293);
+        wse.m29786p(parcel, 1, this.f9580a);
+        wse.m29772b(parcel, 2, this.f9581b);
+        wse.m29782l(parcel, 3, this.f9582c);
+        wse.m29781k(parcel, 4, this.f9583d, i);
+        wse.m29789s(parcel, m29788r);
     }
 }

@@ -8,12 +8,16 @@ public class MulticolumnAtom extends Atom {
     protected int beforeVlines;
     protected int col;
     protected Atom cols;
-    protected int n;
+
+    /* renamed from: n */
+    protected int f49782n;
     protected int row;
-    protected float w = 0.0f;
+
+    /* renamed from: w */
+    protected float f49783w = 0.0f;
 
     public MulticolumnAtom(int i, String str, Atom atom) {
-        this.n = i < 1 ? 1 : i;
+        this.f49782n = i < 1 ? 1 : i;
         this.cols = atom;
         this.align = parseAlign(str);
     }
@@ -63,7 +67,7 @@ public class MulticolumnAtom extends Atom {
 
     @Override // org.scilab.forge.jlatexmath.Atom
     public Box createBox(TeXEnvironment teXEnvironment) {
-        Box createBox = this.w == 0.0f ? this.cols.createBox(teXEnvironment) : new HorizontalBox(this.cols.createBox(teXEnvironment), this.w, this.align);
+        Box createBox = this.f49783w == 0.0f ? this.cols.createBox(teXEnvironment) : new HorizontalBox(this.cols.createBox(teXEnvironment), this.f49783w, this.align);
         createBox.type = 12;
         return createBox;
     }
@@ -77,7 +81,7 @@ public class MulticolumnAtom extends Atom {
     }
 
     public int getSkipped() {
-        return this.n;
+        return this.f49782n;
     }
 
     public boolean hasRightVline() {
@@ -90,6 +94,6 @@ public class MulticolumnAtom extends Atom {
     }
 
     public void setWidth(float f) {
-        this.w = f;
+        this.f49783w = f;
     }
 }

@@ -1,11 +1,11 @@
 package androidx.car.app.media;
 
 import android.os.ParcelFileDescriptor;
-import defpackage.er7;
-import defpackage.so9;
-import j$.util.Objects;
 import java.io.IOException;
 import java.io.InputStream;
+import p000.er7;
+import p000.so9;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -32,7 +32,7 @@ public final class OpenMicrophoneResponse {
                 createReliablePipe[1].close();
                 parcelFileDescriptor = createReliablePipe[0];
             } catch (IOException e) {
-                so9.m(e);
+                so9.m24858m(e);
                 return null;
             }
         }

@@ -1,0 +1,45 @@
+package p000;
+
+import android.content.Context;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* loaded from: classes2.dex */
+public final class s29 extends f4c {
+
+    /* renamed from: b */
+    public static final /* synthetic */ int f65236b = 0;
+
+    static {
+        f4c.m7194h(new s29());
+    }
+
+    @Override // p000.f4c
+    /* renamed from: b */
+    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
+        f27 f27Var = (f27) view;
+        f27Var.m7139a((TLObject) g4cVar.f20489H, g4cVar.f20482A, true);
+        f27Var.setOnClickListener(g4cVar.f20486E);
+    }
+
+    @Override // p000.f4c
+    /* renamed from: c */
+    public final boolean mo478c(g4c g4cVar, g4c g4cVar2) {
+        return g4cVar.f20484C == g4cVar2.f20484C;
+    }
+
+    @Override // p000.f4c
+    /* renamed from: d */
+    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
+        f27 f27Var = new f27(context);
+        f27Var.setBackground(gkb.m9556M0(false));
+        return f27Var;
+    }
+
+    @Override // p000.f4c
+    /* renamed from: e */
+    public final boolean mo480e(g4c g4cVar, g4c g4cVar2) {
+        return g4cVar.f20484C == g4cVar2.f20484C;
+    }
+}

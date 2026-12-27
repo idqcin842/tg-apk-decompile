@@ -1,12 +1,12 @@
 package org.telegram.messenger;
 
 import android.content.Context;
-import defpackage.ag5;
-import defpackage.bg5;
-import defpackage.cg5;
-import defpackage.dg5;
-import defpackage.eg5;
-import defpackage.zq2;
+import p000.ag5;
+import p000.bg5;
+import p000.cg5;
+import p000.dg5;
+import p000.eg5;
+import p000.zq2;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */

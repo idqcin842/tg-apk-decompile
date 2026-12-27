@@ -1,6 +1,6 @@
 package com.google.android.recaptcha.internal;
 
-import defpackage.zk7;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -196,7 +196,7 @@ public final class zzwn extends zzsn implements zztt {
             case 29:
                 i = 31;
                 break;
-            case zk7.R /* 30 */:
+            case zk7.f90616R /* 30 */:
                 i = 32;
                 break;
             case 31:

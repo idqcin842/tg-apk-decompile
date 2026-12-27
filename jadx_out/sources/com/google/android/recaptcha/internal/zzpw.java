@@ -2,10 +2,10 @@ package com.google.android.recaptcha.internal;
 
 import com.google.android.recaptcha.internal.zzpv;
 import com.google.android.recaptcha.internal.zzpw;
-import defpackage.xf4;
-import defpackage.xub;
 import java.io.IOException;
 import java.util.List;
+import p000.xf4;
+import p000.xub;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -32,7 +32,7 @@ public abstract class zzpw<MessageType extends zzpw<MessageType, BuilderType>, B
             zzqsVar.zzC();
             return new zzqk(bArr);
         } catch (IOException e) {
-            xub.k(xf4.x("Serializing ", getClass().getName(), " to a ByteString threw an IOException (should never happen)."), e);
+            xub.m31022k(xf4.m30593x("Serializing ", getClass().getName(), " to a ByteString threw an IOException (should never happen)."), e);
             return null;
         }
     }
@@ -47,7 +47,7 @@ public abstract class zzpw<MessageType extends zzpw<MessageType, BuilderType>, B
             zzqsVar.zzC();
             return bArr;
         } catch (IOException e) {
-            xub.k(xf4.x("Serializing ", getClass().getName(), " to a byte array threw an IOException (should never happen)."), e);
+            xub.m31022k(xf4.m30593x("Serializing ", getClass().getName(), " to a byte array threw an IOException (should never happen)."), e);
             return null;
         }
     }

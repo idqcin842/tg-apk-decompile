@@ -4,14 +4,6 @@ import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.view.View;
-import defpackage.e7c;
-import defpackage.f84;
-import defpackage.gba;
-import defpackage.gnb;
-import defpackage.nl;
-import defpackage.v1b;
-import defpackage.xf4;
-import defpackage.zk7;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -19,14 +11,24 @@ import java.util.TreeSet;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicLong;
 import org.telegram.messenger.Utilities;
-import org.telegram.ui.Components.AnimatedFileNative;
+import org.telegram.p006ui.Components.AnimatedFileNative;
+import p000.AbstractC1097nl;
+import p000.e7c;
+import p000.f84;
+import p000.gba;
+import p000.gnb;
+import p000.v1b;
+import p000.xf4;
+import p000.zk7;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
 public class VideoFramesRewinder {
     private Frame currentFrame;
     private boolean destroyAfterPrepare;
-    int h;
+
+    /* renamed from: h */
+    int f50221h;
     private boolean isPreparing;
     private long lastSeek;
     private AnimatedFileNative mDecoder;
@@ -35,22 +37,24 @@ public class VideoFramesRewinder {
     private View parentView;
     private long prepareToMs;
     private float prepareWithSpeed;
-    int w;
+
+    /* renamed from: w */
+    int f50222w;
     private final Paint paint = new Paint(2);
     private final int[] meta = new int[8];
     private final ArrayList<Frame> freeFrames = new ArrayList<>();
-    private final TreeSet<Frame> frames = new TreeSet<>(new a(1));
+    private final TreeSet<Frame> frames = new TreeSet<>(new C1185a(1));
     private AtomicBoolean stop = new AtomicBoolean(false);
     private AtomicLong until = new AtomicLong(0);
     private float lastSpeed = 1.0f;
     private Runnable prepareRunnable = new gnb(this, 21);
 
     public VideoFramesRewinder() {
-        int o = gba.o();
-        if (o == 1) {
-            this.maxFramesCount = zk7.c3;
+        int m8847o = gba.m8847o();
+        if (m8847o == 1) {
+            this.maxFramesCount = zk7.f90696c3;
             this.maxFrameSide = 580;
-        } else if (o != 2) {
+        } else if (m8847o != 2) {
             this.maxFramesCount = 100;
             this.maxFrameSide = 480;
         } else {
@@ -73,9 +77,9 @@ public class VideoFramesRewinder {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$new$1(ArrayList arrayList, long j) {
-        f84.b("[VideoFramesRewinder] total prepare of " + arrayList.size() + " took " + (System.currentTimeMillis() - j) + "ms");
+        f84.m7247b("[VideoFramesRewinder] total prepare of " + arrayList.size() + " took " + (System.currentTimeMillis() - j) + "ms");
         if (!arrayList.isEmpty()) {
-            f84.b("[VideoFramesRewinder] prepared from " + ((Frame) arrayList.get(0)).position + "ms to " + ((Frame) arrayList.get(arrayList.size() - 1)).position + "ms (requested up to " + this.prepareToMs + "ms)");
+            f84.m7247b("[VideoFramesRewinder] prepared from " + ((Frame) arrayList.get(0)).position + "ms to " + ((Frame) arrayList.get(arrayList.size() - 1)).position + "ms (requested up to " + this.prepareToMs + "ms)");
         }
         this.isPreparing = false;
         Iterator<Frame> it = this.frames.iterator();
@@ -83,7 +87,7 @@ public class VideoFramesRewinder {
             Frame next = it.next();
             if (this.currentFrame != next && next.position > this.lastSeek) {
                 if (this.freeFrames.size() > 20) {
-                    nl.y2(next.bitmap);
+                    AbstractC1097nl.m16838y2(next.bitmap);
                 } else {
                     this.freeFrames.add(next);
                 }
@@ -91,10 +95,10 @@ public class VideoFramesRewinder {
             }
         }
         while (!arrayList.isEmpty() && this.frames.size() < this.maxFramesCount) {
-            this.frames.add((Frame) xf4.l(1, arrayList));
+            this.frames.add((Frame) xf4.m30581l(1, arrayList));
         }
         if (arrayList.size() > 0) {
-            f84.b("[VideoFramesRewinder] prepared " + arrayList.size() + " more frames than I could fit :(");
+            f84.m7247b("[VideoFramesRewinder] prepared " + arrayList.size() + " more frames than I could fit :(");
         }
         if (this.destroyAfterPrepare) {
             release();
@@ -114,15 +118,15 @@ public class VideoFramesRewinder {
         char c2 = 4;
         int i3 = iArr[4];
         int i4 = 0;
-        int min = Math.min(this.w / 4, iArr[0]);
-        int min2 = Math.min(this.h / 4, this.meta[1]);
+        int min = Math.min(this.f50222w / 4, iArr[0]);
+        int min2 = Math.min(this.f50221h / 4, this.meta[1]);
         int i5 = this.maxFrameSide;
         if (min > i5 || min2 > i5) {
             float max = i5 / Math.max(min, min2);
             min = (int) (min * max);
             min2 = (int) (min2 * max);
         }
-        this.mDecoder.g(this.prepareToMs - ((long) (this.prepareWithSpeed * 350.0f)), false);
+        this.mDecoder.m18866g(this.prepareToMs - ((long) (this.prepareWithSpeed * 350.0f)), false);
         char c3 = 3;
         long j = this.meta[3];
         int i6 = 0;
@@ -139,11 +143,11 @@ public class VideoFramesRewinder {
             Frame remove = !this.freeFrames.isEmpty() ? this.freeFrames.remove(i4) : new Frame(this, i4);
             Bitmap bitmap = remove.bitmap;
             if (bitmap == null || bitmap.getWidth() != min || remove.bitmap.getHeight() != min2) {
-                nl.y2(remove.bitmap);
+                AbstractC1097nl.m16838y2(remove.bitmap);
                 try {
                     remove.bitmap = Bitmap.createBitmap(min, min2, Bitmap.Config.ARGB_8888);
                 } catch (OutOfMemoryError unused) {
-                    f84.b("[VideoFramesRewinder] failed to create bitmap: out of memory");
+                    f84.m7247b("[VideoFramesRewinder] failed to create bitmap: out of memory");
                 }
             }
             while (true) {
@@ -155,12 +159,12 @@ public class VideoFramesRewinder {
                 if (ceil >= j3) {
                     break;
                 }
-                animatedFileNative.c(null, true, 0.0f, this.meta[c4], false);
+                animatedFileNative.m18863c(null, true, 0.0f, this.meta[c4], false);
                 i3 = i;
                 c5 = c;
                 i6 = i2;
             }
-            if (animatedFileNative.c(remove.bitmap, true, 0.0f, this.meta[c4], false) == 0) {
+            if (animatedFileNative.m18863c(remove.bitmap, true, 0.0f, this.meta[c4], false) == 0) {
                 i7++;
                 if (i7 > 6) {
                     break;
@@ -179,18 +183,18 @@ public class VideoFramesRewinder {
             c3 = c;
             i4 = 0;
         }
-        nl.e3(new v1b((Object) this, (Object) arrayList, currentTimeMillis, (byte) 13));
+        AbstractC1097nl.m16739e3(new v1b((Object) this, (Object) arrayList, currentTimeMillis, (byte) 13));
     }
 
     private void prepare(long j) {
         if (this.isPreparing) {
             return;
         }
-        f84.b("[VideoFramesRewinder] starting preparing " + j + "ms");
+        f84.m7247b("[VideoFramesRewinder] starting preparing " + j + "ms");
         this.isPreparing = true;
         this.prepareToMs = j;
         this.prepareWithSpeed = this.lastSpeed;
-        Utilities.i.b(this.prepareRunnable);
+        Utilities.f50159i.m10678b(this.prepareRunnable);
     }
 
     public void clearCurrent() {
@@ -201,8 +205,8 @@ public class VideoFramesRewinder {
     }
 
     public void draw(Canvas canvas, int i, int i2) {
-        this.w = i;
-        this.h = i2;
+        this.f50222w = i;
+        this.f50221h = i2;
         if (this.mDecoder == null || this.currentFrame == null) {
             return;
         }
@@ -224,7 +228,7 @@ public class VideoFramesRewinder {
         }
         AnimatedFileNative animatedFileNative = this.mDecoder;
         if (animatedFileNative != null) {
-            animatedFileNative.f();
+            animatedFileNative.m18865f();
             this.mDecoder = null;
         }
         int i = 0;
@@ -233,7 +237,7 @@ public class VideoFramesRewinder {
         this.until.set(0L);
         Iterator<Frame> it = this.frames.iterator();
         while (it.hasNext()) {
-            nl.y2(it.next().bitmap);
+            AbstractC1097nl.m16838y2(it.next().bitmap);
         }
         this.frames.clear();
         ArrayList<Frame> arrayList = this.freeFrames;
@@ -241,7 +245,7 @@ public class VideoFramesRewinder {
         while (i < size) {
             Frame frame = arrayList.get(i);
             i++;
-            nl.y2(frame.bitmap);
+            AbstractC1097nl.m16838y2(frame.bitmap);
         }
         this.freeFrames.clear();
     }
@@ -261,7 +265,7 @@ public class VideoFramesRewinder {
             float f2 = 25.0f * f;
             if (Math.abs(next.position - j) < f2) {
                 if (this.currentFrame != next) {
-                    f84.b("[VideoFramesRewinder] found a frame " + next.position + "ms to fit to " + j + "ms from " + this.frames.size() + " frames");
+                    f84.m7247b("[VideoFramesRewinder] found a frame " + next.position + "ms to fit to " + j + "ms from " + this.frames.size() + " frames");
                     this.currentFrame = next;
                     invalidate();
                     int i = 0;
@@ -271,7 +275,7 @@ public class VideoFramesRewinder {
                         i++;
                     }
                     if (i > 0) {
-                        f84.b("[VideoFramesRewinder] also deleted " + i + " frames after this frame");
+                        f84.m7247b("[VideoFramesRewinder] also deleted " + i + " frames after this frame");
                     }
                 }
                 for (int size = arrayList.size() - 2; size >= 0; size--) {
@@ -286,7 +290,7 @@ public class VideoFramesRewinder {
                 return;
             }
         }
-        f84.b("[VideoFramesRewinder] didn't find a frame, wanting to prepare " + j + "ms");
+        f84.m7247b("[VideoFramesRewinder] didn't find a frame, wanting to prepare " + j + "ms");
         prepare(Math.max(0L, j));
     }
 
@@ -299,7 +303,7 @@ public class VideoFramesRewinder {
             release();
         } else {
             this.stop.set(false);
-            this.mDecoder = AnimatedFileNative.a(file.getAbsolutePath(), this.meta, e7c.t0, 0L, null, true);
+            this.mDecoder = AnimatedFileNative.m18860a(file.getAbsolutePath(), this.meta, e7c.f14729t0, 0L, null, true);
         }
     }
 

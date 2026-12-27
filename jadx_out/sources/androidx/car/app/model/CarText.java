@@ -2,13 +2,13 @@ package androidx.car.app.model;
 
 import android.text.SpannableString;
 import android.text.Spanned;
-import defpackage.erd;
-import defpackage.ug9;
-import j$.util.DesugarCollections;
-import j$.util.Objects;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import p000.erd;
+import p000.ug9;
+import p003j$.util.DesugarCollections;
+import p003j$.util.Objects;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -51,8 +51,8 @@ public final class CarText {
             arrayList.add(charSequence.toString());
             arrayList2.add(getSpans(charSequence));
         }
-        this.mTextVariants = erd.a(arrayList);
-        this.mSpansForVariants = erd.a(arrayList2);
+        this.mTextVariants = erd.m6886a(arrayList);
+        this.mSpansForVariants = erd.m6886a(arrayList2);
     }
 
     public static CarText create(CharSequence charSequence) {
@@ -81,7 +81,7 @@ public final class CarText {
                 }
             }
         }
-        return erd.a(arrayList);
+        return erd.m6886a(arrayList);
     }
 
     public static boolean isNullOrEmpty(CarText carText) {
@@ -194,7 +194,7 @@ public final class CarText {
             sb.append(", ");
             sb.append(this.mEnd);
             sb.append(", flags: ");
-            return ug9.k(sb, this.mFlags, "]");
+            return ug9.m26551k(sb, this.mFlags, "]");
         }
 
         public SpanWrapper() {

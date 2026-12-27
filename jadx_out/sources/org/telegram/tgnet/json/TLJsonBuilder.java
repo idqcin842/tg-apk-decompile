@@ -1,11 +1,11 @@
 package org.telegram.tgnet.json;
 
-import defpackage.f84;
 import java.util.Iterator;
 import java.util.List;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
+import p000.f84;
 
 /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
@@ -29,7 +29,7 @@ public class TLJsonBuilder {
             serializable.serializeToJson(tLJsonBuilder);
             return tLJsonBuilder.result2;
         } catch (Exception e) {
-            f84.g(e);
+            f84.m7252g(e);
             return null;
         }
     }
@@ -38,7 +38,7 @@ public class TLJsonBuilder {
         try {
             this.result2.putOpt(str, obj);
         } catch (JSONException e) {
-            f84.g(e);
+            f84.m7252g(e);
         }
     }
 
